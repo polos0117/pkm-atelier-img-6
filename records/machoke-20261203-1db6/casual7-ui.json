@@ -1,0 +1,226 @@
+{
+ "storage": {
+  "last": "근육몬",
+  "cards": {
+   "근육몬": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {
+     "body type": "toned athletic-curvy, full-busted with rounded hips"
+    },
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "wistful",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "2:3",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "balanced",
+       "source_influence": "subtle",
+       "separates_preference": "prefer separates"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "time": true,
+       "light": true,
+       "ofam": true,
+       "item": true,
+       "expose": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "use": true,
+       "legs": true,
+       "expr": true,
+       "cosplay": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "now",
+      "place": "theme_cafe",
+      "time": "golden",
+      "light": "two_tone",
+      "ofam": "game_cosplay",
+      "item": "gc_sporty",
+      "expose": [
+       "plunging neckline",
+       "strapless top"
+      ],
+      "posture": "sit_lean",
+      "support": "none",
+      "frame": "three_quarter",
+      "body": "side",
+      "head": "with_body",
+      "camera": "eye",
+      "right": "prop",
+      "left": "prop",
+      "use": "mic_cable",
+      "legs": "knees_together",
+      "preset": "table_lean_use",
+      "cosplay": {
+       "game": "spy_x_family",
+       "character": "Yor Forger (Thorn Princess dress)",
+       "cut": "sporty",
+       "round": 1,
+       "source": "anime"
+      },
+      "turn": "left",
+      "temper": {
+       "base": "earnest",
+       "second": "caring"
+      },
+      "reaction": {
+       "id": "earnest.any.2",
+       "sit": "stranger",
+       "lead": "base",
+       "gap": false,
+       "ko": "어깨 펴고 고개 듦 · 등 곧게",
+       "en": "she draws her shoulders back and lifts her head, her back perfectly straight and her chin level",
+       "expr": "focused"
+      }
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Machoke (근육몬) personified, fighting type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: toned athletic-curvy, full-busted with rounded hips — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her wearing the anime or manga cosplay chosen in SCENE — a daring adult cosplay of the named anime or manga character, as worn to a cosplay convention, a photo shoot or a night in. In this cut the outfit itself shows that character: its recognisable colours, shapes and parts. She is a woman wearing that character's cosplay — she is not that character. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a themed concept café of pastel booths, a frilled counter with cake stands and a small photo corner of paper flowers\nTime of day: golden hour — warm low sun, long shadows; low gold light through the window, long warm stripes across the walls.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a daring adult cosplay of Yor Forger (Thorn Princess dress) from Spy×Family — the costume's recognisable colours and parts, cut as a daring sporty version — a sports bra and tiny running shorts in the costume's colours, an open track jacket slipping off the shoulders, the emblem kept\nSignature item: whatever the cut, keep Yor Forger (Thorn Princess dress)'s single most recognisable signature item or detail — the prop, weapon, headpiece, emblem or garment piece fans know them by — clearly visible and true to the original.\nCut: plunging neckline and strapless top built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nPOSTURE: seated, leaning slightly forward toward the table.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body in side profile, her face in profile too, not turned toward the camera, facing the left of the frame, so her own left side is toward the camera; camera at her eye level.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she coils the cable of a microphone loosely around her hand — her own right hand loops the cable, her own left hand holds the coil.\nLEGS: knees together, feet slightly apart.\nREACTION: she draws her shoulders back and lifts her head, her back perfectly straight and her chin level. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: balanced — a readable moment of gentle movement, not a ratio of multiple images\nseparates_preference: prefer separates — prefer separate top and bottom unless outfit is explicitly specified\n\nWARDROBE: change her clothes completely into the cosplay SCENE describes. From the attached image take only her face and hair — not its armor, garment, jewelry, hair ornaments or background. The cosplay must read at first glance as that anime or manga character's look, rebuilt as a glamorous adult outfit; her face and hair colour stay exactly as in the attached image and her body follows the BODY TYPE line — never the character's face, hair colour or body, no wig, no logo or readable text.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nMIDRIFF: wherever her stomach is bare, it shows a soft, subtle six-pack — lightly defined abdominal segments in two neat columns of three on a flat, firm, toned midriff; feminine and gently shaded, an athletic woman's abs, never a hard, deeply carved bodybuilder six-pack. If her outfit covers her stomach, keep it covered.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.",
+ "plan": {
+  "cut": 7,
+  "treeV": 2,
+  "era": "now",
+  "place": "theme_cafe",
+  "ofam": "game_cosplay",
+  "item": "gc_sporty",
+  "cosplay": {
+   "game": "spy_x_family",
+   "character": "Yor Forger (Thorn Princess dress)",
+   "cut": "sporty",
+   "round": 1,
+   "source": "anime"
+  },
+  "garments": [
+   "crop_top",
+   "jacket",
+   "shorts"
+  ],
+  "ocolor": "",
+  "weather": "",
+  "time": "golden",
+  "moment": "",
+  "light": "two_tone",
+  "spot": "",
+  "depth": "",
+  "view": "",
+  "posture": "sit_lean",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "mic_cable",
+  "legs": "knees_together",
+  "gaze": "",
+  "preset": "table_lean_use",
+  "turn": "left",
+  "expr": "wistful",
+  "aspect": "2:3",
+  "event": "",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "balanced",
+   "source_influence": "subtle",
+   "separates_preference": "prefer separates"
+  },
+  "expose": [
+   "plunging neckline",
+   "strapless top"
+  ],
+  "lead": "place",
+  "shade": "",
+  "temper": {
+   "base": "earnest",
+   "second": "caring"
+  },
+  "reaction": {
+   "id": "earnest.any.2",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": false,
+   "ko": "어깨 펴고 고개 듦 · 등 곧게",
+   "en": "she draws her shoulders back and lifts her head, her back perfectly straight and her chin level",
+   "expr": "focused"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "tool": "built-in image_gen",
+  "reference": "근육몬_light_anime_25d_gloss_r2_f.webp",
+  "reference_sha256": "d74d4ba578eff66d2aecdda5fe7b6a9be2b08e8064521980bda46c262f44b567",
+  "source_sha256": "19b53d01b89dbd5259fda28b8404f5d947909e004924411275ec2a25a910c581",
+  "submitted_same": true,
+  "submitted_sha256": "88218a26c5119d2441eb4ab73885ffac758c0c420c9edfd275198da99c6fb1e2",
+  "cosplay": {
+   "game": "spy_x_family",
+   "character": "Yor Forger (Thorn Princess dress)",
+   "cut": "sporty",
+   "round": 1,
+   "source": "anime"
+  }
+ }
+}
