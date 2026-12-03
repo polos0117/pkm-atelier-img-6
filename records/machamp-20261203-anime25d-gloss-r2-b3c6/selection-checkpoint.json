@@ -1,0 +1,74 @@
+{
+  "card": "괴력몬",
+  "style": "anime_25d_gloss_r2",
+  "status": "planning_casuals",
+  "worktree": "/workspace/worktrees/machamp-b3c6",
+  "images": [
+    {
+      "number": 1,
+      "name": "ours1",
+      "path": "/workspace/scratch/b3c67e22d32a/generated_images/exec-4cb94d85-237a-4d57-af13-f5ecf080a263.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "5284831dbd84b40c3784479de40d6c48f7b0c07f9205027425599069b04e9295"
+    },
+    {
+      "number": 2,
+      "name": "ours2",
+      "path": "/workspace/scratch/b3c67e22d32a/generated_images/exec-c687a018-cff8-482a-baf8-f231031f3a2b.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "0855afa38db4c379581d95dffbbf380897812c553a894ebb2b72ecd4b3399a86"
+    },
+    {
+      "number": 3,
+      "name": "alt1",
+      "path": "/workspace/scratch/b3c67e22d32a/generated_images/exec-367ce1da-8601-405c-ac62-8763d42d0570.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "9a6ea8ca8721b583e980f126ea359b3a41592aecf2106dfa2a78fd48afa792c2"
+    },
+    {
+      "number": 4,
+      "name": "alt2",
+      "path": "/workspace/scratch/b3c67e22d32a/generated_images/exec-e2b070e0-1bcf-4114-9b40-8d4f39434a77.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "8ea5688bf7cf2f0eb0af90ef0b02f5c3b38527282c2e6b88d535968f5f9c04d0"
+    },
+    {
+      "number": 5,
+      "name": "gpt1",
+      "path": "/workspace/scratch/b3c67e22d32a/generated_images/exec-a04473cf-09c6-4860-9eab-bc925647255d.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "f718034afe8e1375078ba8ee73453498d863ad0d21963206d99d289c862add81"
+    },
+    {
+      "number": 6,
+      "name": "gpt2",
+      "path": "/workspace/scratch/b3c67e22d32a/generated_images/exec-7850ad3a-e797-40b8-a43d-72c9ded945f6.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "75ffa91fc4d827fff06e31570045d3fa81afd710817c602b7b350f8f2ae53901"
+    }
+  ],
+  "qa": {
+    "visual": "All six show one adult woman, two arms, two legs; open hands have five fingers, opposite hands closed in fists. Dimensional facial shading and armor highlights present. No regeneration performed.",
+    "anatomy_tool": "not run at selection stage"
+  },
+  "selected": 6,
+  "selected_design": "gpt2"
+}
