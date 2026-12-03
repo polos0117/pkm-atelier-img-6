@@ -1,0 +1,198 @@
+{
+  "storage": {
+    "last": "우츠동",
+    "cards": {
+      "우츠동": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {
+          "body type": "hourglass-figured — full bust and hips, distinctly narrow-waisted"
+        },
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "cold_smile",
+            "scene": "",
+            "outfit": "an original ivory folded-fan bib top with a sweetheart edge and a bare waist, paired with ink-blue sculpted balloon culotte shorts with one asymmetric vertical knife pleat",
+            "custom": "",
+            "aspect": "2:3",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold",
+              "action_level": "balanced",
+              "source_influence": "balanced",
+              "separates_preference": "prefer separates"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "time": true,
+              "light": true,
+              "depth": true,
+              "ofam": true,
+              "item": true,
+              "expose": true,
+              "ofree": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "right": true,
+              "left": true,
+              "use": true,
+              "gaze": true,
+              "expr": true,
+              "aspect": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "axes.action_level": true,
+              "axes.source_influence": true,
+              "axes.separates_preference": true
+            },
+            "era": "now",
+            "place": "bakery_kitchen",
+            "time": "lamplight",
+            "light": "low_warm",
+            "depth": "flat",
+            "ofam": "retro",
+            "item": "rt_seventies",
+            "expose": [
+              "sweetheart neckline",
+              "cutout waist"
+            ],
+            "ofree": true,
+            "posture": "lean_rail",
+            "support": "none",
+            "frame": "waist_up",
+            "body": "side",
+            "head": "with_body",
+            "camera": "eye",
+            "right": "prop",
+            "left": "rail",
+            "use": "cup_peek",
+            "gaze": "at_prop",
+            "preset": "counter_cup",
+            "turn": "right",
+            "temper": {
+              "base": "bold",
+              "second": "glutton"
+            },
+            "reaction": null
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Weepinbell (우츠동) personified, grass / poison type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: hourglass-figured — full bust and hips, distinctly narrow-waisted — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image. Both shoulders and upper arms show and run on past the edge — never an armless torso.\n\nSCENE (chosen):\nPlace: a small bakery workroom with a floury wooden worktable and warm ovens\nTime of day: warm lamplight or candlelight indoors, the rest in shadow; warm pools of lamplight, soft shadow beyond.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: an original ivory folded-fan bib top with a sweetheart edge and a bare waist, paired with ink-blue sculpted balloon culotte shorts with one asymmetric vertical knife pleat\nCut: sweetheart neckline and cutout waist built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests on the railing — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she tilts a cup, now empty, toward her, peering into the bottom; it is all she holds.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: mouth smiling while the eyes stay flat and unsmiling, brows level. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — more shoulder, neckline and upper-back exposure inside the crop; cover the chest\naction_level: balanced — a readable moment of gentle movement, not a ratio of multiple images\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\nseparates_preference: prefer separates — prefer separate top and bottom unless outfit is explicitly specified\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; the part of that outfit inside the crop must read at first glance in its own colours. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.",
+  "plan": {
+    "cut": 5,
+    "treeV": 2,
+    "era": "now",
+    "place": "bakery_kitchen",
+    "ofam": "retro",
+    "item": "rt_seventies",
+    "garments": [
+      "knit_top",
+      "trousers"
+    ],
+    "ocolor": "",
+    "weather": "",
+    "time": "lamplight",
+    "moment": "",
+    "light": "low_warm",
+    "spot": "",
+    "depth": "flat",
+    "view": "",
+    "posture": "lean_rail",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "side",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "prop",
+    "left": "rail",
+    "use": "cup_peek",
+    "legs": "",
+    "gaze": "at_prop",
+    "preset": "counter_cup",
+    "turn": "right",
+    "expr": "cold_smile",
+    "aspect": "2:3",
+    "ofree": true,
+    "event": "",
+    "evkind": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "balanced",
+      "source_influence": "balanced",
+      "separates_preference": "prefer separates"
+    },
+    "expose": [
+      "sweetheart neckline",
+      "cutout waist"
+    ],
+    "lead": "light",
+    "shade": "",
+    "temper": {
+      "base": "bold",
+      "second": "glutton"
+    },
+    "reaction": null,
+    "reactionWhy": "rate"
+  },
+  "manual_inputs": {
+    "outfit": "an original ivory folded-fan bib top with a sweetheart edge and a bare waist, paired with ink-blue sculpted balloon culotte shorts with one asymmetric vertical knife pleat"
+  },
+  "manual_why": {
+    "outfit": "옷 자유 지정 컷: 카탈로그에 없는 접힌 팬 형태 상의와 벌룬 큐롯 조합. 계획의 빵집·컵 동작·구도는 유지."
+  },
+  "generation": {
+    "tool": "built-in image_gen",
+    "reference": "우츠동_light_anime_25d_gloss_r2_f.webp",
+    "reference_sha256": "859d12dc08b09d41be47f7fb00f9636ba19d8b87ed57f98e165e8bc5c04c4288",
+    "raw_sha256": "7938449dad29785dbec95a6bba9a5e88b2473db8b7a093b632e813f197ea22d4",
+    "webp_sha256": "58db58333292afbf882fa835191925f5eacc8fac3a280369f554cf00014d8172",
+    "submitted_sha256": "6f0e053ef0bd80a56973868a1fa0ce322e8a904818ce2dc3807d5b724a754a4f",
+    "submitted_same": true
+  }
+}
