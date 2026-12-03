@@ -1,0 +1,180 @@
+{
+  "card": "캐이시",
+  "selected": 1,
+  "selection_design": "ours1",
+  "status": "complete_generated",
+  "count": 13,
+  "requested": 13,
+  "cuts": {
+    "light": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; anatomy-check.py exited 3",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Two arms and two legs joined; casting glove has five visible digits; yawn glove digits partly occluded at face; feet fully inside frame.",
+        "overlay_checked": false,
+        "note": "Visual review at original resolution; hidden or cropped digits not invented."
+      },
+      "reference_identity": "Selected light candidate 1 used for every casual generation",
+      "regeneration": false
+    },
+    "casual1": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; anatomy-check.py exited 3",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "One raised lantern hand, fingers curled around hook; other arm continues below chest crop.",
+        "overlay_checked": false,
+        "note": "Visual review at original resolution; hidden or cropped digits not invented."
+      },
+      "reference_identity": "Selected light candidate 1 used for every casual generation",
+      "regeneration": false
+    },
+    "casual2": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; anatomy-check.py exited 3",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Two connected arms; bag-gripping fingers partly hidden; legs cropped above knees.",
+        "overlay_checked": false,
+        "note": "Visual review at original resolution; hidden or cropped digits not invented."
+      },
+      "reference_identity": "Selected light candidate 1 used for every casual generation",
+      "regeneration": false
+    },
+    "casual3": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; anatomy-check.py exited 3",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Two bent arms, both gloved hands visible with naturally curled fingers; lower body outside frame.",
+        "overlay_checked": false,
+        "note": "Visual review at original resolution; hidden or cropped digits not invented."
+      },
+      "reference_identity": "Selected light candidate 1 used for every casual generation",
+      "regeneration": false
+    },
+    "casual4": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; anatomy-check.py exited 3",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Two arms and two legs connected; extra sandals are held props, not duplicated feet. Side profile matches generated plan.",
+        "overlay_checked": false,
+        "note": "Visual review at original resolution; hidden or cropped digits not invented."
+      },
+      "reference_identity": "Selected light candidate 1 used for every casual generation",
+      "regeneration": false
+    },
+    "casual5": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; anatomy-check.py exited 3",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "One raised towel arm and one hand on desk; fingers partly hidden by towel; two legs and feet.",
+        "overlay_checked": false,
+        "note": "Visual review at original resolution; hidden or cropped digits not invented."
+      },
+      "reference_identity": "Selected light candidate 1 used for every casual generation",
+      "regeneration": false
+    },
+    "casual6": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; anatomy-check.py exited 3",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Two hands held at collar, fingers partly occluded by fabric; two upper arms naturally attached; lower legs outside crop.",
+        "overlay_checked": false,
+        "note": "Visual review at original resolution; hidden or cropped digits not invented."
+      },
+      "reference_identity": "Selected light candidate 1 used for every casual generation",
+      "regeneration": false
+    },
+    "casual7": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; anatomy-check.py exited 3",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "One hand on ledge, the far arm partly hidden; legs outside crop; hand digits partly overlap.",
+        "overlay_checked": false,
+        "note": "Visual review at original resolution; hidden or cropped digits not invented."
+      },
+      "reference_identity": "Selected light candidate 1 used for every casual generation",
+      "regeneration": false
+    },
+    "casual8": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; anatomy-check.py exited 3",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Two forearms crossed in front with hands resting on opposite forearms; no additional hands.",
+        "overlay_checked": false,
+        "note": "Visual review at original resolution; hidden or cropped digits not invented."
+      },
+      "reference_identity": "Selected light candidate 1 used for every casual generation",
+      "regeneration": false
+    },
+    "casual9": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; anatomy-check.py exited 3",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Two elbows and forearms supported on float; one hand overlaps the other; two raised lower legs behind, toes partly overlap.",
+        "overlay_checked": false,
+        "note": "Visual review at original resolution; hidden or cropped digits not invented."
+      },
+      "reference_identity": "Selected light candidate 1 used for every casual generation",
+      "regeneration": false
+    },
+    "casual10": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; anatomy-check.py exited 3",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "One hand near lips, curled fingers partly hidden; both shoulders and upper arms extend down beyond frame; legs outside frame.",
+        "overlay_checked": false,
+        "note": "Visual review at original resolution; hidden or cropped digits not invented."
+      },
+      "reference_identity": "Selected light candidate 1 used for every casual generation",
+      "regeneration": false
+    },
+    "casual11": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; anatomy-check.py exited 3",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "One five-digit hand flat on glass; other hand grips detached handle, fingers partially occluded; both shoulders connected.",
+        "overlay_checked": false,
+        "note": "Visual review at original resolution; hidden or cropped digits not invented."
+      },
+      "reference_identity": "Selected light candidate 1 used for every casual generation",
+      "regeneration": false
+    },
+    "casual90": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; anatomy-check.py exited 3",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "One glove grips card with fingers partly hidden; other upper arm continues out of frame; no floating hand.",
+        "overlay_checked": false,
+        "note": "Visual review at original resolution; hidden or cropped digits not invented."
+      },
+      "reference_identity": "Selected light candidate 1 used for every casual generation",
+      "regeneration": false
+    }
+  },
+  "skipped": []
+}
