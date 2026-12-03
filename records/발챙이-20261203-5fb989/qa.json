@@ -1,0 +1,242 @@
+{
+  "tool": "image_gen",
+  "requested": 13,
+  "generated": 13,
+  "style": "anime_25d_gloss_r2",
+  "selected_candidate": 2,
+  "anatomy_tool": "unavailable: mediapipe is not installed; visual checks performed on every returned image",
+  "retry_log": [
+    {
+      "slot": "casual8",
+      "request_id": "5798a32b-193f-4c18-b220-dce15fad59b0",
+      "image_returned": false,
+      "reason": "moderation_blocked at output",
+      "followup": "one identical-prompt retry returned the final image"
+    }
+  ],
+  "received_images_regenerated": 0,
+  "skipped": [],
+  "cuts": {
+    "light": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Two arms, two legs, both five-finger gloves visible; head and boots in frame.",
+        "overlay_checked": false,
+        "note": "Visible anatomy inspected; occluded/out-of-frame digits not asserted as counted."
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft blended nose/cheek/jaw shading; restrained contour lines; layered highlighted hair and dimensional fabric."
+      },
+      "identity": "Blue wavy hair, blue eyes and reference facial proportions preserved.",
+      "variance_note": "Minor accessory, pose, crop or garment differences retained without regeneration."
+    },
+    "casual1": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Right forearm leads behind her head; right hand is occluded by hair. Left hand rests on lounger with five digits. Legs run through the knee crop.",
+        "overlay_checked": false,
+        "note": "Visible anatomy inspected; occluded/out-of-frame digits not asserted as counted."
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft blended nose/cheek/jaw shading; restrained contour lines; layered highlighted hair and dimensional fabric."
+      },
+      "identity": "Blue wavy hair, blue eyes and reference facial proportions preserved.",
+      "variance_note": "Minor accessory, pose, crop or garment differences retained without regeneration."
+    },
+    "casual2": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "One index touches her lip; its thumb and curled digits overlap below. Other hand and legs outside portrait crop.",
+        "overlay_checked": false,
+        "note": "Visible anatomy inspected; occluded/out-of-frame digits not asserted as counted."
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft blended nose/cheek/jaw shading; restrained contour lines; layered highlighted hair and dimensional fabric."
+      },
+      "identity": "Blue wavy hair, blue eyes and reference facial proportions preserved.",
+      "variance_note": "Minor accessory, pose, crop or garment differences retained without regeneration."
+    },
+    "casual3": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Both arms rise from matching shoulders to separate shade handles. Fingers curl around wood, partly occluded. Thighs run to knee crop.",
+        "overlay_checked": false,
+        "note": "Visible anatomy inspected; occluded/out-of-frame digits not asserted as counted."
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft blended nose/cheek/jaw shading; restrained contour lines; layered highlighted hair and dimensional fabric."
+      },
+      "identity": "Blue wavy hair, blue eyes and reference facial proportions preserved.",
+      "variance_note": "Minor accessory, pose, crop or garment differences retained without regeneration."
+    },
+    "casual4": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Both arms visible. Open casting hand has five fingers; other outstretched hand is small in the landscape. Two separate legs and shoes visible.",
+        "overlay_checked": false,
+        "note": "Visible anatomy inspected; occluded/out-of-frame digits not asserted as counted."
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft blended nose/cheek/jaw shading; restrained contour lines; layered highlighted hair and dimensional fabric."
+      },
+      "identity": "Blue wavy hair, blue eyes and reference facial proportions preserved.",
+      "variance_note": "Minor accessory, pose, crop or garment differences retained without regeneration."
+    },
+    "casual5": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "One hand grips goggles; fingers overlap the goggles. Other hand rests on table. Two legs and boots visible, one knee bent.",
+        "overlay_checked": false,
+        "note": "Visible anatomy inspected; occluded/out-of-frame digits not asserted as counted."
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft blended nose/cheek/jaw shading; restrained contour lines; layered highlighted hair and dimensional fabric."
+      },
+      "identity": "Blue wavy hair, blue eyes and reference facial proportions preserved.",
+      "variance_note": "Minor accessory, pose, crop or garment differences retained without regeneration."
+    },
+    "casual6": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "One hand holds phone above face, thumb partly hidden by phone; free digits overlap the edge. Other arm runs out of chest crop.",
+        "overlay_checked": false,
+        "note": "Visible anatomy inspected; occluded/out-of-frame digits not asserted as counted."
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft blended nose/cheek/jaw shading; restrained contour lines; layered highlighted hair and dimensional fabric."
+      },
+      "identity": "Blue wavy hair, blue eyes and reference facial proportions preserved.",
+      "variance_note": "Minor accessory, pose, crop or garment differences retained without regeneration."
+    },
+    "casual7": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Raised arm joins visible shoulder and gripping hand; other arm descends to relaxed hand. Five-digit hand structure, lower legs outside knee crop.",
+        "overlay_checked": false,
+        "note": "Visible anatomy inspected; occluded/out-of-frame digits not asserted as counted."
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft blended nose/cheek/jaw shading; restrained contour lines; layered highlighted hair and dimensional fabric."
+      },
+      "identity": "Blue wavy hair, blue eyes and reference facial proportions preserved.",
+      "variance_note": "Minor accessory, pose, crop or garment differences retained without regeneration."
+    },
+    "casual8": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Right hand holds spoon with thumb/index grip; curled fingers overlap. Left hand steadies bowl with thumb and four fingers against rim. Both arms connected.",
+        "overlay_checked": false,
+        "note": "Visible anatomy inspected; occluded/out-of-frame digits not asserted as counted."
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft blended nose/cheek/jaw shading; restrained contour lines; layered highlighted hair and dimensional fabric."
+      },
+      "identity": "Blue wavy hair, blue eyes and reference facial proportions preserved.",
+      "variance_note": "Minor accessory, pose, crop or garment differences retained without regeneration."
+    },
+    "casual9": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Two hands rest separately on thighs, each visibly five digits. Two knees and folded lower legs are connected beneath her body.",
+        "overlay_checked": false,
+        "note": "Visible anatomy inspected; occluded/out-of-frame digits not asserted as counted."
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft blended nose/cheek/jaw shading; restrained contour lines; layered highlighted hair and dimensional fabric."
+      },
+      "identity": "Blue wavy hair, blue eyes and reference facial proportions preserved.",
+      "variance_note": "Minor accessory, pose, crop or garment differences retained without regeneration."
+    },
+    "casual10": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Both forearms descend from separate shoulders to resting hands. Five visible digits on each; lower legs outside crop.",
+        "overlay_checked": false,
+        "note": "Visible anatomy inspected; occluded/out-of-frame digits not asserted as counted."
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft blended nose/cheek/jaw shading; restrained contour lines; layered highlighted hair and dimensional fabric."
+      },
+      "identity": "Blue wavy hair, blue eyes and reference facial proportions preserved.",
+      "variance_note": "Minor accessory, pose, crop or garment differences retained without regeneration."
+    },
+    "casual11": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Two hands adjust headband, fingers partly hidden in hair/ornament; both elbows visible. Two separate legs and shoes visible.",
+        "overlay_checked": false,
+        "note": "Visible anatomy inspected; occluded/out-of-frame digits not asserted as counted."
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft blended nose/cheek/jaw shading; restrained contour lines; layered highlighted hair and dimensional fabric."
+      },
+      "identity": "Blue wavy hair, blue eyes and reference facial proportions preserved.",
+      "variance_note": "Minor accessory, pose, crop or garment differences retained without regeneration."
+    },
+    "casual90": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe missing",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Two hands surround wet clay, thumbs at pot sides and fingers wrapping the vessel; clay partly occludes fingers. Arms connect to separate shoulders; legs outside crop.",
+        "overlay_checked": false,
+        "note": "Visible anatomy inspected; occluded/out-of-frame digits not asserted as counted."
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft blended nose/cheek/jaw shading; restrained contour lines; layered highlighted hair and dimensional fabric."
+      },
+      "identity": "Blue wavy hair, blue eyes and reference facial proportions preserved.",
+      "variance_note": "Minor accessory, pose, crop or garment differences retained without regeneration."
+    }
+  }
+}
