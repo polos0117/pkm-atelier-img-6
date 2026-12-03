@@ -1,0 +1,191 @@
+{
+ "storage": {
+  "last": "강챙이",
+  "cards": {
+   "강챙이": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {
+     "body type": "athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips"
+    },
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "exhausted",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "2:3",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "balanced",
+       "source_influence": "balanced",
+       "separates_preference": "prefer separates"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "time": true,
+       "evkind": true,
+       "ofam": true,
+       "item": true,
+       "expose": true,
+       "xfree": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "use": true,
+       "legs": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "now",
+      "place": "spa_jjimjil",
+      "time": "day_indoor",
+      "evkind": "work_moment",
+      "ofam": "active",
+      "item": "ac_running_singlet",
+      "expose": [
+       "deep V neckline",
+       "mini length"
+      ],
+      "xfree": true,
+      "posture": "stand",
+      "support": "none",
+      "frame": "environmental",
+      "body": "side",
+      "head": "with_body",
+      "camera": "eye",
+      "right": "prop",
+      "left": "prop",
+      "use": "puff_lather",
+      "legs": "stand_relaxed",
+      "preset": "stand_use",
+      "temper": {
+       "base": "earnest",
+       "second": "bold"
+      }
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Poliwrath (강챙이) personified, water / fighting type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a bright indoor aquatic-training hall during daytime, a clear teaching pool, pale tiled deck and lane floats. She is an adult aquatic fitness instructor finishing a demonstration; the quiet hall has no other people in this view.\nEvent — a moment that has just happened in the middle of her work: her powerful swimmer's demonstration of a palm-driven water pulse has just lifted a loose practice ring from the pool into a curved arc of spray. Show the practice ring still suspended in that visible water arc beside her and her concentrated, slightly tired reaction after the exertion. Her own right arm reaches forward from her right shoulder, its open palm directing the stream over the pool. Her own left arm extends forward from her left shoulder and her left hand holds one foam teaching hoop vertically beside her hip. One hand directs water; the other holds the teaching hoop. Both arms and the cause and result remain clearly visible.\nPose and momentary situation: she steps into a long, low side lunge on the dry tiled deck to guide the water pulse away from the walkway, her chest facing gently toward the camera. As she takes this unusually wide instructional stance, the garment's layered petal-shaped hip panels spread at their designed overlaps and the open side waist and outer thigh become more visible; every piece stays securely fastened and her chest and pelvis remain fully covered. The exposure comes only from this temporary teaching stance and the garment's own design, without changing or damaging it.\nOutfit: an original opaque emerald swim-instructor costume, one fitted swim garment with an architectural folded wave collar sweeping around a secure deep neckline, a narrow curved waist bridge joining the top to high-waisted briefs, a low open back and three short overlapping petal-like hip fins made of solid swim fabric. The structural wave collar and curved waist bridge distinguish it from ordinary one-piece swimsuits, bikinis or swim dresses. Bare shoulders, side waist and upper thighs remain visible by design. One tiny spiral-shaped wrist charm is her accessory; a separate spiral float rests on the deck away from her.\nComposition: a wide full-body view in the vertical image at her eye height, head, hands and feet entirely within frame, woman in the left half and the water arc and lifted practice ring in the right half; the scene is about the water-training event and her work.\nTime of day (fixed): daytime indoors — bright, even light filling the room — set your scene at this time.\nTemperament: earnest, with a streak of bold — shown through her decisive lunge and disciplined control of the water pulse.\nEXPRESSION: drooping lids and brows, dull tired eyes, mouth slightly open and slack. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nMIDRIFF: wherever her stomach is bare, it shows soft, subtle '11'-line abs — a gently defined vertical line down the center and two faint vertical lines at the sides of a flat, firm, toned midriff; natural and feminine, softly shaded, never a hard bodybuilder six-pack. If her outfit covers her stomach, keep it covered.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+ "plan": {
+  "cut": 11,
+  "treeV": 2,
+  "era": "now",
+  "place": "spa_jjimjil",
+  "ofam": "active",
+  "item": "ac_running_singlet",
+  "garments": [
+   "shorts"
+  ],
+  "ocolor": "",
+  "weather": "",
+  "time": "day_indoor",
+  "moment": "",
+  "light": "",
+  "spot": "",
+  "depth": "",
+  "view": "",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "puff_lather",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "preset": "stand_use",
+  "turn": "",
+  "ostyle": "",
+  "expr": "exhausted",
+  "aspect": "2:3",
+  "xfree": true,
+  "event": "",
+  "evkind": "work_moment",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "balanced",
+   "source_influence": "balanced",
+   "separates_preference": "prefer separates"
+  },
+  "expose": [
+   "deep V neckline",
+   "mini length"
+  ],
+  "lead": "detail",
+  "shade": "",
+  "temper": {
+   "base": "earnest",
+   "second": "bold"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "design": "gpt_free",
+  "free_prompt": "CHARACTER: the same woman as the attached image — Poliwrath (강챙이) personified, water / fighting type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a bright indoor aquatic-training hall during daytime, a clear teaching pool, pale tiled deck and lane floats. She is an adult aquatic fitness instructor finishing a demonstration; the quiet hall has no other people in this view.\nEvent — a moment that has just happened in the middle of her work: her powerful swimmer's demonstration of a palm-driven water pulse has just lifted a loose practice ring from the pool into a curved arc of spray. Show the practice ring still suspended in that visible water arc beside her and her concentrated, slightly tired reaction after the exertion. Her own right arm reaches forward from her right shoulder, its open palm directing the stream over the pool. Her own left arm extends forward from her left shoulder and her left hand holds one foam teaching hoop vertically beside her hip. One hand directs water; the other holds the teaching hoop. Both arms and the cause and result remain clearly visible.\nPose and momentary situation: she steps into a long, low side lunge on the dry tiled deck to guide the water pulse away from the walkway, her chest facing gently toward the camera. As she takes this unusually wide instructional stance, the garment's layered petal-shaped hip panels spread at their designed overlaps and the open side waist and outer thigh become more visible; every piece stays securely fastened and her chest and pelvis remain fully covered. The exposure comes only from this temporary teaching stance and the garment's own design, without changing or damaging it.\nOutfit: an original opaque emerald swim-instructor costume, one fitted swim garment with an architectural folded wave collar sweeping around a secure deep neckline, a narrow curved waist bridge joining the top to high-waisted briefs, a low open back and three short overlapping petal-like hip fins made of solid swim fabric. The structural wave collar and curved waist bridge distinguish it from ordinary one-piece swimsuits, bikinis or swim dresses. Bare shoulders, side waist and upper thighs remain visible by design. One tiny spiral-shaped wrist charm is her accessory; a separate spiral float rests on the deck away from her.\nComposition: a wide full-body view in the vertical image at her eye height, head, hands and feet entirely within frame, woman in the left half and the water arc and lifted practice ring in the right half; the scene is about the water-training event and her work.\nTime of day (fixed): daytime indoors — bright, even light filling the room — set your scene at this time.\nTemperament: earnest, with a streak of bold — shown through her decisive lunge and disciplined control of the water pulse.\nEXPRESSION: drooping lids and brows, dull tired eyes, mouth slightly open and slack. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nMIDRIFF: wherever her stomach is bare, it shows soft, subtle '11'-line abs — a gently defined vertical line down the center and two faint vertical lines at the sides of a flat, firm, toned midriff; natural and feminine, softly shaded, never a hard bodybuilder six-pack. If her outfit covers her stomach, keep it covered.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "brief_sha256": "41836aabd8a25611de323f20c51a43fcd92bf2b4dda43851b7ccf15ed386edba",
+  "why": "Official free-scene brief; SCENE filled after consulting outfit catalog; fixed face/style/body/expression/intensity and remaining blocks preserved.",
+  "tool": "built-in image_gen",
+  "reference_original_sha256": "59b97bbe7138045ae4c0a0431b889e2353cd1b3966fce8cbc210ad89c930e6b4",
+  "original_sha256": "5f14f338d8ffff5031b57efea8f52363586ff35a01ac8ece7f17f96f365ab493",
+  "webp_sha256": "f955e7ad02d6f9d4ac7f8007ad98a0dcd7fa397284440184975d78217582ce43",
+  "submitted_sha256": "fb8b56bca2d9dd019039dce7d30346b9bbae07c573f362e46a66be2b7ea59315",
+  "submitted_same": true
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "storage": {
+  "last": "강챙이",
+  "cards": {
+   "강챙이": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {
+     "body type": "athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips"
+    },
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "calm",
+      "scene": "",
+      "outfit": "a maid costume cut as a fitted jumpsuit — black and white, a frilled apron and a lace headpiece. The fitted black one-piece has continuous trouser legs reaching the ankles, with a white apron over the hips and thighs; the deep neckline, bare shoulders and open back are cut into that same jumpsuit. It is recognisably a tailored trouser jumpsuit, with structured white collar accents and black fitted fabric continuing below the apron.",
+      "custom": "",
+      "aspect": "1:1",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "balanced",
+       "source_influence": "balanced",
+       "separates_preference": "balanced"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "time": true,
+       "light": true,
+       "depth": true,
+       "view": true,
+       "ofam": true,
+       "item": true,
+       "ocolor": true,
+       "expose": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "use": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "now",
+      "place": "street_bookstall",
+      "time": "neon",
+      "light": "side",
+      "depth": "deep",
+      "view": "foreground",
+      "ofam": "roleplay",
+      "item": "rp_maid_jumpsuit",
+      "ocolor": "ivory",
+      "expose": [
+       "plunging neckline",
+       "strapless top"
+      ],
+      "posture": "reach_up",
+      "support": "none",
+      "frame": "three_quarter",
+      "body": "front_3q",
+      "head": "with_body",
+      "camera": "low",
+      "right": "prop",
+      "left": "prop",
+      "use": "box_shelf",
+      "preset": "hang_line",
+      "turn": "right",
+      "temper": {
+       "base": "earnest",
+       "second": "bold"
+      },
+      "reaction": {
+       "id": "earnest.stranger.1",
+       "sit": "stranger",
+       "lead": "base",
+       "gap": false,
+       "ko": "반듯이 작게 인사",
+       "en": "she keeps her back straight and gives a small polite bow to someone just out of frame",
+       "expr": "calm"
+      }
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Poliwrath (강챙이) personified, water / fighting type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a square 1:1 (1024×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a second-hand book stall under an awning on a quiet street, crates of books on trestle tables and a folding stool\nTime of day: night under neon and signage light, coloured reflections.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a maid costume cut as a fitted jumpsuit — black and white, a frilled apron and a lace headpiece. The fitted black one-piece has continuous trouser legs reaching the ankles, with a white apron over the hips and thighs; the deep neckline, bare shoulders and open back are cut into that same jumpsuit. It is recognisably a tailored trouser jumpsuit, with structured white collar accents and black fitted fabric continuing below the apron.\nOutfit colours: crisp off-white — her own colour choice for this outfit, not her species' colours.\nCut: plunging neckline and strapless top built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nPOSTURE: standing close to a high shelf or line, reaching up to it.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the right of the frame; head turned with her body, the tip of her nose pointing toward the right of the frame; camera slightly below, looking up at her; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she lifts a small storage box onto the shelf above her — her own right hand under the right side of the box, her own left hand under the left side.\nREACTION: she keeps her back straight and gives a small polite bow to someone just out of frame. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: balanced — a readable moment of gentle movement, not a ratio of multiple images\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\nseparates_preference: balanced — choose either a one-piece outfit or separates to suit the scene\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nMIDRIFF: wherever her stomach is bare, it shows soft, subtle '11'-line abs — a gently defined vertical line down the center and two faint vertical lines at the sides of a flat, firm, toned midriff; natural and feminine, softly shaded, never a hard bodybuilder six-pack. If her outfit covers her stomach, keep it covered.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.",
+ "plan": {
+  "cut": 6,
+  "treeV": 2,
+  "era": "now",
+  "place": "street_bookstall",
+  "ofam": "roleplay",
+  "item": "rp_maid_jumpsuit",
+  "garments": [
+   "apron",
+   "jumpsuit"
+  ],
+  "ocolor": "ivory",
+  "weather": "",
+  "time": "neon",
+  "moment": "",
+  "light": "side",
+  "spot": "",
+  "depth": "deep",
+  "view": "foreground",
+  "posture": "reach_up",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "low",
+  "right": "prop",
+  "left": "prop",
+  "use": "box_shelf",
+  "legs": "",
+  "gaze": "",
+  "preset": "hang_line",
+  "turn": "right",
+  "expr": "calm",
+  "aspect": "1:1",
+  "event": "",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "balanced",
+   "source_influence": "balanced",
+   "separates_preference": "balanced"
+  },
+  "expose": [
+   "plunging neckline",
+   "strapless top"
+  ],
+  "lead": "light",
+  "shade": "",
+  "temper": {
+   "base": "earnest",
+   "second": "bold"
+  },
+  "reaction": {
+   "id": "earnest.stranger.1",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": false,
+   "ko": "반듯이 작게 인사",
+   "en": "she keeps her back straight and gives a small polite bow to someone just out of frame",
+   "expr": "calm"
+  }
+ },
+ "manual_inputs": {
+  "outfit": "a maid costume cut as a fitted jumpsuit — black and white, a frilled apron and a lace headpiece. The fitted black one-piece has continuous trouser legs reaching the ankles, with a white apron over the hips and thighs; the deep neckline, bare shoulders and open back are cut into that same jumpsuit. It is recognisably a tailored trouser jumpsuit, with structured white collar accents and black fitted fabric continuing below the apron."
+ },
+ "manual_why": {
+  "outfit": "Two outputs changed the planned black-and-white fitted trouser jumpsuit into an ivory corset mini-dress; preserve the selected jumpsuit and explicitly describe its continuous black trouser legs."
+ },
+ "generation": {
+  "tool": "built-in image_gen",
+  "reference_original_sha256": "59b97bbe7138045ae4c0a0431b889e2353cd1b3966fce8cbc210ad89c930e6b4",
+  "original_sha256": "dce98a5d3878281fe6a58e92ea9709a7a7a8a3ce4506a24980cbf7f613e394b5",
+  "webp_sha256": "ec7a220d11a7986be743b493190954768becb6a6e7cc550324b946f407fc8376",
+  "submitted_sha256": "4f8992322ceb7f7f56f1333f1a81ce66ff58c2ce8f863deaeef9e02cba741e06",
+  "submitted_same": true
+ }
+}
