@@ -1,0 +1,213 @@
+{
+ "storage": {
+  "last": "왕눈해",
+  "cards": {
+   "왕눈해": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {},
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "pensive",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "3:2",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "mostly posed",
+       "source_influence": "subtle",
+       "separates_preference": "balanced"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "weather": true,
+       "time": true,
+       "spot": true,
+       "ofam": true,
+       "item": true,
+       "ocolor": true,
+       "shade": true,
+       "expose": true,
+       "situ": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "legs": true,
+       "gaze": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "release",
+      "place": "night_taxi",
+      "weather": "night_snow",
+      "time": "lamplight",
+      "spot": "low_small",
+      "ofam": "costume",
+      "item": "cs_ballet_tutu_jumpsuit",
+      "ocolor": "red",
+      "shade": "burgundy",
+      "expose": [
+       "plunging neckline",
+       "halter neck"
+      ],
+      "situ": "waist_tied",
+      "posture": "sit_chair",
+      "support": "none",
+      "frame": "environmental",
+      "body": "rear_3q",
+      "head": "turn_side",
+      "camera": "low",
+      "right": "natural",
+      "left": "natural",
+      "legs": "knees_together",
+      "gaze": "window",
+      "ostyle": {
+       "pattern": "plain"
+      },
+      "temper": {
+       "base": "calm",
+       "second": "aloof"
+      },
+      "reaction": {
+       "id": "calm.stranger.2",
+       "sit": "stranger",
+       "lead": "base",
+       "gap": false,
+       "ko": "고개만 돌려 소란을 봄",
+       "en": "she has turned her head to watch the bustle with her chin level, her right hand resting still on her bag, nothing about her hurried",
+       "expr": "pensive"
+      },
+      "use": ""
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Tentacool (왕눈해) personified, water / poison type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a horizontal 3:2 (1536×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: set this scene in the real world around 1996, when her Pokémon first appeared. Clothing, hair, devices and interiors of that time, keeping two or three recognisable parts of the chosen outfit; no smartphones or modern devices that did not exist then. Period everyday fashion only, not her armor.\n\nSCENE (chosen):\nPlace: the back seat of a taxi at night, city lights streaking past\nWeather / season: a snowy night — snow drifting through warm lamplight outside.\nTime of day: warm lamplight or candlelight indoors, the rest in shadow; warm pools of lamplight, soft shadow beyond.\nOutfit: a ballet stage costume cut as a fitted jumpsuit — a stiff tulle layer and satin pointe shoes\nOutfit colours: dark burgundy — her own colour choice for this outfit, not her species' colours.\nCut: plunging neckline and halter neck built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nSituation: right now — she has slipped her outer layer off and tied it around her waist by its sleeves, leaving only the fitted inner top over her bare shoulders and arms.\nPOSTURE: seated on a chair.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body turned three-quarters away from the camera; head turned to the side; camera slightly below, looking up at her; her shoulders, chest and hips turn away from the camera together, no twist at the waist; her chest stays turned away; she is small in the lower part of the frame, the place rising above her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nREACTION: she has turned her head to watch the bustle with her chin level, her right hand resting still on her bag, nothing about her hurried. Her right arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — her near arm, on the image's left side toward the camera.\nLEGS: knees together, feet slightly apart.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: mostly posed — a paused or held moment of the selected activity\nsource_influence: subtle — her species shows only as one small accessory; the outfit keeps its own colours and patterns\nseparates_preference: balanced — choose either a one-piece outfit or separates to suit the scene\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+ "plan": {
+  "cut": 10,
+  "treeV": 2,
+  "era": "release",
+  "place": "night_taxi",
+  "ofam": "costume",
+  "item": "cs_ballet_tutu_jumpsuit",
+  "garments": [
+   "jumpsuit"
+  ],
+  "ocolor": "red",
+  "weather": "night_snow",
+  "time": "lamplight",
+  "moment": "",
+  "light": "",
+  "spot": "low_small",
+  "depth": "",
+  "view": "",
+  "posture": "sit_chair",
+  "support": "none",
+  "frame": "environmental",
+  "body": "rear_3q",
+  "head": "turn_side",
+  "camera": "low",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "knees_together",
+  "gaze": "window",
+  "preset": "",
+  "ostyle": {
+   "pattern": "plain"
+  },
+  "expr": "pensive",
+  "aspect": "3:2",
+  "situ": "waist_tied",
+  "event": "",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly posed",
+   "source_influence": "subtle",
+   "separates_preference": "balanced"
+  },
+  "expose": [
+   "plunging neckline",
+   "halter neck"
+  ],
+  "lead": "light",
+  "shade": "burgundy",
+  "temper": {
+   "base": "calm",
+   "second": "aloof"
+  },
+  "reaction": {
+   "id": "calm.stranger.2",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": false,
+   "ko": "고개만 돌려 소란을 봄",
+   "en": "she has turned her head to watch the bustle with her chin level, her right hand resting still on her bag, nothing about her hurried",
+   "expr": "pensive"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "reference": "왕눈해_light_anime_25d_gloss_r2_f.webp",
+  "tool": "image_gen",
+  "attempt": 1,
+  "original_sha256": "046a488cb1df23277b2eebe9749aaa8c82bf5f5c13e9834125d56d7fdba5a31d",
+  "webp_sha256": "10a483c14709a8e7123ee5cae81ec1d292ec0806b14c7059be2a74b0cecd16a6",
+  "file": "왕눈해_anime_25d_gloss_r2_f_casual10.webp"
+ }
+}
