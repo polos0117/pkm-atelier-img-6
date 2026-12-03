@@ -1,0 +1,208 @@
+{
+ "storage": {
+  "last": "후딘",
+  "cards": {
+   "후딘": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {
+     "body type": "toned athletic-curvy, full-busted with rounded hips"
+    },
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "mildly_annoyed",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "1:1",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "mostly active",
+       "source_influence": "balanced",
+       "separates_preference": "prefer separates"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "time": true,
+       "event": true,
+       "light": true,
+       "spot": true,
+       "ofam": true,
+       "item": true,
+       "expose": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "legs": true,
+       "gaze": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "now",
+      "place": "stage_dance",
+      "time": "fluorescent",
+      "event": "cos_tail_door",
+      "light": "low_warm",
+      "spot": "right_third",
+      "ofam": "pokemon_costume",
+      "item": "pc_bodysuit",
+      "expose": [
+       "sweetheart neckline",
+       "strapless top"
+      ],
+      "posture": "kneel",
+      "support": "none",
+      "frame": "three_quarter",
+      "body": "front",
+      "head": "with_body",
+      "camera": "high",
+      "right": "lap",
+      "left": "natural",
+      "legs": "knees_together",
+      "gaze": "camera",
+      "preset": "kneel_clasp",
+      "turn": "front",
+      "temper": {
+       "base": "calm",
+       "second": "haughty"
+      },
+      "reaction": {
+       "id": "calm.ev.mishap",
+       "sit": "ev.mishap",
+       "lead": "base",
+       "gap": false,
+       "ko": "움찔도 안 함 · 고개만",
+       "en": "she has not flinched at all: her shoulders stay level and her back straight, only her head turned a little toward it",
+       "expr": "calm"
+      },
+      "use": ""
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Alakazam (후딘) personified, psychic type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: toned athletic-curvy, full-busted with rounded hips — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her wearing the costume chosen in SCENE — a daring adult costume version of her source creature, as worn to a costume party, convention or photo shoot. In this cut her species shows in the outfit itself: its recognisable colours, shapes and parts. Everything else follows SCENE (chosen).\n\nFRAME: a square 1:1 (1024×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a lit dance stage or milonga floor\nEVENT — the picture is about this instant, caught mid-way: the trailing piece of her costume — a tail, a ribbon or a fin — has just caught in a door that swung shut behind her; she is looking back over her shoulder, tugging it free with one hand.\nTime of day: cool white overhead light, flat and bright; flat white light with crisp edges, no warm glow.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a daring adult costume version of Alakazam itself — yellow, white colours; its ear-like spikes, yellow, skeletal body, white claw, large mustache rebuilt as costume pieces (ears or headband, hood, tail, gloves, fabric prints), never painted on her own skin, cut as a high-cut bodysuit with sheer thigh-high tights\nCut: sweetheart neckline and strapless top built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has not flinched at all: her shoulders stay level and her back straight, only her head turned a little toward it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: mostly active — an active mid-action moment compatible with the selected pose\nseparates_preference: prefer separates — prefer separate top and bottom unless outfit is explicitly specified\n\nWARDROBE: change her clothes completely into the costume SCENE describes. From the attached image take only her face and hair — not its armor, garment, jewelry, hair ornaments or background. The costume must read at first glance as that creature's look, rebuilt as a glamorous adult outfit; she is a real woman in a costume — never the creature itself, its face on her face, fur or scales on her skin, a logo or readable text.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+ "plan": {
+  "cut": 4,
+  "treeV": 2,
+  "era": "now",
+  "place": "stage_dance",
+  "ofam": "pokemon_costume",
+  "item": "pc_bodysuit",
+  "garments": [
+   "bodysuit",
+   "leggings"
+  ],
+  "ocolor": "",
+  "weather": "",
+  "time": "fluorescent",
+  "moment": "",
+  "light": "low_warm",
+  "spot": "right_third",
+  "depth": "",
+  "view": "",
+  "posture": "kneel",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front",
+  "head": "with_body",
+  "camera": "high",
+  "right": "lap",
+  "left": "natural",
+  "use": "",
+  "legs": "knees_together",
+  "gaze": "camera",
+  "preset": "kneel_clasp",
+  "turn": "front",
+  "expr": "mildly_annoyed",
+  "aspect": "1:1",
+  "event": "cos_tail_door",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active",
+   "source_influence": "balanced",
+   "separates_preference": "prefer separates"
+  },
+  "expose": [
+   "sweetheart neckline",
+   "strapless top"
+  ],
+  "lead": "light",
+  "shade": "",
+  "temper": {
+   "base": "calm",
+   "second": "haughty"
+  },
+  "reaction": {
+   "id": "calm.ev.mishap",
+   "sit": "ev.mishap",
+   "lead": "base",
+   "gap": false,
+   "ko": "움찔도 안 함 · 고개만",
+   "en": "she has not flinched at all: her shoulders stay level and her back straight, only her head turned a little toward it",
+   "expr": "calm"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "tool": "image_gen.imagegen",
+  "original_sha256": "626b94f2b4b35c6584cf6e650c4a99951407be15da17de74d450fa56c0bb544a",
+  "webp_sha256": "3e5ad776a26436dd18f2ab195fc6ee0a577f426a3a6ea4b6095ccc66e640842d",
+  "reference": "후딘_light_anime_25d_gloss_r2_f.webp",
+  "submitted_sha256": "39d735bfac40886e5a56adeca39145694728e08d58e2f3c388608960e384edd0",
+  "submitted_same": true
+ }
+}
