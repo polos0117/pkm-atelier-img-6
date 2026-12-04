@@ -1,0 +1,77 @@
+{
+  "card": "코일",
+  "no": 81,
+  "style": "anime_25d_gloss_r2",
+  "selected_candidate": 2,
+  "phase": "generated_verified_ready_for_publication",
+  "slots": {
+    "light": {
+      "status": "complete",
+      "qa": "qa.json#light",
+      "reference": null
+    },
+    "casual1": {
+      "status": "complete",
+      "qa": "qa.json#casual1",
+      "reference": "light"
+    },
+    "casual2": {
+      "status": "complete",
+      "qa": "qa.json#casual2",
+      "reference": "light"
+    },
+    "casual3": {
+      "status": "complete",
+      "qa": "qa.json#casual3",
+      "reference": "light"
+    },
+    "casual4": {
+      "status": "complete",
+      "qa": "qa.json#casual4",
+      "reference": "light"
+    },
+    "casual5": {
+      "status": "complete",
+      "qa": "qa.json#casual5",
+      "reference": "light"
+    },
+    "casual6": {
+      "status": "complete",
+      "qa": "qa.json#casual6",
+      "reference": "light"
+    },
+    "casual7": {
+      "status": "complete",
+      "qa": "qa.json#casual7",
+      "reference": "light"
+    },
+    "casual8": {
+      "status": "complete",
+      "qa": "qa.json#casual8",
+      "reference": "light"
+    },
+    "casual9": {
+      "status": "complete",
+      "qa": "qa.json#casual9",
+      "reference": "light"
+    },
+    "casual10": {
+      "status": "complete",
+      "qa": "qa.json#casual10",
+      "reference": "light"
+    },
+    "casual11": {
+      "status": "complete",
+      "qa": "qa.json#casual11",
+      "reference": "light"
+    },
+    "casual90": {
+      "status": "complete",
+      "qa": "qa.json#casual90",
+      "reference": "light"
+    }
+  },
+  "reservation_commit": "8c70d2aee1343f6473d401cc7f7e92e83d4ef1e8",
+  "upload_png": false,
+  "user_constraint": "노출검열을 이유로 생성된 결과를 임의 재생성하지 않음"
+}

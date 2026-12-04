@@ -1,0 +1,860 @@
+# Our outfit catalog — every outfit type we already use for casual cuts
+
+For a free-outfit cut, design an outfit that is NOT on this list.
+
+## everyday — everyday clothes that suit the place and activity
+- straight jeans and a soft fitted tee
+- a knit sweater over a pleated midi skirt
+- a light blazer over a blouse and a short skirt
+- a sleeveless linen dress with a belted waist
+- a button-front shirt dress with a wide waist belt
+- a cropped hoodie and leggings
+- a hooded raincoat over a short dress and rain boots
+- fitted denim overalls over a cropped top
+- a plain band-style tee under a cropped jacket and a mini skirt
+- a soft cardigan and a slip skirt
+- wide cargo trousers and a ribbed crop top
+- a bomber jacket over a tank top and denim shorts
+- a satin slip dress above the knee with sheer tights and ankle boots
+- a belted trench coat over a fitted knit dress
+- a sundress with a light cardigan
+- a long wool coat and a knitted scarf
+- a leather jacket over a short skirt
+- a wool coat over a knit dress, a scarf and gloves
+- a work shirt with rolled sleeves and jeans
+- a cropped top and a wrap skirt with a high slit
+- a halter top and short shorts
+- a thin blouse and a light skirt
+- a sporty pleated skirt, a fitted tee and sneakers
+- a chunky knit sweater and leggings
+- a paint-splattered oversized shirt over shorts
+- a fine knit turtleneck under a quilted vest with straight trousers
+- a fitted knit dress with knee-high suede boots
+- a short faux-fur coat open over a fitted mini dress
+- a sheer chiffon blouse over a lace camisole, tucked into a high-waisted skirt
+- a cropped knit cardigan over a fitted tee with a short suspender skirt, knee socks and chunky sneakers
+- a cropped oversized baseball-style jersey in made-up team colours with no crest or lettering, tied at the waist over denim shorts
+- a snug cable-knit après-ski sweater with fitted stretch ski trousers and fluffy fur-trimmed boots
+- a varsity-style knit cardigan with no lettering over a fitted tee, a pleated mini skirt and loafers
+- a soft off-shoulder knit top with a satin slip midi skirt and ankle boots
+
+## homewear — soft homewear or loungewear
+- a soft ribbed tank top and short cotton shorts
+- a satin lounge set of button shirt and shorts
+- an off-shoulder knit top slipping from one shoulder over shorts
+- a thin-strap camisole with wrap shorts tied at the hip
+- a lace bralette under an open cardigan with soft shorts
+- a one-shoulder lounge top and matching soft pants
+- a lounge dress with a deeply open back
+- only an oversized button shirt worn like a short dress, sleeves rolled
+- a cropped hoodie and short shorts
+- a soft body-hugging knit dress
+- a loosely tied robe
+- satin pyjamas with piped edges
+- a loose off-shoulder sleep shirt
+- a light linen lounge set
+- a light cotton slip dress
+- an oversized tee and shorts
+- a soft fleece pullover with relaxed jogger pants
+- a chunky knit cardigan over a matching ribbed knit bralette top and soft knit shorts, with wool socks
+- a waffle-knit lounge top with matching wide lounge trousers
+- a soft oversized hoodie dress with fluffy bed socks
+- a fine-knit cami and knit shorts set under an open cardigan
+- button-up flannel pyjamas with piped edges
+- a light cotton house kaftan with wide sleeves
+
+## lingerie — tasteful lingerie-inspired fashion, fully opaque and securely fitted, with full intimate coverage
+- a black lace lingerie set with a longline top, high-waisted bottoms and geometric lace trim
+- a satin lingerie set with a smooth bias-cut top and matching bottoms in a single deep colour
+- a soft-cup bralette with wide straps and matching high-waisted bottoms
+- a bustier-inspired satin top with a long structured bodice and vertical seams
+- a lingerie bodysuit with a scooped neckline, wide straps and lace side panels
+- a lingerie set with decorative garter straps
+- a corset-inspired bodice with visible boning seams and a matching high-waisted piece
+- a tailored oversized shirt worn open over a matching satin lingerie set
+- a lingerie set under an open silk night robe with a tied sash
+- a lingerie set with a decorative strap arrangement across the upper back
+- an asymmetric lingerie set with one shoulder strap and a diagonal neckline
+- a bias-cut satin slip with narrow straps and a straight hem
+- a babydoll slip with narrow straps, an empire waist and a softly flared hem
+- a longline bra set with a wide underband and matching high-waisted bottoms
+- a soft ribbed-jersey lingerie set with a relaxed cropped top
+- a simple cotton lingerie set with plain wide bands
+- a juban-inspired silk underlayer with a wrapped front and a narrow sash
+- a hanbok-underlayer-inspired set with a short wrapped top and a full high-waisted skirt
+- a qipao-inspired silk set with a mandarin collar and frog-button closures
+- a folk-embroidered corset with colourful thread work over a matching piece
+- a kebaya-inspired sheer lace top with floral embroidery over a fitted camisole
+- a sari-blouse-inspired set with a short fitted top and a draped lower piece
+- a satin teddy, one smooth piece from neckline to hip
+- a deep-coloured velvet bralette and high-waisted bottoms
+- a lingerie set whose bralette back is crossed by geometric straps
+- a knee-skimming silk chemise with a lace hem and an opaque lining
+- a front-lacing corset over matching high-waisted bottoms
+- a long silk negligee with a lace bodice, thin straps and a side slit
+- a silk pajama set — a short satin camisole with lace trim and matching tap shorts, the long-sleeved pajama shirt worn open over it
+- a lingerie set with a soft triangle bralette and matching mid-rise briefs
+- a lingerie set with a halter-neck lace bralette and matching high-leg briefs
+- a satin waist cincher corset worn over a soft bra and matching briefs
+- an overbust corset with a sweetheart top edge and matching high-waisted lingerie briefs
+- a high-neck long-sleeve lace bodysuit with an opaque lined bust and a high-cut leg
+- a plunging satin teddy with lace insets at the waist and narrow straps
+- a bias-cut satin chemise slip with a cowl neckline falling to mid-thigh
+- a babydoll slip with tiered chiffon frills from an empire waist
+- a lingerie set with a wide lace suspender belt and matching briefs
+- a high-waisted garter lingerie set with a satin waistband and four suspender straps
+- a lingerie set under a short kimono-style robe with wide sleeves left open
+- a lingerie set under a sheer long robe trimmed with soft feathers at the cuffs
+- a satin corset worn as outerwear under a sharply tailored open blazer with matching wide-leg trousers
+- a structured bustier worn as a top with a high-waisted pencil skirt
+- a lace bralette under an open double-breasted jacket with matching tailored shorts
+- a silk slip dress worn as eveningwear under a long open trench coat
+- a lingerie set with an elastic strap harness across the chest and waist
+- a lined bodysuit overlaid with a geometric harness of narrow straps
+- a bralette lingerie set with strap harnesses running from the waist to the thighs
+- a lingerie set under a translucent organza overskirt open at the front
+- a lingerie set under a short sheer tulle cape tied at the throat
+- a lingerie set under a fine sheer mesh slip dress, the set fully opaque beneath
+- a couture corset with a sculpted peplum flaring from the waist over matching briefs
+- a couture corset with sculpted moulded cups and visible boning in a contrasting colour
+- a draped satin bustier gathered into a large knot at the bust over matching briefs
+- a vintage boudoir lingerie set with a soft-cup bra and high-waisted silk knickers
+- a vintage boudoir lingerie set with a sheer marabou-trimmed bed jacket
+- a 1930s-style lingerie set with a bias-cut camisole and loose tap shorts
+- a minimal seamless lingerie set with laser-cut edges in a single flat colour
+- a minimal lingerie set with a scoop-neck bralette and clean high-rise briefs
+- a minimal monochrome bodysuit with a square neckline and no trim
+- a lingerie set strung with fine pearl chains draped from the bralette across the waist
+- a lingerie set with a crystal-embroidered bralette and matching briefs
+- a satin teddy layered with a delicate jewelled body chain at the neck and waist
+
+## swimwear — modern swimwear, fully lined and secure during movement
+- a high-waisted bikini with a supportive halter top
+- a sporty one-piece swimsuit with a racerback and a high neckline
+- a high-leg one-piece swimsuit with a high neckline
+- a sculptural monokini with asymmetric side cut-outs joined by a solid central panel
+- a triangle bikini with slider cups and tie-side bottoms
+- a bandeau bikini with a straight strapless top
+- a halter bikini with a neck tie and an underbust band
+- an asymmetric one-shoulder swimsuit with a clean diagonal neckline
+- a swimsuit with crossed back straps and a scooped front
+- a swimsuit set with a fitted top and square-cut boyshort bottoms
+- a long-sleeve zip rashguard over matching swim bottoms
+- a wrap-front swimsuit with a crossed bodice tied at the waist
+- swimwear under an open gauzy cover-up tied loosely at the hip
+- a modest full-cover swimsuit with long sleeves, full legs and a fitted hood
+- swimwear with a printed sarong knotted at the hip
+- swimwear with a light yukata worn open over it
+- a swimsuit in a heritage textile pattern with matching trim
+- swimwear under a hanbok-line cover-up with a high waist and wide skirt
+- a fully lined one-piece swimsuit with large cut-outs at the sides of the waist
+- a one-piece swimsuit with a deep plunging V and a secure wide waistband
+- a bikini joined at the centre and hips by polished metal rings
+- a fully lined crochet-knit bikini in a sunny resort colour
+- a sporty bikini with a crop top and boy-cut bottoms
+- an underwire balconette bikini top with a straight neckline over classic mid-rise bikini bottoms
+- a tie-front bikini top knotted at the centre with side-tie string bikini bottoms
+- a scoop-neck one-piece swimsuit with a deep open back and a clean high-cut leg
+- a square-neck one-piece swimsuit with wide straps and a ruched front seam
+- a monokini with a keyhole cut-out at the centre and curved side panels joining the top to the bottoms
+- a one-piece swimsuit with a cut-out waist laced across by a single ribbon at each side
+- a short-sleeve zip-front sporty swimsuit with contrast panels down the sides
+- a racerback crop bikini top with banded high-leg bikini bottoms
+- a 1950s pin-up swimsuit with a sweetheart neckline, a boned bodice and a short flared swim skirt
+- a polka-dot halter bikini with ruched high-waisted bikini bottoms and a bow at the bust
+- a bandeau bikini under a long sheer sarong tied high at one hip, falling to the ankles
+- a one-piece swimsuit under a short open-front embroidered beach kaftan
+- a sculptural one-piece swimsuit whose neckline is held by a curved wire frame standing slightly away from the body
+- an architectural one-piece swimsuit built from asymmetric overlapping panels with one bare shoulder
+- a bikini with moulded shell-shaped cups and sculpted high-cut bikini bottoms
+- a one-piece swimsuit with one large sculpted ruffle sweeping diagonally from shoulder to hip
+- a draped one-piece swimsuit twisted at the bust and gathered into soft folds across the waist
+- a Grecian-draped one-shoulder swimsuit with fine pleats running from shoulder to hip
+- a bikini with draped cups knotted at the centre and draped bikini bottoms gathered at the hips
+- a one-piece swimsuit with long fabric ties wrapped twice around the waist and knotted at the back
+- a strappy one-piece swimsuit with a cage of thin straps crossing the back and the open sides
+- a criss-cross strappy bikini whose thin straps wrap twice around the ribcage and hips
+- a one-piece swimsuit with a lattice of straps across the neckline and a solid lined body
+- a one-piece swimsuit with fine metal chain shoulder straps and a chain detail at the hips
+- a bikini fastened with polished metal buckles at the centre front and the hips
+- a one-piece swimsuit with a large metal ring at the bust joining two angled panels
+- a long-sleeve high-neck dive swimsuit with a large oval cut-out across the back
+- a mock-neck swimsuit with long sleeves and a sculpted cut-out at the waist
+- a sleek high-neck sleeveless swimsuit with a front zip and a high-cut leg
+- a couture one-piece swimsuit edged with rows of small pearls along the neckline and straps
+- a bikini whose cups and straps are embroidered with clusters of small crystals
+- a one-piece swimsuit with a fall of fine fringe from a beaded neckline
+- a strapless swimsuit trimmed along the top edge with soft feathers
+- a bikini under a long sheer button-up shirt dress worn open and loose to the calves
+- a one-piece swimsuit worn with flowing wide-leg beach trousers in light silk
+- a one-piece swimsuit under a long light chiffon cape fastened at the neck
+- a bandeau bikini under a matching long pareo skirt slit high at the front
+- a cropped zip-front rash guard worn open over a sporty bikini with board-short bottoms
+
+## bath — a bath-time wrap, robe or bathhouse loungewear that stays fully covering at chest and hips
+- a large bath towel wrapped securely under the arms
+- a plush spa robe tied at the waist
+- a spa robe open over a swimsuit
+- a striped cotton peshtemal wrapped like a dress
+- matching bathhouse loungewear with a towel folded into a sheep-ear headband
+- a light cotton bath yukata with a soft sash
+- a waffle-weave spa robe belted at the waist
+- a terry-cloth towel dress with a drawstring top, covering from chest to knee
+- a hooded terry bath poncho over a matching wrap
+- a linen hammam wrap tied at the hip over a matching fully covering bandeau top
+- a light cotton onsen robe with a short padded haori over it
+
+## active — activewear made for the activity
+- a sports bra and high-waisted leggings
+- a fitted unitard
+- a pleated tennis skirt and a fitted polo
+- an oversized basketball jersey worn loose over shorts
+- a sports top, boxing shorts and wrapped hands or gloves
+- a running top and split shorts
+- a tank top, harness and climbing shoes
+- a wetsuit pulled down to the waist over a bikini top
+- a fitted yoga set
+- a cycling jersey and bib shorts
+- a sprint crop top and briefs
+- a leotard with a wrap skirt
+- a crop top and high-waisted shorts with knee pads
+- a cropped jersey top and a cargo mini skirt
+- a white fencing jacket and breeches
+- a fitted archery top with an arm guard
+- a fitted ski jacket and padded ski pants
+- a fitted marker suit dotted with small reflective markers
+- a fitted esports team jersey with a zip collar, a headset resting around the neck
+- a fitted golf polo with a pleated mini skirt and a visor
+- a sleek fitted one-piece ski suit with goggles pushed up on her head
+- a ballet leotard with a short wrap skirt, tights and leg warmers
+- a sleeveless golf polo with a pleated skort, a visor and a glove on one hand
+- a fitted long-sleeve figure-skating practice dress with a short flared skirt over skin-tone tights
+- a pleated tennis dress with a racerback and sport socks
+- a fitted cycling jersey with padded bike shorts
+- a cropped wrap top over high-waisted dance leggings with leg warmers
+- a lightweight running singlet with split running shorts
+- a fitted climbing tank and stretchy climbing trousers with a chalk bag at the hip
+
+## evening — an evening dress or night-out outfit
+- a thin-strapped satin slip dress that flows along the body
+- a structured cocktail mini dress with heels
+- a one-shoulder satin evening dress
+- an evening dress, modest at the front with a deeply cut low back
+- a heavy velvet evening dress with a deep sheen
+- a halter-neck evening dress tied behind the neck
+- a long gown with a high leg slit
+- a backless column gown
+- a sequined bodycon mini dress
+- a strapless satin gown with long gloves
+- a long gown under an evening coat
+- a silk robe over an evening slip
+- a cut-out mini dress
+- a sharp tuxedo jacket over a silk camisole with tailored trousers
+- a one-shoulder satin gown with a draped waist
+- a column gown with a floor-length chiffon cape
+- a satin-lapel tuxedo jumpsuit with wide legs
+- a beaded cocktail dress with a fitted bodice and a flared hem
+- a strapless corset gown with a full tulle skirt
+
+## traditional — a traditional dress that suits her, worn naturally
+- a formal Korean hanbok — short jeogori with goreum bow and white dongjeong collar over a full high-wrapped chima; not hanfu
+- a modern daily hanbok — a short cropped jeogori-style top with a goreum tie over a simplified mid-length chima skirt
+- a formal Japanese kimono — straight-cut silk robe wrapped left over right, wide obi tied at the back, tabi and zori
+- a light cotton summer yukata wrapped left over right with a soft obi and geta sandals
+- a formal Chinese hanfu — cross-collar ruqun with wide flowing sleeves, high-waisted skirt and a sash
+- a modern daily qipao — fitted mandarin-collar dress with frog buttons and side slits
+- a Vietnamese áo dài — a long close-fitting silk tunic with a high mandarin collar over loose trousers
+- a formal Indian sari — a long silk drape pleated at the waist with the pallu over one shoulder and a fitted choli
+- an Indian lehenga — a full embroidered flared skirt, fitted choli blouse and a sheer dupatta
+- a daily salwar kameez — a long tunic with side slits over loose salwar trousers and a light dupatta
+- a modern abaya — a long flowing open-front robe over a simple dress, with a matching scarf
+- a resort kaftan — a loose ankle-length tunic with a wide neckline and embroidered trim
+- a thobe-inspired dress — a long straight-cut gown with an embroidered chest panel
+- a modern dirndl — fitted bodice laced at the front, puff-sleeved blouse, full skirt and apron
+- a folk-embroidered peasant blouse with dense cross-stitch on sleeves and yoke, over a simple skirt
+- a modern dress cut from woven kente cloth in bold geometric strips
+- a flowing West African boubou — a wide floor-length embroidered robe with a matching head wrap
+- a modern Mesoamerican huipil — a square-cut woven tunic with brocade panels over a wrap skirt
+- an Andean woven layer — a striped handwoven poncho over a pollera skirt and a felt hat
+- a kilt-inspired pleated tartan skirt with a fitted knit top and a sash pin
+- a daily kebaya — a sheer embroidered fitted blouse over a batik sarong
+- a barong-inspired sheer embroidered top over simple trousers or skirt
+- a Moroccan evening caftan — a long embroidered robe with a decorated belt
+- a new-Chinese-style street outfit: a cropped top with a crossed hanfu collar and a pleated horse-face skirt with a high slit
+- a fitted modern dress with frog-knot buttons and a mandarin collar in hanfu-inspired silk
+- a short embroidered hanfu-style jacket with wide sleeves over a camisole and a mini skirt
+
+## roleplay — a playful adult event costume inspired by an occupation or role — clearly a costume, not a real uniform, no real insignia
+- an event staff costume with a fitted vest, name-tag ribbon and lanyard
+- a stylised uniform-inspired costume with crisp lapels and decorative epaulettes, no real insignia
+- a fitted navy police-style party costume with a short-brimmed cap and a short-sleeved button shirt, no real insignia
+- a retro nurse-style party costume — a fitted white button-front dress with short puffed sleeves and a folded cap
+- a black-and-white maid costume with a structured bodice, puffed sleeves and a full apron
+- a retro secretary-inspired costume with a fitted blazer, pencil skirt and decorative eyewear
+- a retro casino bunny costume with a fitted one-piece, cuffs, bow-tie collar and rabbit-ear headband
+- a retro flight-attendant-inspired costume with a fitted jacket, scarf and original airline-style trim
+- a casino dealer costume with a fitted waistcoat, bow tie and cuffs
+- a laboratory-themed costume with a crisp white coat over a fitted dress
+- a ceremonial instructor costume with a belted jacket, gloves and a decorative sash
+- a retro racing grid costume with a cropped team jacket, shorts and boots
+- a vinyl stage costume with a glossy fitted jacket and boots
+- a masquerade costume with a feathered eye mask, a structured bodice and a full skirt
+- a teacher-inspired costume with a fitted blazer, pleated skirt and reading glasses
+- a librarian-inspired costume with a fitted cardigan, pencil skirt and glasses
+- a varsity cheer costume with a pleated skirt and a striped fitted top
+- a retro cabin crew costume with a fitted jacket, pillbox hat and neck scarf
+- a circus ringmaster costume with a tailcoat, high boots and a top hat
+- a Halloween witch party costume — a tall pointed hat, a lace-up bodice short dress and striped stockings
+- a marching majorette costume — a plumed shako, a braided short jacket and a pleated mini skirt
+- a sailor stage costume — a sailor-collar cropped top, a pleated mini skirt and a small cap
+- a lifeguard event costume — a red one-piece-style costume with a whistle on a cord
+- a cat cafe event costume — a cat-ear headband, a bow choker and a frilled apron dress
+- a Christmas party costume — a fur-trimmed red velvet mini dress, a Santa hat and boots
+- a white double-breasted baker's jacket with a short waist apron
+- a rolled-sleeve shirt under a canvas florist work apron
+- a fitted mechanic's work jumpsuit with rolled sleeves and no real logos
+- a stage magician's assistant costume — a sequined fitted leotard-style top, a short tailcoat, gloves and a small top hat
+- a pirate captain party costume — a cropped brocade coat over a cinched waist, a tricorn hat and tall boots
+- a noir detective costume — a short belted trench-style coat, a fedora and gloves over a fitted dress
+- an idol stage costume — a fitted sparkling cropped jacket, a pleated mini skirt and knee boots
+- a retro space-age costume — a fitted white jumpsuit with silver trim and moon boots
+- a rodeo cowgirl costume — a fringed cropped vest, a western hat, short denim and cowboy boots
+- a modern circuit race-queen outfit — a glossy fitted crop top and hot pants in team colours with a sponsor-free racing jacket over one shoulder, knee-high boots and a team umbrella
+- a game-show booth model outfit — a sleek bodycon mini dress with glowing trim and a fitted cropped jacket, thigh-high boots
+- a dance-crew stage outfit — a cropped tank top, a cargo mini skirt with chains and fingerless gloves
+- a cabaret dancer costume — a fitted sequined bodysuit with a sheer flowing overskirt open at the front and long satin gloves
+- a bartender costume — a fitted satin waistcoat over a shirt with rolled sleeves and the top buttons open, a bow tie and a high-waisted pencil mini skirt
+- a retro diner waitress costume — a fitted short-sleeved dress with a short flared skirt, a frilled half apron and a little paper cap
+- an office-look costume — a fitted silk blouse with the top buttons open, a high-waisted tight pencil skirt with a back slit, sheer tights and heels
+- an event staff costume cut as a floor-length gown with a high side slit — a name-tag ribbon and a lanyard
+- an event staff costume cut as a short fitted dress under a dramatic cape — a name-tag ribbon and a lanyard
+- a stylised uniform costume cut as a sculptural structured bodice with a flared peplum and a short skirt — crisp lapels and decorative epaulettes, no real insignia
+- a stylised uniform costume cut as a stage leotard with sheer tights — crisp lapels and decorative epaulettes, no real insignia
+- a police-style party costume cut as a floor-length gown with a high side slit — navy blue, a short-brimmed cap and silver buttons, no real insignia
+- a police-style party costume cut as a short fitted dress under a dramatic cape — navy blue, a short-brimmed cap and silver buttons, no real insignia
+- a retro nurse-style party costume cut as a sculptural structured bodice with a flared peplum and a short skirt — white with soft pink piping and a small folded cap
+- a retro nurse-style party costume cut as a stage leotard with sheer tights — white with soft pink piping and a small folded cap
+- a maid costume cut as a floor-length gown with a high side slit — black and white, a frilled apron and a lace headpiece
+- a maid costume cut as a fitted jumpsuit — black and white, a frilled apron and a lace headpiece
+- a retro secretary costume cut as a short fitted dress under a dramatic cape — decorative eyewear and a slim neck tie
+- a retro secretary costume cut as a sculptural structured bodice with a flared peplum and a short skirt — decorative eyewear and a slim neck tie
+- a retro casino bunny costume cut as a cropped top with a short skirt or hot pants — a rabbit-ear headband, white cuffs and a bow-tie collar
+- a retro casino bunny costume cut as a laced corset bustier with a short flared skirt — a rabbit-ear headband, white cuffs and a bow-tie collar
+- a retro flight-attendant costume cut as a high-cut bodysuit with sheer tights — a neck scarf, a pillbox hat and airline-style piping, no real logos
+- a retro flight-attendant costume cut as a stage leotard with sheer tights — a neck scarf, a pillbox hat and airline-style piping, no real logos
+- a casino dealer costume cut as a floor-length gown with a high side slit — a bow tie, white cuffs and card-suit trim
+- a casino dealer costume cut as a fitted jumpsuit — a bow tie, white cuffs and card-suit trim
+- a laboratory-themed costume cut as a short fitted dress under a dramatic cape — crisp white lab-coat lapels and a clipped badge without text
+- a laboratory-themed costume cut as a sculptural structured bodice with a flared peplum and a short skirt — crisp white lab-coat lapels and a clipped badge without text
+- a ceremonial instructor costume cut as a high-cut bodysuit with sheer tights — a decorative sash, white gloves and braided trim
+- a ceremonial instructor costume cut as a cropped top with a short skirt or hot pants — a decorative sash, white gloves and braided trim
+- a retro racing grid costume cut as a laced corset bustier with a short flared skirt — team colours, racing stripes and boots, no sponsors
+- a retro racing grid costume cut as a stage leotard with sheer tights — team colours, racing stripes and boots, no sponsors
+- a vinyl stage costume cut as a floor-length gown with a high side slit — glossy vinyl and high boots
+- a vinyl stage costume cut as a fitted jumpsuit — glossy vinyl and high boots
+- a masquerade costume cut as a short fitted dress under a dramatic cape — a feathered eye mask and baroque trim
+- a masquerade costume cut as a sculptural structured bodice with a flared peplum and a short skirt — a feathered eye mask and baroque trim
+- a teacher-inspired costume cut as a high-cut bodysuit with sheer tights — reading glasses, a pleated detail and a book prop
+- a teacher-inspired costume cut as a cropped top with a short skirt or hot pants — reading glasses, a pleated detail and a book prop
+- a librarian costume cut as a laced corset bustier with a short flared skirt — glasses, knit trim and a neat hair bun
+- a librarian costume cut as a stage leotard with sheer tights — glasses, knit trim and a neat hair bun
+- a varsity cheer costume cut as a floor-length gown with a high side slit — bold school-style stripes and pom-pom props, no real school name
+- a varsity cheer costume cut as a fitted jumpsuit — bold school-style stripes and pom-pom props, no real school name
+- a retro cabin crew costume cut as a short fitted dress under a dramatic cape — a pillbox hat and a knotted neck scarf
+- a retro cabin crew costume cut as a sculptural structured bodice with a flared peplum and a short skirt — a pillbox hat and a knotted neck scarf
+- a circus ringmaster costume cut as a high-cut bodysuit with sheer tights — a top hat, gold frogging and a slim baton
+- a circus ringmaster costume cut as a cropped top with a short skirt or hot pants — a top hat, gold frogging and a slim baton
+- a Halloween witch party costume cut as a stage leotard with sheer tights — a tall pointed hat and striped stockings
+- a Halloween witch party costume cut as a floor-length gown with a high side slit — a tall pointed hat and striped stockings
+- a marching majorette costume cut as a laced corset bustier with a short flared skirt — a plumed shako, braided frogging and a baton
+- a marching majorette costume cut as a fitted jumpsuit — a plumed shako, braided frogging and a baton
+- a sailor stage costume cut as a short fitted dress under a dramatic cape — a sailor collar, a neck tie and a small cap
+- a sailor stage costume cut as a sculptural structured bodice with a flared peplum and a short skirt — a sailor collar, a neck tie and a small cap
+- a lifeguard event costume cut as a cropped top with a short skirt or hot pants — lifeguard red with white piping and a whistle on a cord
+- a lifeguard event costume cut as a laced corset bustier with a short flared skirt — lifeguard red with white piping and a whistle on a cord
+- a cat cafe event costume cut as a high-cut bodysuit with sheer tights — a cat-ear headband, a bow choker and a frilled apron
+- a cat cafe event costume cut as a stage leotard with sheer tights — a cat-ear headband, a bow choker and a frilled apron
+- a Christmas party costume cut as a floor-length gown with a high side slit — red velvet, white fur trim and a Santa hat
+- a Christmas party costume cut as a fitted jumpsuit — red velvet, white fur trim and a Santa hat
+- a baker costume cut as a short fitted dress under a dramatic cape — a double-breasted baker's front and a short waist apron
+- a baker costume cut as a sculptural structured bodice with a flared peplum and a short skirt — a double-breasted baker's front and a short waist apron
+- a florist costume cut as a high-cut bodysuit with sheer tights — a canvas florist apron with a flower in the pocket
+- a florist costume cut as a cropped top with a short skirt or hot pants — a canvas florist apron with a flower in the pocket
+- a mechanic costume cut as a laced corset bustier with a short flared skirt — utility pockets, a tool belt and rolled cuffs, no logos
+- a mechanic costume cut as a stage leotard with sheer tights — utility pockets, a tool belt and rolled cuffs, no logos
+- a K-pop idol stage outfit cut as a floor-length gown with a high side slit — sparkle, sheer side panels and a small headset microphone
+- a K-pop idol stage outfit cut as a fitted jumpsuit — sparkle, sheer side panels and a small headset microphone
+- a circuit race-queen outfit cut as a short fitted dress under a dramatic cape — glossy team colours and an umbrella prop, no sponsors
+- a circuit race-queen outfit cut as a sculptural structured bodice with a flared peplum and a short skirt — glossy team colours and an umbrella prop, no sponsors
+- a game-show booth model outfit cut as a high-cut bodysuit with sheer tights — glowing trim lines
+- a game-show booth model outfit cut as a cropped top with a short skirt or hot pants — glowing trim lines
+- a dance-crew stage outfit cut as a laced corset bustier with a short flared skirt — chains, cargo pockets and fingerless gloves
+- a dance-crew stage outfit cut as a stage leotard with sheer tights — chains, cargo pockets and fingerless gloves
+- a cabaret dancer costume cut as a floor-length gown with a high side slit — sequins, long gloves and a sheer flowing overskirt
+- a cabaret dancer costume cut as a fitted jumpsuit — sequins, long gloves and a sheer flowing overskirt
+- a bartender costume cut as a short fitted dress under a dramatic cape — a satin waistcoat front, a bow tie and rolled sleeves
+- a bartender costume cut as a sculptural structured bodice with a flared peplum and a short skirt — a satin waistcoat front, a bow tie and rolled sleeves
+- a retro diner waitress costume cut as a high-cut bodysuit with sheer tights — a frilled half apron and a small paper cap
+- a retro diner waitress costume cut as a cropped top with a short skirt or hot pants — a frilled half apron and a small paper cap
+- an office-look costume cut as a laced corset bustier with a short flared skirt — a silk blouse front with the top buttons open and a slim belt
+- an office-look costume cut as a stage leotard with sheer tights — a silk blouse front with the top buttons open and a slim belt
+- a cinema usher costume cut as a short fitted dress — a little pillbox hat, a bow tie and gold-piped trim
+- an escape-room game master costume cut as a tailored waistcoat set with a short skirt — a pocket-watch chain and a ring of brass keys at the hip
+- a hair stylist costume cut as a fitted jumpsuit — a slim tool belt of combs and clips at the waist and a cropped cape-apron
+
+## subculture — a subculture street look
+- romantic goth — a black velvet dress with a corset belt and lace sleeves
+- trad goth — a black lace mini dress with platform boots and stacked silver rings
+- punk — a studded leather jacket over a ripped plain tee, a tartan mini skirt and combat boots
+- punk — strapped tartan trousers with safety pins and a cropped top with mesh sleeves over an opaque base
+- rock — a leather mini skirt, a cropped vest and a choker
+- gyaru — a bodycon mini dress, platform heels, long nail art and layered accessories
+- decora — a pastel tutu skirt, layered bright tops and stacks of colourful clips and bracelets
+- yami-kawaii — a pink-and-black sailor-collar mini dress with heart chokers
+- cybergoth — neon goggles on the forehead, a reflective mini skirt, a cropped top and tall platform boots
+- grunge — an oversized plaid flannel tied at the waist over a slip dress and combat boots
+- emo — a fitted striped long-sleeve top, a studded belt, skinny jeans and checkered sneakers
+- steampunk — a brocade underbust corset belt over a blouse, a short bustle skirt and brass goggles
+- gothic lolita — a black-and-white lace jumper skirt with a bonnet
+- skater — a cropped hoodie, low-slung cargo shorts and high socks
+- biker — a fitted leather riding jacket open over a bandeau top, leather trousers and boots
+- raver — a metallic halter crop top, a cargo mini skirt and beaded bracelets
+- visual kei — a dramatic black-and-silver layered stage outfit with lace cuffs
+- a slouchy knit cardigan over a slip dress with combat boots
+- a layered Harajuku-style look — a frilled pinafore over a fitted top, clip-on bows and platform shoes
+- a swing skirt with a fitted knotted blouse and a neck scarf
+- a metallic cropped top with a low-rise cargo skirt and chunky platform sneakers
+- a shift mini dress with a bold collar and go-go boots
+
+## costume — a stage or fantasy costume
+- an elf costume — a leaf-trimmed short dress, a hooded half-cape and pointed ear tips
+- a fairy costume — a petal-layered mini dress with glittering wing props
+- an angel-and-devil party costume — a red satin mini dress with a small horn headband and a tail prop
+- a sorceress costume — an off-shoulder velvet robe gown with a jewelled belt and a crystal staff prop
+- a forest spirit costume — a moss-green draped gown with a flower crown and trailing ivy
+- a star goddess costume — a midnight-blue gown scattered with crystal stars and a crescent headpiece
+- a fae ball costume — a backless gown with a wing-shaped satin cape and a leaf mask
+- a moon priestess costume — a white draped one-shoulder gown with silver bangles and a moonstone circlet
+- a vampire countess costume — a high-collared velvet cape over a fitted gown with a cinched waist
+- a flamenco dress with a ruffled train and a fitted bodice
+- a belly dance costume with a coin-trimmed bra top and a low-slung chiffon skirt
+- a sequined jazz dance leotard with a short flared skirt
+- a hula costume with a flower lei, a bandeau top and a grass-style skirt over shorts
+- a flowing ballroom gown with a fitted bodice
+- a mermaid show costume — a scale-sequined bodice and a flowing chiffon wrap skirt
+- a ballet stage costume — a fitted bodice, a short stiff tutu and satin pointe shoes
+- a cabaret showgirl costume — a sparkling structured bodice, a feathered headpiece and a large feather fan
+- a backless high-slit tango dress
+- a fringed salsa dress
+- an elf costume cut as a high-cut bodysuit with sheer tights — leaf trim, a hooded half-cape and pointed ear tips
+- an elf costume cut as a sharply tailored short jacket over matching shorts or a mini skirt — leaf trim, a hooded half-cape and pointed ear tips
+- a fairy costume cut as a fitted jumpsuit — petal layers and glittering wing props
+- a fairy costume cut as a sculptural structured bodice with a flared peplum and a short skirt — petal layers and glittering wing props
+- an angel-and-devil party costume cut as a high-cut bodysuit with sheer tights — a small horn headband, a halo and a tail prop
+- an angel-and-devil party costume cut as a stage leotard with sheer tights — a small horn headband, a halo and a tail prop
+- a sorceress costume cut as a sharply tailored short jacket over matching shorts or a mini skirt — deep velvet, a jewelled belt and a crystal staff prop
+- a sorceress costume cut as a fitted jumpsuit — deep velvet, a jewelled belt and a crystal staff prop
+- a forest spirit costume cut as a sculptural structured bodice with a flared peplum and a short skirt — moss green, a flower crown and trailing ivy
+- a forest spirit costume cut as a high-cut bodysuit with sheer tights — moss green, a flower crown and trailing ivy
+- a star goddess costume cut as a cropped top with a short skirt or hot pants — midnight blue, crystal stars and a crescent headpiece
+- a star goddess costume cut as a stage leotard with sheer tights — midnight blue, crystal stars and a crescent headpiece
+- a fae ball costume cut as a sharply tailored short jacket over matching shorts or a mini skirt — a wing-shaped satin trim and a leaf mask
+- a fae ball costume cut as a fitted jumpsuit — a wing-shaped satin trim and a leaf mask
+- a moon priestess costume cut as a sculptural structured bodice with a flared peplum and a short skirt — white and silver, silver bangles and a moonstone circlet
+- a moon priestess costume cut as a fitted mini dress — white and silver, silver bangles and a moonstone circlet
+- a vampire countess costume cut as a high-cut bodysuit with sheer tights — deep velvet, a high collar and a cinched waist
+- a vampire countess costume cut as a cropped top with a short skirt or hot pants — deep velvet, a high collar and a cinched waist
+- a flamenco costume cut as a laced corset bustier with a short flared skirt — tiered ruffles and a flower in the hair
+- a flamenco costume cut as a stage leotard with sheer tights — tiered ruffles and a flower in the hair
+- a belly dance costume cut as a sharply tailored short jacket over matching shorts or a mini skirt — coin trim and floating chiffon
+- a belly dance costume cut as a fitted jumpsuit — coin trim and floating chiffon
+- a jazz dance costume cut as a short fitted dress under a dramatic cape — sequins and a short flared hem
+- a jazz dance costume cut as a sculptural structured bodice with a flared peplum and a short skirt — sequins and a short flared hem
+- a hula costume cut as a fitted mini dress — a flower lei and a grass-style fringe
+- a hula costume cut as a high-cut bodysuit with sheer tights — a flower lei and a grass-style fringe
+- a ballroom dance costume cut as a cropped top with a short skirt or hot pants — a fitted bodice and flowing chiffon
+- a ballroom dance costume cut as a laced corset bustier with a short flared skirt — a fitted bodice and flowing chiffon
+- a mermaid show costume cut as a stage leotard with sheer tights — scale sequins and a flowing chiffon wrap
+- a mermaid show costume cut as a sharply tailored short jacket over matching shorts or a mini skirt — scale sequins and a flowing chiffon wrap
+- a ballet stage costume cut as a fitted jumpsuit — a stiff tulle layer and satin pointe shoes
+- a ballet stage costume cut as a short fitted dress under a dramatic cape — a stiff tulle layer and satin pointe shoes
+- a cabaret showgirl costume cut as a sculptural structured bodice with a flared peplum and a short skirt — a feathered headpiece and a large feather fan
+- a cabaret showgirl costume cut as a fitted mini dress — a feathered headpiece and a large feather fan
+- a tango costume cut as a high-cut bodysuit with sheer tights — a backless line and dark red satin
+- a tango costume cut as a cropped top with a short skirt or hot pants — a backless line and dark red satin
+- a salsa costume cut as a laced corset bustier with a short flared skirt — swinging fringe
+- a salsa costume cut as a stage leotard with sheer tights — swinging fringe
+- a figure-skating show dress — a crystal-dotted fitted bodice, sheer sleeves and a short flared skirt over skin-tone tights
+
+## halloween — a daring adult Halloween costume
+- a dark witch costume — a plunging black velvet bodysuit under a sheer black chiffon cape, a crooked wide-brimmed pointed hat and sheer thigh-high stockings
+- a vampire costume — a plunging blood-red satin corset dress with a thigh-high slit under a high-collared black cape
+- a black cat costume — a glossy black strapless bodysuit, sheer black tights, a cat-ear headband, a curling tail and a bell choker
+- a she-devil costume — a glossy red corset mini dress with a sweetheart neckline, small curved horns and a pointed tail
+- a succubus costume — a black strappy bralette and a high-waisted lace mini skirt with garter straps, small bat wings and curled horns
+- a mummy costume — a fitted bandage-wrap mini dress of layered cream gauze strips, bare shoulders and loose trailing wrap ends
+- a ghost bride costume — a tattered off-shoulder white lace mini dress with a torn trailing veil and a wilted bouquet corsage
+- a skeleton costume — a black stretch catsuit printed with white bones, worn with a red-rose flower crown
+- a pumpkin costume — an orange satin corset with a puffed tulle mini skirt, black-and-orange striped thigh-high stockings and a tiny green stem headband
+- a she-wolf costume — a grey faux-fur crop top and mini skirt, a wolf-ear headband, a fluffy tail and fingerless gloves
+- a pirate costume — a laced black corset over an off-shoulder white blouse, a ragged mini skirt, thigh-high boots and a tricorn hat
+- a black widow costume — a sheer-sleeved black mini dress with a web-patterned lace overlay and a spiked spider-leg collar
+- a dark angel costume — a black feather-trimmed corset mini dress with large black feathered wings
+- a bat costume — a black satin bustier mini dress with scalloped bat-wing sleeves and a small bat-ear headband
+- a sheer ghost costume — layers of translucent white chiffon draped over a short white satin slip
+- a Medusa costume — a gold-trimmed emerald one-shoulder draped mini dress, a coiled-serpent headpiece and snake arm cuffs
+- a dark witch costume cut as a stage leotard with sheer tights — a crooked wide-brimmed hat and sheer black chiffon
+- a dark witch costume cut as a floor-length gown with a high side slit — a crooked wide-brimmed hat and sheer black chiffon
+- a vampire costume cut as a sharply tailored short jacket over matching shorts or a mini skirt — blood red and black with a high-collared cape
+- a vampire costume cut as a fitted jumpsuit — blood red and black with a high-collared cape
+- a black cat costume cut as a sculptural structured bodice with a flared peplum and a short skirt — a cat-ear headband, a curling tail and a bell collar
+- a black cat costume cut as a cropped top with a short skirt or hot pants — a cat-ear headband, a curling tail and a bell collar
+- a she-devil costume cut as a stage leotard with sheer tights — glossy red, small curved horns and a pointed tail
+- a she-devil costume cut as a floor-length gown with a high side slit — glossy red, small curved horns and a pointed tail
+- a succubus costume cut as a sharply tailored short jacket over matching shorts or a mini skirt — small bat wings, little horns and garter straps
+- a succubus costume cut as a fitted jumpsuit — small bat wings, little horns and garter straps
+- a mummy costume cut as a short fitted dress under a dramatic cape — layered cream gauze bandage strips
+- a mummy costume cut as a sculptural structured bodice with a flared peplum and a short skirt — layered cream gauze bandage strips
+- a ghost bride costume cut as a cropped top with a short skirt or hot pants — tattered white lace and a torn trailing veil
+- a ghost bride costume cut as a stage leotard with sheer tights — tattered white lace and a torn trailing veil
+- a skeleton costume cut as a floor-length gown with a high side slit — white bone print on black and a red-rose crown
+- a skeleton costume cut as a sharply tailored short jacket over matching shorts or a mini skirt — white bone print on black and a red-rose crown
+- a pumpkin costume cut as a fitted jumpsuit — orange satin, puffed tulle and striped stockings
+- a pumpkin costume cut as a short fitted dress under a dramatic cape — orange satin, puffed tulle and striped stockings
+- a she-wolf costume cut as a sculptural structured bodice with a flared peplum and a short skirt — grey faux fur, wolf ears and a fluffy tail
+- a she-wolf costume cut as a high-cut bodysuit with sheer tights — grey faux fur, wolf ears and a fluffy tail
+- a pirate costume cut as a cropped top with a short skirt or hot pants — a laced corset front, a sash and a tricorn hat
+- a pirate costume cut as a stage leotard with sheer tights — a laced corset front, a sash and a tricorn hat
+- a black widow costume cut as a floor-length gown with a high side slit — web-patterned lace and a spider hair clip
+- a black widow costume cut as a sharply tailored short jacket over matching shorts or a mini skirt — web-patterned lace and a spider hair clip
+- a dark angel costume cut as a fitted jumpsuit — large black feathered wings
+- a dark angel costume cut as a short fitted dress under a dramatic cape — large black feathered wings
+- a bat costume cut as a sculptural structured bodice with a flared peplum and a short skirt — scalloped bat-wing edges and bat ears
+- a bat costume cut as a high-cut bodysuit with sheer tights — scalloped bat-wing edges and bat ears
+- a sheer ghost costume cut as a cropped top with a short skirt or hot pants — layers of translucent white chiffon
+- a sheer ghost costume cut as a stage leotard with sheer tights — layers of translucent white chiffon
+- a Medusa costume cut as a floor-length gown with a high side slit — emerald and gold with a coiled-serpent headpiece
+- a Medusa costume cut as a sharply tailored short jacket over matching shorts or a mini skirt — emerald and gold with a coiled-serpent headpiece
+
+## pokemon_costume — a daring adult costume version of her creature
+- a daring adult costume version of her creature, cut as a fitted strapless mini dress
+- a daring adult costume version of her creature, cut as a high-cut bodysuit with sheer thigh-high tights
+- a daring adult costume version of her creature, cut as a cropped top and a micro skirt that bare the midriff
+- a daring adult costume version of her creature, cut as a laced corset bustier with a short flared skirt
+- a daring adult costume version of her creature, cut as a short fitted hooded dress with the hood shaped like its head
+
+## game_cosplay — a daring adult cosplay of a video-game character
+- a daring adult cosplay of a video-game character, cut as a fitted strapless mini dress
+- a daring adult cosplay of a video-game character, cut as a high-cut bodysuit with sheer thigh-high stockings
+- a daring adult cosplay of a video-game character, cut as a cropped top and a micro skirt or hot pants that bare the midriff
+- a daring adult cosplay of a video-game character, cut as a laced corset bustier with a short flared skirt
+- a daring adult cosplay of a video-game character, cut as a bikini with a sheer sarong in the costume's colours
+- a daring adult cosplay of a video-game character, cut as a high-cut one-piece swimsuit
+- a daring adult cosplay of a video-game character, cut as a lace bralette and high-waisted briefs with garter straps
+- a daring adult cosplay of a video-game character, cut as a gymnastic leotard with sheer tights
+- a daring adult cosplay of a video-game character, cut as a floor-length gown with a thigh-high slit
+- a daring adult cosplay of a video-game character, cut as a stage idol outfit — a cropped jacket and a pleated mini skirt
+- a daring adult cosplay of a video-game character, cut as a cozy off-shoulder knit mini dress
+- a daring adult cosplay of a video-game character, cut as a string micro bikini in the costume's colours, its signature accessory kept
+- a daring adult cosplay of a video-game character, cut as a sheer short robe left open over matching lace lingerie
+- a daring adult cosplay of a video-game character, cut as a bodycon mini dress with bold side and underbust cut-outs
+- a daring adult cosplay of a video-game character, cut as a backless halter mini dress, the back bare to the waist
+- a daring adult cosplay of a video-game character, cut as a glossy latex catsuit unzipped to the sternum
+- a daring adult cosplay of a video-game character, cut as a strapless bunny-style leotard with sheer tights, wrist cuffs and a collar in the costume's colours
+- a daring adult cosplay of a video-game character, cut as the costume as designed — a faithful replica, nothing shortened or opened
+- a daring adult cosplay of a video-game character, cut as a daring street version in the costume's colours — a tiny cropped top or bralette under an open short jacket with micro shorts or a micro mini skirt, the character's emblem or signature accessory kept
+- a daring adult cosplay of a video-game character, cut as a daring winter version — an open short coat over a cropped knit or bralette, a micro mini skirt and thigh-high boots, scarf and gloves in the costume's colours, the signature accessory kept
+- a daring adult cosplay of a video-game character, cut as a daring festival version — a short off-shoulder yukata in the costume's colours and motifs, the hem high on the thigh, the obi tied at the waist, the signature accessory kept
+- a daring adult cosplay of a video-game character, cut as a daring formal version — a backless gown in the costume's colours with a plunging neckline and a thigh-high slit, its signature trim and emblem kept
+- a daring adult cosplay of a video-game character, cut as a daring sporty version — a sports bra and tiny running shorts in the costume's colours, an open track jacket slipping off the shoulders, the emblem kept
+- a daring adult cosplay of a video-game character, cut as a daring swimsuit version — a string bikini or a high-cut one-piece in the costume's colours with its signature motif (trim, cape-like wrap or emblem) kept
+- a faithful cosplay of a character, cut as the costume as designed — a faithful replica, nothing shortened or opened
+- a faithful cosplay of a character, cut as an everyday street version in the costume's colours — a short jacket or top with trousers, shorts or a skirt; it may show the legs (shorts or a skirt above the knee) or a little midriff (a cropped top), only one of the two, the character's emblem or signature accessory kept
+- a faithful cosplay of a character, cut as a winter version — a short coat over a knit, scarf and gloves in the costume's colours, with a skirt above the knee and boots or with trousers, the signature accessory or emblem kept
+- a faithful cosplay of a character, cut as a summer-festival version — a yukata in the costume's colours and motifs, the obi tied at the waist, its hem may be cut short to show the legs, the signature accessory kept
+- a faithful cosplay of a character, cut as a formal version — a long-sleeved, high-necked gown in the costume's colours with its signature trim and emblem, a slit or a hem above the knee may show the legs
+- a faithful cosplay of a character, cut as a sporty version — a zip-up track jacket in the costume's colours with track trousers or running shorts, or a short sports top showing a little midriff with full-length trousers — only one of legs or midriff shown, the emblem kept
+- a faithful cosplay of a character, cut as a swimsuit version — an ordinary one-piece swimsuit, or a bikini worn with a sarong or board shorts, in the costume's colours with its signature motif (trim, cape-like wrap or emblem) kept; not micro, not high-cut
+
+## editorial — an editorial couture look whose cut and tailoring read clearly
+- an intricate embroidered couture gown
+- an editorial outfit whose silhouette and tailoring read clearly
+- couture with layered panels cut like flowing air currents
+- asymmetric tailoring in metallic-sheen fabric, each side cut differently
+- a ceremonial white-and-gold look with structured shoulders and gold braid
+- futuristic streetwear with reflective trim and patch details
+- deconstructed couture whose seam lines trace a grid
+- couture with stiff panels standing slightly away from the body
+- an editorial outfit with glowing line work stitched across it
+- a kinetic editorial layer that fans out from the back like a glowing aura
+- heavy, angular architectural tailoring with a rigid structured silhouette
+- a sleek all-matte-black monochrome look
+- a drape that folds and unfolds across the body like a transforming toy
+- jewellery and silhouette built from rings and halo shapes circling the body
+- a hemline that flares out sharply like a speed trail
+- tailoring with harness-like belts and buckles crossing the torso as decoration
+- layered glossy ceramic-like plates sewn onto the garment to stress its structure
+- couture that keeps the structure and fastenings of a traditional dress
+- a sleek retro-futurist jumpsuit with vintage trim
+- a sculpted dress with exaggerated balloon sleeves and a cinched waist
+- an asymmetric draped dress that wraps one shoulder and spirals down to the hem
+- a micro-pleated column dress that ripples with each step
+- a tailored cape blazer over a fitted bodysuit and wide trousers
+- an origami-folded structured top with a long pencil skirt
+
+## bridal — bridal wear
+- an open-back wedding gown
+- a sweetheart-neckline wedding gown and veil
+- a flowing wedding gown with a long train
+- a wedding gown with a leg slit
+- a simple slip wedding dress with a long veil
+- a backless reception gown
+- a short beaded after-party wedding dress
+- a white lace bridal lingerie set with a short veil
+- a white satin bridal-prep robe with lace trim, tied at the waist over a fitted slip
+- a mermaid wedding gown fitted to the knee with a long cathedral train
+- a tea-length wedding dress with a full skirt and a short veil
+- a bridal crepe jumpsuit with a long sheer overskirt
+- a flowing bohemian wedding dress with flutter sleeves and a flower crown
+- a clean column wedding gown with a beaded cape veil
+
+## retro — a period look from a past decade
+- a 1920s flapper fringe dress with a dropped waist and a beaded headband
+- a 1920s bias-cut satin lounge gown
+- a 1930s Hollywood bias-cut satin gown with a cowl back
+- a 1940s swing dress with a sweetheart neckline
+- a 1950s pin-up bikini with a high-waisted bottom and a halter top
+- a 1950s high-waisted pin-up swimsuit
+- a 1950s halter playsuit
+- a 1950s wiggle skirt and a fitted cropped blouse
+- a 1950s pin-up lingerie set with a structured bra and high-waisted bottoms
+- a 1960s mod shift mini dress with geometric colour blocks and go-go boots
+- a 1960s jet-set one-piece swimsuit with a headscarf and cat-eye sunglasses
+- a 1970s lurex halter jumpsuit with flared legs
+- a 1970s crochet halter top with low-rise flared jeans
+- 1970s satin hot pants and a tube top
+- an 1980s high-cut aerobics leotard over shiny tights with leg warmers and a headband
+- an 1980s sequined mini dress with strong padded shoulders
+- a 1990s minimal satin slip dress under a small cropped cardigan
+- a Y2K low-rise mini skirt, a butterfly halter top and platform sandals
+- a color-blocked 1990s windbreaker with matching track pants
+- a 1950s-style bowling shirt dress with contrast panels and a camp collar, cinched with a belt
+- a 1920s fringed flapper dress with a beaded headband
+- a 1970s ribbed knit top with high-waisted flared trousers and platform shoes
+- an 1980s power-shoulder blazer dress with a wide belt
+- a 1950s swing dress with a full petticoat and a narrow belt
+- a 1960s shift dress with a rounded collar and low-heeled boots
+
+## work — practical clothing for her Pokémon-world job, readable through its tools
+- a white lab coat over a fitted knit top and slim trousers
+- a many-pocket field vest over a field shirt and cargo trousers
+- a sturdy ranger shirt with rolled sleeves, a utility belt and hiking trousers
+- an original pastel care uniform — a fitted tunic dress with a short white apron
+- a work shirt under a canvas workshop apron, safety glasses pushed up
+- work overalls over a fitted tank top and rubber boots
+- a neat guide jacket with a scarf over a blouse and a knee-length skirt
+- all-black stage crew clothes with a headset around the neck
+- a sporty referee polo shirt, a cap and track pants
+- a neat cardigan over slim trousers with white cotton gloves
+- glamorous tailored workwear — a fitted vest over a silk blouse and a high-waisted pencil skirt
+- a cropped fitted lab coat over a silk camisole and a high-waisted pencil skirt
+- a fitted ranger shirt knotted at the waist over high-waisted utility shorts and lace-up boots
+- a sleek fitted wrap dress under a crisp short apron
+- a fitted guide blazer dress with a silk neck scarf and gloves
+- fitted work coveralls with the sleeves tied at the waist over a tank top
+- a heavy canvas work apron over a rolled-sleeve shirt and work trousers
+- a reflective safety vest over a fitted long-sleeve top and cargo work trousers
+- a sturdy chore jacket over a fitted tee with carpenter trousers
+- a fitted work shirt and durable trousers with a loaded tool belt at the hips
+
+## dongtan — a body-hugging, curve-tracing going-out outfit in the Korean 'Dongtan look' style
+- a body-hugging ribbed knit mini dress that traces every curve of bust, waist and hips, with high heels
+- a tight cropped knit top baring the waist and a snug bodycon mini skirt, with high heels
+- a fitted off-shoulder bodycon dress hugging the bust, waist and hips, ending above the knee
+- a thin fitted turtleneck knit tucked into a tight high-waisted pencil skirt with a side slit, and heels
+- a tight tube top under an open cropped cardigan with glossy high-waisted leggings that outline the hips and legs
+- a club outfit — a sheer mesh long-sleeve top over a bandeau and a glossy leather mini skirt, strappy heels
+- a club outfit — a liquid-metallic cowl-neck slip mini dress with thin straps and strappy heels
+- a club outfit — a body-hugging bodycon dress with geometric cut-outs at the waist and a low back
+- a music-festival outfit — a crochet crop top with a delicate body chain, frayed denim micro shorts and ankle boots
+- a body-hugging ribbed maxi dress with a high slit
+- a fitted square-neck mini dress with long sleeves
+- a lace-up corset top with skinny high-waisted jeans
+- a fine-knit bodycon midi dress with a cut-out back
+- a wrap crop top tied at the side with a figure-hugging midi skirt
+
+## adventure — an adventurer's outfit — a rugged ranch, explorer or pirate look, practical pieces worn short and fitted
+- a cowgirl look — a cropped plaid shirt knotted under the bust, frayed denim shorts, a leather belt with a big buckle, cowboy boots and a cowboy hat
+- a ranch look — a fringed suede vest over a cropped tank top, low-rise flared jeans and ankle boots
+- a pirate look — a loose shirt open at the neck under a laced leather corset, a long sash at the hip, short breeches and tall cuffed boots
+- a pirate-captain look — a long brocade coat worn open over a cropped bustier top, a wide buckled belt, hot pants and thigh-high boots
+- a jungle-explorer look — a khaki shirt knotted under the bust with rolled sleeves, cargo shorts, a canvas utility belt and lace-up boots
+- a desert-explorer look — a light linen scarf loose over the shoulders, a cropped linen top, low-slung loose linen trousers and leather sandals
+- a treasure-hunter look — a fitted tank top, a leather strap harness with small pouches, slim cargo pants and fingerless gloves
+- a safari look — a belted khaki shirt dress with a short hem, a wide-brim hat and tall lace-up boots
+- a vintage aviatrix look — a cropped leather flight jacket over a fitted top, high-waisted jodhpurs, goggles pushed up on her head and tall boots
+- a linen safari shirt knotted at the waist with utility shorts and lace-up boots
+- a cropped leather flight jacket over a corset vest with tall buckled boots
+- a sleeveless cargo jumpsuit cinched with a utility belt and canvas gaiters
+- a weathered waistcoat over a loose shirt, fitted trousers and a satchel strap across the chest
+- a fitted wool sweater with rope-belted climbing trousers and leather boots
+
+## drape — a goddess-like draped look inspired by myth — flowing fabric wrapped, knotted and pinned on the body
+- a Greek chiton — a long draped dress pinned at both shoulders with gold brooches, a high side slit, a gold cord crossed under the bust and gold arm cuffs
+- a one-shoulder goddess gown of flowing chiffon gathered at one shoulder with a gold brooch, the other shoulder and arm bare, a thigh-high slit
+- a short draped peplos mini dress belted with a fine gold chain, laurel-leaf hair pins and laced gladiator sandals
+- an Arabian-nights look — a jewelled cropped top, a sheer veil scarf over the shoulders, low-slung flowing chiffon trousers and gold coin anklets
+- a Roman-style draped stola in a jewel tone, wrapped low across the back and pinned at one shoulder, with a gold collar necklace
+- an Egyptian-inspired look — a sheer pleated linen sheath over an opaque inner slip dress, a broad jewelled collar and gold arm bands
+- a sea-nymph drape — iridescent chiffon wrapped around the body and knotted at the hip, with shell and pearl jewellery
+- a modern toga mini dress — one-shoulder draped jersey in a short wrap, a gold cuff on the upper arm and strappy sandals
+- a one-shoulder toga drape pinned with a gold clasp and a cord belt
+- a pleated peplos tied under the bust and at the waist
+- a silvery chiffon drape knotted at the hip with a long trailing panel
+- a draped gown with a cape falling from both shoulders, held by a jewelled brooch
+- a long fabric drape spiralling around the body from shoulder to ankle, pinned at the waist
+
+## resort — a resort look — light holiday clothes for sun and sea air, worn loose over bare skin
+- a long printed kaftan worn open over a bandeau top and tailored shorts, flat sandals
+- a knotted sarong skirt with a matching halter crop top and a shell anklet
+- an oversized linen shirt half-buttoned over a bralette top with linen shorts
+- a fully lined crochet two-piece — a short-sleeved crochet crop top and a matching mini skirt
+- a backless halter sundress with a short flared hem and espadrilles
+- wide-leg palazzo trousers with a bandeau top and a wide-brimmed straw hat
+- a wrap-front holiday romper with a deep V neckline and a tie belt
+- a tropical-print shirt knotted at the waist over a bikini-style top with denim cut-offs
+- an open-weave crochet cover-up dress over a fully lined slip
+- a cropped linen shirt with matching wide linen trousers
+- a tiered cotton maxi skirt with a knotted bandeau top
+- a short embroidered kaftan with a tasselled neckline
+- a halter-neck romper with a tie waist and woven sandals
+
+## streetwear — a contemporary streetwear or techwear look — layered, utilitarian and fitted to her
+- a cropped zip hoodie over a fitted tank and wide cargo trousers with strap details
+- a colour-blocked nylon windbreaker over a fitted crop top and matching track shorts
+- a matte waterproof shell jacket with sealed seams and buckled straps over slim tech trousers
+- an oversized satin bomber jacket over a ribbed crop top and a pleated mini skirt
+- a multi-pocket utility vest over a fitted long-sleeve top and slim cargo joggers
+- an oversized abstract-print tee knotted at the hip over fitted bike shorts
+- a retro track jacket zipped halfway over a bralette top with wide track trousers
+- a cropped glossy puffer jacket over a fitted turtleneck and straight jeans
+- loose utility overall shorts with one strap dropped over a fitted sports top
+- an oversized poplin shirt worn open over a fitted tank with a slim webbing chest harness
+- a loose flannel overshirt over a cropped tee, baggy jeans and high-top sneakers
+- an oversized sports-jersey mini dress belted low with a webbing belt and knee socks
+- a half-zip pullover anorak over sleek leggings and chunky trail sneakers
+- a cropped hoodie cinched with a wide utility corset belt over parachute trousers
+- an opaque fitted top layered under a loose mesh long-sleeve, with low-slung cargo trousers
+- a nylon wrap mini skirt with buckled side straps, a fitted half-zip top and lug-sole boots
+- a cropped varsity jacket with plain patches over a ribbed tank and a denim mini skirt
+
+## office — smart office or business wear — tailored, polished and work-ready
+- a tailored blazer over a silk blouse and a pencil skirt with sheer tights and pumps
+- a sharp double-breasted trouser suit over a fine knit shell top and pointed heels
+- a belted poplin shirt dress with rolled sleeves and slingback heels
+- a fine-knit twin-set cardigan over a matching shell and a pleated midi skirt
+- a fitted waistcoat buttoned over a crisp shirt with tailored wide trousers
+- a knee-length sheath dress with a neat jacket over the shoulders and low heels
+- a fine turtleneck tucked into high-waisted pleated trousers with a slim belt and loafers
+- a jersey wrap dress with a modest V-neck, a thin belt and block heels
+- a tie-neck bow blouse tucked into an A-line skirt with tights and ankle boots
+- a belted blazer dress with structured shoulders and sheer tights
+- a soft knit cardigan jacket and a matching knit skirt with pumps
+- a classic trench coat worn open over a tailored trouser suit and loafers
+- a crisp oversized shirt half-tucked into wide-leg tailored trousers with mules
+- a tailored pinafore dress over a fitted blouse with tights and loafers
+- a cropped boxy blazer over a fitted camisole and a high-waisted midi skirt
+- a fitted peplum blouse with slim cigarette trousers and pointed flats
+
+## outdoor — practical outdoor and camping wear — technical layers, trail-ready and fitted
+- a half-zip fleece over a fitted base layer with trail shorts and hiking boots
+- a packable rain shell with the hood down over hiking leggings and trail runners
+- a soft flannel shirt under a quilted down vest with straight jeans
+- a quick-dry sleeveless hiking dress with a webbing belt and trail sandals
+- convertible zip-off hiking trousers, a fitted tee and a lightweight sun shirt tied at the waist
+- a lightweight packable down jacket over a fleece pullover and thermal leggings
+- rugged canvas bib overalls over a waffle-knit thermal top and lace-up boots
+- a cropped anorak over a fitted top and a quick-dry trail skirt with leggings
+- a light sun hoodie over a fitted sports top and trail shorts
+- a camp-collar utility shirt with matching cargo shorts, crew socks and boots
+- a fitted softshell jacket over a merino long-sleeve and slim stretch trousers
+- a chunky wool fisherman sweater, knee-length knickers and tall wool socks
+- a hooded rain poncho over a fitted base layer and waterproof trousers
+- a quilted flannel shacket over a fitted crop top and high-waisted hiking leggings
+- a many-pocket fishing vest over a light long-sleeve shirt with rolled cargo trousers
+
+## party — a club or party outfit — made for a night out, catching the light and moving well
+- a long-sleeved sequin mini dress with a modest neckline and strappy heels
+- a bias-cut slip dress with thin straps under a cropped faux-fur jacket, with heeled sandals
+- a structured corset top with slim leather trousers and pointed heels
+- a metallic halter top with a low back, a satin mini skirt and ankle-strap heels
+- a short feather-trimmed dress with a fitted bodice and sheer tights
+- a sleek wide-leg jumpsuit with a deep back cut and platform heels
+- an oversized tuxedo blazer worn as a belted mini dress with sheer tights
+- a sparkling cropped top and matching high-waisted mini skirt set with block heels
+- a ruched one-shoulder mini dress that hugs the figure, with strappy heels
+- a fitted mini dress with small side cutouts and pointed heels
+- a long-sleeved glitter bodysuit with a high-waisted satin skirt
+- a swinging fringe mini dress that moves with every step, with heeled boots
+- a velvet wrap mini dress tied at the waist with heeled sandals
+- a satin tube top with low-slung satin cargo trousers and platform heels
+- a shimmering disco jumpsuit with flared legs and a halter neck
+- a fully lined lace mini dress with long sleeves and pointed heels
+- a glossy vinyl mini skirt with a fine fitted knit top and knee boots
+
+## winter_knit — winter outerwear and knitwear — warm coats, padding and chunky knits
+- a long hooded down coat zipped up to the chin over leggings and snow boots
+- a chunky cable-knit sweater over a knit mini skirt with thick tights and boots
+- a belted double-faced wool coat over a fine turtleneck and straight trousers
+- a cropped shearling-lined jacket over a ribbed knit dress and knee boots
+- a long ribbed turtleneck knit dress with slouchy boots
+- a patterned Nordic-yoke sweater with leggings and fur-lined boots
+- a toggle-fastened duffle coat over a knit sweater and a pleated skirt with tights
+- a matching knit cardigan and wide knit trousers over a fitted knit top
+- a cropped puffer jacket over a turtleneck, a wool mini skirt and over-the-knee socks
+- a wool cape coat over a fine knit dress with ankle boots
+- a fluffy teddy coat over a fitted knit top and straight jeans
+- a fuzzy mohair cardigan over a fitted camisole and a slip skirt
+- a fitted thermal base layer under an open insulated jacket with snow trousers
+- a short double-breasted peacoat over a cable knit and a plaid skirt
+- a hooded chunky-knit sweater dress with leg warmers
+- a long quilted coat over a knit dress and suede boots
+
+## gothic — a gothic, dark-romantic look — dramatic, moody silhouettes with ruffles and high collars, tasteful and fully lined
+- a high-necked lined lace dress with long bell sleeves and lace-up boots
+- a structured corset over a ruffled blouse with a long layered skirt
+- a long velvet gown with a sweetheart bodice and sheer sleeves
+- a high-collared Victorian blouse with a cameo brooch, a high-waisted skirt and buttoned boots
+- a fitted opaque bodysuit under a long mesh duster coat, with tailored trousers and platform boots
+- a layered tulle mini skirt with a corset top, striped tights and platform shoes
+- a short dark dress with a hooded capelet and over-the-knee boots
+- a leather corset dress with buckled straps and fishnet tights
+- a billowing ruffled poet shirt with a laced waist cincher over slim leggings and riding boots
+- a long satin slip dress with lace trim and a sheer long cardigan
+- a fitted tailcoat over a corset vest and slim trousers with buckled boots
+- a fitted long-sleeve mini dress with a strappy body harness and platform boots
+- a velvet blazer and flared trousers over a ruffled jabot blouse
+- a high-necked fitted maxi dress with a thigh-high slit and pointed boots
+- a fitted dark-romantic midi dress with long lace gloves and a small netted veil fascinator
+- a draped batwing-sleeve top with a long slit skirt and a studded belt
+
+# Our exposure situations — every situation we already use
+
+For the free category + situation cut, invent a situation that is NOT on this list.
+
+- wet — a sudden rain shower or a splash of water has just soaked her clothes — the damp fabric clings to her body line and darkens in patches, a few wet strands of hair stick to her neck and cheek; the fabric stays opaque
+- wind — a strong gust of wind catches her clothes — the hem and every loose piece of fabric lift and flutter, pressing tight against her body line on the windward side, her hair blown to one side
+- undone — she wears her top half undone — the zip or the top buttons open much lower than usual, so the neckline falls open over her collarbones and the inner curve of her chest, the loose edges slipping apart
+- strap — one strap — or one side of the neckline — has slipped down off her shoulder, baring that whole shoulder and the top of her arm; she leaves it as it is
+- knot — she has knotted the hem of her top up under her bust to keep it out of the way, baring her midriff and waist
+- waist_tied — she has slipped her outer layer off and tied it around her waist by its sleeves, leaving only the fitted inner top over her bare shoulders and arms
+- sweat — the heat of the place has left a fine sheen on her skin, her top clinging lightly at the collar and the small of her back, a few damp strands at her temples; the fabric stays opaque
+- sheer_light — strong light from behind passes through the thin outer fabric, so the outline of her figure shows as a soft silhouette inside it; the inner layer stays fully opaque
+- slit — the slit or wrap of her skirt has fallen open along one thigh with her movement, baring that leg up to the hip line; the fabric stays in place
+- sleeves_up — mid-task she has pushed her sleeves up above the elbows and opened one more button at the collar, baring her forearms and collarbones
+- tie_loose — she has pulled her tie or neck scarf loose and let it hang open, the collar unfastened over her collarbones
+- splash — a wave or a burst of spray from the slide has just broken over her — water streams down her skin and drips from her hair and chin, droplets glittering, the fabric slick and clinging to her body line; the fabric stays opaque
+- snow_flurry — snow flurries swirl around her after a fast run — flakes caught in her hair and lashes, cheeks flushed, and her front zip has come down halfway to cool off, the collar falling open over the fitted layer beneath
+- ride_wind — the rush of air from a ride sweeping past right behind her whips her hair back and presses her clothes flat against her body line, the hem and every loose piece of fabric fluttering hard
+- cheer_spray — a summer cheering spray fired over the stands has caught her — her top darkened in damp patches and clinging to her body line, droplets beading on her collarbones and arms; the fabric stays opaque
+- dryer_gust — the warm blast of a hair dryer lifts her hair in a loose cloud and flutters her loose neckline open over her collarbones
