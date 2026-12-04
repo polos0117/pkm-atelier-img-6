@@ -1,0 +1,194 @@
+{
+ "storage": {
+  "last": "파오리",
+  "cards": {
+   "파오리": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {
+     "body type": "muscular and curvy — visibly muscled shoulders, arms and thighs with defined abs, a full bust and wide hips"
+    },
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "unimpressed",
+      "scene": "she is a stall clerk walking with a bunch of long leeks held at her side, hoping for a sale",
+      "outfit": "a greengrocer look fitted to her body — a short striped apron over a fitted tank top and short shorts, bare shoulders and legs, a plain green apron tie",
+      "custom": "",
+      "aspect": "2:3",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "time": true,
+       "light": true,
+       "depth": true,
+       "ofam": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "use": true,
+       "legs": true,
+       "gaze": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true
+      },
+      "era": "in_pokemon",
+      "place": "pw_town",
+      "time": "night",
+      "light": "side",
+      "depth": "deep",
+      "ofam": "everyday",
+      "posture": "walk",
+      "support": "none",
+      "frame": "full_body",
+      "body": "front_3q",
+      "head": "with_body",
+      "camera": "eye",
+      "right": "prop",
+      "left": "down",
+      "use": "sig_low",
+      "legs": "walk_stride",
+      "gaze": "camera",
+      "preset": "stride_prop",
+      "temper": {
+       "base": "earnest",
+       "second": "haughty"
+      },
+      "reaction": {
+       "id": "haughty.familiar.2",
+       "sit": "familiar",
+       "lead": "second",
+       "gap": false,
+       "ko": "몸 젖히고 턱 들어 품평",
+       "en": "she leans back from her own things with her chin raised and her head tilted back, judging them",
+       "expr": "unimpressed"
+      },
+      "own": "all",
+      "placeText": "an open-air vegetable market — crates of vegetables, hanging price flags, a canvas awning and a weighing scale",
+      "prop": "0",
+      "ownProp": "a bunch of long leeks"
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Farfetch’d (파오리) personified, normal / flying type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: muscular and curvy — visibly muscled shoulders, arms and thighs with defined abs, a full bust and wide hips — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nWORLD: this scene happens inside the Pokémon world, as if she simply lives there — its towns, routes, buildings, props, light and weather show the world. Pokémon that live there may appear at their own natural scale, separate from her; no known trainers or characters, no logos, no text.\n\nSCENE (chosen):\nPlace: an open-air vegetable market — crates of vegetables, hanging price flags, a canvas awning and a weighing scale\nTime of day: night — the scene lit by lamps, screens or windows, dark outside.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a greengrocer look fitted to her body — a short striped apron over a fitted tank top and short shorts, bare shoulders and legs, a plain green apron tie\nPOSTURE: walking.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters toward the camera; camera at her eye level; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament, the object held close against her side, not pushed toward the camera.\nLEFT HAND: her own left arm hangs relaxed at her side.\nPROP: with her own right hand she carries a bunch of long leeks low at her side; it is all she holds.\nLEGS: mid-stride, one heel lifting.\nREACTION: she leans back from her own things with her chin raised and her head tilted back, judging them. Her face shape and features stay exactly as in the attached image.\nScene note: she is a stall clerk walking with a bunch of long leeks held at her side, hoping for a sale\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.",
+ "plan": {
+  "treeV": 2,
+  "era": "in_pokemon",
+  "place": "pw_town",
+  "ofam": "everyday",
+  "prop": "0",
+  "ownProp": "a bunch of long leeks",
+  "preset": "stride_prop",
+  "use": "sig_low",
+  "posture": "walk",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "down",
+  "legs": "walk_stride",
+  "gaze": "camera",
+  "time": "night",
+  "light": "side",
+  "depth": "deep",
+  "own": "all",
+  "placeText": "an open-air vegetable market — crates of vegetables, hanging price flags, a canvas awning and a weighing scale",
+  "scene": "she is a stall clerk walking with a bunch of long leeks held at her side, hoping for a sale",
+  "outfit": "a greengrocer look fitted to her body — a short striped apron over a fitted tank top and short shorts, bare shoulders and legs, a plain green apron tie",
+  "job_ko": "채소 가게 점원",
+  "cut": 90,
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "temper": {
+   "base": "earnest",
+   "second": "haughty"
+  },
+  "expr": "unimpressed",
+  "reaction": {
+   "id": "haughty.familiar.2",
+   "sit": "familiar",
+   "lead": "second",
+   "gap": false,
+   "ko": "몸 젖히고 턱 들어 품평",
+   "en": "she leans back from her own things with her chin raised and her head tilted back, judging them",
+   "expr": "unimpressed"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "own": {
+  "job_ko": "채소 가게 점원",
+  "level": "bold"
+ },
+ "generation": {
+  "tool": "image_gen",
+  "reference_image_sha256": "46c19a71cd4c8c50a907dded82df9e9926f79756110c2efe155261230e706c8a",
+  "original_sha256": "e78cabb0f585a57957ab312c3e8f39ea0285b9dd5926216529b77c1824a1a682",
+  "output_sha256": "09d8b74a601467df6c79ddde3bb8e818db0908ae4140380b94139c7f66be7540",
+  "submitted_sha256": "a90b0eaf9d892b8f7855623b8b5c0af262f10d9a61acc38f27b9f1360d1f51b6",
+  "submitted_same": true,
+  "attempts": 1,
+  "plan_match": true,
+  "accepted": true,
+  "own": {
+   "level": "bold",
+   "tries": 1,
+   "blocked": []
+  }
+ }
+}

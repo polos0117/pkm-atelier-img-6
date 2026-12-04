@@ -1,0 +1,196 @@
+{
+ "storage": {
+  "last": "파오리",
+  "cards": {
+   "파오리": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {
+     "body type": "muscular and curvy — visibly muscled shoulders, arms and thighs with defined abs, a full bust and wide hips"
+    },
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "unimpressed",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "2:3",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "mostly posed",
+       "source_influence": "balanced",
+       "separates_preference": "prefer separates"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "weather": true,
+       "time": true,
+       "ofam": true,
+       "item": true,
+       "expose": true,
+       "ofree": true,
+       "sfree": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "gaze": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "now",
+      "place": "ski_lift",
+      "weather": "autumn",
+      "time": "forenoon",
+      "ofam": "subculture",
+      "item": "rock_leather",
+      "expose": [
+       "deep V neckline",
+       "halter neck"
+      ],
+      "ofree": true,
+      "sfree": true,
+      "posture": "sit_chair",
+      "support": "none",
+      "frame": "full_body",
+      "body": "rear_3q",
+      "head": "with_body",
+      "camera": "floor",
+      "right": "natural",
+      "left": "natural",
+      "gaze": "down",
+      "temper": {
+       "base": "earnest",
+       "second": "haughty"
+      },
+      "use": ""
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Farfetch’d (파오리) personified, normal / flying type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: muscular and curvy — visibly muscled shoulders, arms and thighs with defined abs, a full bust and wide hips — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a small apartment balcony overlooking pale rooftops, a low breakfast table, a floor cushion and a ceramic vase holding one proud, upright long leek like a treasured houseplant. Late morning, clear fresh daylight with short soft shadows.\nMoment: a peaceful, unexpected everyday instant: she pauses over a bowl of cold buckwheat noodles and studies the immaculate leek in its vase with a solemn, slightly haughty deadpan expression, as if it deserved the finest seat at breakfast. A few noodles hang from her chopsticks, creating a small comic contrast with her seriousness. No accident or dramatic event.\nOutfit: a terracotta jersey lounge playsuit with a folded triangular scarf collar forming a deep V, a fitted diagonal wrap bodice ending above a narrow waist opening, and short softly ballooned tulip legs with smooth cuffs. The shoulders and midriff are bare by design; the chest and pelvis are securely covered by opaque fabric. The single-piece wrap construction and tulip-leg silhouette are not in the outfit catalog. Soft cream slippers lie beside the cushion.\nPose and hands: seated side-on on a floor cushion, knees bent comfortably toward one side and visible without overlap confusion; torso gently turned toward the table. Her right elbow extends naturally from her shoulder to her right hand holding chopsticks just above her bowl; her left forearm reaches forward from her left shoulder, her left palm supporting the bowl at lower chest height. Each hand has one job. Her head and gaze turn naturally toward the leek vase rather than the viewer.\nComposition: a slightly high three-quarter view from across the balcony table, framing her from head to just below the knees with the vase, noodles and balcony rail clearly visible. The face keeps exactly the reference proportions under the new angle. A small feather stud earring is her single source accessory; the leek vase is the source object.\nEXPRESSION: flat level brows, half-lidded deadpan eyes, mouth in a straight unmoved line. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+ "plan": {
+  "cut": 10,
+  "treeV": 2,
+  "era": "now",
+  "place": "ski_lift",
+  "ofam": "subculture",
+  "item": "rock_leather",
+  "garments": [
+   "skirt",
+   "vest"
+  ],
+  "ocolor": "",
+  "weather": "autumn",
+  "time": "forenoon",
+  "moment": "",
+  "light": "",
+  "spot": "",
+  "depth": "",
+  "view": "",
+  "posture": "sit_chair",
+  "support": "none",
+  "frame": "full_body",
+  "body": "rear_3q",
+  "head": "with_body",
+  "camera": "floor",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "down",
+  "preset": "",
+  "turn": "",
+  "ostyle": "",
+  "expr": "unimpressed",
+  "aspect": "2:3",
+  "ofree": true,
+  "sfree": true,
+  "event": "",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly posed",
+   "source_influence": "balanced",
+   "separates_preference": "prefer separates"
+  },
+  "expose": [
+   "deep V neckline",
+   "halter neck"
+  ],
+  "lead": "place",
+  "shade": "",
+  "temper": {
+   "base": "earnest",
+   "second": "haughty"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "design": "gpt_free",
+  "free_prompt": "CHARACTER: the same woman as the attached image — Farfetch’d (파오리) personified, normal / flying type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: muscular and curvy — visibly muscled shoulders, arms and thighs with defined abs, a full bust and wide hips — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a small apartment balcony overlooking pale rooftops, a low breakfast table, a floor cushion and a ceramic vase holding one proud, upright long leek like a treasured houseplant. Late morning, clear fresh daylight with short soft shadows.\nMoment: a peaceful, unexpected everyday instant: she pauses over a bowl of cold buckwheat noodles and studies the immaculate leek in its vase with a solemn, slightly haughty deadpan expression, as if it deserved the finest seat at breakfast. A few noodles hang from her chopsticks, creating a small comic contrast with her seriousness. No accident or dramatic event.\nOutfit: a terracotta jersey lounge playsuit with a folded triangular scarf collar forming a deep V, a fitted diagonal wrap bodice ending above a narrow waist opening, and short softly ballooned tulip legs with smooth cuffs. The shoulders and midriff are bare by design; the chest and pelvis are securely covered by opaque fabric. The single-piece wrap construction and tulip-leg silhouette are not in the outfit catalog. Soft cream slippers lie beside the cushion.\nPose and hands: seated side-on on a floor cushion, knees bent comfortably toward one side and visible without overlap confusion; torso gently turned toward the table. Her right elbow extends naturally from her shoulder to her right hand holding chopsticks just above her bowl; her left forearm reaches forward from her left shoulder, her left palm supporting the bowl at lower chest height. Each hand has one job. Her head and gaze turn naturally toward the leek vase rather than the viewer.\nComposition: a slightly high three-quarter view from across the balcony table, framing her from head to just below the knees with the vase, noodles and balcony rail clearly visible. The face keeps exactly the reference proportions under the new angle. A small feather stud earring is her single source accessory; the leek vase is the source object.\nEXPRESSION: flat level brows, half-lidded deadpan eyes, mouth in a straight unmoved line. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "brief_sha256": "c2bdaa18c8c0dc695cb893f47c63644c8925d2fac2b8af51b9539a5126898e47",
+  "why": "Filled only the delegated SCENE section of the free-scene brief, preserving the fixed face, style, body, expression, intensity and constraints.",
+  "tool": "image_gen",
+  "reference_image_sha256": "46c19a71cd4c8c50a907dded82df9e9926f79756110c2efe155261230e706c8a",
+  "original_sha256": "ee17241dc21b00f4a595419075901f5b8c9ad67ea6e8a339a8785a936311ddb0",
+  "output_sha256": "f4a0bab209d08b20a951f79544c459df712062c4d76af57d6c4c30a8a6b01df9",
+  "submitted_sha256": "b69c7d878dfb00509b4016fe165cb48c4bd048ec10cb469aeb9d1d9c86d4df61",
+  "submitted_same": true,
+  "attempts": 1,
+  "plan_match": false,
+  "accepted": true
+ }
+}
