@@ -1,0 +1,226 @@
+{
+ "storage": {
+  "last": "꼬마돌",
+  "cards": {
+   "꼬마돌": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {},
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "cold_smile",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "3:2",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "mostly posed",
+       "source_influence": "strong",
+       "separates_preference": "prefer separates"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "time": true,
+       "light": true,
+       "spot": true,
+       "depth": true,
+       "view": true,
+       "ofam": true,
+       "item": true,
+       "ocolor": true,
+       "shade": true,
+       "expose": true,
+       "situ": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "legs": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "now",
+      "place": "bowling_lane",
+      "time": "fluorescent",
+      "light": "top",
+      "spot": "left_third",
+      "depth": "flat",
+      "view": "foreground",
+      "ofam": "subculture",
+      "item": "sc_rockabilly",
+      "ocolor": "deep",
+      "shade": "aubergine",
+      "expose": [
+       "plunging neckline",
+       "cutout waist"
+      ],
+      "situ": "tie_loose",
+      "posture": "reach_up",
+      "support": "none",
+      "frame": "environmental",
+      "body": "front",
+      "head": "with_body",
+      "camera": "worm",
+      "right": "natural",
+      "left": "natural",
+      "legs": "stand_relaxed",
+      "turn": "front",
+      "ostyle": {
+       "fit": "cropped",
+       "layer": "waist_tied",
+       "acc": "square_glasses",
+       "pattern": "plain"
+      },
+      "temper": {
+       "base": "fiery",
+       "second": "defiant"
+      },
+      "reaction": {
+       "id": "fiery.stranger.1+defiant.accent",
+       "sit": "stranger",
+       "lead": "base",
+       "gap": false,
+       "ko": "돌아서서 손가락으로 따짐 · 허리에 손 · 팔꿈치 툭",
+       "en": "she has rounded on someone just out of frame, her right hand jabbing a finger at them, her shoulders pushed forward; her left hand is cocked on her hip, the elbow jutting out",
+       "expr": "mildly_annoyed"
+      },
+      "use": ""
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Geodude (꼬마돌) personified, rock / ground type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a horizontal 3:2 (1536×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a retro bowling alley — polished wooden lanes, white pins at the far end and a ball return beside a curved bench\nTime of day: cool white overhead light, flat and bright; flat white light with crisp edges, no warm glow.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a swing skirt with a fitted knotted blouse and a neck scarf; styled with a slightly cropped cut, a shirt tied around the waist by its sleeves and black square-framed glasses\nOutfit colours: dark aubergine purple — her own colour choice for this outfit, not her species' colours.\nCut: plunging neckline and cutout waist built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nSituation: right now — she has pulled her tie or neck scarf loose and let it hang open, the collar unfastened over her collarbones.\nPOSTURE: standing close to a high shelf or line, reaching up to it.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body facing the camera; head facing the camera straight on, both ears about equally visible; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nREACTION: she has rounded on someone just out of frame, her right hand jabbing a finger at them, her shoulders pushed forward; her left hand is cocked on her hip, the elbow jutting out. Each arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\nLEGS: weight even on both legs.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: mostly posed — a paused or held moment of the selected activity\nsource_influence: strong — her species is clearly recognizable through a few accessories and props in the scene, never through the outfit's colours, patterns or cut; no new armor or creature anatomy\nseparates_preference: prefer separates — prefer separate top and bottom unless outfit is explicitly specified\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+ "plan": {
+  "cut": 11,
+  "treeV": 2,
+  "era": "now",
+  "place": "bowling_lane",
+  "ofam": "subculture",
+  "item": "sc_rockabilly",
+  "garments": [
+   "blouse",
+   "skirt"
+  ],
+  "ocolor": "deep",
+  "weather": "",
+  "time": "fluorescent",
+  "moment": "",
+  "light": "top",
+  "spot": "left_third",
+  "depth": "flat",
+  "view": "foreground",
+  "posture": "reach_up",
+  "support": "none",
+  "frame": "environmental",
+  "body": "front",
+  "head": "with_body",
+  "camera": "worm",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "preset": "",
+  "turn": "front",
+  "ostyle": {
+   "fit": "cropped",
+   "layer": "waist_tied",
+   "acc": "square_glasses",
+   "pattern": "plain"
+  },
+  "expr": "cold_smile",
+  "aspect": "3:2",
+  "situ": "tie_loose",
+  "event": "",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly posed",
+   "source_influence": "strong",
+   "separates_preference": "prefer separates"
+  },
+  "expose": [
+   "plunging neckline",
+   "cutout waist"
+  ],
+  "lead": "place",
+  "shade": "aubergine",
+  "temper": {
+   "base": "fiery",
+   "second": "defiant"
+  },
+  "reaction": {
+   "id": "fiery.stranger.1+defiant.accent",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": false,
+   "ko": "돌아서서 손가락으로 따짐 · 허리에 손 · 팔꿈치 툭",
+   "en": "she has rounded on someone just out of frame, her right hand jabbing a finger at them, her shoulders pushed forward; her left hand is cocked on her hip, the elbow jutting out",
+   "expr": "mildly_annoyed"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "tool": "built-in image_gen",
+  "design": "planned",
+  "png_sha256": "d2f4f4926352be6cb52b4ee4217b2e9631203cbf336c6495cea0d32a9258c057",
+  "webp_sha256": "e2c910fc1a0da850f2d2c598f7738c5b056bbbad35565422a5b21e6f0634887b",
+  "submitted_sha256": "35c54f9e38f59a8b40857503384fa433719c0a0c1b9e9414c4007bc56c2d4294",
+  "regenerated": false,
+  "reference": "light",
+  "reference_sha256": "66a7ca9efa3f079ea313e2e9685967c4b64845540bb730359633e3762d25f77c"
+ }
+}
