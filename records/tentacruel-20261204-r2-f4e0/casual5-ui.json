@@ -1,0 +1,210 @@
+{
+ "storage": {
+  "last": "독파리",
+  "cards": {
+   "독파리": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {},
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "unimpressed",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "1:1",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "mostly posed",
+       "source_influence": "strong",
+       "separates_preference": "prefer separates"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "time": true,
+       "light": true,
+       "view": true,
+       "ofam": true,
+       "item": true,
+       "expose": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "gaze": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "now",
+      "place": "ride_teacup",
+      "time": "night",
+      "light": "side",
+      "view": "foreground",
+      "ofam": "pokemon_costume",
+      "item": "pc_bodysuit",
+      "expose": [
+       "plunging neckline",
+       "cropped hem"
+      ],
+      "posture": "sit_chair",
+      "support": "back_seat",
+      "frame": "waist_up",
+      "body": "front_3q",
+      "head": "with_body",
+      "camera": "eye",
+      "right": "wheel_both",
+      "left": "wheel_both",
+      "gaze": "horizon",
+      "preset": "drive_seat",
+      "turn": "left",
+      "ostyle": {
+       "acc": "hair_clip"
+      },
+      "temper": {
+       "base": "aloof",
+       "second": "tenacious"
+      },
+      "reaction": {
+       "id": "aloof.stranger.1",
+       "sit": "stranger",
+       "lead": "base",
+       "gap": false,
+       "ko": "소란에 등 반쯤 · 고개 돌림",
+       "en": "she has turned her back halfway on the bustle, her shoulders loose and her head turned away",
+       "expr": "unimpressed"
+      },
+      "use": ""
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Tentacruel (독파리) personified, water / poison type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her wearing the costume chosen in SCENE — a daring adult costume version of her source creature, as worn to a costume party, convention or photo shoot. In this cut her species shows in the outfit itself: its recognisable colours, shapes and parts. Everything else follows SCENE (chosen).\n\nFRAME: a square 1:1 (1024×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image. Both shoulders and upper arms show and run on past the edge — never an armless torso.\n\nSCENE (chosen):\nPlace: a giant spinning teacup ride, a curved padded bench inside the cup and a round wheel in the middle to spin it\nTime of day: night — the scene lit by lamps, screens or windows, dark outside.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult costume version of Tentacruel itself — light blue, blue, red colours; its two blue, beak-like appendages, numerous grayish tentacles, clear, light blue body, two large, red orbs rebuilt as costume pieces (ears or headband, hood, tail, gloves, fabric prints), never painted on her own skin, cut as a high-cut bodysuit with sheer thigh-high tights; styled with a small jewelled hair clip\nCut: plunging neckline and cropped hem built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nPOSTURE: seated on a chair.\nSUPPORT: her back rests against the seat back.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters, her chest angled toward the left of the frame; head turned with her body, the tip of her nose pointing toward the left of the frame; camera at her eye level; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nBOTH HANDS: both hands rest on the wheel in front of her.\nREACTION: she has turned her back halfway on the bustle, her shoulders loose and her head turned away. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — more shoulder, neckline and upper-back exposure inside the crop; cover the chest\naction_level: mostly posed — a paused or held moment of the selected activity\nseparates_preference: prefer separates — prefer separate top and bottom unless outfit is explicitly specified\n\nWARDROBE: change her clothes completely into the costume SCENE describes. From the attached image take only her face and hair — not its armor, garment, jewelry, hair ornaments or background. The costume must read at first glance as that creature's look, rebuilt as a glamorous adult outfit; she is a real woman in a costume — never the creature itself, its face on her face, fur or scales on her skin, a logo or readable text.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+ "plan": {
+  "cut": 5,
+  "treeV": 2,
+  "era": "now",
+  "place": "ride_teacup",
+  "ofam": "pokemon_costume",
+  "item": "pc_bodysuit",
+  "garments": [
+   "bodysuit",
+   "leggings"
+  ],
+  "ocolor": "",
+  "weather": "",
+  "time": "night",
+  "moment": "",
+  "light": "side",
+  "spot": "",
+  "depth": "",
+  "view": "foreground",
+  "posture": "sit_chair",
+  "support": "back_seat",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "wheel_both",
+  "left": "wheel_both",
+  "use": "",
+  "legs": "",
+  "gaze": "horizon",
+  "preset": "drive_seat",
+  "turn": "left",
+  "ostyle": {
+   "acc": "hair_clip"
+  },
+  "expr": "unimpressed",
+  "aspect": "1:1",
+  "event": "",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly posed",
+   "source_influence": "strong",
+   "separates_preference": "prefer separates"
+  },
+  "expose": [
+   "plunging neckline",
+   "cropped hem"
+  ],
+  "lead": "place",
+  "shade": "",
+  "temper": {
+   "base": "aloof",
+   "second": "tenacious"
+  },
+  "reaction": {
+   "id": "aloof.stranger.1",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": false,
+   "ko": "소란에 등 반쯤 · 고개 돌림",
+   "en": "she has turned her back halfway on the bustle, her shoulders loose and her head turned away",
+   "expr": "unimpressed"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "tool": "built-in image_gen",
+  "design": "planned",
+  "png_sha256": "a6661728046d4ab0930bbff4d7a30cc14dcc86bef2be6b2408a1dac1072a9453",
+  "webp_sha256": "7459cd34de6d2f02283a108ffecb27e1d212ab5acc80c8a614329a508543edec",
+  "submitted_sha256": "47bd4787e84c849a48a5d48691a05b20f102d80bfbadd68345fab51c05f1e849",
+  "reference": "light",
+  "reference_sha256": "1f14993011cbaf950a8f542f8718cf3104cd3879fc8ac8ef2eafdc5232e9f2fd",
+  "regenerated": false
+ }
+}
