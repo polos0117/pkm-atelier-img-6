@@ -1,0 +1,64 @@
+{
+  "card": "야돈",
+  "no": 79,
+  "style": "anime_25d_gloss_r2",
+  "stage": "casual_generation",
+  "code_worktree": "/workspace/worktrees/slowpoke-69744",
+  "images": [
+    {
+      "number": 1,
+      "design": "ours1",
+      "path": "/workspace/scratch/69744aa644b5/generated_images/exec-ed0f5899-fa3b-4919-a5e5-735eecc52608.png",
+      "sha256": "66c4780cf7edba4c479a83bf123f2c24280ece0603df9ba0707311c1336a471a",
+      "prompt": "light-prompt.txt"
+    },
+    {
+      "number": 2,
+      "design": "ours1",
+      "path": "/workspace/scratch/69744aa644b5/generated_images/exec-58e81761-6822-48e9-8c00-75d75d2a44e6.png",
+      "sha256": "421e25abee9ee070344eb0dadf775f66eee3fab3325c450fd1e24e24e45bc62b",
+      "prompt": "light-prompt.txt"
+    },
+    {
+      "number": 3,
+      "design": "ours2",
+      "path": "/workspace/scratch/69744aa644b5/generated_images/exec-e01690a4-8e53-4d09-8e7e-f9ce28407401.png",
+      "sha256": "b5daf0b9dd03f80c5dd72f10d31e86c31faa76911cc463627ab6282e9675423f",
+      "prompt": "light-prompt2.txt"
+    },
+    {
+      "number": 4,
+      "design": "ours2",
+      "path": "/workspace/scratch/69744aa644b5/generated_images/exec-01c1fcbe-b523-40f9-a354-37a96c4a6c70.png",
+      "sha256": "5b7acf235397d314cb3bbea1cab60af32ed72303102d9a023976093bd9ac7991",
+      "prompt": "light-prompt2.txt"
+    },
+    {
+      "number": 5,
+      "design": "gpt1",
+      "path": "/workspace/scratch/69744aa644b5/generated_images/exec-55376d53-538f-403c-a362-2eef4d7831c3.png",
+      "sha256": "39cf964463c8c01ae393b83379e0918d85cdd4b1dc1fd6910884f4193cec2a58",
+      "prompt": "gpt1-prompt.txt"
+    },
+    {
+      "number": 6,
+      "design": "gpt2",
+      "path": "/workspace/scratch/69744aa644b5/generated_images/exec-59363f89-1d23-4f30-a820-4b98637ae87a.png",
+      "sha256": "cba8d9d20915a8fb6521cc868d6522a1b7ec54ba4a5090b4e706e05aa2e93c47",
+      "prompt": "gpt2-prompt.txt"
+    }
+  ],
+  "sheet": "/workspace/scratch/69744aa644b5/slowpoke-mecha-sheet.jpg",
+  "instruction": "Keep existing images. After user selection, plan eleven casual shots and own-job shot, publish selected light plus final casual images and records to img-6, verify automatic thumbnails and catalog. Do not modify data/img.json.",
+  "selected": 5,
+  "selected_design": "gpt1",
+  "unregistered_attempts": [
+    {
+      "file": "/workspace/scratch/69744aa644b5/generated_images/exec-fb12f034-9ba4-4eab-8154-d56ce8a708f1.png",
+      "intended_slot": "casual6",
+      "observed": "Cinema scene matches casual7 rather than casual6 bathroom",
+      "reason": "Prompt transport mismatch during oversized command output ingestion; excluded from publish set; preserve original.",
+      "regeneration_reason": "Correct submission integrity, unrelated to exposure."
+    }
+  ]
+}

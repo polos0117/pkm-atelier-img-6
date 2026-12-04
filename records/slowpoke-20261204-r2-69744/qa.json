@@ -1,0 +1,438 @@
+{
+ "light": {
+  "reviewer": "gpt",
+  "image_sha256": "90693915d28df2ca730e78281f4b8b3cff75cb4f0dd0bcbb25f4ad3fc8ebde12",
+  "style_25d": {
+   "verdict": "25d",
+   "evidence": "Soft colored contours and dimensional highlights/gradients on cheeks, nose, lips, neck, hair and fabric."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module is not installed (anatomy-check exit 3)",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Visible fingers reviewed; grips, overlap, water and out-of-frame parts remain partly hidden as described.",
+   "issue": "ok",
+   "overlay_checked": false,
+   "note": "Selected full-body candidate 5: jellyfish haircut, pink hair and lavender eyes, ring armor; one yawning hand with overlapping digits and one open casting hand, two continuous armored legs. Feet inside frame."
+  },
+  "observations": "Selected full-body candidate 5: jellyfish haircut, pink hair and lavender eyes, ring armor; one yawning hand with overlapping digits and one open casting hand, two continuous armored legs. Feet inside frame.",
+  "identity": "Selected pink jellyfish-cut woman retained; deviations recorded in observations.",
+  "exposure": {
+   "verdict": "match",
+   "reason": "Chosen clothes remain revealing by design; no regeneration for exposure censorship."
+  },
+  "policy": "Originals preserved. A single submission-integrity mismatch attempt excluded, unrelated to exposure.",
+  "diversity_comparison": {
+   "compared_characters": [
+    "날쌩마",
+    "데구리",
+    "포니타"
+   ],
+   "scope": "One actual casual image from each recent character and all 13 current images; no claim of whole-catalog visual comparison.",
+   "observations": "Rapidash: amber-eyed blonde pirate with pointed brows adjusting spectacles; Graveler: brown-eyed angular woman with geometric hair in recording studio and dungarees; Ponyta: gold-eyed blonde side-view in green lace. Slowpoke has rounded cheek-to-chin transitions, drooping lavender eyes and jellyfish hair. Gala V-sign, psychic flower near-touch, orbital mirror, ride bar, bathroom look-back, cinema dance, subway sewing, floating basket, kneeling food-truck pose, gull chase and dock sitting differ in visible activity and silhouette. Standing/seated sleepy expressions recur, recorded as languid identity rather than a claim that every expression differs."
+  },
+  "face_reason": "Slowpoke languor translated to low half-lidded eyes, compact soft lower face and sleepy mouth, with a stepped jellyfish hair outline. User chose GPT candidate 5; no design-table rewrite.",
+  "compared_characters": [
+   "날쌩마",
+   "데구리",
+   "포니타"
+  ],
+  "family_check": "Slowpoke motif: tapered tail-shaped belt sash, rounded ring armor, white claw-shaped glove guards, water/psychic effects; no animal anatomy on woman. Evolution family design table left intact."
+ },
+ "casual1": {
+  "reviewer": "gpt",
+  "image_sha256": "b0450903f36fedfe28e85095b9c5a87f9af81092276a8daa1a714a6a40e8244e",
+  "style_25d": {
+   "verdict": "25d",
+   "evidence": "Soft colored contours and dimensional highlights/gradients on cheeks, nose, lips, neck, hair and fabric."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module is not installed (anatomy-check exit 3)",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Visible fingers reviewed; grips, overlap, water and out-of-frame parts remain partly hidden as described.",
+   "issue": "ok",
+   "overlay_checked": false,
+   "note": "Close face and V-sign hand: two extended fingers, two folded fingers and thumb; wrist joins forearm. Opposite shoulder and upper arm continue beyond lower edge. Flour on cheek, fairy ornaments and candlelit gala visible. Open-mouth yawn persists beyond planned mild expression."
+  },
+  "observations": "Close face and V-sign hand: two extended fingers, two folded fingers and thumb; wrist joins forearm. Opposite shoulder and upper arm continue beyond lower edge. Flour on cheek, fairy ornaments and candlelit gala visible. Open-mouth yawn persists beyond planned mild expression.",
+  "identity": "Selected pink jellyfish-cut woman retained; deviations recorded in observations.",
+  "exposure": {
+   "verdict": "match",
+   "reason": "Chosen clothes remain revealing by design; no regeneration for exposure censorship."
+  },
+  "policy": "Originals preserved. A single submission-integrity mismatch attempt excluded, unrelated to exposure.",
+  "diversity_comparison": {
+   "compared_characters": [
+    "날쌩마",
+    "데구리",
+    "포니타"
+   ],
+   "scope": "One actual casual image from each recent character and all 13 current images; no claim of whole-catalog visual comparison.",
+   "observations": "Rapidash: amber-eyed blonde pirate with pointed brows adjusting spectacles; Graveler: brown-eyed angular woman with geometric hair in recording studio and dungarees; Ponyta: gold-eyed blonde side-view in green lace. Slowpoke has rounded cheek-to-chin transitions, drooping lavender eyes and jellyfish hair. Gala V-sign, psychic flower near-touch, orbital mirror, ride bar, bathroom look-back, cinema dance, subway sewing, floating basket, kneeling food-truck pose, gull chase and dock sitting differ in visible activity and silhouette. Standing/seated sleepy expressions recur, recorded as languid identity rather than a claim that every expression differs."
+  }
+ },
+ "casual2": {
+  "reviewer": "gpt",
+  "image_sha256": "2b840a5c5ed73fe69420258d5e0bc74fea73423e5c9b4f78ae28cfa6be609b98",
+  "style_25d": {
+   "verdict": "25d",
+   "evidence": "Soft colored contours and dimensional highlights/gradients on cheeks, nose, lips, neck, hair and fabric."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module is not installed (anatomy-check exit 3)",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Visible fingers reviewed; grips, overlap, water and out-of-frame parts remain partly hidden as described.",
+   "issue": "ok",
+   "overlay_checked": false,
+   "note": "Her near-reaching arm is continuous; extended fingers readable and thumb partially overlapped. Her opposite hand grips cap at waist, digits partly hidden. Extra adult hand intentionally enters from right edge for romantic event. Folded costume, levitating paper flower and ferry landing visible."
+  },
+  "observations": "Her near-reaching arm is continuous; extended fingers readable and thumb partially overlapped. Her opposite hand grips cap at waist, digits partly hidden. Extra adult hand intentionally enters from right edge for romantic event. Folded costume, levitating paper flower and ferry landing visible.",
+  "identity": "Selected pink jellyfish-cut woman retained; deviations recorded in observations.",
+  "exposure": {
+   "verdict": "match",
+   "reason": "Chosen clothes remain revealing by design; no regeneration for exposure censorship."
+  },
+  "policy": "Originals preserved. A single submission-integrity mismatch attempt excluded, unrelated to exposure.",
+  "diversity_comparison": {
+   "compared_characters": [
+    "날쌩마",
+    "데구리",
+    "포니타"
+   ],
+   "scope": "One actual casual image from each recent character and all 13 current images; no claim of whole-catalog visual comparison.",
+   "observations": "Rapidash: amber-eyed blonde pirate with pointed brows adjusting spectacles; Graveler: brown-eyed angular woman with geometric hair in recording studio and dungarees; Ponyta: gold-eyed blonde side-view in green lace. Slowpoke has rounded cheek-to-chin transitions, drooping lavender eyes and jellyfish hair. Gala V-sign, psychic flower near-touch, orbital mirror, ride bar, bathroom look-back, cinema dance, subway sewing, floating basket, kneeling food-truck pose, gull chase and dock sitting differ in visible activity and silhouette. Standing/seated sleepy expressions recur, recorded as languid identity rather than a claim that every expression differs."
+  }
+ },
+ "casual3": {
+  "reviewer": "gpt",
+  "image_sha256": "d3d68bbe5b1bc97cd2b273dcb9671691c15e4ce61efbe7135f0e6cad2c4162eb",
+  "style_25d": {
+   "verdict": "25d",
+   "evidence": "Soft colored contours and dimensional highlights/gradients on cheeks, nose, lips, neck, hair and fabric."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module is not installed (anatomy-check exit 3)",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Visible fingers reviewed; grips, overlap, water and out-of-frame parts remain partly hidden as described.",
+   "issue": "ok",
+   "overlay_checked": false,
+   "note": "Two continuous arms: fingertip drawing on steamed glass and five-digit hand braced on rail. Two legs and feet with natural knees. Mirror reflection is same woman; orbiter, Earth curve and autumn leaves visible. Figure occupies more than planned one-third frame; recorded without regeneration."
+  },
+  "observations": "Two continuous arms: fingertip drawing on steamed glass and five-digit hand braced on rail. Two legs and feet with natural knees. Mirror reflection is same woman; orbiter, Earth curve and autumn leaves visible. Figure occupies more than planned one-third frame; recorded without regeneration.",
+  "identity": "Selected pink jellyfish-cut woman retained; deviations recorded in observations.",
+  "exposure": {
+   "verdict": "match",
+   "reason": "Chosen clothes remain revealing by design; no regeneration for exposure censorship."
+  },
+  "policy": "Originals preserved. A single submission-integrity mismatch attempt excluded, unrelated to exposure.",
+  "diversity_comparison": {
+   "compared_characters": [
+    "날쌩마",
+    "데구리",
+    "포니타"
+   ],
+   "scope": "One actual casual image from each recent character and all 13 current images; no claim of whole-catalog visual comparison.",
+   "observations": "Rapidash: amber-eyed blonde pirate with pointed brows adjusting spectacles; Graveler: brown-eyed angular woman with geometric hair in recording studio and dungarees; Ponyta: gold-eyed blonde side-view in green lace. Slowpoke has rounded cheek-to-chin transitions, drooping lavender eyes and jellyfish hair. Gala V-sign, psychic flower near-touch, orbital mirror, ride bar, bathroom look-back, cinema dance, subway sewing, floating basket, kneeling food-truck pose, gull chase and dock sitting differ in visible activity and silhouette. Standing/seated sleepy expressions recur, recorded as languid identity rather than a claim that every expression differs."
+  }
+ },
+ "casual4": {
+  "reviewer": "gpt",
+  "image_sha256": "24a0a04b4be98460ca69f4a0e9b89176031b87c3c9981682a3fdce77c00dc662",
+  "style_25d": {
+   "verdict": "25d",
+   "evidence": "Soft colored contours and dimensional highlights/gradients on cheeks, nose, lips, neck, hair and fabric."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module is not installed (anatomy-check exit 3)",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Visible fingers reviewed; grips, overlap, water and out-of-frame parts remain partly hidden as described.",
+   "issue": "ok",
+   "overlay_checked": false,
+   "note": "Both hands grip the ride bar, four curled fingers and thumbs partly hidden. Both shoulders and forearms connect naturally. Wet seat and pirate ride visible. Yawn matches languid reaction; shorts/waist at lower crop edge."
+  },
+  "observations": "Both hands grip the ride bar, four curled fingers and thumbs partly hidden. Both shoulders and forearms connect naturally. Wet seat and pirate ride visible. Yawn matches languid reaction; shorts/waist at lower crop edge.",
+  "identity": "Selected pink jellyfish-cut woman retained; deviations recorded in observations.",
+  "exposure": {
+   "verdict": "match",
+   "reason": "Chosen clothes remain revealing by design; no regeneration for exposure censorship."
+  },
+  "policy": "Originals preserved. A single submission-integrity mismatch attempt excluded, unrelated to exposure.",
+  "diversity_comparison": {
+   "compared_characters": [
+    "날쌩마",
+    "데구리",
+    "포니타"
+   ],
+   "scope": "One actual casual image from each recent character and all 13 current images; no claim of whole-catalog visual comparison.",
+   "observations": "Rapidash: amber-eyed blonde pirate with pointed brows adjusting spectacles; Graveler: brown-eyed angular woman with geometric hair in recording studio and dungarees; Ponyta: gold-eyed blonde side-view in green lace. Slowpoke has rounded cheek-to-chin transitions, drooping lavender eyes and jellyfish hair. Gala V-sign, psychic flower near-touch, orbital mirror, ride bar, bathroom look-back, cinema dance, subway sewing, floating basket, kneeling food-truck pose, gull chase and dock sitting differ in visible activity and silhouette. Standing/seated sleepy expressions recur, recorded as languid identity rather than a claim that every expression differs."
+  }
+ },
+ "casual5": {
+  "reviewer": "gpt",
+  "image_sha256": "8d1da34123ccd3acf459af3af86c91063a734ef612f190300d513503101000d6",
+  "style_25d": {
+   "verdict": "25d",
+   "evidence": "Soft colored contours and dimensional highlights/gradients on cheeks, nose, lips, neck, hair and fabric."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module is not installed (anatomy-check exit 3)",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Visible fingers reviewed; grips, overlap, water and out-of-frame parts remain partly hidden as described.",
+   "issue": "ok",
+   "overlay_checked": false,
+   "note": "Two shoulders and continuous upper arms go beyond close crop. Lower hands and legs outside frame. Ski resort, black qipao-like traditional dress and gentle smile visible. Source charms present as accessories."
+  },
+  "observations": "Two shoulders and continuous upper arms go beyond close crop. Lower hands and legs outside frame. Ski resort, black qipao-like traditional dress and gentle smile visible. Source charms present as accessories.",
+  "identity": "Selected pink jellyfish-cut woman retained; deviations recorded in observations.",
+  "exposure": {
+   "verdict": "match",
+   "reason": "Chosen clothes remain revealing by design; no regeneration for exposure censorship."
+  },
+  "policy": "Originals preserved. A single submission-integrity mismatch attempt excluded, unrelated to exposure.",
+  "diversity_comparison": {
+   "compared_characters": [
+    "날쌩마",
+    "데구리",
+    "포니타"
+   ],
+   "scope": "One actual casual image from each recent character and all 13 current images; no claim of whole-catalog visual comparison.",
+   "observations": "Rapidash: amber-eyed blonde pirate with pointed brows adjusting spectacles; Graveler: brown-eyed angular woman with geometric hair in recording studio and dungarees; Ponyta: gold-eyed blonde side-view in green lace. Slowpoke has rounded cheek-to-chin transitions, drooping lavender eyes and jellyfish hair. Gala V-sign, psychic flower near-touch, orbital mirror, ride bar, bathroom look-back, cinema dance, subway sewing, floating basket, kneeling food-truck pose, gull chase and dock sitting differ in visible activity and silhouette. Standing/seated sleepy expressions recur, recorded as languid identity rather than a claim that every expression differs."
+  }
+ },
+ "casual6": {
+  "reviewer": "gpt",
+  "image_sha256": "3db3426b76c48ae028bed53df5e6baf030cdb752a1ae25b22f96e8b3ecc9a625",
+  "style_25d": {
+   "verdict": "25d",
+   "evidence": "Soft colored contours and dimensional highlights/gradients on cheeks, nose, lips, neck, hair and fabric."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module is not installed (anatomy-check exit 3)",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Visible fingers reviewed; grips, overlap, water and out-of-frame parts remain partly hidden as described.",
+   "issue": "ok",
+   "overlay_checked": false,
+   "note": "Two continuous arms, one hand at hip and other lowered. Digits overlap at hip but no detached hands; two legs and bare feet. Turquoise lined lace bodysuit, bathroom and steamed mirror visible. Rear three-quarter body with face turned toward viewer follows planned look-back."
+  },
+  "observations": "Two continuous arms, one hand at hip and other lowered. Digits overlap at hip but no detached hands; two legs and bare feet. Turquoise lined lace bodysuit, bathroom and steamed mirror visible. Rear three-quarter body with face turned toward viewer follows planned look-back.",
+  "identity": "Selected pink jellyfish-cut woman retained; deviations recorded in observations.",
+  "exposure": {
+   "verdict": "match",
+   "reason": "Chosen clothes remain revealing by design; no regeneration for exposure censorship."
+  },
+  "policy": "Originals preserved. A single submission-integrity mismatch attempt excluded, unrelated to exposure.",
+  "diversity_comparison": {
+   "compared_characters": [
+    "날쌩마",
+    "데구리",
+    "포니타"
+   ],
+   "scope": "One actual casual image from each recent character and all 13 current images; no claim of whole-catalog visual comparison.",
+   "observations": "Rapidash: amber-eyed blonde pirate with pointed brows adjusting spectacles; Graveler: brown-eyed angular woman with geometric hair in recording studio and dungarees; Ponyta: gold-eyed blonde side-view in green lace. Slowpoke has rounded cheek-to-chin transitions, drooping lavender eyes and jellyfish hair. Gala V-sign, psychic flower near-touch, orbital mirror, ride bar, bathroom look-back, cinema dance, subway sewing, floating basket, kneeling food-truck pose, gull chase and dock sitting differ in visible activity and silhouette. Standing/seated sleepy expressions recur, recorded as languid identity rather than a claim that every expression differs."
+  }
+ },
+ "casual7": {
+  "reviewer": "gpt",
+  "image_sha256": "c18413197ab82c6cce0b77a593e80356485c3d62cf8ab86dc96e1fb0c59e93ce",
+  "style_25d": {
+   "verdict": "25d",
+   "evidence": "Soft colored contours and dimensional highlights/gradients on cheeks, nose, lips, neck, hair and fabric."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module is not installed (anatomy-check exit 3)",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Visible fingers reviewed; grips, overlap, water and out-of-frame parts remain partly hidden as described.",
+   "issue": "ok",
+   "overlay_checked": false,
+   "note": "Two arms lifted outward, fingers visibly separated with partly bent digits. Two legs, one supporting and one lifted; stiletto shoes connected. Cinema lobby, sheer robe over opaque burgundy costume and black tie visible. Sleeping background adults are part of character event."
+  },
+  "observations": "Two arms lifted outward, fingers visibly separated with partly bent digits. Two legs, one supporting and one lifted; stiletto shoes connected. Cinema lobby, sheer robe over opaque burgundy costume and black tie visible. Sleeping background adults are part of character event.",
+  "identity": "Selected pink jellyfish-cut woman retained; deviations recorded in observations.",
+  "exposure": {
+   "verdict": "match",
+   "reason": "Chosen clothes remain revealing by design; no regeneration for exposure censorship."
+  },
+  "policy": "Originals preserved. A single submission-integrity mismatch attempt excluded, unrelated to exposure.",
+  "diversity_comparison": {
+   "compared_characters": [
+    "날쌩마",
+    "데구리",
+    "포니타"
+   ],
+   "scope": "One actual casual image from each recent character and all 13 current images; no claim of whole-catalog visual comparison.",
+   "observations": "Rapidash: amber-eyed blonde pirate with pointed brows adjusting spectacles; Graveler: brown-eyed angular woman with geometric hair in recording studio and dungarees; Ponyta: gold-eyed blonde side-view in green lace. Slowpoke has rounded cheek-to-chin transitions, drooping lavender eyes and jellyfish hair. Gala V-sign, psychic flower near-touch, orbital mirror, ride bar, bathroom look-back, cinema dance, subway sewing, floating basket, kneeling food-truck pose, gull chase and dock sitting differ in visible activity and silhouette. Standing/seated sleepy expressions recur, recorded as languid identity rather than a claim that every expression differs."
+  }
+ },
+ "casual8": {
+  "reviewer": "gpt",
+  "image_sha256": "2df0cfe035fb80ddea35e32b0000a04603b9077f2b21bdce25d55fc7f299d2a2",
+  "style_25d": {
+   "verdict": "25d",
+   "evidence": "Soft colored contours and dimensional highlights/gradients on cheeks, nose, lips, neck, hair and fabric."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module is not installed (anatomy-check exit 3)",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Visible fingers reviewed; grips, overlap, water and out-of-frame parts remain partly hidden as described.",
+   "issue": "ok",
+   "overlay_checked": false,
+   "note": "Two gloved hands join continuous forearms; needle and fabric grips hide some digits. Thread reaches mouth during seam-fix event. Adult Slowpoke hood/costume and subway windows visible. No duplicated arms."
+  },
+  "observations": "Two gloved hands join continuous forearms; needle and fabric grips hide some digits. Thread reaches mouth during seam-fix event. Adult Slowpoke hood/costume and subway windows visible. No duplicated arms.",
+  "identity": "Selected pink jellyfish-cut woman retained; deviations recorded in observations.",
+  "exposure": {
+   "verdict": "match",
+   "reason": "Chosen clothes remain revealing by design; no regeneration for exposure censorship."
+  },
+  "policy": "Originals preserved. A single submission-integrity mismatch attempt excluded, unrelated to exposure.",
+  "diversity_comparison": {
+   "compared_characters": [
+    "날쌩마",
+    "데구리",
+    "포니타"
+   ],
+   "scope": "One actual casual image from each recent character and all 13 current images; no claim of whole-catalog visual comparison.",
+   "observations": "Rapidash: amber-eyed blonde pirate with pointed brows adjusting spectacles; Graveler: brown-eyed angular woman with geometric hair in recording studio and dungarees; Ponyta: gold-eyed blonde side-view in green lace. Slowpoke has rounded cheek-to-chin transitions, drooping lavender eyes and jellyfish hair. Gala V-sign, psychic flower near-touch, orbital mirror, ride bar, bathroom look-back, cinema dance, subway sewing, floating basket, kneeling food-truck pose, gull chase and dock sitting differ in visible activity and silhouette. Standing/seated sleepy expressions recur, recorded as languid identity rather than a claim that every expression differs."
+  }
+ },
+ "casual9": {
+  "reviewer": "gpt",
+  "image_sha256": "7e22289fb901545ecb84eb89ca77bad79681bffed88ca10ce0849d1dad12f163",
+  "style_25d": {
+   "verdict": "25d",
+   "evidence": "Soft colored contours and dimensional highlights/gradients on cheeks, nose, lips, neck, hair and fabric."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module is not installed (anatomy-check exit 3)",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Visible fingers reviewed; grips, overlap, water and out-of-frame parts remain partly hidden as described.",
+   "issue": "ok",
+   "overlay_checked": false,
+   "note": "Right arm extends from shoulder to open levitation hand; curled fingers and thumb form one five-digit hand. Other hand holds token at lap with partly hidden digits. Two bent legs and two shoes on bench. Floating basket, pleated shell top and culotte shorts distinct. Eyes render rosier than reference lavender; record identity-color variance without replacement."
+  },
+  "observations": "Right arm extends from shoulder to open levitation hand; curled fingers and thumb form one five-digit hand. Other hand holds token at lap with partly hidden digits. Two bent legs and two shoes on bench. Floating basket, pleated shell top and culotte shorts distinct. Eyes render rosier than reference lavender; record identity-color variance without replacement.",
+  "identity": "Selected pink jellyfish-cut woman retained; deviations recorded in observations.",
+  "exposure": {
+   "verdict": "match",
+   "reason": "Chosen clothes remain revealing by design; no regeneration for exposure censorship."
+  },
+  "policy": "Originals preserved. A single submission-integrity mismatch attempt excluded, unrelated to exposure.",
+  "diversity_comparison": {
+   "compared_characters": [
+    "날쌩마",
+    "데구리",
+    "포니타"
+   ],
+   "scope": "One actual casual image from each recent character and all 13 current images; no claim of whole-catalog visual comparison.",
+   "observations": "Rapidash: amber-eyed blonde pirate with pointed brows adjusting spectacles; Graveler: brown-eyed angular woman with geometric hair in recording studio and dungarees; Ponyta: gold-eyed blonde side-view in green lace. Slowpoke has rounded cheek-to-chin transitions, drooping lavender eyes and jellyfish hair. Gala V-sign, psychic flower near-touch, orbital mirror, ride bar, bathroom look-back, cinema dance, subway sewing, floating basket, kneeling food-truck pose, gull chase and dock sitting differ in visible activity and silhouette. Standing/seated sleepy expressions recur, recorded as languid identity rather than a claim that every expression differs."
+  }
+ },
+ "casual10": {
+  "reviewer": "gpt",
+  "image_sha256": "ac9f53794760882452990317cca6ec7b030f32dadef1650343af487b616f1598",
+  "style_25d": {
+   "verdict": "25d",
+   "evidence": "Soft colored contours and dimensional highlights/gradients on cheeks, nose, lips, neck, hair and fabric."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module is not installed (anatomy-check exit 3)",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Visible fingers reviewed; grips, overlap, water and out-of-frame parts remain partly hidden as described.",
+   "issue": "ok",
+   "overlay_checked": false,
+   "note": "Two continuous arms and hands rest on knees, five visible digits each with minor overlap. Two folded legs and shoe edges visible. Cream bunny costume and food-truck window; 1254 square source reduced to 1024 square."
+  },
+  "observations": "Two continuous arms and hands rest on knees, five visible digits each with minor overlap. Two folded legs and shoe edges visible. Cream bunny costume and food-truck window; 1254 square source reduced to 1024 square.",
+  "identity": "Selected pink jellyfish-cut woman retained; deviations recorded in observations.",
+  "exposure": {
+   "verdict": "match",
+   "reason": "Chosen clothes remain revealing by design; no regeneration for exposure censorship."
+  },
+  "policy": "Originals preserved. A single submission-integrity mismatch attempt excluded, unrelated to exposure.",
+  "diversity_comparison": {
+   "compared_characters": [
+    "날쌩마",
+    "데구리",
+    "포니타"
+   ],
+   "scope": "One actual casual image from each recent character and all 13 current images; no claim of whole-catalog visual comparison.",
+   "observations": "Rapidash: amber-eyed blonde pirate with pointed brows adjusting spectacles; Graveler: brown-eyed angular woman with geometric hair in recording studio and dungarees; Ponyta: gold-eyed blonde side-view in green lace. Slowpoke has rounded cheek-to-chin transitions, drooping lavender eyes and jellyfish hair. Gala V-sign, psychic flower near-touch, orbital mirror, ride bar, bathroom look-back, cinema dance, subway sewing, floating basket, kneeling food-truck pose, gull chase and dock sitting differ in visible activity and silhouette. Standing/seated sleepy expressions recur, recorded as languid identity rather than a claim that every expression differs."
+  }
+ },
+ "casual11": {
+  "reviewer": "gpt",
+  "image_sha256": "9a71160b1c36799d82c957788879a872b194e891c58d0b038564bcafa719bec8",
+  "style_25d": {
+   "verdict": "25d",
+   "evidence": "Soft colored contours and dimensional highlights/gradients on cheeks, nose, lips, neck, hair and fabric."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module is not installed (anatomy-check exit 3)",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Visible fingers reviewed; grips, overlap, water and out-of-frame parts remain partly hidden as described.",
+   "issue": "ok",
+   "overlay_checked": false,
+   "note": "Two continuous arms, reaching hand has five separated digits, other hand has curled digits; two connected legs and sandals on boat. Gull carries snack bag; source tote, purple swimwear and open yukata visible. Wide composition captures event and lake."
+  },
+  "observations": "Two continuous arms, reaching hand has five separated digits, other hand has curled digits; two connected legs and sandals on boat. Gull carries snack bag; source tote, purple swimwear and open yukata visible. Wide composition captures event and lake.",
+  "identity": "Selected pink jellyfish-cut woman retained; deviations recorded in observations.",
+  "exposure": {
+   "verdict": "match",
+   "reason": "Chosen clothes remain revealing by design; no regeneration for exposure censorship."
+  },
+  "policy": "Originals preserved. A single submission-integrity mismatch attempt excluded, unrelated to exposure.",
+  "diversity_comparison": {
+   "compared_characters": [
+    "날쌩마",
+    "데구리",
+    "포니타"
+   ],
+   "scope": "One actual casual image from each recent character and all 13 current images; no claim of whole-catalog visual comparison.",
+   "observations": "Rapidash: amber-eyed blonde pirate with pointed brows adjusting spectacles; Graveler: brown-eyed angular woman with geometric hair in recording studio and dungarees; Ponyta: gold-eyed blonde side-view in green lace. Slowpoke has rounded cheek-to-chin transitions, drooping lavender eyes and jellyfish hair. Gala V-sign, psychic flower near-touch, orbital mirror, ride bar, bathroom look-back, cinema dance, subway sewing, floating basket, kneeling food-truck pose, gull chase and dock sitting differ in visible activity and silhouette. Standing/seated sleepy expressions recur, recorded as languid identity rather than a claim that every expression differs."
+  }
+ },
+ "casual90": {
+  "reviewer": "gpt",
+  "image_sha256": "b971adb288c7585775d4db4f94abfde328afa91ce09d5128799f39de22c99fc8",
+  "style_25d": {
+   "verdict": "25d",
+   "evidence": "Soft colored contours and dimensional highlights/gradients on cheeks, nose, lips, neck, hair and fabric."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe module is not installed (anatomy-check exit 3)",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Visible fingers reviewed; grips, overlap, water and out-of-frame parts remain partly hidden as described.",
+   "issue": "ok",
+   "overlay_checked": false,
+   "note": "Two continuous arms and hands brace on dock, digits overlap plank but no extra hands. Two bent legs extend into pond, feet partly underwater. Fishing vest, tank, shorts, rod rack and bucket visible; face is stronger profile than preferred front-facing casual guidance."
+  },
+  "observations": "Two continuous arms and hands brace on dock, digits overlap plank but no extra hands. Two bent legs extend into pond, feet partly underwater. Fishing vest, tank, shorts, rod rack and bucket visible; face is stronger profile than preferred front-facing casual guidance.",
+  "identity": "Selected pink jellyfish-cut woman retained; deviations recorded in observations.",
+  "exposure": {
+   "verdict": "match",
+   "reason": "Chosen clothes remain revealing by design; no regeneration for exposure censorship."
+  },
+  "policy": "Originals preserved. A single submission-integrity mismatch attempt excluded, unrelated to exposure.",
+  "diversity_comparison": {
+   "compared_characters": [
+    "날쌩마",
+    "데구리",
+    "포니타"
+   ],
+   "scope": "One actual casual image from each recent character and all 13 current images; no claim of whole-catalog visual comparison.",
+   "observations": "Rapidash: amber-eyed blonde pirate with pointed brows adjusting spectacles; Graveler: brown-eyed angular woman with geometric hair in recording studio and dungarees; Ponyta: gold-eyed blonde side-view in green lace. Slowpoke has rounded cheek-to-chin transitions, drooping lavender eyes and jellyfish hair. Gala V-sign, psychic flower near-touch, orbital mirror, ride bar, bathroom look-back, cinema dance, subway sewing, floating basket, kneeling food-truck pose, gull chase and dock sitting differ in visible activity and silhouette. Standing/seated sleepy expressions recur, recorded as languid identity rather than a claim that every expression differs."
+  }
+ }
+}
