@@ -1,0 +1,232 @@
+{
+ "card": "레어코일",
+ "stage": "ready_to_publish",
+ "images": [
+  {
+   "number": 1,
+   "prompt_file": "light-prompt.txt",
+   "submitted_file": "world1-submitted.txt",
+   "submitted_sha256": "557bcc73f95f370eca08bc0f628612a3716694ac7f58781ea49771f9fce8bb06",
+   "submitted_same": true,
+   "design": "ours1",
+   "original_path": "/workspace/scratch/08c5f170c3dd/generated_images/exec-934f8dcb-8b8a-4ed8-b1aa-7fac31e48497.png",
+   "original_sha256": "5a81ffc938f99424e5529073d07c3fff261368bf1c4a601fc50aa9967e0f6655",
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "number": 2,
+   "prompt_file": "light-prompt.txt",
+   "submitted_file": "world2-submitted.txt",
+   "submitted_sha256": "557bcc73f95f370eca08bc0f628612a3716694ac7f58781ea49771f9fce8bb06",
+   "submitted_same": true,
+   "design": "ours1",
+   "original_path": "/workspace/scratch/08c5f170c3dd/generated_images/exec-8c14fc86-d75b-4137-be51-347b4e7a1007.png",
+   "original_sha256": "5e081ef65b405114fdb22211e4b93f7413b24b626757557dc15618be0bb8eacb",
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "number": 3,
+   "prompt_file": "light-prompt2.txt",
+   "submitted_file": "world3-submitted.txt",
+   "submitted_sha256": "0eda8310257798a74421990ba7c1b59f8ecd9dc8a5cb07db641b30467664a229",
+   "submitted_same": true,
+   "design": "ours2",
+   "original_path": "/workspace/scratch/08c5f170c3dd/generated_images/exec-0864d6e1-9e07-45ef-9935-2c8721cbd801.png",
+   "original_sha256": "70c7389748acf0bad0ad60f34efb76140ddbd83490f269b70d1794364b9b2a8c",
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "number": 4,
+   "prompt_file": "light-prompt2.txt",
+   "submitted_file": "world4-submitted.txt",
+   "submitted_sha256": "0eda8310257798a74421990ba7c1b59f8ecd9dc8a5cb07db641b30467664a229",
+   "submitted_same": true,
+   "design": "ours2",
+   "original_path": "/workspace/scratch/08c5f170c3dd/generated_images/exec-3bce04ab-bf69-4619-98e3-474e634aa3eb.png",
+   "original_sha256": "06337951cab2cbb999382395c698239506c0fc3c7ef221f510a8d21cc4b022e0",
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "number": 5,
+   "prompt_file": "gpt1-prompt.txt",
+   "submitted_file": "world5-submitted.txt",
+   "submitted_sha256": "88d070bbd4d592db6ad9ec348846777e8bd3fc97353fd90c750598444650b0eb",
+   "submitted_same": true,
+   "design": "gpt1",
+   "original_path": "/workspace/scratch/08c5f170c3dd/generated_images/exec-df38514f-a977-4557-8826-7ed54f33e6fc.png",
+   "original_sha256": "3c326dea565676d6e35fbe727f345f6f08e0ca79610f149a6e1f4e063f70406a",
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  {
+   "number": 6,
+   "prompt_file": "gpt2-prompt.txt",
+   "submitted_file": "world6-submitted.txt",
+   "submitted_sha256": "01340eab9b486f14c292a1ce1446a7d93938c763f516449310fc6bff36ebe0c6",
+   "submitted_same": true,
+   "design": "gpt2",
+   "original_path": "/workspace/scratch/08c5f170c3dd/generated_images/exec-e997c951-9a1b-46f5-a38e-7ce37f751ee7.png",
+   "original_sha256": "46f31cce619b2e49918d7410090ef350f63c30c86baba698f2dbf2fd0c75c755",
+   "size": [
+    1024,
+    1536
+   ]
+  }
+ ],
+ "code_worktree": "/workspace/worktrees/magneton-08c5",
+ "image_repository": "polos0117/pkm-atelier-img-6",
+ "uploaded": false,
+ "selected_number": 6,
+ "selected_design": "gpt2",
+ "reference_path": "/workspace/scratch/08c5f170c3dd/generated_images/exec-e997c951-9a1b-46f5-a38e-7ce37f751ee7.png",
+ "image_count": 13,
+ "casual_count": 11,
+ "own_count": 1,
+ "reservation_commit": "38b67deac54f96bd19a0063d258355ce21dbd3e3",
+ "outputs": [
+  {
+   "slot": "light",
+   "file": "레어코일_light_anime_25d_gloss_r2_f.webp",
+   "size": [
+    1024,
+    1536
+   ],
+   "original_sha256": "46f31cce619b2e49918d7410090ef350f63c30c86baba698f2dbf2fd0c75c755",
+   "sha256": "8840d6871e3ef9a40d439813a849a3850ea35d4b5345e1dc427e5b319b5ee723"
+  },
+  {
+   "slot": "casual1",
+   "file": "레어코일_anime_25d_gloss_r2_f_casual1.webp",
+   "size": [
+    1024,
+    1536
+   ],
+   "original_sha256": "f304669d6bc9434e3217918a1158568962ccf225d67b65ba695cdb10c97505d4",
+   "sha256": "58d00497f154607f836ebaa86bea820056bf8410bc288c4eb6457ded3f26e907"
+  },
+  {
+   "slot": "casual2",
+   "file": "레어코일_anime_25d_gloss_r2_f_casual2.webp",
+   "size": [
+    1024,
+    1536
+   ],
+   "original_sha256": "0ebc8cf1033630bfc9757dc4e67f816d0ad2b62874cd2c9e8faff48db9ebf648",
+   "sha256": "2d09758a5a8cc7ba793a526b61f5d8aae07f0c30c94115e13fcddafd834f2f1e"
+  },
+  {
+   "slot": "casual3",
+   "file": "레어코일_anime_25d_gloss_r2_f_casual3.webp",
+   "size": [
+    1024,
+    1536
+   ],
+   "original_sha256": "eaf0650691d12a81033c50c193808a197d923a577379e124745538096b9e51bb",
+   "sha256": "1a0089ccbd89f4eea9573c113b9edc52c5b36b9a12aca16fac909235d50e2aac"
+  },
+  {
+   "slot": "casual4",
+   "file": "레어코일_anime_25d_gloss_r2_f_casual4.webp",
+   "size": [
+    1024,
+    1024
+   ],
+   "original_sha256": "223d79612dd42e7dfab16b13bf3d47fa2706fbee85ebffd9dfe5ac23e34a7ae0",
+   "sha256": "98140767eb4111c084b7477be0864119df1bde109047f9720351be4754e2aead"
+  },
+  {
+   "slot": "casual5",
+   "file": "레어코일_anime_25d_gloss_r2_f_casual5.webp",
+   "size": [
+    1536,
+    1024
+   ],
+   "original_sha256": "0673a921f58d929f88ce54a227754abd2187d9c196a9019efded0e21b9f27eb9",
+   "sha256": "4b2c1721e4baf1a75d4d6c0a1401b7066c6f816a6769da9a9e8ab54c0a95bb62"
+  },
+  {
+   "slot": "casual6",
+   "file": "레어코일_anime_25d_gloss_r2_f_casual6.webp",
+   "size": [
+    1024,
+    1536
+   ],
+   "original_sha256": "b83b2c1e4f7d286a647dc5534471ee8952d59798c7e9068f71309884249c2ce7",
+   "sha256": "0296480bedb1de6b34a7007d54b90e50d7ee72e30a3c967680af23e1806601a9"
+  },
+  {
+   "slot": "casual7",
+   "file": "레어코일_anime_25d_gloss_r2_f_casual7.webp",
+   "size": [
+    1024,
+    1536
+   ],
+   "original_sha256": "20dc48c6d467e6670c75609d868190366e7f8b4f81f461ba094884da486f9335",
+   "sha256": "e6f45ca98d41cb6a88222562e026726eae0fb541673e80e1512daa168ba653f4"
+  },
+  {
+   "slot": "casual8",
+   "file": "레어코일_anime_25d_gloss_r2_f_casual8.webp",
+   "size": [
+    1024,
+    1536
+   ],
+   "original_sha256": "37e7c5519caa0c14780225ad4059737bf7a18d7836c3e7ea7ffdbdd6ce6f0f69",
+   "sha256": "1b50fd39b269e8e5b7ce7eabe49bf84f15c0eee2d79b8fba8dadfc58028d35d5"
+  },
+  {
+   "slot": "casual9",
+   "file": "레어코일_anime_25d_gloss_r2_f_casual9.webp",
+   "size": [
+    1024,
+    1024
+   ],
+   "original_sha256": "44eb7e0b8031724f8c0677a21b3e1b124989f4b0994f31e7794d22e60679f2e3",
+   "sha256": "fb71a3a47bacb09b47aa352895c261e1990f3814d873b7f38edf54cafd0fb20c"
+  },
+  {
+   "slot": "casual10",
+   "file": "레어코일_anime_25d_gloss_r2_f_casual10.webp",
+   "size": [
+    1536,
+    1024
+   ],
+   "original_sha256": "0642bc41fdcf786c62abd31cc1c4669d1ab1501956d65de4db6c3e43246b50e6",
+   "sha256": "e1fad42c7e21756fdb6707409125f12506aac785f884ac7595b32839658ba73d"
+  },
+  {
+   "slot": "casual11",
+   "file": "레어코일_anime_25d_gloss_r2_f_casual11.webp",
+   "size": [
+    1024,
+    1536
+   ],
+   "original_sha256": "e4ba37a36806aed23b37e5fe30eaed254f767fd0adc199e95832a911ee6e596b",
+   "sha256": "250edfb1dec6c9355584cb70794f9cebed0a70d09cd176b88659bfb2be83c296"
+  },
+  {
+   "slot": "casual90",
+   "file": "레어코일_anime_25d_gloss_r2_f_casual90.webp",
+   "size": [
+    1024,
+    1536
+   ],
+   "original_sha256": "7b08709f36a13dab3ba6ba95bbf40ad110f12f9ed01e889f68e9e94643fdfe67",
+   "sha256": "2ee1db2205a61faba689430fae293f46a77809358a3d751320fd37ee373d269b"
+  }
+ ]
+}
