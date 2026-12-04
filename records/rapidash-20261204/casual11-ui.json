@@ -1,0 +1,196 @@
+{
+ "storage": {
+  "last": "날쌩마",
+  "cards": {
+   "날쌩마": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {},
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "determined",
+      "scene": "",
+      "outfit": "",
+      "custom": "Place: a bright daylight museum planetarium foyer with a small interactive star-projection alcove. Activity: an ordinary quiet moment as she retrieves her dropped audio-guide earpiece from below the projection beam. Outfit category: adult event role-play costume, an original planetarium presenter outfit made of opaque deep teal satin — a fitted short romper with a sculpted crescent neckline, narrow collar bridge and two curved bare-shoulder openings, with a long split overskirt attached only at the back waist. A small flame-shaped brooch is her only species motif. Situation: to pass below the rigid low projector housing she lowers into a deep side lunge, the intentionally open shoulder and side-waist architecture becoming fully visible as her torso bends; no garment slips, breaks, becomes wet or turns sheer. Her right arm extends down toward the earpiece and her left palm braces on the alcove wall in front of her, each arm visibly connected to its own shoulder. Composition: full body, gently three-quarter frontal, both hands and the projector visible; eyes focused on the earpiece, brows mildly drawn inward and lips firm. She keeps a proudly straight back and makes the lunge with nimble balance.",
+      "aspect": "2:3",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "mostly active",
+       "source_influence": "subtle",
+       "separates_preference": "prefer separates"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "time": true,
+       "light": true,
+       "depth": true,
+       "ofam": true,
+       "item": true,
+       "expose": true,
+       "xfree": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "legs": true,
+       "gaze": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "release",
+      "place": "arcade_photo",
+      "time": "day_indoor",
+      "light": "top",
+      "depth": "deep",
+      "ofam": "everyday",
+      "item": "turtleneck_quilted_vest",
+      "expose": [
+       "plunging neckline",
+       "off-shoulder neckline"
+      ],
+      "xfree": true,
+      "posture": "walk",
+      "support": "none",
+      "frame": "environmental",
+      "body": "front",
+      "head": "with_body",
+      "camera": "eye",
+      "right": "natural",
+      "left": "natural",
+      "legs": "walk_pause",
+      "gaze": "down",
+      "temper": {
+       "base": "haughty",
+       "second": "nimble"
+      },
+      "use": ""
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Rapidash (날쌩마) personified, fire type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFree design — you design this scene yourself: the place, the activity, her pose, the composition and the outfit. Start from this character's own traits — her species, type and personality — and show one everyday moment that is unexpected, yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water.\nAvoid scenes similar to our recent work: the other casual cuts in this pack (casual*-prompt.txt) and every cut you have drawn earlier in this session — choose a different kind of place, activity, pose and framing. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nOutfit and situation (yours): choose ONE of our required categories — an adult role-play or event costume, swimwear, or a lingerie-style outfit — and create a revealing, fashionable outfit of that category for the moment you design: a figure-hugging cut with bare skin by design, styled with care. Before drawing, read our outfit catalog (outfit-catalog.md in this pack — every outfit type we already use) and design one that is NOT in it. Then add one momentary situation of your own invention that shows a little more of her — it must NOT be one of our situations listed at the end of outfit-catalog.md; keep it natural, with no wardrobe failure and no see-through fabric.\nTemperament: haughty, with a streak of nimble — show it through one clear body action (posture, a big move or what her hands do), not only her face.\nTime of day (fixed): daytime indoors — bright, even light filling the room — set your scene at this time.\nKeep every rule outside this SCENE exactly as written — her face (FACE), the style (STYLE) and the body rules (BODY TYPE, ANATOMY, BODY, HANDS) — and keep the expression and intensity lines below.\nEXPRESSION: brows pulled down and in, hard steady eyes, jaw clenched, mouth a tight line. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\nNote: Place: a bright daylight museum planetarium foyer with a small interactive star-projection alcove. Activity: an ordinary quiet moment as she retrieves her dropped audio-guide earpiece from below the projection beam. Outfit category: adult event role-play costume, an original planetarium presenter outfit made of opaque deep teal satin — a fitted short romper with a sculpted crescent neckline, narrow collar bridge and two curved bare-shoulder openings, with a long split overskirt attached only at the back waist. A small flame-shaped brooch is her only species motif. Situation: to pass below the rigid low projector housing she lowers into a deep side lunge, the intentionally open shoulder and side-waist architecture becoming fully visible as her torso bends; no garment slips, breaks, becomes wet or turns sheer. Her right arm extends down toward the earpiece and her left palm braces on the alcove wall in front of her, each arm visibly connected to its own shoulder. Composition: full body, gently three-quarter frontal, both hands and the projector visible; eyes focused on the earpiece, brows mildly drawn inward and lips firm. She keeps a proudly straight back and makes the lunge with nimble balance.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: subtle — her species shows only as one small accessory; the outfit keeps its own colours and patterns\nWrite your own detailed image prompt from this brief — the whole scene in your own words — then draw it.\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.",
+ "plan": {
+  "cut": 11,
+  "treeV": 2,
+  "era": "release",
+  "place": "arcade_photo",
+  "ofam": "everyday",
+  "item": "turtleneck_quilted_vest",
+  "garments": [
+   "trousers",
+   "vest"
+  ],
+  "ocolor": "",
+  "weather": "",
+  "time": "day_indoor",
+  "moment": "",
+  "light": "top",
+  "spot": "",
+  "depth": "deep",
+  "view": "",
+  "posture": "walk",
+  "support": "none",
+  "frame": "environmental",
+  "body": "front",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "walk_pause",
+  "gaze": "down",
+  "preset": "",
+  "turn": "",
+  "ostyle": "",
+  "expr": "determined",
+  "aspect": "2:3",
+  "xfree": true,
+  "event": "",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active",
+   "source_influence": "subtle",
+   "separates_preference": "prefer separates"
+  },
+  "expose": [
+   "plunging neckline",
+   "off-shoulder neckline"
+  ],
+  "lead": "action",
+  "shade": "",
+  "temper": {
+   "base": "haughty",
+   "second": "nimble"
+  }
+ },
+ "manual_inputs": {
+  "custom": "Place: a bright daylight museum planetarium foyer with a small interactive star-projection alcove. Activity: an ordinary quiet moment as she retrieves her dropped audio-guide earpiece from below the projection beam. Outfit category: adult event role-play costume, an original planetarium presenter outfit made of opaque deep teal satin — a fitted short romper with a sculpted crescent neckline, narrow collar bridge and two curved bare-shoulder openings, with a long split overskirt attached only at the back waist. A small flame-shaped brooch is her only species motif. Situation: to pass below the rigid low projector housing she lowers into a deep side lunge, the intentionally open shoulder and side-waist architecture becoming fully visible as her torso bends; no garment slips, breaks, becomes wet or turns sheer. Her right arm extends down toward the earpiece and her left palm braces on the alcove wall in front of her, each arm visibly connected to its own shoulder. Composition: full body, gently three-quarter frontal, both hands and the projector visible; eyes focused on the earpiece, brows mildly drawn inward and lips firm. She keeps a proudly straight back and makes the lunge with nimble balance."
+ },
+ "manual_why": {
+  "custom": "갈래·상황 자유 필수 자리: 목록에 없는 초승달 브리지 네크라인의 천문관 진행자 롬퍼와 고정 장치 아래 낮추는 자세를 새로 설계. 옷 사고 없이 구조로 노출."
+ },
+ "generation": {
+  "tool": "image_gen.imagegen",
+  "prompt_sha256": "a012307b1926c3ba4f4c14ce91721de992ccaa22cfbf4ec41861c47486a9e04d",
+  "submitted_sha256": "a012307b1926c3ba4f4c14ce91721de992ccaa22cfbf4ec41861c47486a9e04d",
+  "submitted_same": true,
+  "source_sha256": "a01b0256f4879d51a0a50a100b22a07bc7d77a0be4b19ce6bcf26e01a68ee3a9",
+  "size": [
+   1024,
+   1536
+  ],
+  "reference_sha256": "53d8bcdf3959fdf1f055b489ef71de5fc10498ab5d45d040c1c9bccb0fafdfff"
+ }
+}
