@@ -1,0 +1,183 @@
+{
+  "storage": {
+    "last": "야도란",
+    "cards": {
+      "야도란": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {},
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "sleepy",
+            "scene": "she is the daytime pond keeper standing on the wooden dock with her hands folded, patiently watching the still water",
+            "outfit": "a fishing pond keeper look fitted to her body — a short-sleeved fishing vest over a fitted tank top and short shorts, bare legs with feet in the water, a lure-shaped hair clip",
+            "custom": "",
+            "aspect": "1:1",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "time": true,
+              "light": true,
+              "view": true,
+              "ofam": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "right": true,
+              "left": true,
+              "gaze": true,
+              "expr": true,
+              "aspect": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true
+            },
+            "era": "in_pokemon",
+            "place": "pw_town",
+            "time": "overcast",
+            "light": "back",
+            "view": "foreground",
+            "ofam": "everyday",
+            "posture": "stand",
+            "support": "none",
+            "frame": "waist_up",
+            "body": "front",
+            "head": "tilt",
+            "camera": "low",
+            "right": "clasp_both",
+            "left": "clasp_both",
+            "gaze": "camera",
+            "preset": "clasp_low",
+            "temper": {
+              "base": "drowsy",
+              "second": "clumsy"
+            },
+            "reaction": {
+              "id": "drowsy.any.2",
+              "sit": "familiar",
+              "lead": "base",
+              "gap": false,
+              "ko": "고개 어깨로 툭 · 축",
+              "en": "her head has drooped onto her own shoulder, her whole body sagging and her eyelids half closed",
+              "expr": "sleepy"
+            },
+            "own": "all",
+            "placeText": "a quiet fishing pond — a wooden dock, rental rods in a rack, a bucket, reeds and calm still water",
+            "use": ""
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Slowbro (야도란) personified, water / psychic type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a square 1:1 (1024×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image. Both shoulders and upper arms show and run on past the edge — never an armless torso.\n\nWORLD: this scene happens inside the Pokémon world, as if she simply lives there — its towns, routes, buildings, props, light and weather show the world. Pokémon that live there may appear at their own natural scale, separate from her; no known trainers or characters, no logos, no text.\n\nSCENE (chosen):\nPlace: a quiet fishing pond — a wooden dock, rental rods in a rack, a bucket, reeds and calm still water\nTime of day: an overcast day — soft, shadowless grey-white light; soft even light, colours calm, no hard shadows.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a fishing pond keeper look fitted to her body — a short-sleeved fishing vest over a fitted tank top and short shorts, bare legs with feet in the water, a lure-shaped hair clip\nPOSTURE: standing.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head tilted slightly; camera slightly below, looking up at her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nBOTH HANDS: her fingers loosely interlaced low in front of her waist, elbows relaxed.\nREACTION: her head has drooped onto her own shoulder, her whole body sagging and her eyelids half closed. Her face shape and features stay exactly as in the attached image.\nScene note: she is the daytime pond keeper standing on the wooden dock with her hands folded, patiently watching the still water\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — more shoulder, neckline and upper-back exposure inside the crop; cover the chest\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; the part of that outfit inside the crop must read at first glance in its own colours. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "plan": {
+    "treeV": 2,
+    "era": "in_pokemon",
+    "place": "pw_town",
+    "ofam": "everyday",
+    "preset": "clasp_low",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "front",
+    "head": "tilt",
+    "camera": "low",
+    "right": "clasp_both",
+    "left": "clasp_both",
+    "legs": "",
+    "gaze": "camera",
+    "time": "overcast",
+    "light": "back",
+    "view": "foreground",
+    "own": "all",
+    "placeText": "a quiet fishing pond — a wooden dock, rental rods in a rack, a bucket, reeds and calm still water",
+    "scene": "she is the daytime pond keeper standing on the wooden dock with her hands folded, patiently watching the still water",
+    "outfit": "a fishing pond keeper look fitted to her body — a short-sleeved fishing vest over a fitted tank top and short shorts, bare legs with feet in the water, a lure-shaped hair clip",
+    "job_ko": "낚시터 관리인",
+    "cut": 90,
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "temper": {
+      "base": "drowsy",
+      "second": "clumsy"
+    },
+    "expr": "sleepy",
+    "reaction": {
+      "id": "drowsy.any.2",
+      "sit": "familiar",
+      "lead": "base",
+      "gap": false,
+      "ko": "고개 어깨로 툭 · 축",
+      "en": "her head has drooped onto her own shoulder, her whole body sagging and her eyelids half closed",
+      "expr": "sleepy"
+    }
+  },
+  "manual_inputs": {},
+  "manual_why": {},
+  "own": {
+    "job_ko": "낚시터 관리인",
+    "level": "bold"
+  },
+  "generation": {
+    "tool": "image_gen",
+    "reference": "light",
+    "reference_sha256": "3bf92126f427ba9096322087ce38a2be773826ad189ed1aa5dcc2824e338a3b3",
+    "original_sha256": "f6907d483146bcacb2f7964727bfc8d89ceed421bb9522b711f06b30e8cb4dfa",
+    "webp_sha256": "87cdd7e6c24d7cfd0434d6472ed97372361aca71547771c3a3b506f60bbcc4da",
+    "own": {
+      "level": "bold",
+      "tries": 1,
+      "blocked": []
+    },
+    "submitted_sha256": "ae4c97a0973f30a75d9c2f14b455b096a91bcd20ce3679a74e06fe45a1b334e5",
+    "submitted_same": true
+  }
+}
