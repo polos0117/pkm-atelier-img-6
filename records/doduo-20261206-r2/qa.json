@@ -1,0 +1,310 @@
+{
+  "reviewer": "gpt",
+  "images": [
+    {
+      "slot": "light",
+      "accepted": true,
+      "observations": "Selected candidate 2, single human woman with twin tails and mechanical wing binders.",
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Soft blended cheek/nose/chin shading and luminous skin highlights, layered strand highlights and material-specific garment reflections."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (checker exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Two open gloved hands; five digits visible.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Visual review; cropped/occluded limbs recorded rather than invented."
+      },
+      "exposure": {
+        "verdict": "retained",
+        "note": "No exposure-based regeneration; outputs kept as returned."
+      }
+    },
+    {
+      "slot": "casual1",
+      "accepted": true,
+      "observations": "Golden-hour kayak scene, seated with legs stretched into boat; two resting hands and two legs read clearly; grey cropped blouse and skirt, cap and paired-bird charm.",
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Soft blended cheek/nose/chin shading and luminous skin highlights, layered strand highlights and material-specific garment reflections."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (checker exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Two hands on boat edges, visible fingers separated; grips/edges partly occlude fingertips.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Visual review; cropped/occluded limbs recorded rather than invented."
+      },
+      "exposure": {
+        "verdict": "retained",
+        "note": "No exposure-based regeneration; outputs kept as returned."
+      }
+    },
+    {
+      "slot": "casual2",
+      "accepted": true,
+      "observations": "Full figure recoils as another adult steps on gown train; own left hand grips carousel pole and right hand spreads naturally; no extra limb.",
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Soft blended cheek/nose/chin shading and luminous skin highlights, layered strand highlights and material-specific garment reflections."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (checker exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Pole hand partly occluded by grip; open trailing hand five fingers visible.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Visual review; cropped/occluded limbs recorded rather than invented."
+      },
+      "exposure": {
+        "verdict": "retained",
+        "note": "No exposure-based regeneration; outputs kept as returned."
+      }
+    },
+    {
+      "slot": "casual3",
+      "accepted": true,
+      "observations": "Tight face-and-shoulders kimono crop; both shoulders continue through robe beyond frame, no floating hand; winking face and paired-bird bag charm.",
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Soft blended cheek/nose/chin shading and luminous skin highlights, layered strand highlights and material-specific garment reflections."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (checker exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Hands outside close crop; shoulders and upper arms continue naturally.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Visual review; cropped/occluded limbs recorded rather than invented."
+      },
+      "exposure": {
+        "verdict": "retained",
+        "note": "No exposure-based regeneration; outputs kept as returned."
+      }
+    },
+    {
+      "slot": "casual4",
+      "accepted": true,
+      "observations": "Square lantern release scene; two forearms lift from their shoulders to open hands under lantern; dark lace and opaque shirt, pool and skyline behind.",
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Soft blended cheek/nose/chin shading and luminous skin highlights, layered strand highlights and material-specific garment reflections."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (checker exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Two lifted hands, five fingers each visible, overlaps from perspective noted.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Visual review; cropped/occluded limbs recorded rather than invented."
+      },
+      "exposure": {
+        "verdict": "retained",
+        "note": "No exposure-based regeneration; outputs kept as returned."
+      }
+    },
+    {
+      "slot": "casual5",
+      "accepted": true,
+      "observations": "PC room medium crop with two arms and hands on desk; cobalt origami garment visibly differs from other outfits; foreground keyboard and paired-bird ornament.",
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Soft blended cheek/nose/chin shading and luminous skin highlights, layered strand highlights and material-specific garment reflections."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (checker exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Two desk hands, five fingers each visible.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Visual review; cropped/occluded limbs recorded rather than invented."
+      },
+      "exposure": {
+        "verdict": "retained",
+        "note": "No exposure-based regeneration; outputs kept as returned."
+      }
+    },
+    {
+      "slot": "casual6",
+      "accepted": true,
+      "observations": "Mountain lookout swimsuit scene, body turned away while head looks back; two arms lead down toward thighs; both feet in wedge sandals. Human proportions retained.",
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Soft blended cheek/nose/chin shading and luminous skin highlights, layered strand highlights and material-specific garment reflections."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (checker exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Two lowered hands partially against thighs, fingers partly overlapped.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Visual review; cropped/occluded limbs recorded rather than invented."
+      },
+      "exposure": {
+        "verdict": "retained",
+        "note": "No exposure-based regeneration; outputs kept as returned."
+      }
+    },
+    {
+      "slot": "casual7",
+      "accepted": true,
+      "observations": "Shallow sea pool, coral fan-panel swim outfit; right arm reaches cap and left hand rests on hip; both feet visible under clear shallow water; side stretch reads.",
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Soft blended cheek/nose/chin shading and luminous skin highlights, layered strand highlights and material-specific garment reflections."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (checker exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Reaching hand five fingers; hip hand partly occluded by waist.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Visual review; cropped/occluded limbs recorded rather than invented."
+      },
+      "exposure": {
+        "verdict": "retained",
+        "note": "No exposure-based regeneration; outputs kept as returned."
+      }
+    },
+    {
+      "slot": "casual8",
+      "accepted": true,
+      "observations": "Yellow uniform in floating snowy garden, whole body lifted by gust; arms spread, knees bent, boots separate; no duplicated limb. Both eyes closed laughing rather than subtler planned reaction; retained.",
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Soft blended cheek/nose/chin shading and luminous skin highlights, layered strand highlights and material-specific garment reflections."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (checker exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Both spread hands visible, five fingers each.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Visual review; cropped/occluded limbs recorded rather than invented."
+      },
+      "exposure": {
+        "verdict": "retained",
+        "note": "No exposure-based regeneration; outputs kept as returned."
+      }
+    },
+    {
+      "slot": "casual9",
+      "accepted": true,
+      "observations": "Two bird-head costume ornaments above single human head; brown feather crop costume with crossed forearms; hands partly hidden by crossing and garment. Smiling eyes closed; retained.",
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Soft blended cheek/nose/chin shading and luminous skin highlights, layered strand highlights and material-specific garment reflections."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (checker exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Both hands partly hidden by crossed forearms; no third hand.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Visual review; cropped/occluded limbs recorded rather than invented."
+      },
+      "exposure": {
+        "verdict": "retained",
+        "note": "No exposure-based regeneration; outputs kept as returned."
+      }
+    },
+    {
+      "slot": "casual10",
+      "accepted": true,
+      "observations": "Quinn-inspired purple-gold costume with bird prop in karaoke lounge; right arm raised beside hair and left arm down with hand visible; three-quarter fashion crop.",
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Soft blended cheek/nose/chin shading and luminous skin highlights, layered strand highlights and material-specific garment reflections."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (checker exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Raised hand partly in hair, five visible/partly overlapped fingers; lower hand five visible.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Visual review; cropped/occluded limbs recorded rather than invented."
+      },
+      "exposure": {
+        "verdict": "retained",
+        "note": "No exposure-based regeneration; outputs kept as returned."
+      }
+    },
+    {
+      "slot": "casual11",
+      "accepted": true,
+      "observations": "Alone on wrong jetty, ferry recedes at other shelter; two open arms at sides, two legs and sandals; sea-green crescent outfit and bag charm. Cause and reaction visible.",
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Soft blended cheek/nose/chin shading and luminous skin highlights, layered strand highlights and material-specific garment reflections."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (checker exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Two open hands, five visible fingers each.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Visual review; cropped/occluded limbs recorded rather than invented."
+      },
+      "exposure": {
+        "verdict": "retained",
+        "note": "No exposure-based regeneration; outputs kept as returned."
+      }
+    },
+    {
+      "slot": "casual90",
+      "accepted": true,
+      "observations": "Convenience store waist-up profile; scanner in right hand connected to near forearm, left arm reaches counter; snack packet tips behind shoulder; shoulders and upper arms attached.",
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Soft blended cheek/nose/chin shading and luminous skin highlights, layered strand highlights and material-specific garment reflections."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (checker exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Scanner grip fingers partly hidden; resting hand fingers partly occluded by counter angle.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Visual review; cropped/occluded limbs recorded rather than invented."
+      },
+      "exposure": {
+        "verdict": "retained",
+        "note": "No exposure-based regeneration; outputs kept as returned."
+      }
+    }
+  ],
+  "diversity_comparison": {
+    "within_batch": "Kayak environmental view, carousel full action, kimono face crop, lantern-release square, PC-room desk, outdoor swimsuit back-three-quarter, sea-pool stretch, sky-garden gust, costume crossed-arms close view, karaoke cosplay, wrong-jetty aftermath and scanner-at-counter occupation give distinct activity, setting and clothing silhouettes.",
+    "compared_characters": [
+      "야도란",
+      "야돈",
+      "날쌩마"
+    ],
+    "compared_files": [
+      "야도란_anime_25d_gloss_r2_f_casual1.webp",
+      "야돈_anime_25d_gloss_r2_f_casual1.webp",
+      "날쌩마_anime_25d_gloss_r2_f_casual1.webp"
+    ],
+    "scope": "Three recent thumbnails compared visually; no claim of full historical image review."
+  },
+  "limitations": [
+    "Automatic anatomy checker unavailable; manual review used.",
+    "Two square PNG outputs returned at 1254x1254; delivery WebP proportionally downsampled to planned 1024x1024, no crop or stretch.",
+    "Minor expression/crop/outfit-rendering variation retained; no exposure censorship regeneration."
+  ]
+}
