@@ -1,0 +1,191 @@
+{
+ "storage": {
+  "last": "쥬쥬",
+  "cards": {
+   "쥬쥬": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {},
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "smug",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "2:3",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "balanced",
+       "source_influence": "strong",
+       "separates_preference": "prefer separates"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "time": true,
+       "evkind": true,
+       "depth": true,
+       "view": true,
+       "ofam": true,
+       "item": true,
+       "expose": true,
+       "xfree": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "use": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "in_pokemon",
+      "place": "partner_park",
+      "time": "dawn",
+      "evkind": "work_moment",
+      "depth": "deep",
+      "view": "foreground",
+      "ofam": "homewear",
+      "item": "offshoulder_knit",
+      "expose": [
+       "sweetheart neckline",
+       "one-shoulder cut"
+      ],
+      "xfree": true,
+      "posture": "sit_edge",
+      "support": "hip_edge",
+      "frame": "three_quarter",
+      "body": "front",
+      "head": "with_body",
+      "camera": "floor",
+      "right": "prop",
+      "left": "prop",
+      "use": "flute_play",
+      "preset": "edge_both",
+      "temper": {
+       "base": "cheerful",
+       "second": "gentle"
+      }
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Seel (쥬쥬) personified, water type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace and event: dawn at an empty cold-water swimming festival landing on an arctic inlet. A lane buoy has just broken loose from its mooring; she is the cheerful adult event marshal and leans forward from the bow seat of a low rescue launch to catch it before the course opens. The first pale dawn light reflects from slush and the orange buoy. Her comfort in the freezing air shows in her relaxed bare shoulders and confident forward lunge. One distant staff silhouette turns toward the drifting buoy, out of focus.\nPose and hands: seated sideways on the low bow seat, both legs naturally inside the boat; her own left arm descends visibly from its shoulder to a flat hand bracing on the near gunwale; her own right arm reaches forward with the right hand catching the buoy handle. Each arm has one task and remains separated from her torso. The orange buoy and its snapped cord remain in frame with her reaction.\nOutfit: an original adult cold-plunge festival marshal costume: a burnt-sienna opaque neoprene bralette with a sculpted cable-rib neckline and square ceramic clasps, paired with fitted high-rise bubble-cut swim shorts, a narrow waist bridge and a split-front detachable dry overskirt secured at the back; bare shoulders and a deep neckline, open sides at the waist and bare thighs, intimate areas securely covered. This is a festive role-play design, with no real insignia. No item from the reference armor is retained.\nSituation: she has deliberately clipped the two opaque front overskirt panels onto her belt before the reach, revealing the fitted swim shorts and the designed open waist; the purposeful panel-fold stays secure, with no accident, slipped strap, transparency or undressing.\nComposition: close waist-up from the dock at her eye level, her torso diagonal and her head turned toward the buoy, enough lower frame to read the folded panels. Cold dawn blues with a warm reflection from a dock lamp. A small seal-shaped buoy charm is the only creature motif.\nEXPRESSION: one mouth corner lifted, lids lowered in a knowing look. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: strong — her species is clearly recognizable through a few accessories and props in the scene, never through the outfit's colours, patterns or cut; no new armor or creature anatomy\nWrite your own detailed image prompt from this brief — the whole scene in your own words — then draw it.\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+ "plan": {
+  "cut": 8,
+  "treeV": 2,
+  "era": "in_pokemon",
+  "place": "partner_park",
+  "ofam": "homewear",
+  "item": "offshoulder_knit",
+  "garments": [
+   "knit_top",
+   "shorts"
+  ],
+  "ocolor": "",
+  "weather": "",
+  "time": "dawn",
+  "moment": "",
+  "light": "",
+  "spot": "",
+  "depth": "deep",
+  "view": "foreground",
+  "posture": "sit_edge",
+  "support": "hip_edge",
+  "frame": "three_quarter",
+  "body": "front",
+  "head": "with_body",
+  "camera": "floor",
+  "right": "prop",
+  "left": "prop",
+  "use": "flute_play",
+  "legs": "",
+  "gaze": "",
+  "preset": "edge_both",
+  "turn": "",
+  "ostyle": "",
+  "expr": "smug",
+  "aspect": "2:3",
+  "xfree": true,
+  "event": "",
+  "evkind": "work_moment",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "balanced",
+   "source_influence": "strong",
+   "separates_preference": "prefer separates"
+  },
+  "expose": [
+   "sweetheart neckline",
+   "one-shoulder cut"
+  ],
+  "lead": "action",
+  "shade": "",
+  "temper": {
+   "base": "cheerful",
+   "second": "gentle"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "tool": "built-in image_gen",
+  "reference": "쥬쥬_light_anime_25d_gloss_r2_f.webp",
+  "reference_sha256": "4f199be689f36f8566dad3e4ebab41c48fad9790bb12cf6055591925f9e5e55f",
+  "original_sha256": "0a30854b008d7314972b4469ce6e465705b6c358a7f307b7a8aba709fbb53869",
+  "webp_sha256": "3ce980c3a750b3cf725003b91544af0180895662212b929031c71ec9e8fc9f4d",
+  "submitted_sha256": "c85f79fb8f2470c9b66050847a426d3e4630aad04253e65bf5c7bda5191b86bd",
+  "submitted_same": true,
+  "design": "gpt_free",
+  "free_prompt": "CHARACTER: the same woman as the attached image — Seel (쥬쥬) personified, water type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace and event: dawn at an empty cold-water swimming festival landing on an arctic inlet. A lane buoy has just broken loose from its mooring; she is the cheerful adult event marshal and leans forward from the bow seat of a low rescue launch to catch it before the course opens. The first pale dawn light reflects from slush and the orange buoy. Her comfort in the freezing air shows in her relaxed bare shoulders and confident forward lunge. One distant staff silhouette turns toward the drifting buoy, out of focus.\nPose and hands: seated sideways on the low bow seat, both legs naturally inside the boat; her own left arm descends visibly from its shoulder to a flat hand bracing on the near gunwale; her own right arm reaches forward with the right hand catching the buoy handle. Each arm has one task and remains separated from her torso. The orange buoy and its snapped cord remain in frame with her reaction.\nOutfit: an original adult cold-plunge festival marshal costume: a burnt-sienna opaque neoprene bralette with a sculpted cable-rib neckline and square ceramic clasps, paired with fitted high-rise bubble-cut swim shorts, a narrow waist bridge and a split-front detachable dry overskirt secured at the back; bare shoulders and a deep neckline, open sides at the waist and bare thighs, intimate areas securely covered. This is a festive role-play design, with no real insignia. No item from the reference armor is retained.\nSituation: she has deliberately clipped the two opaque front overskirt panels onto her belt before the reach, revealing the fitted swim shorts and the designed open waist; the purposeful panel-fold stays secure, with no accident, slipped strap, transparency or undressing.\nComposition: close waist-up from the dock at her eye level, her torso diagonal and her head turned toward the buoy, enough lower frame to read the folded panels. Cold dawn blues with a warm reflection from a dock lamp. A small seal-shaped buoy charm is the only creature motif.\nEXPRESSION: one mouth corner lifted, lids lowered in a knowing look. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: strong — her species is clearly recognizable through a few accessories and props in the scene, never through the outfit's colours, patterns or cut; no new armor or creature anatomy\nWrite your own detailed image prompt from this brief — the whole scene in your own words — then draw it.\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n"
+ }
+}

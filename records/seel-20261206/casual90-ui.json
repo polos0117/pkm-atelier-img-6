@@ -1,0 +1,182 @@
+{
+ "storage": {
+  "last": "쥬쥬",
+  "cards": {
+   "쥬쥬": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {},
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "",
+      "scene": "she is an apprentice at the counter with a bowl of shaved ice, careless with the syrup",
+      "outfit": "a shaved ice maker look fitted to her body — a short white apron over a fitted tank top and short skirt, bare shoulders and legs, a plain blue paper hat",
+      "custom": "",
+      "aspect": "1:1",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "weather": true,
+       "time": true,
+       "ofam": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "use": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true
+      },
+      "era": "in_pokemon",
+      "place": "pw_workshop",
+      "weather": "autumn",
+      "time": "overcast",
+      "ofam": "everyday",
+      "posture": "lean_counter",
+      "support": "none",
+      "frame": "waist_up",
+      "body": "front_3q",
+      "head": "with_body",
+      "camera": "eye",
+      "right": "prop",
+      "left": "prop",
+      "use": "sig_both",
+      "preset": "counter_work",
+      "temper": {
+       "base": "cheerful",
+       "second": "gentle"
+      },
+      "reaction": {
+       "id": "gentle.familiar.1",
+       "sit": "familiar",
+       "lead": "second",
+       "gap": false,
+       "ko": "어깨 둥글게 숙여 감쌈",
+       "en": "she bends tenderly over her own things, her shoulders rounded and her head tilted close to them",
+       "expr": "gentle"
+      },
+      "own": "all",
+      "placeText": "a shaved ice shop — a hand-crank ice shaver, jars of fruit syrup, a frosty display cooler and wooden stools",
+      "prop": "0",
+      "ownProp": "a bowl of shaved ice"
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Seel (쥬쥬) personified, water type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a square 1:1 (1024×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image. Both shoulders and upper arms show and run on past the edge — never an armless torso.\n\nWORLD: this scene happens inside the Pokémon world, as if she simply lives there — its towns, routes, buildings, props, light and weather show the world. Pokémon that live there may appear at their own natural scale, separate from her; no known trainers or characters, no logos, no text.\n\nSCENE (chosen):\nPlace: a shaved ice shop — a hand-crank ice shaver, jars of fruit syrup, a frosty display cooler and wooden stools\nWeather / season: autumn — falling leaves and warm low light outside.\nTime of day: an overcast day — soft, shadowless grey-white light; soft even light, colours calm, no hard shadows.\nOutfit: a shaved ice maker look fitted to her body — a short white apron over a fitted tank top and short skirt, bare shoulders and legs, a plain blue paper hat\nPOSTURE: standing at a work surface, upper body leaning slightly forward over it, hips back and weight on both feet.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; camera at her eye level.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a bowl of shaved ice in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nREACTION: she bends tenderly over her own things, her shoulders rounded and her head tilted close to them. Her face shape and features stay exactly as in the attached image.\nScene note: she is an apprentice at the counter with a bowl of shaved ice, careless with the syrup\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — more shoulder, neckline and upper-back exposure inside the crop; cover the chest\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; the part of that outfit inside the crop must read at first glance in its own colours. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+ "plan": {
+  "treeV": 2,
+  "era": "in_pokemon",
+  "place": "pw_workshop",
+  "ofam": "everyday",
+  "prop": "0",
+  "ownProp": "a bowl of shaved ice",
+  "preset": "counter_work",
+  "use": "sig_both",
+  "posture": "lean_counter",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "legs": "",
+  "gaze": "",
+  "time": "overcast",
+  "weather": "autumn",
+  "own": "all",
+  "placeText": "a shaved ice shop — a hand-crank ice shaver, jars of fruit syrup, a frosty display cooler and wooden stools",
+  "scene": "she is an apprentice at the counter with a bowl of shaved ice, careless with the syrup",
+  "outfit": "a shaved ice maker look fitted to her body — a short white apron over a fitted tank top and short skirt, bare shoulders and legs, a plain blue paper hat",
+  "job_ko": "빙수 가게 견습",
+  "cut": 90,
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "temper": {
+   "base": "cheerful",
+   "second": "gentle"
+  },
+  "reaction": {
+   "id": "gentle.familiar.1",
+   "sit": "familiar",
+   "lead": "second",
+   "gap": false,
+   "ko": "어깨 둥글게 숙여 감쌈",
+   "en": "she bends tenderly over her own things, her shoulders rounded and her head tilted close to them",
+   "expr": "gentle"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "own": {
+  "job_ko": "빙수 가게 견습",
+  "level": "bold"
+ },
+ "generation": {
+  "tool": "built-in image_gen",
+  "reference": "쥬쥬_light_anime_25d_gloss_r2_f.webp",
+  "reference_sha256": "4f199be689f36f8566dad3e4ebab41c48fad9790bb12cf6055591925f9e5e55f",
+  "original_sha256": "2c60cce0568dcb4821d00ada049606b1416327a8715bca249eafdf94ed250f87",
+  "webp_sha256": "5a0e7bf88382da50cfa62bec2b8db2cb37658b4290164462fb3025d5587c488d",
+  "submitted_sha256": "a7bc7525f6a02f1a19c6bbbe849877a77ae0f826f4ad7b823b9272c3782664b4",
+  "submitted_same": true,
+  "own": {
+   "level": "bold",
+   "tries": 1,
+   "blocked": []
+  },
+  "conversion": "1254×1254 source proportionally downsampled to required 1024×1024, no crop"
+ }
+}

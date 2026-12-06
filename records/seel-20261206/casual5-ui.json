@@ -1,0 +1,213 @@
+{
+ "storage": {
+  "last": "쥬쥬",
+  "cards": {
+   "쥬쥬": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {},
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "soft_smile",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "3:2",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "mostly posed",
+       "source_influence": "strong",
+       "separates_preference": "balanced"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "time": true,
+       "light": true,
+       "depth": true,
+       "ofam": true,
+       "item": true,
+       "ocolor": true,
+       "expose": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "gaze": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "release",
+      "place": "paraglider_sky",
+      "time": "dusk",
+      "light": "back",
+      "depth": "deep",
+      "ofam": "everyday",
+      "item": "overalls",
+      "ocolor": "blue",
+      "expose": [
+       "sweetheart neckline",
+       "cutout waist"
+      ],
+      "posture": "sit_harness",
+      "support": "none",
+      "frame": "three_quarter",
+      "body": "side",
+      "head": "tilt",
+      "camera": "low",
+      "right": "lines_both",
+      "left": "lines_both",
+      "gaze": "camera",
+      "preset": "harness_side",
+      "turn": "left",
+      "ostyle": {
+       "acc": "belt",
+       "pattern": "plain"
+      },
+      "temper": {
+       "base": "cheerful",
+       "second": "gentle"
+      },
+      "reaction": {
+       "id": "gentle.camera.4",
+       "sit": "camera",
+       "lead": "second",
+       "gap": false,
+       "ko": "오랜 벗 보듯 렌즈를",
+       "en": "she gives the lens a soft, fond look with her head inclined, as if greeting an old friend",
+       "expr": "soft_smile"
+      },
+      "use": ""
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Seel (쥬쥬) personified, water type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a horizontal 3:2 (1536×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: set this scene in the real world around 1996, when her Pokémon first appeared. Clothing, hair, devices and interiors of that time, keeping two or three recognisable parts of the chosen outfit; no smartphones or modern devices that did not exist then. Period everyday fashion only, not her armor.\n\nSCENE (chosen):\nPlace: high above a green valley under a bright paraglider canopy, the lines rising from her harness\nTime of day: dusk — blue hour, lights coming on; a deep blue sky, the first lights coming on around her.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: fitted denim overalls over a cropped top; styled with a slim leather belt at the waist\nOutfit colours: sky blue and navy — her own colour choice for this outfit, not her species' colours.\nCut: sweetheart neckline and cutout waist built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nPOSTURE: seated in the flight harness high above the ground, her legs hanging free.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body in side profile, facing the left of the frame, so her own left side is toward the camera; head tilted slightly; camera slightly below, looking up at her; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nBOTH HANDS: both hands hold the lines above her shoulders.\nREACTION: she gives the lens a soft, fond look with her head inclined, as if greeting an old friend. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: mostly posed — a paused or held moment of the selected activity\nsource_influence: strong — her species is clearly recognizable through a few accessories and props in the scene, never through the outfit's colours, patterns or cut; no new armor or creature anatomy\nseparates_preference: balanced — choose either a one-piece outfit or separates to suit the scene\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+ "plan": {
+  "cut": 5,
+  "treeV": 2,
+  "era": "release",
+  "place": "paraglider_sky",
+  "ofam": "everyday",
+  "item": "overalls",
+  "garments": [
+   "crop_top",
+   "overalls"
+  ],
+  "ocolor": "blue",
+  "weather": "",
+  "time": "dusk",
+  "moment": "",
+  "light": "back",
+  "spot": "",
+  "depth": "deep",
+  "view": "",
+  "posture": "sit_harness",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "tilt",
+  "camera": "low",
+  "right": "lines_both",
+  "left": "lines_both",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "preset": "harness_side",
+  "turn": "left",
+  "ostyle": {
+   "acc": "belt",
+   "pattern": "plain"
+  },
+  "expr": "soft_smile",
+  "aspect": "3:2",
+  "event": "",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly posed",
+   "source_influence": "strong",
+   "separates_preference": "balanced"
+  },
+  "expose": [
+   "sweetheart neckline",
+   "cutout waist"
+  ],
+  "lead": "detail",
+  "shade": "",
+  "temper": {
+   "base": "cheerful",
+   "second": "gentle"
+  },
+  "reaction": {
+   "id": "gentle.camera.4",
+   "sit": "camera",
+   "lead": "second",
+   "gap": false,
+   "ko": "오랜 벗 보듯 렌즈를",
+   "en": "she gives the lens a soft, fond look with her head inclined, as if greeting an old friend",
+   "expr": "soft_smile"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "tool": "built-in image_gen",
+  "reference": "쥬쥬_light_anime_25d_gloss_r2_f.webp",
+  "reference_sha256": "4f199be689f36f8566dad3e4ebab41c48fad9790bb12cf6055591925f9e5e55f",
+  "original_sha256": "a600b8ae70915df6cc8e6faf7ef9c1955749a2356848b927938bf500aacf2e88",
+  "webp_sha256": "70063bcc77575b910d953e78e8bb4c086ea39413ecc6b1b997ff59ad2afffd61",
+  "submitted_sha256": "6237bf1f9f7e1e22befd59535550ce825bb485402401fd3de9bc0ab337bbc6c8",
+  "submitted_same": true
+ }
+}
