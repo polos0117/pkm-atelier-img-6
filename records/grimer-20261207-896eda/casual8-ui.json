@@ -1,0 +1,221 @@
+{
+ "storage": {
+  "last": "질퍽이",
+  "cards": {
+   "질퍽이": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {},
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "determined",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "1:1",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "mostly active",
+       "source_influence": "balanced",
+       "separates_preference": "balanced"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "weather": true,
+       "time": true,
+       "event": true,
+       "view": true,
+       "ofam": true,
+       "item": true,
+       "ocolor": true,
+       "shade": true,
+       "expose": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "gaze": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "now",
+      "place": "festival_booth",
+      "weather": "summer",
+      "time": "golden",
+      "event": "block_tower",
+      "view": "foreground",
+      "ofam": "evening",
+      "item": "silk_robe_slip",
+      "ocolor": "red",
+      "shade": "burgundy",
+      "expose": [
+       "plunging neckline",
+       "backless"
+      ],
+      "posture": "reach_up",
+      "support": "none",
+      "frame": "three_quarter",
+      "body": "side",
+      "head": "over_shoulder",
+      "camera": "high",
+      "right": "reach_high",
+      "left": "natural",
+      "gaze": "camera",
+      "preset": "shelf_high_look",
+      "ostyle": {
+       "acc": "sunglasses",
+       "pattern": "plain"
+      },
+      "temper": {
+       "base": "cheerful",
+       "second": "glutton"
+      },
+      "reaction": {
+       "id": "glutton.ev",
+       "sit": "ev.challenge",
+       "lead": "second",
+       "gap": false,
+       "ko": "이 와중에도 볼 가득 우물우물",
+       "en": "even in the middle of it her cheeks are round and full with a mouthful she has not finished, still chewing",
+       "expr": "relieved"
+      },
+      "use": ""
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Grimer (질퍽이) personified, poison type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a square 1:1 (1024×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a university festival lane of booths under bunting and paper lanterns, a stall counter with hand-drawn signs without readable text and a small stage beyond\nEVENT — the picture is about this instant, caught mid-way: the tall tower of wooden blocks is wobbling after her last move — she is frozen with one hand just pulled back, holding her breath, eyes locked on the top block.\nWeather / season: high summer — strong sunlight and deep shadows.\nTime of day: golden hour — warm low sun, long shadows; the warm low sun rim-lighting her hair.\nOutfit: a silk robe over an evening slip; styled with dark oversized sunglasses\nOutfit colours: dark burgundy — her own colour choice for this outfit, not her species' colours.\nCut: plunging neckline and backless built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: even in the middle of it her cheeks are round and full with a mouthful she has not finished, still chewing. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera slightly above, looking down at her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: mostly active — an active mid-action moment compatible with the selected pose\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\nseparates_preference: balanced — choose either a one-piece outfit or separates to suit the scene\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.",
+ "plan": {
+  "cut": 8,
+  "treeV": 2,
+  "era": "now",
+  "place": "festival_booth",
+  "ofam": "evening",
+  "item": "silk_robe_slip",
+  "garments": [
+   "robe",
+   "slip"
+  ],
+  "ocolor": "red",
+  "weather": "summer",
+  "time": "golden",
+  "moment": "",
+  "light": "",
+  "spot": "",
+  "depth": "",
+  "view": "foreground",
+  "posture": "reach_up",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "over_shoulder",
+  "camera": "high",
+  "right": "reach_high",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "preset": "shelf_high_look",
+  "ostyle": {
+   "acc": "sunglasses",
+   "pattern": "plain"
+  },
+  "expr": "determined",
+  "aspect": "1:1",
+  "situ": "",
+  "event": "block_tower",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active",
+   "source_influence": "balanced",
+   "separates_preference": "balanced"
+  },
+  "expose": [
+   "plunging neckline",
+   "backless"
+  ],
+  "lead": "detail",
+  "shade": "burgundy",
+  "temper": {
+   "base": "cheerful",
+   "second": "glutton"
+  },
+  "reaction": {
+   "id": "glutton.ev",
+   "sit": "ev.challenge",
+   "lead": "second",
+   "gap": false,
+   "ko": "이 와중에도 볼 가득 우물우물",
+   "en": "even in the middle of it her cheeks are round and full with a mouthful she has not finished, still chewing",
+   "expr": "relieved"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "tool": "built-in image_gen",
+  "prompt_sha256": "cb83adf6ff6622d38962cde5fcccc6b8496069188a69e543d9c2a37ca127a915",
+  "reference_sha256": "98d53fba61f46949d5b71fed147d8a6427f8d93cc03925ee04abc8306187a322",
+  "reference_file": "질퍽이_light_anime_25d_gloss_r2_f.webp",
+  "original_sha256": "a82173c974225dc65f0a39aeb1d1aabc02db660ba6f12d8a86720626c475e22a",
+  "output_sha256": "bb69c578aafd1a841a054743ac2460c1280254f0f7536092994ac808571b58ce",
+  "size": [
+   1024,
+   1024
+  ],
+  "submitted_same": true,
+  "design": "planned"
+ }
+}

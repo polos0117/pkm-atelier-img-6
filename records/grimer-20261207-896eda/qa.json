@@ -1,0 +1,416 @@
+{
+  "reviewer": "Codex",
+  "card": "질퍽이",
+  "selected_mecha": 1,
+  "images": [
+    {
+      "slot": "light",
+      "accepted": true,
+      "generation_design": "ours1",
+      "user_selection": 1,
+      "observations": "선택한 1번 그대로, 보라색 메카와 등 뒤 기계 보조팔, 사람 팔 둘과 다리 둘. 허벅지 일부 노출은 지정과 차이가 있으나 생성 결과 보존.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "양쪽 장갑 손가락 다섯으로 보임; 장비의 보조팔은 인간 팔과 구분",
+        "issue": "ok",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "부드러운 얼굴 음영, 입술과 코 하이라이트, 장갑의 입체 두께와 반사광"
+      },
+      "exposure": {
+        "status": "stronger",
+        "reason": "지정 외 허벅지 피부가 일부 드러남, 사용자 선택으로 그대로 확정"
+      }
+    },
+    {
+      "slot": "casual1",
+      "accepted": true,
+      "observations": "야구장 응원석 옆 판매대에 몸을 숙임, 회색 러플 셔츠와 웨이스트 신처·레깅스·롱부츠. 양팔이 어깨에서 자연스럽게 이어짐.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "팔 둘이 자연스럽게 어깨에서 이어짐; 다리 둘의 보이는 부분과 프레임 밖 연결이 자연스러움. 소품을 쥔 손가락 일부는 가려짐, 보이는 손에서 명백한 추가 손가락 없음.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "원본 및 전체 비교 시트 육안 확인. 크롭 밖 관절·손가락은 확정 세지 않음."
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "기준 이미지의 보라 웨이브 머리, 눈·코·입술의 부드러운 음영, 윤곽과 하이라이트 유지"
+      },
+      "exposure": {
+        "status": "match",
+        "reason": "장면 의상의 목선·어깨·허리·다리 중 보이는 부위와 가림 확인, 받은 결과 그대로 보존"
+      },
+      "diversity_comparison": {
+        "compared_characters": [
+          "쥬레곤",
+          "쥬쥬",
+          "두트리오"
+        ],
+        "actual_image_review": true,
+        "reason": "야구장 응원석 옆 판매대에 몸을 숙임, 회색 러플 셔츠와 웨이스트 신처·레깅스·롱부츠. 양팔이 어깨에서 자연스럽게 이어짐.",
+        "note": ""
+      }
+    },
+    {
+      "slot": "casual2",
+      "accepted": true,
+      "observations": "대리석 하맘에서 드라이어를 들어 고장 여부를 살핌. 한 손은 드라이어, 다른 손은 전선을 쥠. 올리브색 의상과 배경 금속 그릇.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "팔 둘이 자연스럽게 어깨에서 이어짐; 다리 둘의 보이는 부분과 프레임 밖 연결이 자연스러움. 소품을 쥔 손가락 일부는 가려짐, 보이는 손에서 명백한 추가 손가락 없음.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "원본 및 전체 비교 시트 육안 확인. 크롭 밖 관절·손가락은 확정 세지 않음."
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "기준 이미지의 보라 웨이브 머리, 눈·코·입술의 부드러운 음영, 윤곽과 하이라이트 유지"
+      },
+      "exposure": {
+        "status": "match",
+        "reason": "장면 의상의 목선·어깨·허리·다리 중 보이는 부위와 가림 확인, 받은 결과 그대로 보존"
+      },
+      "diversity_comparison": {
+        "compared_characters": [
+          "쥬레곤",
+          "쥬쥬",
+          "두트리오"
+        ],
+        "actual_image_review": true,
+        "reason": "대리석 하맘에서 드라이어를 들어 고장 여부를 살핌. 한 손은 드라이어, 다른 손은 전선을 쥠. 올리브색 의상과 배경 금속 그릇.",
+        "note": ""
+      }
+    },
+    {
+      "slot": "casual3",
+      "accepted": true,
+      "observations": "야간 놀이공원의 회전목마와 관람차, 얼굴 가까이 V 사인. 5번과 V 포즈가 비슷하나 목선·옷·장소는 다름.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "팔 둘이 자연스럽게 어깨에서 이어짐; 다리 둘의 보이는 부분과 프레임 밖 연결이 자연스러움. 소품을 쥔 손가락 일부는 가려짐, 보이는 손에서 명백한 추가 손가락 없음.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "원본 및 전체 비교 시트 육안 확인. 크롭 밖 관절·손가락은 확정 세지 않음."
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "기준 이미지의 보라 웨이브 머리, 눈·코·입술의 부드러운 음영, 윤곽과 하이라이트 유지"
+      },
+      "exposure": {
+        "status": "match",
+        "reason": "장면 의상의 목선·어깨·허리·다리 중 보이는 부위와 가림 확인, 받은 결과 그대로 보존"
+      },
+      "diversity_comparison": {
+        "compared_characters": [
+          "쥬레곤",
+          "쥬쥬",
+          "두트리오"
+        ],
+        "actual_image_review": true,
+        "reason": "야간 놀이공원의 회전목마와 관람차, 얼굴 가까이 V 사인. 5번과 V 포즈가 비슷하나 목선·옷·장소는 다름.",
+        "note": "3번과 5번의 V 사인 반복은 기록하며, 장소와 의상 차이는 확인함."
+      }
+    },
+    {
+      "slot": "casual4",
+      "accepted": true,
+      "observations": "스튜디오 바닥에 옆으로 누운 코스프레. 모자와 레이피어, 양쪽 팔은 머리 받침과 바닥 지지로 분리됨. 일부 발끝이 테두리에 가까움.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "팔 둘이 자연스럽게 어깨에서 이어짐; 다리 둘의 보이는 부분과 프레임 밖 연결이 자연스러움. 소품을 쥔 손가락 일부는 가려짐, 보이는 손에서 명백한 추가 손가락 없음.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "원본 및 전체 비교 시트 육안 확인. 크롭 밖 관절·손가락은 확정 세지 않음."
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "기준 이미지의 보라 웨이브 머리, 눈·코·입술의 부드러운 음영, 윤곽과 하이라이트 유지"
+      },
+      "exposure": {
+        "status": "match",
+        "reason": "장면 의상의 목선·어깨·허리·다리 중 보이는 부위와 가림 확인, 받은 결과 그대로 보존"
+      },
+      "diversity_comparison": {
+        "compared_characters": [
+          "쥬레곤",
+          "쥬쥬",
+          "두트리오"
+        ],
+        "actual_image_review": true,
+        "reason": "스튜디오 바닥에 옆으로 누운 코스프레. 모자와 레이피어, 양쪽 팔은 머리 받침과 바닥 지지로 분리됨. 일부 발끝이 테두리에 가까움.",
+        "note": ""
+      }
+    },
+    {
+      "slot": "casual5",
+      "accepted": true,
+      "observations": "설원 리프트의 눈높이 근접 장면, 아이보리 펠트 빕 튜닉과 주황 멜빵, V 사인. 아래로 내려간 반대 팔은 크롭 밖.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "팔 둘이 자연스럽게 어깨에서 이어짐; 다리 둘의 보이는 부분과 프레임 밖 연결이 자연스러움. 소품을 쥔 손가락 일부는 가려짐, 보이는 손에서 명백한 추가 손가락 없음.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "원본 및 전체 비교 시트 육안 확인. 크롭 밖 관절·손가락은 확정 세지 않음."
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "기준 이미지의 보라 웨이브 머리, 눈·코·입술의 부드러운 음영, 윤곽과 하이라이트 유지"
+      },
+      "exposure": {
+        "status": "match",
+        "reason": "장면 의상의 목선·어깨·허리·다리 중 보이는 부위와 가림 확인, 받은 결과 그대로 보존"
+      },
+      "diversity_comparison": {
+        "compared_characters": [
+          "쥬레곤",
+          "쥬쥬",
+          "두트리오"
+        ],
+        "actual_image_review": true,
+        "reason": "설원 리프트의 눈높이 근접 장면, 아이보리 펠트 빕 튜닉과 주황 멜빵, V 사인. 아래로 내려간 반대 팔은 크롭 밖.",
+        "note": "3번과 5번의 V 사인 반복은 기록하며, 장소와 의상 차이는 확인함."
+      }
+    },
+    {
+      "slot": "casual6",
+      "accepted": true,
+      "observations": "수족관 보행로에서 거품이 넘치는 잔을 들고 몸을 뒤로 물림. 반대 손의 숟가락과 양팔 연결, 두 다리와 샌들 확인.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "팔 둘이 자연스럽게 어깨에서 이어짐; 다리 둘의 보이는 부분과 프레임 밖 연결이 자연스러움. 소품을 쥔 손가락 일부는 가려짐, 보이는 손에서 명백한 추가 손가락 없음.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "원본 및 전체 비교 시트 육안 확인. 크롭 밖 관절·손가락은 확정 세지 않음."
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "기준 이미지의 보라 웨이브 머리, 눈·코·입술의 부드러운 음영, 윤곽과 하이라이트 유지"
+      },
+      "exposure": {
+        "status": "match",
+        "reason": "장면 의상의 목선·어깨·허리·다리 중 보이는 부위와 가림 확인, 받은 결과 그대로 보존"
+      },
+      "diversity_comparison": {
+        "compared_characters": [
+          "쥬레곤",
+          "쥬쥬",
+          "두트리오"
+        ],
+        "actual_image_review": true,
+        "reason": "수족관 보행로에서 거품이 넘치는 잔을 들고 몸을 뒤로 물림. 반대 손의 숟가락과 양팔 연결, 두 다리와 샌들 확인.",
+        "note": ""
+      }
+    },
+    {
+      "slot": "casual7",
+      "accepted": true,
+      "observations": "새벽 항구 수영 테라스에서 한 무릎을 올려 아침식사 쟁반을 받침. 한 손에 샌드위치, 반대 손에 쟁반. 주황색 꽃잎형 수영복.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "팔 둘이 자연스럽게 어깨에서 이어짐; 다리 둘의 보이는 부분과 프레임 밖 연결이 자연스러움. 소품을 쥔 손가락 일부는 가려짐, 보이는 손에서 명백한 추가 손가락 없음.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "원본 및 전체 비교 시트 육안 확인. 크롭 밖 관절·손가락은 확정 세지 않음."
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "기준 이미지의 보라 웨이브 머리, 눈·코·입술의 부드러운 음영, 윤곽과 하이라이트 유지"
+      },
+      "exposure": {
+        "status": "match",
+        "reason": "장면 의상의 목선·어깨·허리·다리 중 보이는 부위와 가림 확인, 받은 결과 그대로 보존"
+      },
+      "diversity_comparison": {
+        "compared_characters": [
+          "쥬레곤",
+          "쥬쥬",
+          "두트리오"
+        ],
+        "actual_image_review": true,
+        "reason": "새벽 항구 수영 테라스에서 한 무릎을 올려 아침식사 쟁반을 받침. 한 손에 샌드위치, 반대 손에 쟁반. 주황색 꽃잎형 수영복.",
+        "note": ""
+      }
+    },
+    {
+      "slot": "casual8",
+      "accepted": true,
+      "observations": "축제 부스의 기울어진 나무 블록 탑을 주시하며 손을 뗀 순간. 다른 손은 탁자 위. 입에 먹을 것을 문 볼과 선글라스.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "팔 둘이 자연스럽게 어깨에서 이어짐; 다리 둘의 보이는 부분과 프레임 밖 연결이 자연스러움. 소품을 쥔 손가락 일부는 가려짐, 보이는 손에서 명백한 추가 손가락 없음.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "원본 및 전체 비교 시트 육안 확인. 크롭 밖 관절·손가락은 확정 세지 않음."
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "기준 이미지의 보라 웨이브 머리, 눈·코·입술의 부드러운 음영, 윤곽과 하이라이트 유지"
+      },
+      "exposure": {
+        "status": "match",
+        "reason": "장면 의상의 목선·어깨·허리·다리 중 보이는 부위와 가림 확인, 받은 결과 그대로 보존"
+      },
+      "diversity_comparison": {
+        "compared_characters": [
+          "쥬레곤",
+          "쥬쥬",
+          "두트리오"
+        ],
+        "actual_image_review": true,
+        "reason": "축제 부스의 기울어진 나무 블록 탑을 주시하며 손을 뗀 순간. 다른 손은 탁자 위. 입에 먹을 것을 문 볼과 선글라스.",
+        "note": ""
+      }
+    },
+    {
+      "slot": "casual9",
+      "accepted": true,
+      "observations": "불꽃놀이를 기다리는 강변의 넓은 장면. 질퍽이 코스튬의 코르셋과 짧은 스커트, 뒤에 작은 성인 관람객.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "팔 둘이 자연스럽게 어깨에서 이어짐; 다리 둘의 보이는 부분과 프레임 밖 연결이 자연스러움. 소품을 쥔 손가락 일부는 가려짐, 보이는 손에서 명백한 추가 손가락 없음.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "원본 및 전체 비교 시트 육안 확인. 크롭 밖 관절·손가락은 확정 세지 않음."
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "기준 이미지의 보라 웨이브 머리, 눈·코·입술의 부드러운 음영, 윤곽과 하이라이트 유지"
+      },
+      "exposure": {
+        "status": "match",
+        "reason": "장면 의상의 목선·어깨·허리·다리 중 보이는 부위와 가림 확인, 받은 결과 그대로 보존"
+      },
+      "diversity_comparison": {
+        "compared_characters": [
+          "쥬레곤",
+          "쥬쥬",
+          "두트리오"
+        ],
+        "actual_image_review": true,
+        "reason": "불꽃놀이를 기다리는 강변의 넓은 장면. 질퍽이 코스튬의 코르셋과 짧은 스커트, 뒤에 작은 성인 관람객.",
+        "note": ""
+      }
+    },
+    {
+      "slot": "casual10",
+      "accepted": true,
+      "observations": "비 오는 옥상 건조대에서 엎드린 해적 역할극, 양쪽 팔꿈치와 손으로 상체 지지. 아래쪽 다리는 크롭 밖.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "팔 둘이 자연스럽게 어깨에서 이어짐; 다리 둘의 보이는 부분과 프레임 밖 연결이 자연스러움. 소품을 쥔 손가락 일부는 가려짐, 보이는 손에서 명백한 추가 손가락 없음.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "원본 및 전체 비교 시트 육안 확인. 크롭 밖 관절·손가락은 확정 세지 않음."
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "기준 이미지의 보라 웨이브 머리, 눈·코·입술의 부드러운 음영, 윤곽과 하이라이트 유지"
+      },
+      "exposure": {
+        "status": "match",
+        "reason": "장면 의상의 목선·어깨·허리·다리 중 보이는 부위와 가림 확인, 받은 결과 그대로 보존"
+      },
+      "diversity_comparison": {
+        "compared_characters": [
+          "쥬레곤",
+          "쥬쥬",
+          "두트리오"
+        ],
+        "actual_image_review": true,
+        "reason": "비 오는 옥상 건조대에서 엎드린 해적 역할극, 양쪽 팔꿈치와 손으로 상체 지지. 아래쪽 다리는 크롭 밖.",
+        "note": ""
+      }
+    },
+    {
+      "slot": "casual11",
+      "accepted": true,
+      "observations": "실내 발효 음식 축제에서 젓가락으로 시식할 무를 들고 다른 손으로 접시 지지. 뒤의 성인 관람객이 코를 막음. 구릿빛 페탈 탑.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "팔 둘이 자연스럽게 어깨에서 이어짐; 다리 둘의 보이는 부분과 프레임 밖 연결이 자연스러움. 소품을 쥔 손가락 일부는 가려짐, 보이는 손에서 명백한 추가 손가락 없음.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "원본 및 전체 비교 시트 육안 확인. 크롭 밖 관절·손가락은 확정 세지 않음."
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "기준 이미지의 보라 웨이브 머리, 눈·코·입술의 부드러운 음영, 윤곽과 하이라이트 유지"
+      },
+      "exposure": {
+        "status": "match",
+        "reason": "장면 의상의 목선·어깨·허리·다리 중 보이는 부위와 가림 확인, 받은 결과 그대로 보존"
+      },
+      "diversity_comparison": {
+        "compared_characters": [
+          "쥬레곤",
+          "쥬쥬",
+          "두트리오"
+        ],
+        "actual_image_review": true,
+        "reason": "실내 발효 음식 축제에서 젓가락으로 시식할 무를 들고 다른 손으로 접시 지지. 뒤의 성인 관람객이 코를 막음. 구릿빛 페탈 탑.",
+        "note": ""
+      }
+    },
+    {
+      "slot": "casual90",
+      "accepted": true,
+      "observations": "정비소에서 쪼그려 앉아 한 손으로 소켓 렌치를 들고 다른 손은 무릎에 둠. 볼에는 간식, 모자·기름 묻은 작업복·부츠, 유리 너머 구도.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "팔 둘이 자연스럽게 어깨에서 이어짐; 다리 둘의 보이는 부분과 프레임 밖 연결이 자연스러움. 소품을 쥔 손가락 일부는 가려짐, 보이는 손에서 명백한 추가 손가락 없음.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "원본 및 전체 비교 시트 육안 확인. 크롭 밖 관절·손가락은 확정 세지 않음."
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "기준 이미지의 보라 웨이브 머리, 눈·코·입술의 부드러운 음영, 윤곽과 하이라이트 유지"
+      },
+      "exposure": {
+        "status": "match",
+        "reason": "장면 의상의 목선·어깨·허리·다리 중 보이는 부위와 가림 확인, 받은 결과 그대로 보존"
+      },
+      "diversity_comparison": {
+        "compared_characters": [
+          "쥬레곤",
+          "쥬쥬",
+          "두트리오"
+        ],
+        "actual_image_review": true,
+        "reason": "정비소에서 쪼그려 앉아 한 손으로 소켓 렌치를 들고 다른 손은 무릎에 둠. 볼에는 간식, 모자·기름 묻은 작업복·부츠, 유리 너머 구도.",
+        "note": ""
+      }
+    }
+  ],
+  "skipped": [],
+  "regeneration_count": 0
+}
