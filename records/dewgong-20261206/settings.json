@@ -1,0 +1,242 @@
+{
+  "version": 5,
+  "card": "쥬레곤",
+  "no": 87,
+  "style": "anime_25d_gloss_r2",
+  "plan": "/workspace/scratch/fa7e50b1ebcb/dewgong-pack/PLAN.json",
+  "note": "고칠 수 있는 칸만 있다. 자리마다 고정인 것(출력·인물 기준·장갑 폼·폭주 기준·첨부)은 tools/prompt-pack.cjs 가 정한다. 다 쓰면 build.",
+  "slots": {
+    "light": {
+      "motifs": "",
+      "formOverride": "",
+      "headFeature": "",
+      "faceDesignOn": true,
+      "params": {
+        "body type": "an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy"
+      },
+      "scene": {
+        "expr": "",
+        "pose": "",
+        "orient": "",
+        "frame": "",
+        "lens": "",
+        "aspect": "2:3",
+        "camera": "",
+        "scene": "",
+        "outfit": "",
+        "custom": "",
+        "action": {
+          "category": "",
+          "example": "",
+          "timing": "",
+          "equipment": "",
+          "power": "",
+          "effects": "",
+          "speed": "",
+          "environment": ""
+        }
+      },
+      "exposure": "",
+      "exposure_why": "",
+      "mecha": {
+        "set": {
+          "silhouette": "full_armor"
+        },
+        "fx": [
+          {
+            "key": "hand",
+            "type": "ice"
+          },
+          {
+            "key": "seams",
+            "type": "water"
+          },
+          {
+            "key": "trail",
+            "type": "ice"
+          }
+        ]
+      },
+      "mecha_auto": {
+        "set": {
+          "silhouette": "full_armor"
+        },
+        "fx": [
+          {
+            "key": "hand",
+            "type": "ice"
+          },
+          {
+            "key": "seams",
+            "type": "water"
+          },
+          {
+            "key": "trail",
+            "type": "ice"
+          }
+        ]
+      },
+      "mecha_recent": [],
+      "mecha_why": "",
+      "mecha_alt": {
+        "set": {
+          "silhouette": "skirt_plate"
+        },
+        "fx": [
+          {
+            "key": "hand",
+            "type": "ice"
+          },
+          {
+            "key": "seams",
+            "type": "water"
+          },
+          {
+            "key": "trail",
+            "type": "ice"
+          }
+        ]
+      },
+      "mecha_alt_auto": {
+        "set": {
+          "silhouette": "skirt_plate"
+        },
+        "fx": [
+          {
+            "key": "hand",
+            "type": "ice"
+          },
+          {
+            "key": "seams",
+            "type": "water"
+          },
+          {
+            "key": "trail",
+            "type": "ice"
+          }
+        ]
+      },
+      "mecha_alt_why": ""
+    },
+    "casual1": {
+      "scene": "",
+      "outfit": "",
+      "camera": "",
+      "custom": "",
+      "why": {},
+      "exposure": "",
+      "exposure_why": "",
+      "situ": ""
+    },
+    "casual2": {
+      "scene": "",
+      "outfit": "",
+      "camera": "",
+      "custom": "",
+      "why": {},
+      "exposure": "",
+      "exposure_why": "",
+      "situ": ""
+    },
+    "casual3": {
+      "scene": "",
+      "outfit": "",
+      "camera": "",
+      "custom": "",
+      "why": {},
+      "exposure": "",
+      "exposure_why": "",
+      "situ": ""
+    },
+    "casual4": {
+      "scene": "",
+      "outfit": "",
+      "camera": "",
+      "custom": "",
+      "why": {},
+      "exposure": "",
+      "exposure_why": "",
+      "situ": ""
+    },
+    "casual5": {
+      "scene": "",
+      "outfit": "a pearl-pink fitted bridal playsuit with a sculpted sweetheart bodice, bare shoulders, a plunging neckline and a waist cutout, tailored shorts beneath a split asymmetric overskirt, with a detachable fine tulle face veil",
+      "camera": "",
+      "custom": "",
+      "why": {
+        "outfit": "Planned ofree cut requires an outfit outside the catalog; bridal playsuit with split overskirt retains the veil event and differs from catalog gowns."
+      },
+      "exposure": "",
+      "exposure_why": "",
+      "situ": ""
+    },
+    "casual6": {
+      "scene": "",
+      "outfit": "",
+      "camera": "",
+      "custom": "",
+      "why": {},
+      "exposure": "",
+      "exposure_why": "",
+      "situ": ""
+    },
+    "casual7": {
+      "scene": "",
+      "outfit": "",
+      "camera": "",
+      "custom": "",
+      "why": {},
+      "exposure": "",
+      "exposure_why": "",
+      "situ": ""
+    },
+    "casual8": {
+      "scene": "",
+      "outfit": "",
+      "camera": "",
+      "custom": "",
+      "why": {},
+      "exposure": "",
+      "exposure_why": "",
+      "situ": ""
+    },
+    "casual9": {
+      "scene": "",
+      "outfit": "",
+      "camera": "",
+      "custom": "At a public floating reading deck on a calm lake in late morning, she lies on her stomach on a wide canvas daybed, both elbows forward and visible. Her right hand holds a paperback open while her left hand sets a small ice-chilled pear on a plate beside it. A tiny tusk-shaped bookmark and a seal-shaped ice pack provide the only species accents. Her lower legs bend loosely upward behind her; she has the ease of a cold-water swimmer resting after a morning dip. Waist-up three-quarter view from the head end of the daybed; sunlight flickers from water onto the open book. This is an ordinary restful reading moment, no mishap or repair. Outfit: a fitted terracotta asymmetric halter playsuit with a deep folded neckline, bare back and shoulders, a crescent waist opening and short overlapping petal-cut legs, opaque sculpted linen jersey",
+      "why": {
+        "custom": "Planned free scene 9 delegates scene and outfit design; concrete design is supplied within the free scene Note without changing locked fields."
+      },
+      "exposure": "",
+      "exposure_why": "",
+      "situ": ""
+    },
+    "casual10": {
+      "scene": "",
+      "outfit": "",
+      "camera": "",
+      "custom": "At an indoor first-snow festival, she is the adult winter-fair ribbon dancer, caught waist-up at a booth where her cool breath has crystallized a hovering soap bubble into an intricate ice globe. Her right arm reaches forward from her right shoulder, palm open below the globe without touching it. Her left arm comes forward from the left shoulder, hand holding the bubble wand near chest height. The booth keeper and festival guests are softly blurred in the distance, paused in wonder. Bright indoor daylight shows both the wand and crystallizing bubble beside her unchanged deadpan face. As she raises her arm, the intentionally open side arc of her costume frames more of her waist and ribs, with all opaque panels secured; no slipped fabric. A small tusk-shaped earring and seal-shaped bubble tray are her species accents. Outfit: an adult winter-festival performer costume: a fitted burgundy velvet longline bodice with a deep sweetheart neckline, a single diagonal shoulder band, paired opaque petal panels over the hips joined by a curved narrow waistband, open side arcs at the ribs, a short split skirt over fully covering fitted shorts, no sheer fabric",
+      "why": {
+        "custom": "Planned free scene 10 delegates scene and outfit design; concrete design is supplied within the free scene Note without changing locked fields."
+      },
+      "exposure": "",
+      "exposure_why": "",
+      "situ": ""
+    },
+    "casual11": {
+      "scene": "",
+      "outfit": "",
+      "camera": "",
+      "custom": "",
+      "why": {},
+      "exposure": "",
+      "exposure_why": "",
+      "situ": ""
+    }
+  },
+  "reference_body": {
+    "value": "voluptuous, generously curved at bust, hips and thighs",
+    "why": "User selected world candidate 4 (ours2); preserve the selected design body through casual prompts."
+  }
+}
