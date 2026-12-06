@@ -1,0 +1,224 @@
+{
+  "storage": {
+    "last": "두트리오",
+    "cards": {
+      "두트리오": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {},
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "mildly_annoyed",
+            "scene": "",
+            "outfit": "",
+            "custom": "",
+            "aspect": "2:3",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold",
+              "action_level": "mostly posed",
+              "source_influence": "subtle",
+              "separates_preference": "balanced"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "weather": true,
+              "time": true,
+              "light": true,
+              "ofam": true,
+              "item": true,
+              "expose": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "right": true,
+              "left": true,
+              "gaze": true,
+              "expr": true,
+              "cosplay": true,
+              "aspect": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "axes.action_level": true,
+              "axes.source_influence": true,
+              "axes.separates_preference": true
+            },
+            "era": "now",
+            "place": "theme_cafe",
+            "weather": "spring",
+            "time": "forenoon",
+            "light": "low_warm",
+            "ofam": "game_cosplay",
+            "item": "gc_bodysuit",
+            "expose": [
+              "sweetheart neckline",
+              "one-shoulder cut"
+            ],
+            "posture": "stand_arch",
+            "support": "none",
+            "frame": "three_quarter",
+            "body": "front_3q",
+            "head": "tilt",
+            "camera": "eye",
+            "right": "stretch_overhead",
+            "left": "stretch_overhead",
+            "gaze": "camera",
+            "preset": "pin_stretch",
+            "cosplay": {
+              "game": "berserk",
+              "character": "Guts",
+              "cut": "bodysuit",
+              "round": 1,
+              "source": "anime"
+            },
+            "turn": "left",
+            "temper": {
+              "base": "fiery",
+              "second": "nimble"
+            },
+            "reaction": {
+              "id": "fiery.camera.4",
+              "sit": "camera",
+              "lead": "base",
+              "gap": false,
+              "ko": "얼른 찍으라는 듯 찡그림",
+              "en": "she scowls at the lens with her brows slammed down, impatient for the shot to be over",
+              "expr": "mildly_annoyed"
+            },
+            "use": ""
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Dodrio (두트리오) personified, normal / flying type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her wearing the anime or manga cosplay chosen in SCENE — a daring adult cosplay of the named anime or manga character, as worn to a cosplay convention, a photo shoot or a night in. In this cut the outfit itself shows that character: its recognisable colours, shapes and parts. She is a woman wearing that character's cosplay — she is not that character. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a themed concept café of pastel booths, a frilled counter with cake stands and a small photo corner of paper flowers\nWeather / season: spring — blossom petals drifting outside.\nTime of day: late morning — clear fresh daylight, soft short shadows; morning light slanting through the window across the floor.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a daring adult cosplay of Guts from Berserk — the costume's recognisable colours and parts, cut as a high-cut bodysuit with sheer thigh-high stockings\nSignature item: whatever the cut, keep Guts's single most recognisable signature item or detail — the prop, weapon, headpiece, emblem or garment piece fans know them by — clearly visible and true to the original.\nCut: sweetheart neckline and one-shoulder cut built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nPOSTURE: standing with her back gently arched and her weight shifted onto one hip, shoulders eased back.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the left of the frame; head tilted slightly, her face turned a little toward the left of the frame; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nBOTH HANDS: both arms stretch high above her head, hands loosely clasped, in a long lazy stretch.\nREACTION: she scowls at the lens with her brows slammed down, impatient for the shot to be over. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: mostly posed — a paused or held moment of the selected activity\nseparates_preference: balanced — choose either a one-piece outfit or separates to suit the scene\n\nWARDROBE: change her clothes completely into the cosplay SCENE describes. From the attached image take only her face and hair — not its armor, garment, jewelry, hair ornaments or background. The cosplay must read at first glance as that anime or manga character's look, rebuilt as a glamorous adult outfit; her face and hair colour stay exactly as in the attached image and her body follows the BODY TYPE line — never the character's face, hair colour or body, no wig, no logo or readable text.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.",
+  "plan": {
+    "cut": 6,
+    "treeV": 2,
+    "era": "now",
+    "place": "theme_cafe",
+    "ofam": "game_cosplay",
+    "item": "gc_bodysuit",
+    "cosplay": {
+      "game": "berserk",
+      "character": "Guts",
+      "cut": "bodysuit",
+      "round": 1,
+      "source": "anime"
+    },
+    "garments": [
+      "bodysuit"
+    ],
+    "ocolor": "",
+    "weather": "spring",
+    "time": "forenoon",
+    "moment": "",
+    "light": "low_warm",
+    "spot": "",
+    "depth": "",
+    "view": "",
+    "posture": "stand_arch",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "stretch_overhead",
+    "left": "stretch_overhead",
+    "use": "",
+    "legs": "",
+    "gaze": "camera",
+    "preset": "pin_stretch",
+    "turn": "left",
+    "expr": "mildly_annoyed",
+    "aspect": "2:3",
+    "event": "",
+    "evkind": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly posed",
+      "source_influence": "subtle",
+      "separates_preference": "balanced"
+    },
+    "expose": [
+      "sweetheart neckline",
+      "one-shoulder cut"
+    ],
+    "lead": "place",
+    "shade": "",
+    "temper": {
+      "base": "fiery",
+      "second": "nimble"
+    },
+    "reaction": {
+      "id": "fiery.camera.4",
+      "sit": "camera",
+      "lead": "base",
+      "gap": false,
+      "ko": "얼른 찍으라는 듯 찡그림",
+      "en": "she scowls at the lens with her brows slammed down, impatient for the shot to be over",
+      "expr": "mildly_annoyed"
+    }
+  },
+  "manual_inputs": {},
+  "manual_why": {},
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "reference": "두트리오_light_anime_25d_gloss_r2_f.webp",
+    "cosplay": {
+      "game": "berserk",
+      "character": "Guts",
+      "cut": "bodysuit",
+      "round": 1,
+      "source": "anime"
+    },
+    "original_sha256": "ba4b8ac843fff7e578782a08b502f62b96c626cb888a0a6e14ab7627236b615a",
+    "webp_sha256": "424f7b8931a4c8bd6ada4f5a141b774a52a05b7be0996d4667b1c7af9507ce04",
+    "submitted_sha256": "2b78e876c6475ebd91180482c6ce5a6b3beeb2e199de5474f3f689138bf383e2",
+    "submitted_same": true,
+    "reference_sha256": "91640d2c7401f5b96d1ebbdd8453a5ada7b016e384e2ec192dec0d909943166f"
+  }
+}

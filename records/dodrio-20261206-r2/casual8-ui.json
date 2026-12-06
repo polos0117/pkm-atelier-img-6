@@ -1,0 +1,191 @@
+{
+  "storage": {
+    "last": "두트리오",
+    "cards": {
+      "두트리오": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {},
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "focused",
+            "scene": "",
+            "outfit": "",
+            "custom": "",
+            "aspect": "2:3",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold",
+              "action_level": "balanced",
+              "source_influence": "strong",
+              "separates_preference": "prefer separates"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "weather": true,
+              "time": true,
+              "ofam": true,
+              "item": true,
+              "expose": true,
+              "xfree": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "right": true,
+              "left": true,
+              "legs": true,
+              "gaze": true,
+              "expr": true,
+              "aspect": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "axes.action_level": true,
+              "axes.source_influence": true,
+              "axes.separates_preference": true
+            },
+            "era": "now",
+            "place": "maintenance_shed",
+            "weather": "rain",
+            "time": "morning",
+            "ofam": "active",
+            "item": "ac_climb_set",
+            "expose": [
+              "deep V neckline",
+              "side cutouts"
+            ],
+            "xfree": true,
+            "posture": "kneel",
+            "support": "none",
+            "frame": "full_body",
+            "body": "rear_3q",
+            "head": "over_shoulder",
+            "camera": "eye",
+            "right": "natural",
+            "left": "natural",
+            "legs": "kneel_sit",
+            "gaze": "camera",
+            "preset": "kneel_lookback",
+            "temper": {
+              "base": "fiery",
+              "second": "nimble"
+            },
+            "use": ""
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Dodrio (두트리오) personified, normal / flying type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: an open-air water-gong garden on a hill at early morning, low clean sunlight and long soft shadows, with three copper bowls arranged over a narrow reflecting channel.\nActivity: she is competing with the three echoing gongs to finish a brisk musical pattern. Having struck the outer gong, she lunges neatly sideways toward the centre bowl and pauses with a single padded mallet ready, keeping her weight balanced; her hot-tempered impatience reads in the quick decisive movement and clenched mouth.\nOutfit: an adult festival performer's opaque turquoise petal-shell leotard, built from three overlapping rigidly pleated silk cups over a supportive fitted bodice, a continuous curved band at the waist and a high-waisted scalloped lower panel; two long separate ribbon cuffs start at the wrists. Shoulders, side waist and upper thighs are intentionally bare, chest and pelvis fully lined and covered. This is soft wearable fabric, not armor, and distinct from catalog garments.\nSituation: as she draws a deep measured breath to answer the three gong echoes, her expanded ribcage and extended side line bring the open rib-arch window of the costume clearly toward the camera; secure edges stay in position, nothing slips, and no fabric is transparent.\nComposition: vertical full-body view from a slightly elevated three-quarter angle, with the three bowls visible on a diagonal in the lower foreground. Her own right upper arm stays at her side and its forearm reaches forward with the mallet over the middle bowl; her own left arm extends outward at shoulder height with its empty hand open for balance. Both arms join visibly to their matching shoulders, chin level, face readable.\nSource accents: three rounded brown wind chimes hanging from a rail and a small three-pronged bird-foot finial on the mallet handle; clothing remains turquoise.\nEXPRESSION: slightly drawn brow, narrowed steady eyes, mouth firmly closed. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: strong — her species is clearly recognizable through a few accessories and props in the scene, never through the outfit's colours, patterns or cut; no new armor or creature anatomy\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "plan": {
+    "cut": 8,
+    "treeV": 2,
+    "era": "now",
+    "place": "maintenance_shed",
+    "ofam": "active",
+    "item": "ac_climb_set",
+    "garments": [
+      "tank",
+      "trousers"
+    ],
+    "ocolor": "",
+    "weather": "rain",
+    "time": "morning",
+    "moment": "",
+    "light": "",
+    "spot": "",
+    "depth": "",
+    "view": "",
+    "posture": "kneel",
+    "support": "none",
+    "frame": "full_body",
+    "body": "rear_3q",
+    "head": "over_shoulder",
+    "camera": "eye",
+    "right": "natural",
+    "left": "natural",
+    "use": "",
+    "legs": "kneel_sit",
+    "gaze": "camera",
+    "preset": "kneel_lookback",
+    "turn": "",
+    "ostyle": "",
+    "expr": "focused",
+    "aspect": "2:3",
+    "xfree": true,
+    "event": "",
+    "evkind": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "balanced",
+      "source_influence": "strong",
+      "separates_preference": "prefer separates"
+    },
+    "expose": [
+      "deep V neckline",
+      "side cutouts"
+    ],
+    "lead": "action",
+    "shade": "",
+    "temper": {
+      "base": "fiery",
+      "second": "nimble"
+    }
+  },
+  "manual_inputs": {},
+  "manual_why": {},
+  "generation": {
+    "design": "gpt_free",
+    "free_prompt": "CHARACTER: the same woman as the attached image — Dodrio (두트리오) personified, normal / flying type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: an open-air water-gong garden on a hill at early morning, low clean sunlight and long soft shadows, with three copper bowls arranged over a narrow reflecting channel.\nActivity: she is competing with the three echoing gongs to finish a brisk musical pattern. Having struck the outer gong, she lunges neatly sideways toward the centre bowl and pauses with a single padded mallet ready, keeping her weight balanced; her hot-tempered impatience reads in the quick decisive movement and clenched mouth.\nOutfit: an adult festival performer's opaque turquoise petal-shell leotard, built from three overlapping rigidly pleated silk cups over a supportive fitted bodice, a continuous curved band at the waist and a high-waisted scalloped lower panel; two long separate ribbon cuffs start at the wrists. Shoulders, side waist and upper thighs are intentionally bare, chest and pelvis fully lined and covered. This is soft wearable fabric, not armor, and distinct from catalog garments.\nSituation: as she draws a deep measured breath to answer the three gong echoes, her expanded ribcage and extended side line bring the open rib-arch window of the costume clearly toward the camera; secure edges stay in position, nothing slips, and no fabric is transparent.\nComposition: vertical full-body view from a slightly elevated three-quarter angle, with the three bowls visible on a diagonal in the lower foreground. Her own right upper arm stays at her side and its forearm reaches forward with the mallet over the middle bowl; her own left arm extends outward at shoulder height with its empty hand open for balance. Both arms join visibly to their matching shoulders, chin level, face readable.\nSource accents: three rounded brown wind chimes hanging from a rail and a small three-pronged bird-foot finial on the mallet handle; clothing remains turquoise.\nEXPRESSION: slightly drawn brow, narrowed steady eyes, mouth firmly closed. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: strong — her species is clearly recognizable through a few accessories and props in the scene, never through the outfit's colours, patterns or cut; no new armor or creature anatomy\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+    "reason": "Authorized free-scene slot; all identity, style, body and intensity lines outside SCENE retained.",
+    "tool": "image_gen.imagegen",
+    "reference": "두트리오_light_anime_25d_gloss_r2_f.webp",
+    "original_sha256": "a37172d19c0f68b10eed8cd7b2fd457708617f9eaa1272978cd862637fc68b57",
+    "webp_sha256": "3831cac1c860875e1efb4eee5b9faae295b8f5d515d284b8b2cc1eec8e78721f",
+    "submitted_sha256": "96ce691a0e5f29038ac15d4bc50a790b13e2fe984bcdba348d3450f457547d9e",
+    "submitted_same": true,
+    "reference_sha256": "91640d2c7401f5b96d1ebbdd8453a5ada7b016e384e2ec192dec0d909943166f"
+  }
+}

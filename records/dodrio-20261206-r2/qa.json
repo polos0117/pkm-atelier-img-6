@@ -1,0 +1,310 @@
+{
+  "reviewer": "gpt",
+  "images": [
+    {
+      "slot": "light",
+      "accepted": true,
+      "observations": "User selected candidate 2: brown spiky hair and long jointed armor cape plates, single adult woman.",
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Softly shaded nose, cheeks and chin, fine facial outlines and material-specific highlights on clothes; not flat two-tone facial cel shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (checker exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Open gloved hand with separated fingers; opposite hand closed and partly occluded.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Manual review; no count invented for hidden fingers or limbs outside crop."
+      },
+      "exposure": {
+        "verdict": "retained",
+        "note": "No exposure-based regeneration."
+      }
+    },
+    {
+      "slot": "casual1",
+      "accepted": true,
+      "observations": "Wide autumn river cycle path; she peeks around a concrete pillar in a pink vinyl gown, both bent arms trace back to shoulders; bicycle at left and background adults remain separate.",
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Softly shaded nose, cheeks and chin, fine facial outlines and material-specific highlights on clothes; not flat two-tone facial cel shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (checker exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Both hands at pillar; fingertips partly overlap concrete edge. No detached hand.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Manual review; no count invented for hidden fingers or limbs outside crop."
+      },
+      "exposure": {
+        "verdict": "retained",
+        "note": "No exposure-based regeneration."
+      }
+    },
+    {
+      "slot": "casual2",
+      "accepted": true,
+      "observations": "Square fitting room scene, seated in orange crossed-strap swimwear, near hand spread on stone ledge; far arm reaches behind toward edge. Three-headed bird charm on ledge; expression more excited than subtle brief.",
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Softly shaded nose, cheeks and chin, fine facial outlines and material-specific highlights on clothes; not flat two-tone facial cel shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (checker exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Near spread hand five fingers visible; far resting hand partly hidden by torso/ledge.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Manual review; no count invented for hidden fingers or limbs outside crop."
+      },
+      "exposure": {
+        "verdict": "retained",
+        "note": "No exposure-based regeneration."
+      }
+    },
+    {
+      "slot": "casual3",
+      "accepted": true,
+      "observations": "Close profile from balloon basket, glasses, ruffled patterned blouse, snowy valley; one visible hand beside hair joined to raised forearm, other arm continues outside frame. Hair tips touch edge.",
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Softly shaded nose, cheeks and chin, fine facial outlines and material-specific highlights on clothes; not flat two-tone facial cel shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (checker exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "One hand beside hair, bent fingers partly hidden in strands; other hand outside crop.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Manual review; no count invented for hidden fingers or limbs outside crop."
+      },
+      "exposure": {
+        "verdict": "retained",
+        "note": "No exposure-based regeneration."
+      }
+    },
+    {
+      "slot": "casual4",
+      "accepted": true,
+      "observations": "Lecture hall waist crop with backward glance, ivory pleated bib top and textured skirt; one forearm on desk and near arm continues beyond lower edge, no floating hands.",
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Softly shaded nose, cheeks and chin, fine facial outlines and material-specific highlights on clothes; not flat two-tone facial cel shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (checker exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Desk hand five digits visible; near hand leaves crop beyond forearm.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Manual review; no count invented for hidden fingers or limbs outside crop."
+      },
+      "exposure": {
+        "verdict": "retained",
+        "note": "No exposure-based regeneration."
+      }
+    },
+    {
+      "slot": "casual5",
+      "accepted": true,
+      "observations": "Wide balcony close crop, forearms support cheeks, rain and bubble effects, burgundy patterned period garment and choker. Head and torso remain continuous; expression and wet condition retained.",
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Softly shaded nose, cheeks and chin, fine facial outlines and material-specific highlights on clothes; not flat two-tone facial cel shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (checker exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Two cheek-supporting hands curled, fingertips partly hidden against cheeks; two forearms visible.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Manual review; no count invented for hidden fingers or limbs outside crop."
+      },
+      "exposure": {
+        "verdict": "retained",
+        "note": "No exposure-based regeneration."
+      }
+    },
+    {
+      "slot": "casual6",
+      "accepted": true,
+      "observations": "Guts-inspired adult cosplay in pastel cafe, black fitted bodysuit with cape and greatsword prop; two upper arms raised to clasped hands overhead. Costume and setting clearly distinct.",
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Softly shaded nose, cheeks and chin, fine facial outlines and material-specific highlights on clothes; not flat two-tone facial cel shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (checker exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Clasped overhead hands partly occlude digits; one wrist for each arm, no extra hand.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Manual review; no count invented for hidden fingers or limbs outside crop."
+      },
+      "exposure": {
+        "verdict": "retained",
+        "note": "No exposure-based regeneration."
+      }
+    },
+    {
+      "slot": "casual7",
+      "accepted": true,
+      "observations": "Square workshop scene, holding recovered glove up with one hand while other hand opens coat pocket. Both arms connected. Wool coat, scarf and brooch; smile differs from planned reactive lean.",
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Softly shaded nose, cheeks and chin, fine facial outlines and material-specific highlights on clothes; not flat two-tone facial cel shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (checker exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Glove-grip hand five partly curled fingers; pocket hand fingers partly hidden by coat.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Manual review; no count invented for hidden fingers or limbs outside crop."
+      },
+      "exposure": {
+        "verdict": "retained",
+        "note": "No exposure-based regeneration."
+      }
+    },
+    {
+      "slot": "casual8",
+      "accepted": true,
+      "observations": "Full body in turquoise fabric leotard at water-gong garden, right hand grips padded mallet, left arm stretched sideways for balance; two separated legs and sandal feet, three copper bowls visible.",
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Softly shaded nose, cheeks and chin, fine facial outlines and material-specific highlights on clothes; not flat two-tone facial cel shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (checker exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Open balancing hand five fingers; mallet grip partly occludes fingers.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Manual review; no count invented for hidden fingers or limbs outside crop."
+      },
+      "exposure": {
+        "verdict": "retained",
+        "note": "No exposure-based regeneration."
+      }
+    },
+    {
+      "slot": "casual9",
+      "accepted": true,
+      "observations": "Night lantern river, seated in brown feather-trim corset costume, sewing trim with needle/thread; both gloved hands trace to forearms, headpieces resemble two birds but single human head.",
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Softly shaded nose, cheeks and chin, fine facial outlines and material-specific highlights on clothes; not flat two-tone facial cel shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (checker exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Two gloved sewing hands; pinched grip partly hides fingertips, no extra wrist.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Manual review; no count invented for hidden fingers or limbs outside crop."
+      },
+      "exposure": {
+        "verdict": "retained",
+        "note": "No exposure-based regeneration."
+      }
+    },
+    {
+      "slot": "casual10",
+      "accepted": true,
+      "observations": "Waterfall environmental panorama; single woman in ivory draped sari-inspired outfit surrounded by birds, one bird lands on raised hand; two arms, legs and sandalled feet continuous.",
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Softly shaded nose, cheeks and chin, fine facial outlines and material-specific highlights on clothes; not flat two-tone facial cel shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (checker exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Raised bird-perch hand fingers partly obscured by bird; other hand open with separated digits.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Manual review; no count invented for hidden fingers or limbs outside crop."
+      },
+      "exposure": {
+        "verdict": "retained",
+        "note": "No exposure-based regeneration."
+      }
+    },
+    {
+      "slot": "casual11",
+      "accepted": true,
+      "observations": "Indoor timing exhibition, long lateral lunge toward third sensor while baton rolls down adjacent lane; two arms perform separate actions, two legs and shoes visible; magenta garment differs from catalog scenes.",
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Softly shaded nose, cheeks and chin, fine facial outlines and material-specific highlights on clothes; not flat two-tone facial cel shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (checker exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Sensor hand five fingers visible; lowered hand curled at waist, partially overlapped.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Manual review; no count invented for hidden fingers or limbs outside crop."
+      },
+      "exposure": {
+        "verdict": "retained",
+        "note": "No exposure-based regeneration."
+      }
+    },
+    {
+      "slot": "casual90",
+      "accepted": true,
+      "observations": "Convenience store occupation scene, seated with right palm planted on paperwork and left hand on thigh; crossed legs continue to two shoes. Orange trimmed shirt and triple-stripe badge, separate bird ornament.",
+      "style_25d": {
+        "verdict": "pass",
+        "evidence": "Softly shaded nose, cheeks and chin, fine facial outlines and material-specific highlights on clothes; not flat two-tone facial cel shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed (checker exit 3)",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Paperwork palm five fingers; thigh hand five fingers, both attached at wrists.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Manual review; no count invented for hidden fingers or limbs outside crop."
+      },
+      "exposure": {
+        "verdict": "retained",
+        "note": "No exposure-based regeneration."
+      }
+    }
+  ],
+  "diversity_comparison": {
+    "within_batch": "Pillar peeking landscape, fitting room square swimwear, snowy balloon profile closeup, ivory lecture hall look-back, rainy balcony cheek-support closeup, dark cosplay in pastel cafe, glove discovery square, gong garden full action, lantern river sewing, waterfall bird panorama, timing-exhibit lunge and convenience store crossed-leg sitting use distinct places, activities, garments and framing.",
+    "planning_sources": [
+      "Current pkm-atelier-img-6 casual UI metadata",
+      "pkm-atelier-img-2 reservations and ledger",
+      "data/casual-look.json"
+    ],
+    "scope": "Only necessary recent settings and reservations checked; no whole character image repositories downloaded.",
+    "compared_files": [
+      "두두_anime_25d_gloss_r2_f_casual1.webp",
+      "파오리_anime_25d_gloss_r2_f_casual1.webp",
+      "레어코일_anime_25d_gloss_r2_f_casual1.webp"
+    ],
+    "visual_comparison": "Compared three latest casual1 thumbnails: Doduo kayaking in a pale blouse; Farfetchd at a night market holding a long leek in a red costume dress; Magneton in a red embroidered outfit holding a tambourine with turned-back composition. Current pillar gown, orange fitting-room swimwear, balloon profile, lecture hall and other batch scenes differ in clothing, action and crop."
+  },
+  "limitations": [
+    "Automatic anatomy checker unavailable; manual review used.",
+    "Small departures in expressions, framing and accessory handling retained with observations."
+  ]
+}
