@@ -1,0 +1,210 @@
+{
+ "storage": {
+  "last": "팬텀",
+  "cards": {
+   "팬텀": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {
+     "body type": "strong and broad-shouldered with firm muscle, yet full-busted with wide rounded hips and a defined waist"
+    },
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "mildly_annoyed",
+      "scene": "",
+      "outfit": "a copper-and-ivory architectural evening playsuit: two folded silk sail panels meet in a deep sweetheart halter neckline, joined by a narrow central waist bridge to asymmetric short tulip culottes; the sides and back are open, with fully opaque fitted chest and pelvis panels and slim ankle-strap shoes. The folded sail construction and divided tulip culottes are a new design outside the catalog",
+      "custom": "",
+      "aspect": "2:3",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "mostly posed",
+       "source_influence": "strong",
+       "separates_preference": "balanced"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "time": true,
+       "light": true,
+       "spot": true,
+       "depth": true,
+       "ofam": true,
+       "item": true,
+       "expose": true,
+       "ofree": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "in_pokemon",
+      "place": "pw_route",
+      "time": "morning",
+      "light": "back",
+      "spot": "left_third",
+      "depth": "deep",
+      "ofam": "evening",
+      "item": "ev_tuxedo_jumpsuit",
+      "expose": [
+       "plunging neckline",
+       "open back"
+      ],
+      "ofree": true,
+      "posture": "lie_side",
+      "support": "side_floor",
+      "frame": "environmental",
+      "body": "front",
+      "head": "over_shoulder",
+      "camera": "high",
+      "right": "natural",
+      "left": "natural",
+      "temper": {
+       "base": "mischievous",
+       "second": "bold"
+      },
+      "reaction": {
+       "id": "mischievous.gap",
+       "sit": "familiar",
+       "lead": "base",
+       "gap": true,
+       "ko": "기분 반전 — 장난이 빗나가 손 든 채 멈춤",
+       "en": "for once the prank is on her: she has stopped dead with both hands still raised, her shoulders sagging and her lower lip pushed out",
+       "expr": "mildly_annoyed"
+      },
+      "use": ""
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Gengar (팬텀) personified, ghost / poison type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: strong and broad-shouldered with firm muscle, yet full-busted with wide rounded hips and a defined waist — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nWORLD: this scene happens inside the Pokémon world, as if she simply lives there — its towns, routes, buildings, props, light and weather show the world. Pokémon that live there may appear at their own natural scale, separate from her; no known trainers or characters, no logos, no text.\n\nSCENE (chosen):\nPlace: a route of tall grass and a dirt path between two Pokémon-world towns\nTime of day: early morning — low clean light, long soft shadows; fresh low sunlight, long cool shadows.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a copper-and-ivory architectural evening playsuit: two folded silk sail panels meet in a deep sweetheart halter neckline, joined by a narrow central waist bridge to asymmetric short tulip culottes; the sides and back are open, with fully opaque fitted chest and pelvis panels and slim ankle-strap shoes. The folded sail construction and divided tulip culottes are a new design outside the catalog\nCut: plunging neckline and open back built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nPOSTURE: lying on her left side.\nSUPPORT: she lies on her left side, her left hip and left shoulder on the ground.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body facing the camera; head turned back over her shoulder; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nREACTION: for once the prank is on her: she has stopped dead with both hands still raised, her shoulders sagging and her lower lip pushed out. Each arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\nLEGS: legs stacked as she lies — her lower left leg straight along the ground, her upper right leg resting on top of it, hips stacked one above the other, both feet together at the far end of her body, the upper knee bent a little toward the camera, in front of her body.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: mostly posed — a paused or held moment of the selected activity\nsource_influence: strong — her species is clearly recognizable through a few accessories and props in the scene, never through the outfit's colours, patterns or cut; no new armor or creature anatomy\nseparates_preference: balanced — choose either a one-piece outfit or separates to suit the scene\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.",
+ "plan": {
+  "cut": 10,
+  "treeV": 2,
+  "era": "in_pokemon",
+  "place": "pw_route",
+  "ofam": "evening",
+  "item": "ev_tuxedo_jumpsuit",
+  "garments": [
+   "jumpsuit"
+  ],
+  "ocolor": "",
+  "weather": "",
+  "time": "morning",
+  "moment": "",
+  "light": "back",
+  "spot": "left_third",
+  "depth": "deep",
+  "view": "",
+  "posture": "lie_side",
+  "support": "side_floor",
+  "frame": "environmental",
+  "body": "front",
+  "head": "over_shoulder",
+  "camera": "high",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "preset": "",
+  "poseBy": "",
+  "eventPose": "",
+  "expr": "mildly_annoyed",
+  "aspect": "2:3",
+  "ofree": true,
+  "event": "",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly posed",
+   "source_influence": "strong",
+   "separates_preference": "balanced"
+  },
+  "expose": [
+   "plunging neckline",
+   "open back"
+  ],
+  "lead": "detail",
+  "shade": "",
+  "temper": {
+   "base": "mischievous",
+   "second": "bold"
+  },
+  "reaction": {
+   "id": "mischievous.gap",
+   "sit": "familiar",
+   "lead": "base",
+   "gap": true,
+   "ko": "기분 반전 — 장난이 빗나가 손 든 채 멈춤",
+   "en": "for once the prank is on her: she has stopped dead with both hands still raised, her shoulders sagging and her lower lip pushed out",
+   "expr": "mildly_annoyed"
+  }
+ },
+ "manual_inputs": {
+  "outfit": "a copper-and-ivory architectural evening playsuit: two folded silk sail panels meet in a deep sweetheart halter neckline, joined by a narrow central waist bridge to asymmetric short tulip culottes; the sides and back are open, with fully opaque fitted chest and pelvis panels and slim ankle-strap shoes. The folded sail construction and divided tulip culottes are a new design outside the catalog"
+ },
+ "manual_why": {
+  "outfit": "옷 자유 주문에 따라 접힌 돛 패널·튤립 퀼로트 구조를 목록 밖 새 디자인으로 설계함."
+ },
+ "generation": {
+  "tool": "image_gen.imagegen",
+  "source_sha256": "ba897f9104cde89b8ac09fab365bc4db98e83994e5e16e460520922d0ba2637d",
+  "webp_sha256": "23160215cbc9536b5082f307b611bb0d5832fa0c77b6fc0884ff6e3238f070d5",
+  "reference": "팬텀_light_anime_25d_gloss_r2_f.webp",
+  "reference_sha256": "10bdca52e44e7915331a6ffe0923ccf3f2cdff5eb622854b298fcda31c94bbe3",
+  "submitted_sha256": "216bc4d70bf73aa57e87acc9f232f19f2d470562d6c182da7591207d46a873d5",
+  "submitted_same": true
+ }
+}

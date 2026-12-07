@@ -1,0 +1,114 @@
+{
+  "selected": 6,
+  "design": "gpt2",
+  "candidates": [
+    {
+      "number": 1,
+      "design": "ours1",
+      "original": "/workspace/scratch/4234a314086c/generated_images/exec-bbecbf86-050c-488d-ab00-9858f5ea2688.png",
+      "original_sha256": "4666bf9b3f505c486e1e228e41a9e619c6bbe179942268ba7c064fafbd11fa74",
+      "webp": "01-ours1.webp",
+      "webp_sha256": "37d9929945101bd17055d1a667ec47cbdc3b0ef1ccc7eb372cd8c217613789d5",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt": "light-prompt.txt",
+      "submitted_file": "candidate-1-submitted.txt",
+      "submitted_sha256": "047e921b23a0a4e158e8d75b7b44748b928c02d627402e34928a03f5bf48306d",
+      "submitted_same": true,
+      "tool": "image_gen.imagegen",
+      "reference_images": []
+    },
+    {
+      "number": 2,
+      "design": "ours1",
+      "original": "/workspace/scratch/4234a314086c/generated_images/exec-046d6580-d0f7-4739-a1f5-9a953dd28b4c.png",
+      "original_sha256": "935ae185b77d0d65f8148d327822189bcbd57d7d6dafe199aeeac22f4291f368",
+      "webp": "02-ours1.webp",
+      "webp_sha256": "11ccde4c74446c5c084e6411232b6ab0a569510ae270bee3675d54e57a486bbb",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt": "light-prompt.txt",
+      "submitted_file": "candidate-2-submitted.txt",
+      "submitted_sha256": "047e921b23a0a4e158e8d75b7b44748b928c02d627402e34928a03f5bf48306d",
+      "submitted_same": true,
+      "tool": "image_gen.imagegen",
+      "reference_images": []
+    },
+    {
+      "number": 3,
+      "design": "ours2",
+      "original": "/workspace/scratch/4234a314086c/generated_images/exec-739655e0-5a46-4f95-9f66-0f331bdd5dea.png",
+      "original_sha256": "80cf1d2e68fe0aa45acd241cca5338f7a0e0ba3682375220f818b8a6b6f88d27",
+      "webp": "03-ours2.webp",
+      "webp_sha256": "b54085d86f719e640eb61e3b65a16db593dcd3a4ee0c0b648cd10a72e7929f27",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt": "light-prompt2.txt",
+      "submitted_file": "candidate-3-submitted.txt",
+      "submitted_sha256": "60a70f69b05297002bfb497afea97d4d7084d384881b50fcbf0da2423ab853b7",
+      "submitted_same": true,
+      "tool": "image_gen.imagegen",
+      "reference_images": []
+    },
+    {
+      "number": 4,
+      "design": "ours2",
+      "original": "/workspace/scratch/4234a314086c/generated_images/exec-607f2ad2-da82-40e8-a5a6-b4912fd213d7.png",
+      "original_sha256": "3f3d5b0eaa67f8254baa43557c7db5860d3e7e8742984a325b231c9ab80e3b13",
+      "webp": "04-ours2.webp",
+      "webp_sha256": "c4d3ee3fc22e5401ebf9afc1d5441f9fb0fc03ba4d513f0e07f15afec70890cd",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt": "light-prompt2.txt",
+      "submitted_file": "candidate-4-submitted.txt",
+      "submitted_sha256": "60a70f69b05297002bfb497afea97d4d7084d384881b50fcbf0da2423ab853b7",
+      "submitted_same": true,
+      "tool": "image_gen.imagegen",
+      "reference_images": []
+    },
+    {
+      "number": 5,
+      "design": "gpt1",
+      "original": "/workspace/scratch/4234a314086c/generated_images/exec-d45e1820-c8af-4986-900e-ed7e84920f76.png",
+      "original_sha256": "02c064acc8f1ee46467eeb8d1a74c77a15ff0049278dce11587a931e3fa5be35",
+      "webp": "05-gpt1.webp",
+      "webp_sha256": "ece71f2885cc94e5b66412bbce9818252d890fad362adf0aeac361d54398e10f",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt": "light-gpt1-prompt.txt",
+      "submitted_file": "candidate-5-submitted.txt",
+      "submitted_sha256": "ec58b8ed7d4655e3a54be9388ab2d7833f37bca5ee4ecc75d654ba9a4aab9b79",
+      "submitted_same": true,
+      "tool": "image_gen.imagegen",
+      "reference_images": []
+    },
+    {
+      "number": 6,
+      "design": "gpt2",
+      "original": "/workspace/scratch/4234a314086c/generated_images/exec-11ca3a9c-9aa6-481b-9bf9-de8e67baa926.png",
+      "original_sha256": "c284f99765059202a612b4e3a0f3712ec432ee4f037769f0dd8432391a119246",
+      "webp": "06-gpt2.webp",
+      "webp_sha256": "10bdca52e44e7915331a6ffe0923ccf3f2cdff5eb622854b298fcda31c94bbe3",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt": "light-gpt2-prompt.txt",
+      "submitted_file": "candidate-6-submitted.txt",
+      "submitted_sha256": "52f59af1322713ff4bab2fd1f65afafb8a0ea55a3d1be5f817f62321b90ff506",
+      "submitted_same": true,
+      "tool": "image_gen.imagegen",
+      "reference_images": []
+    }
+  ]
+}
