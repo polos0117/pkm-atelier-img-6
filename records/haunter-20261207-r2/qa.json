@@ -1,0 +1,217 @@
+{
+  "card": "고우스트",
+  "style": "anime_25d_gloss_r2",
+  "selected_candidate": 2,
+  "reference": "고우스트_light_anime_25d_gloss_r2_f.webp",
+  "policy": "Generated results retained; no exposure-based regeneration.",
+  "anatomy_tool": "unavailable: mediapipe is not installed; tool exited 3. Visual inspection used.",
+  "cuts": {
+    "light": {
+      "style_25d": {
+        "result": "pass",
+        "evidence": "선택한 2번 얼굴의 코·볼·턱에 부드러운 입체 음영, 가는 색 윤곽선, 피부와 갑옷의 재질별 하이라이트."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe missing",
+        "arms": 2,
+        "legs": 2,
+        "hands": "팔 둘과 양손이 자연스럽게 이어짐; 펼친 손 다섯 손가락, 내린 손 일부 겹침. 등쪽 두 보조 장치는 인간 팔과 구분되는 기계 장비.",
+        "overlay_checked": false
+      },
+      "note": "User selected candidate 2; kept unchanged."
+    },
+    "casual1": {
+      "style_25d": {
+        "result": "pass",
+        "evidence": "얼굴의 코·볼·입술에 부드러운 그라데이션과 입체 음영, 가는 선과 재질별 광택이 보임."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe missing",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands have normal structure; grip-occluded digits recorded in note.",
+        "overlay_checked": false,
+        "note": "찜질방 실내에서 부러진 구두를 두 손에 나누어 든다. 손가락 일부는 구두에 가려짐. 두 어깨에서 팔이 각각 이어지고 다리는 허리 아래 프레임 밖."
+      },
+      "observed": "찜질방 실내에서 부러진 구두를 두 손에 나누어 든다. 손가락 일부는 구두에 가려짐. 두 어깨에서 팔이 각각 이어지고 다리는 허리 아래 프레임 밖."
+    },
+    "casual2": {
+      "style_25d": {
+        "result": "pass",
+        "evidence": "얼굴의 코·볼·입술에 부드러운 그라데이션과 입체 음영, 가는 선과 재질별 광택이 보임."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe missing",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands have normal structure; grip-occluded digits recorded in note.",
+        "overlay_checked": false,
+        "note": "놀이공원 간식대에서 팝콘 컵을 들고 반대 손을 벽 그림자 쪽으로 편다. 손가락은 자연스러우며 컵을 쥔 일부 손가락은 가려짐."
+      },
+      "observed": "놀이공원 간식대에서 팝콘 컵을 들고 반대 손을 벽 그림자 쪽으로 편다. 손가락은 자연스러우며 컵을 쥔 일부 손가락은 가려짐."
+    },
+    "casual3": {
+      "style_25d": {
+        "result": "pass",
+        "evidence": "얼굴의 코·볼·입술에 부드러운 그라데이션과 입체 음영, 가는 선과 재질별 광택이 보임."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe missing",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands have normal structure; grip-occluded digits recorded in note.",
+        "overlay_checked": false,
+        "note": "세탁소 춤 장면. 한 팔은 상대의 손을 잡고 프레임 밖으로 이어지며 반대 팔은 몸에 가려짐. 사각 튜튜와 포니테일형 리본, 두 갈래 땋은 머리. 상대는 장면 사건에 속한 배경 성인."
+      },
+      "observed": "세탁소 춤 장면. 한 팔은 상대의 손을 잡고 프레임 밖으로 이어지며 반대 팔은 몸에 가려짐. 사각 튜튜와 포니테일형 리본, 두 갈래 땋은 머리. 상대는 장면 사건에 속한 배경 성인."
+    },
+    "casual4": {
+      "style_25d": {
+        "result": "pass",
+        "evidence": "얼굴의 코·볼·입술에 부드러운 그라데이션과 입체 음영, 가는 선과 재질별 광택이 보임."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe missing",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands have normal structure; grip-occluded digits recorded in note.",
+        "overlay_checked": false,
+        "note": "예배당 의자에서 꽃다발을 한 손에 들고 반대 손은 무릎에 얹음. 두 팔과 다리가 몸에 이어지고 꽃다발 쥔 손가락 일부는 가려짐."
+      },
+      "observed": "예배당 의자에서 꽃다발을 한 손에 들고 반대 손은 무릎에 얹음. 두 팔과 다리가 몸에 이어지고 꽃다발 쥔 손가락 일부는 가려짐."
+    },
+    "casual5": {
+      "style_25d": {
+        "result": "pass",
+        "evidence": "얼굴의 코·볼·입술에 부드러운 그라데이션과 입체 음영, 가는 선과 재질별 광택이 보임."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe missing",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands have normal structure; grip-occluded digits recorded in note.",
+        "overlay_checked": false,
+        "note": "호숫가에서 돌아보며 한 손에 구두를 들고 다른 손은 아래로 내림. 두 팔이 어깨에 이어짐. 몸 방향과 의상 드레이프 및 어깨 노출은 선택된 연출 그대로 보존."
+      },
+      "observed": "호숫가에서 돌아보며 한 손에 구두를 들고 다른 손은 아래로 내림. 두 팔이 어깨에 이어짐. 몸 방향과 의상 드레이프 및 어깨 노출은 선택된 연출 그대로 보존."
+    },
+    "casual6": {
+      "style_25d": {
+        "result": "pass",
+        "evidence": "얼굴의 코·볼·입술에 부드러운 그라데이션과 입체 음영, 가는 선과 재질별 광택이 보임."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe missing",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands have normal structure; grip-occluded digits recorded in note.",
+        "overlay_checked": false,
+        "note": "응원석 가까운 컷. 양팔이 양쪽 어깨에서 위로 올라가고 두 손으로 각각 응원 막대를 잡음. 손가락 일부는 막대에 가려짐. 다리는 프레임 밖."
+      },
+      "observed": "응원석 가까운 컷. 양팔이 양쪽 어깨에서 위로 올라가고 두 손으로 각각 응원 막대를 잡음. 손가락 일부는 막대에 가려짐. 다리는 프레임 밖."
+    },
+    "casual7": {
+      "style_25d": {
+        "result": "pass",
+        "evidence": "얼굴의 코·볼·입술에 부드러운 그라데이션과 입체 음영, 가는 선과 재질별 광택이 보임."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe missing",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands have normal structure; grip-occluded digits recorded in note.",
+        "overlay_checked": false,
+        "note": "침대열차 거울 앞의 코스튬 장면. 두 팔이 어깨에 이어지고 한 손은 허리 뒤, 다른 손은 거울 쪽에 닿음. 거울 반사는 실제 인물과 구분됨. 발은 둘 다 보임."
+      },
+      "observed": "침대열차 거울 앞의 코스튬 장면. 두 팔이 어깨에 이어지고 한 손은 허리 뒤, 다른 손은 거울 쪽에 닿음. 거울 반사는 실제 인물과 구분됨. 발은 둘 다 보임."
+    },
+    "casual8": {
+      "style_25d": {
+        "result": "pass",
+        "evidence": "얼굴의 코·볼·입술에 부드러운 그라데이션과 입체 음영, 가는 선과 재질별 광택이 보임."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe missing",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands have normal structure; grip-occluded digits recorded in note.",
+        "overlay_checked": false,
+        "note": "가을 축제에서 오른손 손바닥 위에 호박을 띄우고 반대 손은 난간에 둠. 두 팔·두 다리가 정상 연결됨. 심사위원의 놀람이 같은 장면 안에 보임."
+      },
+      "observed": "가을 축제에서 오른손 손바닥 위에 호박을 띄우고 반대 손은 난간에 둠. 두 팔·두 다리가 정상 연결됨. 심사위원의 놀람이 같은 장면 안에 보임."
+    },
+    "casual9": {
+      "style_25d": {
+        "result": "pass",
+        "evidence": "얼굴의 코·볼·입술에 부드러운 그라데이션과 입체 음영, 가는 선과 재질별 광택이 보임."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe missing",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands have normal structure; grip-occluded digits recorded in note.",
+        "overlay_checked": false,
+        "note": "보드게임 라운지에서 한 손은 뺨, 반대 손은 허리에 둠. 두 팔과 손이 각각 어깨에 이어짐. 하체 일부는 프레임 밖."
+      },
+      "observed": "보드게임 라운지에서 한 손은 뺨, 반대 손은 허리에 둠. 두 팔과 손이 각각 어깨에 이어짐. 하체 일부는 프레임 밖."
+    },
+    "casual10": {
+      "style_25d": {
+        "result": "pass",
+        "evidence": "얼굴의 코·볼·입술에 부드러운 그라데이션과 입체 음영, 가는 선과 재질별 광택이 보임."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe missing",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands have normal structure; grip-occluded digits recorded in note.",
+        "overlay_checked": false,
+        "note": "행글라이더 출발장에서 한 손으로 작은 공을 눈 옆에 들고 반대 팔은 아래로 이어짐. 손가락 일부는 물체와 전경에 가려짐. 계획의 몸 방향보다 정면에 가까운 결과는 기록만 함."
+      },
+      "observed": "행글라이더 출발장에서 한 손으로 작은 공을 눈 옆에 들고 반대 팔은 아래로 이어짐. 손가락 일부는 물체와 전경에 가려짐. 계획의 몸 방향보다 정면에 가까운 결과는 기록만 함."
+    },
+    "casual11": {
+      "style_25d": {
+        "result": "pass",
+        "evidence": "얼굴의 코·볼·입술에 부드러운 그라데이션과 입체 음영, 가는 선과 재질별 광택이 보임."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe missing",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands have normal structure; grip-occluded digits recorded in note.",
+        "overlay_checked": false,
+        "note": "아침 테라스에서 오른손 포크와 왼손 컵을 각각 들고 접시 위 팬케이크를 띄움. 두 팔이 정상 연결되고 무릎을 모은 앉은 자세. 손가락 일부는 컵에 가려짐."
+      },
+      "observed": "아침 테라스에서 오른손 포크와 왼손 컵을 각각 들고 접시 위 팬케이크를 띄움. 두 팔이 정상 연결되고 무릎을 모은 앉은 자세. 손가락 일부는 컵에 가려짐."
+    },
+    "casual90": {
+      "style_25d": {
+        "result": "pass",
+        "evidence": "얼굴의 코·볼·입술에 부드러운 그라데이션과 입체 음영, 가는 선과 재질별 광택이 보임."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe missing",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible hands have normal structure; grip-occluded digits recorded in note.",
+        "overlay_checked": false,
+        "note": "유령의 집 배우가 의자에 앉아 작은 종이등을 두 손으로 든다. 양팔이 어깨에서 손까지 자연스럽게 이어지고 손가락 일부는 등 손잡이에 가려짐. 두 다리·두 발이 정상 연결됨."
+      },
+      "observed": "유령의 집 배우가 의자에 앉아 작은 종이등을 두 손으로 든다. 양팔이 어깨에서 손까지 자연스럽게 이어지고 손가락 일부는 등 손잡이에 가려짐. 두 다리·두 발이 정상 연결됨."
+    }
+  }
+}
