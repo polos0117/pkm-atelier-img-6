@@ -1,0 +1,203 @@
+{
+ "storage": {
+  "last": "크랩",
+  "cards": {
+   "크랩": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {},
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "playful",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "2:3",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "mostly active",
+       "source_influence": "subtle",
+       "separates_preference": "balanced"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "time": true,
+       "event": true,
+       "light": true,
+       "depth": true,
+       "view": true,
+       "ofam": true,
+       "item": true,
+       "expose": true,
+       "ofree": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "now",
+      "place": "fitting_room",
+      "time": "day_indoor",
+      "event": "tiptoe_sneak",
+      "light": "side",
+      "depth": "flat",
+      "view": "foreground",
+      "ofam": "bridal",
+      "item": "br_jumpsuit",
+      "expose": [
+       "deep V neckline",
+       "strapless top"
+      ],
+      "ofree": true,
+      "posture": "stand",
+      "support": "none",
+      "frame": "environmental",
+      "body": "rear_3q",
+      "head": "with_body",
+      "camera": "floor",
+      "temper": {
+       "base": "bold",
+       "second": "bravado"
+      },
+      "reaction": {
+       "id": "bold.ev.prank",
+       "sit": "ev.prank",
+       "lead": "base",
+       "gap": false,
+       "ko": "대놓고 · 턱 들고 어깨 폄",
+       "en": "she owns it completely, her chin up and her shoulders back, as if daring anyone to object",
+       "expr": "confident"
+      },
+      "poseBy": "event",
+      "use": ""
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Krabby (크랩) personified, water type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a boutique fitting room — a velvet curtain, a full-length mirror, a padded stool and hooks hung with clothes to try on\nEVENT — the picture is about this instant, caught mid-way: she is tiptoeing past on the very tips of her toes, shoes dangling from one hand, the other arm out for balance, holding her breath so as not to be noticed.\nTime of day: daytime indoors — bright, even light filling the room; daylight bouncing softly off pale walls.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a new opaque pearl-white silk mini dress built from two interleaved crescent panels held by a small sternum clasp, each sweeping diagonally around the body to form a narrow waist bridge above a fitted scallop-hem skirt; the curved panel edges leave the shoulders and upper back bare, with a deep curved neckline and two fixed oval openings at the side waist. Chest and pelvis stay securely covered. This interleaved crescent-bridge dress is absent from the catalog. She carries her removed shoes as the event requires.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she owns it completely, her chin up and her shoulders back, as if daring anyone to object, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: mostly active — an active mid-action moment compatible with the selected pose\nsource_influence: subtle — her species shows only as one small accessory; the outfit keeps its own colours and patterns\nseparates_preference: balanced — choose either a one-piece outfit or separates to suit the scene\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+ "plan": {
+  "cut": 11,
+  "treeV": 2,
+  "era": "now",
+  "place": "fitting_room",
+  "ofam": "bridal",
+  "item": "br_jumpsuit",
+  "garments": [
+   "jumpsuit"
+  ],
+  "ocolor": "",
+  "weather": "",
+  "time": "day_indoor",
+  "moment": "",
+  "light": "side",
+  "spot": "",
+  "depth": "flat",
+  "view": "foreground",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "rear_3q",
+  "head": "with_body",
+  "camera": "floor",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "preset": "",
+  "poseBy": "event",
+  "expr": "playful",
+  "aspect": "2:3",
+  "ofree": true,
+  "event": "tiptoe_sneak",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active",
+   "source_influence": "subtle",
+   "separates_preference": "balanced"
+  },
+  "expose": [
+   "deep V neckline",
+   "strapless top"
+  ],
+  "lead": "light",
+  "shade": "",
+  "temper": {
+   "base": "bold",
+   "second": "bravado"
+  },
+  "reaction": {
+   "id": "bold.ev.prank",
+   "sit": "ev.prank",
+   "lead": "base",
+   "gap": false,
+   "ko": "대놓고 · 턱 들고 어깨 폄",
+   "en": "she owns it completely, her chin up and her shoulders back, as if daring anyone to object",
+   "expr": "confident"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "design": "free_outfit",
+  "why": "Explicit Outfit-only free-design field filled; every other line retained.",
+  "tool": "image_gen.imagegen",
+  "source_sha256": "3699c37c3954a309c43ae2e082dde842a0bbfcf453cc2b68658a69553a84df18",
+  "submitted_sha256": "4c37cb9d7d0eb92b394a3e8e479ba0dcc2368083904cee00d18368108b047cb3",
+  "submitted_same": true,
+  "reference_sha256": "2cc43a5df1c33fc1d7a92abe76467fecf5881ff4094b9295a51227ab92aabf67",
+  "reference_candidate": 1
+ }
+}
