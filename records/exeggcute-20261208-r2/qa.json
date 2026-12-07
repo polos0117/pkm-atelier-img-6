@@ -1,0 +1,451 @@
+{
+  "reviewer": "Codex",
+  "selected_candidate": 3,
+  "generation_calls": 18,
+  "regenerated": false,
+  "anatomy_tool": "unavailable: mediapipe module not installed; original-size and enlarged hand visual review completed",
+  "comparison_sources": [
+    "붐볼 r2 light and casual1–3",
+    "찌리리공 r2 light and casual1–3",
+    "슬리퍼 r2 light and casual1–3"
+  ],
+  "diversity_comparison": "Compared images: ranch crouch/cup, rear footbath/shoes, rooftop headpiece close-up, kneeling saxophone, seated pool ukulele, leaning illusion-board prank, zipline webbing grip, reaching toward bar plants, salon face close-up, tongue drum, seated spring and juice vendor. Different settings, silhouettes and hand jobs from the three comparison characters; face identity remains the selected green bob. casual-look check passed for all 12 images.",
+  "slots": {
+    "light": {
+      "accepted": true,
+      "image_sha256": "da06b1913dd52bf4ef46d37c82d8f9c0d05d43723dbc16341f62ef68257b2f82",
+      "observations": "Green chin-length bob with two front locks; violet eyes, short rounded face; pink rigid armor, seed-shell shoulders, floating rings and long hip tassets. Full head and boots visible.",
+      "identity": {
+        "result": "match",
+        "evidence": "Same short olive-green bob/front locks, violet eyes and compact soft face as selected candidate 3; body proportions consistent."
+      },
+      "style_25d": {
+        "result": "match",
+        "evidence": "Soft blended nose, cheek and chin shading, fine coloured contours, luminous skin midtones and dimensional fabric folds."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": "2 visible or partly occluded",
+        "hands": "Both gloved hands have five articulated fingers; arms and legs connect naturally."
+      },
+      "composition": {
+        "result": "match or recorded minor variation",
+        "evidence": "full-body level three-quarter card pose"
+      },
+      "scene_action": {
+        "result": "match",
+        "evidence": "Green chin-length bob with two front locks; violet eyes, short rounded face; pink rigid armor, seed-shell shoulders, floating rings and long hip tassets. Full head and boots visible."
+      },
+      "exposure": {
+        "result": "match",
+        "evidence": "shoulders and upper thighs exposed by armor design"
+      },
+      "face_reason": "Compact rounded face, violet eyes and green bob differ from Electrode long black hair and angular brows, Voltorb blonde tied curls and narrow eyes, Hypno long blonde ponytail and tapered face. Exeggcute seed-shell motif kept as shoulders and pink palette; evolution relation to 나시 verified in data/card.json.",
+      "compared_characters": [
+        "붐볼",
+        "찌리리공",
+        "슬리퍼"
+      ],
+      "family_check": "아라리 → 나시 in current card data; human anatomy and seed motif retained"
+    },
+    "casual1": {
+      "accepted": true,
+      "image_sha256": "408076d1b39a851e6ad439d0f988ba7d14ffe8263f0938a3f2b45fe166719de8",
+      "observations": "Crouches beside ranch fence and horses, holding an empty enamel cup at eye height; wine-red jumpsuit and sheer overskirt. Left hand gathers the upper bodice edge.",
+      "identity": {
+        "result": "match",
+        "evidence": "Same short olive-green bob/front locks, violet eyes and compact soft face as selected candidate 3; body proportions consistent."
+      },
+      "style_25d": {
+        "result": "match",
+        "evidence": "Soft blended nose, cheek and chin shading, fine coloured contours, luminous skin midtones and dimensional fabric folds."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": "2 visible or partly occluded",
+        "hands": "Cup grip hides some fingers; cloth grip partially hides opposite fingertips; two elbows and bent knees trace to the body."
+      },
+      "composition": {
+        "result": "match or recorded minor variation",
+        "evidence": "side-profile crouch, feet in frame"
+      },
+      "scene_action": {
+        "result": "match",
+        "evidence": "Crouches beside ranch fence and horses, holding an empty enamel cup at eye height; wine-red jumpsuit and sheer overskirt. Left hand gathers the upper bodice edge."
+      },
+      "exposure": {
+        "result": "match",
+        "evidence": "deep front opening, bare shoulders and side waist"
+      }
+    },
+    "casual2": {
+      "accepted": true,
+      "image_sha256": "ee48f63d7196f6e89aecbad1f8cdb8403e7a366abfb24a421d4f279492fce54a",
+      "observations": "Turns back beside a steaming covered footbath, holding strappy heels; layered brown bikini and sarong, loose matching shirt.",
+      "identity": {
+        "result": "match",
+        "evidence": "Same short olive-green bob/front locks, violet eyes and compact soft face as selected candidate 3; body proportions consistent."
+      },
+      "style_25d": {
+        "result": "match",
+        "evidence": "Soft blended nose, cheek and chin shading, fine coloured contours, luminous skin midtones and dimensional fabric folds."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": "2 visible or partly occluded",
+        "hands": "One hand grips shoe straps, partly occluded; far arm falls behind side of body; no detached hand."
+      },
+      "composition": {
+        "result": "match or recorded minor variation",
+        "evidence": "rear three-quarter standing view, square crop"
+      },
+      "scene_action": {
+        "result": "match",
+        "evidence": "Turns back beside a steaming covered footbath, holding strappy heels; layered brown bikini and sarong, loose matching shirt."
+      },
+      "exposure": {
+        "result": "match",
+        "evidence": "bare back, shoulders, midriff and upper thigh"
+      }
+    },
+    "casual3": {
+      "accepted": true,
+      "image_sha256": "2035b611d9b859f6cd4385728d98fd20e15e82fc4f9c1d1f3915573708bc3d16",
+      "observations": "Close rooftop view, green front locks and pink seed-face headband; one gloved hand touches the slipping headpiece; pink laced corset.",
+      "identity": {
+        "result": "match",
+        "evidence": "Same short olive-green bob/front locks, violet eyes and compact soft face as selected candidate 3; body proportions consistent."
+      },
+      "style_25d": {
+        "result": "match",
+        "evidence": "Soft blended nose, cheek and chin shading, fine coloured contours, luminous skin midtones and dimensional fabric folds."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": "outside intended crop",
+        "hands": "Raised glove has five digits, some bent together; opposite upper arm remains attached below crop."
+      },
+      "composition": {
+        "result": "match or recorded minor variation",
+        "evidence": "chest-up front view, eyes raised toward headpiece"
+      },
+      "scene_action": {
+        "result": "match",
+        "evidence": "Close rooftop view, green front locks and pink seed-face headband; one gloved hand touches the slipping headpiece; pink laced corset."
+      },
+      "exposure": {
+        "result": "match",
+        "evidence": "bare shoulders and deep corset neckline"
+      }
+    },
+    "casual4": {
+      "accepted": true,
+      "image_sha256": "46606032f31a4d4636ff80dd0ab38c7478259f09cad6ac46aa0d7c6469f8073e",
+      "observations": "Kneels on amusement plaza tiles with saxophone at her lips; white/pink bunny leotard, lotus forms and gold details identify Lifeweaver cosplay.",
+      "identity": {
+        "result": "match",
+        "evidence": "Same short olive-green bob/front locks, violet eyes and compact soft face as selected candidate 3; body proportions consistent."
+      },
+      "style_25d": {
+        "result": "match",
+        "evidence": "Soft blended nose, cheek and chin shading, fine coloured contours, luminous skin midtones and dimensional fabric folds."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": "2 visible or partly occluded",
+        "hands": "Both five-digit hands connect through forearms to shoulders; curved fingers lie on saxophone keys. Bent knees form a consistent kneeling pose."
+      },
+      "composition": {
+        "result": "match or recorded minor variation",
+        "evidence": "frontal three-quarter kneel instead of planned side view; retained as pose variation"
+      },
+      "scene_action": {
+        "result": "match",
+        "evidence": "Kneels on amusement plaza tiles with saxophone at her lips; white/pink bunny leotard, lotus forms and gold details identify Lifeweaver cosplay."
+      },
+      "exposure": {
+        "result": "match",
+        "evidence": "bare shoulders, deep neckline, fitted leotard and tights"
+      }
+    },
+    "casual5": {
+      "accepted": true,
+      "image_sha256": "c1edabb6acd718f15077b3722d9df759b6e17161a5b3bf3461ff025be95171dc",
+      "observations": "Sits sideways on poolside bench, one hand turning ukulele tuning peg and the other supporting strings; green uniform-inspired costume with epaulettes.",
+      "identity": {
+        "result": "match",
+        "evidence": "Same short olive-green bob/front locks, violet eyes and compact soft face as selected candidate 3; body proportions consistent."
+      },
+      "style_25d": {
+        "result": "match",
+        "evidence": "Soft blended nose, cheek and chin shading, fine coloured contours, luminous skin midtones and dimensional fabric folds."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": "2 visible or partly occluded",
+        "hands": "Tuning pinch occludes fingers; opposite hand rests at soundhole with curled digits; two connected arms and bent legs."
+      },
+      "composition": {
+        "result": "match or recorded minor variation",
+        "evidence": "square three-quarter seated view"
+      },
+      "scene_action": {
+        "result": "match",
+        "evidence": "Sits sideways on poolside bench, one hand turning ukulele tuning peg and the other supporting strings; green uniform-inspired costume with epaulettes."
+      },
+      "exposure": {
+        "result": "match",
+        "evidence": "deep neckline, exposed shoulder and upper thighs"
+      }
+    },
+    "casual6": {
+      "accepted": true,
+      "image_sha256": "0a64d848f4eff5414825e7b1623135dab8efe4c038618b030c7ba5aadf43c89d",
+      "observations": "Leans shyly over science-museum illusion board; five balls float while the sixth is hidden by an inverted cup, fingertip and ring of light show the trick in progress.",
+      "identity": {
+        "result": "match",
+        "evidence": "Same short olive-green bob/front locks, violet eyes and compact soft face as selected candidate 3; body proportions consistent."
+      },
+      "style_25d": {
+        "result": "match",
+        "evidence": "Soft blended nose, cheek and chin shading, fine coloured contours, luminous skin midtones and dimensional fabric folds."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": "outside intended crop",
+        "hands": "Right hand points with index, curled digits partly occluded; left hand spans cup rim with five fingers. Both forearms join visible shoulders."
+      },
+      "composition": {
+        "result": "match or recorded minor variation",
+        "evidence": "waist-up leaning view including cause and reaction"
+      },
+      "scene_action": {
+        "result": "match",
+        "evidence": "Leans shyly over science-museum illusion board; five balls float while the sixth is hidden by an inverted cup, fingertip and ring of light show the trick in progress."
+      },
+      "exposure": {
+        "result": "match",
+        "evidence": "opaque cobalt cutout stage costume, deep neckline, open shoulders and side waist"
+      }
+    },
+    "casual7": {
+      "accepted": true,
+      "image_sha256": "48e3219c84a0b050cba2000871154fff67d5909844c5b07116994a5c64d367c5",
+      "observations": "Hunches in a zipline harness over a gorge, both hands gripping webbing; orange/cream/teal cardigan, bucket hat and slip dress.",
+      "identity": {
+        "result": "match",
+        "evidence": "Same short olive-green bob/front locks, violet eyes and compact soft face as selected candidate 3; body proportions consistent."
+      },
+      "style_25d": {
+        "result": "match",
+        "evidence": "Soft blended nose, cheek and chin shading, fine coloured contours, luminous skin midtones and dimensional fabric folds."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": "outside intended crop",
+        "hands": "Both grips show curled four fingers and thumbs around separate straps; no duplicate arms; lower body intentionally cropped."
+      },
+      "composition": {
+        "result": "match or recorded minor variation",
+        "evidence": "landscape waist-up view, figure placed right"
+      },
+      "scene_action": {
+        "result": "match",
+        "evidence": "Hunches in a zipline harness over a gorge, both hands gripping webbing; orange/cream/teal cardigan, bucket hat and slip dress."
+      },
+      "exposure": {
+        "result": "match",
+        "evidence": "open shoulders and neckline; cardigan rests around upper arms"
+      }
+    },
+    "casual8": {
+      "accepted": true,
+      "image_sha256": "873a671c711cda6018219e724b7aeb2e72ca2fc3a14ea969ae0d0872bb23aef3",
+      "observations": "Leaves on several bar plants lean toward her; one hand reaches up to a hanging vine and the other hovers over a lower leaf, with distant patrons reacting. Navy lace kebaya and yellow wrap skirt.",
+      "identity": {
+        "result": "match",
+        "evidence": "Same short olive-green bob/front locks, violet eyes and compact soft face as selected candidate 3; body proportions consistent."
+      },
+      "style_25d": {
+        "result": "match",
+        "evidence": "Soft blended nose, cheek and chin shading, fine coloured contours, luminous skin midtones and dimensional fabric folds."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": "2 visible or partly occluded",
+        "hands": "Raised hand has five spread/bent digits; lower hand has natural thumb and four fingers, with one partly overlapping; two connected legs and feet."
+      },
+      "composition": {
+        "result": "match or recorded minor variation",
+        "evidence": "full-body plant interaction, slight frontal stance variation"
+      },
+      "scene_action": {
+        "result": "match",
+        "evidence": "Leaves on several bar plants lean toward her; one hand reaches up to a hanging vine and the other hovers over a lower leaf, with distant patrons reacting. Navy lace kebaya and yellow wrap skirt."
+      },
+      "exposure": {
+        "result": "match",
+        "evidence": "deep navy neckline, bare midriff, yellow high thigh slit; chest and pelvis covered"
+      }
+    },
+    "casual9": {
+      "accepted": true,
+      "image_sha256": "aa8b48a947ff9969e1e3ccbc86ceb2b925ec97e9a4a17536282c8fc3c0105514",
+      "observations": "Hair-salon mirrors, brushes and scissors remain visible; one hand rests at cheek; washed purple denim outfit with tool pocket.",
+      "identity": {
+        "result": "match",
+        "evidence": "Same short olive-green bob/front locks, violet eyes and compact soft face as selected candidate 3; body proportions consistent."
+      },
+      "style_25d": {
+        "result": "match",
+        "evidence": "Soft blended nose, cheek and chin shading, fine coloured contours, luminous skin midtones and dimensional fabric folds."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": "outside intended crop",
+        "hands": "Near hand has five fingers with thumb partly hidden beneath cheek; opposite upper arm clearly continues below crop."
+      },
+      "composition": {
+        "result": "match or recorded minor variation",
+        "evidence": "face-close three-quarter view"
+      },
+      "scene_action": {
+        "result": "match",
+        "evidence": "Hair-salon mirrors, brushes and scissors remain visible; one hand rests at cheek; washed purple denim outfit with tool pocket."
+      },
+      "exposure": {
+        "result": "match",
+        "evidence": "low denim neckline and bare shoulders"
+      }
+    },
+    "casual10": {
+      "accepted": true,
+      "image_sha256": "5e3fe19f84bb5e4e13c7d1c40f724ba8c7e815d00f56056020c1bc98c848b152",
+      "observations": "Sits with knees together at a tongue drum in an acoustic music room; felt mallet poised above a tongue while opposite fingertips mute another, shoulders drawn inward.",
+      "identity": {
+        "result": "match",
+        "evidence": "Same short olive-green bob/front locks, violet eyes and compact soft face as selected candidate 3; body proportions consistent."
+      },
+      "style_25d": {
+        "result": "match",
+        "evidence": "Soft blended nose, cheek and chin shading, fine coloured contours, luminous skin midtones and dimensional fabric folds."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": "2 visible or partly occluded",
+        "hands": "Mallet grip hides some digits; flat damping hand has five fingers; both arms connect, knees and thighs are aligned."
+      },
+      "composition": {
+        "result": "match or recorded minor variation",
+        "evidence": "high three-quarter close view of face, hands and entire drum"
+      },
+      "scene_action": {
+        "result": "match",
+        "evidence": "Sits with knees together at a tongue drum in an acoustic music room; felt mallet poised above a tongue while opposite fingertips mute another, shoulders drawn inward."
+      },
+      "exposure": {
+        "result": "match",
+        "evidence": "aubergine folded top with deep neckline, bare shoulders and midriff; graphite skort"
+      }
+    },
+    "casual11": {
+      "accepted": true,
+      "image_sha256": "dbdc5f6eb5febddcdff2159533a0dcaf24c05a7477529d6edf61f4975a5b9e27",
+      "observations": "Perches on mossy spring ledge under a high camera with palms braced beside hips; glowing water and tiny light spirits surround her. White fan-fold bandeau and slate skort.",
+      "identity": {
+        "result": "match",
+        "evidence": "Same short olive-green bob/front locks, violet eyes and compact soft face as selected candidate 3; body proportions consistent."
+      },
+      "style_25d": {
+        "result": "match",
+        "evidence": "Soft blended nose, cheek and chin shading, fine coloured contours, luminous skin midtones and dimensional fabric folds."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": "2 visible or partly occluded",
+        "hands": "Both palms show five fingers; arms attach to shoulders, two knees and sandal-clad feet are visible."
+      },
+      "composition": {
+        "result": "match or recorded minor variation",
+        "evidence": "high-angle seated full body rather than strict top-down environmental crop; retained as framing variation"
+      },
+      "scene_action": {
+        "result": "match",
+        "evidence": "Perches on mossy spring ledge under a high camera with palms braced beside hips; glowing water and tiny light spirits surround her. White fan-fold bandeau and slate skort."
+      },
+      "exposure": {
+        "result": "match",
+        "evidence": "bare shoulders, midriff and thighs; opaque secured garments"
+      }
+    },
+    "casual90": {
+      "accepted": true,
+      "image_sha256": "082cf37733ed05750999335e5ca57b6ccd1df6c287a811448741b7eae890c816",
+      "observations": "At tropical bamboo juice stand, straw hat and floral apron over halter top and shorts; gives a thumbs-up beside blender, fruit baskets and paper umbrellas.",
+      "identity": {
+        "result": "match",
+        "evidence": "Same short olive-green bob/front locks, violet eyes and compact soft face as selected candidate 3; body proportions consistent."
+      },
+      "style_25d": {
+        "result": "match",
+        "evidence": "Soft blended nose, cheek and chin shading, fine coloured contours, luminous skin midtones and dimensional fabric folds."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": "outside intended crop",
+        "hands": "Thumbs-up hand has four folded fingers and raised thumb; hip hand has four fingers visible with thumb partly hidden. Two attached arms, lower legs outside waist crop."
+      },
+      "composition": {
+        "result": "match or recorded minor variation",
+        "evidence": "waist-up frontal vendor pose"
+      },
+      "scene_action": {
+        "result": "match",
+        "evidence": "At tropical bamboo juice stand, straw hat and floral apron over halter top and shorts; gives a thumbs-up beside blender, fruit baskets and paper umbrellas."
+      },
+      "exposure": {
+        "result": "match",
+        "evidence": "bare shoulders, apron side opening and upper thighs"
+      }
+    }
+  }
+}

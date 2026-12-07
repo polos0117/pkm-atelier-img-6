@@ -1,0 +1,200 @@
+{
+  "storage": {
+    "last": "아라리",
+    "cards": {
+      "아라리": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {},
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "focused",
+            "scene": "",
+            "outfit": "",
+            "custom": "",
+            "aspect": "2:3",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold",
+              "action_level": "balanced",
+              "source_influence": "strong",
+              "separates_preference": "prefer separates"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "time": true,
+              "light": true,
+              "spot": true,
+              "ofam": true,
+              "item": true,
+              "expose": true,
+              "ofree": true,
+              "sfree": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "right": true,
+              "left": true,
+              "expr": true,
+              "aspect": true,
+              "often": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "axes.action_level": true,
+              "axes.source_influence": true,
+              "axes.separates_preference": true
+            },
+            "era": "now",
+            "place": "boardgame_lounge",
+            "time": "day_indoor",
+            "light": "low_warm",
+            "spot": "low_small",
+            "ofam": "drape",
+            "item": "arabian_nights",
+            "expose": [
+              "sweetheart neckline",
+              "off-shoulder neckline"
+            ],
+            "ofree": true,
+            "sfree": true,
+            "posture": "sit_lean",
+            "support": "none",
+            "frame": "environmental",
+            "body": "front_3q",
+            "head": "over_shoulder",
+            "camera": "floor",
+            "right": "natural",
+            "left": "natural",
+            "often": [
+              "pastry"
+            ],
+            "temper": {
+              "base": "shy",
+              "second": "timid"
+            },
+            "use": ""
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Exeggcute (아라리) personified, grass / psychic type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: willowy and long-limbed with soft curves — a full bust, rounded hips and a slender waist — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace and time: a sunlit community music room in daytime indoors, bright even light filling the room. She is trying a circular six-note tongue drum alone in a padded rehearsal booth. Six small ovoid wooden chimes hang around its stand; a little bowl-shaped seed pendant and these six grouped props make her psychic seed motif recognizable without changing her clothes.\nEveryday action: she has just played one uncertain note and waits for its resonance, hunching her shoulders inward with timid concentration rather than performing confidently for a crowd. Her own right hand holds a short felt mallet immediately above one tongue; her own left hand lays its fingertips on another tongue to mute it. Her right forearm comes forward from the right shoulder and her left forearm from the left shoulder, both clearly visible. Her knees are together on the stool.\nOutfit: an opaque aubergine origami-fold silk top with a low angular neckline, two broad folded ribbons crossing over the upper ribs and secured into a short side waist knot, bare shoulders and a visible lower midriff; a fitted asymmetric graphite short skort with offset pleated side tabs and a diagonal wrap panel over fully opaque tailored shorts. A small keyhole at the back of the top, silver stud closures and soft charcoal slippers finish this original outfit; chest and pelvis fully covered. No armor and no creature-coloured cloth.\nComposition: a close view from slightly above and to her left, from the top of her head down through her hands and the whole drum, her face turned down in three-quarter profile toward the resonating metal. The circular six-part instrument and her guarded body action are visible together, with acoustic wall panels falling softly out of focus.\nEXPRESSION: slightly drawn brow, narrowed steady eyes, mouth firmly closed. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: strong — her species is clearly recognizable through a few accessories and props in the scene, never through the outfit's colours, patterns or cut; no new armor or creature anatomy\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "plan": {
+    "cut": 10,
+    "treeV": 2,
+    "era": "now",
+    "place": "boardgame_lounge",
+    "ofam": "drape",
+    "item": "arabian_nights",
+    "garments": [
+      "crop_top",
+      "trousers"
+    ],
+    "ocolor": "",
+    "weather": "",
+    "time": "day_indoor",
+    "moment": "",
+    "light": "low_warm",
+    "spot": "low_small",
+    "depth": "",
+    "view": "",
+    "posture": "sit_lean",
+    "support": "none",
+    "frame": "environmental",
+    "body": "front_3q",
+    "head": "over_shoulder",
+    "camera": "floor",
+    "right": "natural",
+    "left": "natural",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "preset": "",
+    "turn": "",
+    "ostyle": "",
+    "poseBy": "",
+    "eventPose": "",
+    "expr": "focused",
+    "aspect": "2:3",
+    "ofree": true,
+    "sfree": true,
+    "event": "",
+    "evkind": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "balanced",
+      "source_influence": "strong",
+      "separates_preference": "prefer separates"
+    },
+    "expose": [
+      "sweetheart neckline",
+      "off-shoulder neckline"
+    ],
+    "lead": "detail",
+    "shade": "",
+    "often": [
+      "pastry"
+    ],
+    "temper": {
+      "base": "shy",
+      "second": "timid"
+    }
+  },
+  "manual_inputs": {},
+  "manual_why": {},
+  "generation": {
+    "design": "gpt_free",
+    "free_prompt": "CHARACTER: the same woman as the attached image — Exeggcute (아라리) personified, grass / psychic type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: willowy and long-limbed with soft curves — a full bust, rounded hips and a slender waist — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace and time: a sunlit community music room in daytime indoors, bright even light filling the room. She is trying a circular six-note tongue drum alone in a padded rehearsal booth. Six small ovoid wooden chimes hang around its stand; a little bowl-shaped seed pendant and these six grouped props make her psychic seed motif recognizable without changing her clothes.\nEveryday action: she has just played one uncertain note and waits for its resonance, hunching her shoulders inward with timid concentration rather than performing confidently for a crowd. Her own right hand holds a short felt mallet immediately above one tongue; her own left hand lays its fingertips on another tongue to mute it. Her right forearm comes forward from the right shoulder and her left forearm from the left shoulder, both clearly visible. Her knees are together on the stool.\nOutfit: an opaque aubergine origami-fold silk top with a low angular neckline, two broad folded ribbons crossing over the upper ribs and secured into a short side waist knot, bare shoulders and a visible lower midriff; a fitted asymmetric graphite short skort with offset pleated side tabs and a diagonal wrap panel over fully opaque tailored shorts. A small keyhole at the back of the top, silver stud closures and soft charcoal slippers finish this original outfit; chest and pelvis fully covered. No armor and no creature-coloured cloth.\nComposition: a close view from slightly above and to her left, from the top of her head down through her hands and the whole drum, her face turned down in three-quarter profile toward the resonating metal. The circular six-part instrument and her guarded body action are visible together, with acoustic wall panels falling softly out of focus.\nEXPRESSION: slightly drawn brow, narrowed steady eyes, mouth firmly closed. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: strong — her species is clearly recognizable through a few accessories and props in the scene, never through the outfit's colours, patterns or cut; no new armor or creature anatomy\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+    "free_scope": "SCENE only",
+    "brief_sha256": "c56a2d5c8f6fecdf9a62d5026f575229ecd3277e8afb4190af750df11d71d925",
+    "reference_sha256": "da06b1913dd52bf4ef46d37c82d8f9c0d05d43723dbc16341f62ef68257b2f82",
+    "original_sha256": "5e3fe19f84bb5e4e13c7d1c40f724ba8c7e815d00f56056020c1bc98c848b152",
+    "submitted_sha256": "dda5202443872fd1c76c694ea4f2a31c8a76ea2ae59a8846658ce7e2829f17a1",
+    "submitted_same": true,
+    "tool": "image_gen",
+    "selected_candidate": null
+  }
+}
