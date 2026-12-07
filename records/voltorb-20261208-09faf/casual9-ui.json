@@ -1,0 +1,204 @@
+{
+ "storage": {
+  "last": "찌리리공",
+  "cards": {
+   "찌리리공": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {
+     "body type": "lean and toned — a slim, firm waist with softly defined vertical abs and lightly sculpted arms and shoulders, a full bust"
+    },
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "smug",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "1:1",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "mostly posed",
+       "source_influence": "balanced",
+       "separates_preference": "prefer separates"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "moment": true,
+       "light": true,
+       "ofam": true,
+       "item": true,
+       "ocolor": true,
+       "shade": true,
+       "expose": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "use": true,
+       "gaze": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "now",
+      "place": "orbit_berth",
+      "moment": "bubbles_float",
+      "light": "low_warm",
+      "ofam": "retro",
+      "item": "rt_seventies",
+      "ocolor": "tonal",
+      "shade": "tonal_green",
+      "expose": [
+       "plunging neckline",
+       "cropped hem"
+      ],
+      "posture": "float_cross",
+      "support": "zero_g",
+      "frame": "three_quarter",
+      "body": "front",
+      "head": "tilt",
+      "camera": "top",
+      "right": "prop",
+      "left": "natural",
+      "use": "pouch_sip",
+      "gaze": "camera",
+      "preset": "zg_cross_sip",
+      "turn": "front",
+      "ostyle": {
+       "layer": "stockings_garter",
+       "pattern": "floral"
+      },
+      "temper": {
+       "base": "fiery",
+       "second": "clumsy"
+      },
+      "reaction": null
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Voltorb (찌리리공) personified, electric type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: lean and toned — a slim, firm waist with softly defined vertical abs and lightly sculpted arms and shoulders, a full bust — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a square 1:1 (1024×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a narrow crew sleeping berth of an orbital space station — a sleeping bag strapped to the padded wall and a small reading light\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nSmall moment: soap bubbles drift through the air in front of her.\nOutfit: a 1970s ribbed knit top with high-waisted flared trousers and platform shoes; styled with sheer thigh-high stockings held by a lace garter belt\nOutfit colours: in layered greens — sage, olive and deep pine with a small scattered floral print, lighter and darker shades of one colour on different pieces; the tonal layering reads clearly at first glance — her own colour choice for this outfit, not her species' colours.\nCut: plunging neckline and cropped hem built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nPOSTURE: floating cross-legged in mid-air as if seated on nothing, drifting gently.\nSUPPORT: nothing holds her up — she floats free in weightlessness.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; head facing the camera straight on, both ears about equally visible; camera directly above her, looking straight down; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nPROP: with her own right hand she sips from a squeezable drink pouch through its short straw; it is all she holds.\nGAZE: she looks into the camera.\nEXPRESSION: one mouth corner lifted, lids lowered in a knowing look. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: mostly posed — a paused or held moment of the selected activity\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\nseparates_preference: prefer separates — prefer separate top and bottom unless outfit is explicitly specified\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+ "plan": {
+  "cut": 9,
+  "treeV": 2,
+  "era": "now",
+  "place": "orbit_berth",
+  "ofam": "retro",
+  "item": "rt_seventies",
+  "garments": [
+   "knit_top",
+   "trousers"
+  ],
+  "ocolor": "tonal",
+  "weather": "",
+  "time": "",
+  "moment": "bubbles_float",
+  "light": "low_warm",
+  "spot": "",
+  "depth": "",
+  "view": "",
+  "posture": "float_cross",
+  "support": "zero_g",
+  "frame": "three_quarter",
+  "body": "front",
+  "head": "tilt",
+  "camera": "top",
+  "right": "prop",
+  "left": "natural",
+  "use": "pouch_sip",
+  "legs": "",
+  "gaze": "camera",
+  "preset": "zg_cross_sip",
+  "turn": "front",
+  "ostyle": {
+   "layer": "stockings_garter",
+   "pattern": "floral"
+  },
+  "poseBy": "",
+  "eventPose": "",
+  "expr": "smug",
+  "aspect": "1:1",
+  "event": "",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly posed",
+   "source_influence": "balanced",
+   "separates_preference": "prefer separates"
+  },
+  "expose": [
+   "plunging neckline",
+   "cropped hem"
+  ],
+  "lead": "action",
+  "shade": "tonal_green",
+  "temper": {
+   "base": "fiery",
+   "second": "clumsy"
+  },
+  "reaction": null,
+  "reactionWhy": "rate"
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "tool": "image_gen",
+  "source_sha256": "e175ddb5d3fb0c9ff38cc7e965ac5a2022c3770549c2149c16de216f210db9b0",
+  "submitted_sha256": "46a79e1f71582707be476cdc359232fb4989cd4971503d94dfd6ae7bb5cf3922",
+  "submitted_same": true,
+  "reference_candidate": 3,
+  "reference": "light",
+  "reference_sha256": "7359d6de6decfc763d46961d041b7c9c39ffe2517e1215f3825b407650bb7226",
+  "reference_design": "ours2"
+ }
+}
