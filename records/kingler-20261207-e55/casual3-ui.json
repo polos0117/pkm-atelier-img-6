@@ -1,0 +1,216 @@
+{
+ "storage": {
+  "last": "킹크랩",
+  "cards": {
+   "킹크랩": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {
+     "body type": "lean and toned — a slim, firm waist with softly defined vertical abs and lightly sculpted arms and shoulders, a full bust"
+    },
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "calm",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "1:1",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "mostly active",
+       "source_influence": "subtle",
+       "separates_preference": "prefer separates"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "time": true,
+       "event": true,
+       "light": true,
+       "spot": true,
+       "depth": true,
+       "view": true,
+       "ofam": true,
+       "item": true,
+       "ocolor": true,
+       "shade": true,
+       "expose": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "now",
+      "place": "home_balcony",
+      "time": "neon",
+      "event": "lantern_release",
+      "light": "side",
+      "spot": "right_third",
+      "depth": "deep",
+      "view": "foreground",
+      "ofam": "roleplay",
+      "item": "pirate_captain",
+      "ocolor": "pop",
+      "shade": "oat_emerald",
+      "expose": [
+       "plunging neckline",
+       "cutout waist"
+      ],
+      "posture": "lean_rail",
+      "support": "none",
+      "frame": "waist_up",
+      "body": "front",
+      "head": "tilt",
+      "camera": "low",
+      "preset": "rail_sky_low",
+      "ostyle": {
+       "acc": "earrings"
+      },
+      "temper": {
+       "base": "calm",
+       "second": "clumsy"
+      },
+      "reaction": {
+       "id": "calm.any.2",
+       "sit": "ev.festive",
+       "lead": "base",
+       "gap": false,
+       "ko": "숨 고르고 어깨 내려앉음",
+       "en": "she draws one slow breath, her shoulders settling and her back straight, perfectly composed",
+       "expr": "calm"
+      },
+      "poseBy": "event",
+      "use": ""
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Kingler (킹크랩) personified, water type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: lean and toned — a slim, firm waist with softly defined vertical abs and lightly sculpted arms and shoulders, a full bust — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a square 1:1 (1024×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image. Both shoulders and upper arms show and run on past the edge — never an armless torso.\n\nSCENE (chosen):\nPlace: a small balcony with potted plants, a railing and the city beyond\nEVENT — the picture is about this instant, caught mid-way: she is letting a glowing paper lantern rise from her hands into the night sky, her arms still lifted after it, dozens of other lanterns already drifting up around her.\nTime of day: night under neon and signage light, coloured reflections.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a pirate captain party costume — a cropped brocade coat over a cinched waist, a tricorn hat and tall boots; styled with delicate drop earrings\nOutfit colours: mostly oatmeal beige with one emerald-green piece or trim; the single accent piece stands out clearly at first glance — her own colour choice for this outfit, not her species' colours.\nCut: plunging neckline and cutout waist built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nACTION: she is caught in the middle of the event, not posing for anyone — her hands, shoulders and gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her.\nREACTION: she draws one slow breath, her shoulders settling and her back straight, perfectly composed, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — more shoulder, neckline and upper-back exposure inside the crop; cover the chest\naction_level: mostly active — an active mid-action moment compatible with the selected pose\nsource_influence: subtle — her species shows only as one small accessory; the outfit keeps its own colours and patterns\nseparates_preference: prefer separates — prefer separate top and bottom unless outfit is explicitly specified\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; the part of that outfit inside the crop must read at first glance in its own colours. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+ "plan": {
+  "cut": 3,
+  "treeV": 2,
+  "era": "now",
+  "place": "home_balcony",
+  "ofam": "roleplay",
+  "item": "pirate_captain",
+  "garments": [
+   "coat"
+  ],
+  "ocolor": "pop",
+  "weather": "",
+  "time": "neon",
+  "moment": "",
+  "light": "side",
+  "spot": "right_third",
+  "depth": "deep",
+  "view": "foreground",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "low",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "preset": "rail_sky_low",
+  "turn": "",
+  "ostyle": {
+   "acc": "earrings"
+  },
+  "poseBy": "event",
+  "expr": "calm",
+  "aspect": "1:1",
+  "event": "lantern_release",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active",
+   "source_influence": "subtle",
+   "separates_preference": "prefer separates"
+  },
+  "expose": [
+   "plunging neckline",
+   "cutout waist"
+  ],
+  "lead": "place",
+  "shade": "oat_emerald",
+  "temper": {
+   "base": "calm",
+   "second": "clumsy"
+  },
+  "reaction": {
+   "id": "calm.any.2",
+   "sit": "ev.festive",
+   "lead": "base",
+   "gap": false,
+   "ko": "숨 고르고 어깨 내려앉음",
+   "en": "she draws one slow breath, her shoulders settling and her back straight, perfectly composed",
+   "expr": "calm"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "tool": "image_gen",
+  "source_sha256": "b50c215d2c033d09f612b8e7cce5de41212f5b3d9183c3a630fe820134677de8",
+  "submitted_sha256": "553eea832f52ae1ab225b633cbcf3f9c75f95702a46533b0f7b768c56dbff33b",
+  "submitted_same": true,
+  "reference_candidate": 5,
+  "reference": "light",
+  "reference_sha256": "eacc4096a890ceec5cc4a8b67aa9d9c89968c38492583ea4878a6b10efa5eb52",
+  "reference_design": "gpt1"
+ }
+}
