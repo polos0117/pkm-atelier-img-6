@@ -1,0 +1,203 @@
+{
+  "storage": {
+    "last": "질뻐기",
+    "cards": {
+      "질뻐기": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {
+          "body type": "voluptuous, generously curved at bust, hips and thighs"
+        },
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "half_smile",
+            "scene": "",
+            "outfit": "",
+            "custom": "",
+            "aspect": "2:3",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold",
+              "action_level": "mostly posed",
+              "source_influence": "subtle",
+              "separates_preference": "balanced"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "time": true,
+              "moment": true,
+              "depth": true,
+              "ofam": true,
+              "item": true,
+              "ocolor": true,
+              "shade": true,
+              "expose": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "right": true,
+              "left": true,
+              "legs": true,
+              "gaze": true,
+              "expr": true,
+              "aspect": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "axes.action_level": true,
+              "axes.source_influence": true,
+              "axes.separates_preference": true
+            },
+            "era": "now",
+            "place": "home_kitchen",
+            "time": "noon",
+            "moment": "robe_pool",
+            "depth": "layered",
+            "ofam": "swimwear",
+            "item": "sw_dive_zip_high",
+            "ocolor": "yellow",
+            "shade": "butter",
+            "expose": [
+              "plunging neckline",
+              "bare midriff"
+            ],
+            "posture": "stand_arch",
+            "support": "none",
+            "frame": "full_body",
+            "body": "front_3q",
+            "head": "tilt",
+            "camera": "worm",
+            "right": "hip",
+            "left": "down",
+            "legs": "pinup_knee",
+            "gaze": "camera",
+            "preset": "worm_arch",
+            "turn": "left",
+            "ostyle": {
+              "material": "textured_swim",
+              "pattern": "stripe"
+            },
+            "temper": {
+              "base": "aloof",
+              "second": "clumsy"
+            },
+            "reaction": null,
+            "use": ""
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Muk (질뻐기) personified, poison type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: voluptuous, generously curved at bust, hips and thighs — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: her home kitchen with a counter, open shelves and hanging pans\nTime of day: midday — bright even light; a bright square of sunlight from the window on the floor.\nSmall moment: a silky robe lies slipped down in a soft pool around her feet.\nOutfit: a sleek high-neck sleeveless swimsuit with a front zip and a high-cut leg; styled with a textured crinkle swim fabric\nOutfit colours: soft butter yellow with a crisp narrow stripe in a lighter tone — her own colour choice for this outfit, not her species' colours.\nCut: plunging neckline and bare midriff built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nPOSTURE: standing with her back gently arched and her weight shifted onto one hip, shoulders eased back.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters, her chest angled toward the left of the frame; head tilted slightly, her face turned a little toward the left of the frame; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; a second space shows beyond her through an opening — a door, an arch or a window; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests on her hip — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left arm hangs relaxed at her side.\nLEGS: weight on one leg, the other knee bent softly inward with that heel lifted.\nGAZE: she looks into the camera.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: mostly posed — a paused or held moment of the selected activity\nsource_influence: subtle — her species shows only as one small accessory; the outfit keeps its own colours and patterns\nseparates_preference: balanced — choose either a one-piece outfit or separates to suit the scene\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.",
+  "plan": {
+    "cut": 5,
+    "treeV": 2,
+    "era": "now",
+    "place": "home_kitchen",
+    "ofam": "swimwear",
+    "item": "sw_dive_zip_high",
+    "garments": [
+      "swimsuit"
+    ],
+    "ocolor": "yellow",
+    "weather": "",
+    "time": "noon",
+    "moment": "robe_pool",
+    "light": "",
+    "spot": "",
+    "depth": "layered",
+    "view": "",
+    "posture": "stand_arch",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "worm",
+    "right": "hip",
+    "left": "down",
+    "use": "",
+    "legs": "pinup_knee",
+    "gaze": "camera",
+    "preset": "worm_arch",
+    "turn": "left",
+    "ostyle": {
+      "material": "textured_swim",
+      "pattern": "stripe"
+    },
+    "expr": "half_smile",
+    "aspect": "2:3",
+    "event": "",
+    "evkind": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly posed",
+      "source_influence": "subtle",
+      "separates_preference": "balanced"
+    },
+    "expose": [
+      "plunging neckline",
+      "bare midriff"
+    ],
+    "lead": "detail",
+    "shade": "butter",
+    "temper": {
+      "base": "aloof",
+      "second": "clumsy"
+    },
+    "reaction": null,
+    "reactionWhy": "rate"
+  },
+  "manual_inputs": {},
+  "manual_why": {},
+  "generation": {
+    "tool": "built-in image_gen",
+    "reference_sha256": "d1a8ce23ade7c9a85dc78a62c40342a271b4d134cc0ae7de73bb428744742c63",
+    "reference_file": "질뻐기_light_anime_25d_gloss_r2_f.webp",
+    "selected_design": "ours2",
+    "original_sha256": "ab956d2b49d319ddc2618e0f59217930552d85cc1b7bd871e8e0d3f2f39eede8",
+    "submitted_sha256": "30b1e02590d29d2d551fb3b66588f4014538200aa3cf8af6ade09e32b049ce21",
+    "submitted_same": true
+  }
+}

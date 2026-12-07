@@ -1,0 +1,217 @@
+{
+  "storage": {
+    "last": "질뻐기",
+    "cards": {
+      "질뻐기": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {
+          "body type": "voluptuous, generously curved at bust, hips and thighs"
+        },
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "flustered",
+            "scene": "",
+            "outfit": "",
+            "custom": "",
+            "aspect": "1:1",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold",
+              "action_level": "mostly posed",
+              "source_influence": "strong",
+              "separates_preference": "balanced"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "spot": true,
+              "ofam": true,
+              "item": true,
+              "ocolor": true,
+              "shade": true,
+              "expose": true,
+              "situ": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "right": true,
+              "left": true,
+              "gaze": true,
+              "expr": true,
+              "aspect": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "axes.action_level": true,
+              "axes.source_influence": true,
+              "axes.separates_preference": true
+            },
+            "era": "fantasy",
+            "place": "spirit_spring",
+            "spot": "right_third",
+            "ofam": "editorial",
+            "item": "retro_jumpsuit",
+            "ocolor": "brown",
+            "shade": "khaki",
+            "expose": [
+              "plunging neckline",
+              "backless"
+            ],
+            "situ": "undone",
+            "posture": "stand",
+            "support": "none",
+            "frame": "three_quarter",
+            "body": "front_3q",
+            "head": "turn_side",
+            "camera": "low",
+            "right": "rune_draw",
+            "left": "natural",
+            "gaze": "screen_right",
+            "preset": "mg_rune",
+            "turn": "right",
+            "ostyle": {
+              "material": "sheer_layer",
+              "acc": "hair_ribbon",
+              "pattern": "plain"
+            },
+            "temper": {
+              "base": "aloof",
+              "second": "clumsy"
+            },
+            "reaction": {
+              "id": "clumsy.familiar.1",
+              "sit": "familiar",
+              "lead": "second",
+              "gap": false,
+              "ko": "팔꿈치로 툭 · 손 뻗어 잡음",
+              "en": "her elbow has just knocked her own things askew and her left hand flies out to catch them",
+              "expr": "flustered"
+            },
+            "use": ""
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Muk (질뻐기) personified, poison type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: voluptuous, generously curved at bust, hips and thighs — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a square 1:1 (1024×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSETTING: a stylised stage, editorial or fantasy set, not bound to a real year — still one real adult woman in a believable space.\n\nSCENE (chosen):\nPlace: a clear spring glowing with soft blue light in a mossy grotto, tiny spirit creatures of light hovering over the water\nOutfit: a sleek retro-futurist jumpsuit with vintage trim; styled with a translucent chiffon overlayer and a silk ribbon tied in her hair\nOutfit colours: muted khaki — her own colour choice for this outfit, not her species' colours.\nCut: plunging neckline and backless built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nSituation: right now — she wears her top half undone — the zip or the top buttons open much lower than usual, so the neckline falls open over her collarbones and the inner curve of her chest, the loose edges slipping apart.\nPOSTURE: standing.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the right of the frame; head turned so the tip of her nose points toward the right of the frame; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right fingertip drawing a trail of glowing runes in the air — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nREACTION: her elbow has just knocked her own things askew and her left hand flies out to catch them. Her left arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: mostly posed — a paused or held moment of the selected activity\nsource_influence: strong — her species is clearly recognizable through a few accessories and props in the scene, never through the outfit's colours, patterns or cut; no new armor or creature anatomy\nseparates_preference: balanced — choose either a one-piece outfit or separates to suit the scene\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.",
+  "plan": {
+    "cut": 8,
+    "treeV": 2,
+    "era": "fantasy",
+    "place": "spirit_spring",
+    "ofam": "editorial",
+    "item": "retro_jumpsuit",
+    "garments": [
+      "jumpsuit"
+    ],
+    "ocolor": "brown",
+    "weather": "",
+    "time": "",
+    "moment": "",
+    "light": "",
+    "spot": "right_third",
+    "depth": "",
+    "view": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "front_3q",
+    "head": "turn_side",
+    "camera": "low",
+    "right": "rune_draw",
+    "left": "natural",
+    "use": "",
+    "legs": "",
+    "gaze": "screen_right",
+    "preset": "mg_rune",
+    "turn": "right",
+    "ostyle": {
+      "material": "sheer_layer",
+      "acc": "hair_ribbon",
+      "pattern": "plain"
+    },
+    "expr": "flustered",
+    "aspect": "1:1",
+    "situ": "undone",
+    "event": "",
+    "evkind": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly posed",
+      "source_influence": "strong",
+      "separates_preference": "balanced"
+    },
+    "expose": [
+      "plunging neckline",
+      "backless"
+    ],
+    "lead": "light",
+    "shade": "khaki",
+    "temper": {
+      "base": "aloof",
+      "second": "clumsy"
+    },
+    "reaction": {
+      "id": "clumsy.familiar.1",
+      "sit": "familiar",
+      "lead": "second",
+      "gap": false,
+      "ko": "팔꿈치로 툭 · 손 뻗어 잡음",
+      "en": "her elbow has just knocked her own things askew and her left hand flies out to catch them",
+      "expr": "flustered"
+    }
+  },
+  "manual_inputs": {},
+  "manual_why": {},
+  "generation": {
+    "tool": "built-in image_gen",
+    "reference_sha256": "d1a8ce23ade7c9a85dc78a62c40342a271b4d134cc0ae7de73bb428744742c63",
+    "reference_file": "질뻐기_light_anime_25d_gloss_r2_f.webp",
+    "selected_design": "ours2",
+    "original_sha256": "f1234e7e6c4bfff8e61e4c8c122e9a2d05938394173a9dc353f21911071cbbfa",
+    "submitted_sha256": "b149a4ec7f26fb2ef15b7c6026af7306e570995d0cb09f2069492ff1c8c2ed18",
+    "submitted_same": true
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "card": "질뻐기",
+  "selected_mecha": 3,
+  "images": [
+    {
+      "slot": "light",
+      "accepted": true,
+      "user_selection": 3,
+      "observations": "선택한 3번 그대로. 검정 물방울 끝 머리, 안테나 한 쌍과 보라 경장. 지정 외 허벅지 일부 노출은 사용자 선택 결과 그대로 보존.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; exit 3",
+        "arms": 2,
+        "legs": 2,
+        "hands": "양손 장갑 다섯 손가락으로 보임",
+        "issue": "ok",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "코·입술·광대의 부드러운 음영과 머리 가닥, 장갑의 두께·반사광"
+      }
+    },
+    {
+      "slot": "casual1",
+      "accepted": true,
+      "observations": "별빛 무대에 옆으로 기대 누운 검정 슬립과 열린 코트, 뒤 3/4 전신. 두 다리와 샌들, 가까운 손 다섯, 먼 손 일부 가려짐.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; exit 3",
+        "arms": 2,
+        "legs": 2,
+        "hands": "별빛 무대에 옆으로 기대 누운 검정 슬립과 열린 코트, 뒤 3/4 전신. 두 다리와 샌들, 가까운 손 다섯, 먼 손 일부 가려짐.",
+        "issue": "ok",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "얼굴의 부드러운 코·입술 음영, 가닥별 머리와 재질별 반사광 유지"
+      },
+      "regenerated": false
+    },
+    {
+      "slot": "casual2",
+      "accepted": true,
+      "observations": "가을 정원의 돌턱에 앉아 뒤돌아봄. 살구색 교차 빕과 녹색 테리 쇼츠. 가까운 손 다섯, 먼 손 가장자리 일부만 보임; 두 허벅지 연결.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; exit 3",
+        "arms": 2,
+        "legs": "cropped or occluded",
+        "hands": "가을 정원의 돌턱에 앉아 뒤돌아봄. 살구색 교차 빕과 녹색 테리 쇼츠. 가까운 손 다섯, 먼 손 가장자리 일부만 보임; 두 허벅지 연결.",
+        "issue": "ok",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "얼굴의 부드러운 코·입술 음영, 가닥별 머리와 재질별 반사광 유지"
+      },
+      "regenerated": false
+    },
+    {
+      "slot": "casual3",
+      "accepted": true,
+      "observations": "e스포츠 경기장 배경의 옆얼굴 근접. 귀 옆 머리를 만지는 손은 일부 가려짐. 프레임 밖 다리·먼 손 확인 불가.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; exit 3",
+        "arms": "visible shoulder/arm connections reviewed; cropped parts not counted",
+        "legs": "cropped or occluded",
+        "hands": "e스포츠 경기장 배경의 옆얼굴 근접. 귀 옆 머리를 만지는 손은 일부 가려짐. 프레임 밖 다리·먼 손 확인 불가.",
+        "issue": "ok",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "얼굴의 부드러운 코·입술 음영, 가닥별 머리와 재질별 반사광 유지"
+      },
+      "regenerated": false
+    },
+    {
+      "slot": "casual4",
+      "accepted": true,
+      "observations": "우주 수면칸에서 한 손을 펴 인사, 은회색 카프탄과 뜬 잔. 편 손 다섯, 아래 손 다섯, 양어깨에서 팔 연결; 하체 크롭.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; exit 3",
+        "arms": 2,
+        "legs": "cropped or occluded",
+        "hands": "우주 수면칸에서 한 손을 펴 인사, 은회색 카프탄과 뜬 잔. 편 손 다섯, 아래 손 다섯, 양어깨에서 팔 연결; 하체 크롭.",
+        "issue": "ok",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "얼굴의 부드러운 코·입술 음영, 가닥별 머리와 재질별 반사광 유지"
+      },
+      "regenerated": false
+    },
+    {
+      "slot": "casual5",
+      "accepted": true,
+      "observations": "주방의 버터옐로 지퍼 수영복 전신. 허리 손 다섯, 내려둔 손 일부 가려짐, 두 다리와 발가락 연결 확인.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; exit 3",
+        "arms": 2,
+        "legs": 2,
+        "hands": "주방의 버터옐로 지퍼 수영복 전신. 허리 손 다섯, 내려둔 손 일부 가려짐, 두 다리와 발가락 연결 확인.",
+        "issue": "ok",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "얼굴의 부드러운 코·입술 음영, 가닥별 머리와 재질별 반사광 유지"
+      },
+      "regenerated": false
+    },
+    {
+      "slot": "casual6",
+      "accepted": true,
+      "observations": "스튜디오에서 얼음컵을 뺨에 댄 피크 바니 코스프레. 계획의 엎드림·두 손 턱괴기 대신 상체 근접과 컵으로 나옴. 보이는 컵 쥔 손 그립으로 일부 가려짐, 먼 팔은 프레임 밖. 재생성하지 않고 기록.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; exit 3",
+        "arms": "visible shoulder/arm connections reviewed; cropped parts not counted",
+        "legs": "cropped or occluded",
+        "hands": "스튜디오에서 얼음컵을 뺨에 댄 피크 바니 코스프레. 계획의 엎드림·두 손 턱괴기 대신 상체 근접과 컵으로 나옴. 보이는 컵 쥔 손 그립으로 일부 가려짐, 먼 팔은 프레임 밖. 재생성하지 않고 기록.",
+        "issue": "ok",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "얼굴의 부드러운 코·입술 음영, 가닥별 머리와 재질별 반사광 유지"
+      },
+      "regenerated": false
+    },
+    {
+      "slot": "casual7",
+      "accepted": true,
+      "observations": "눈 덮인 캠프장에 앉아 돌아보는 질뻐기 크롭 코스튬. 가까운 팔과 손 다섯, 먼 팔과 다리는 크롭·가림.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; exit 3",
+        "arms": "visible shoulder/arm connections reviewed; cropped parts not counted",
+        "legs": "cropped or occluded",
+        "hands": "눈 덮인 캠프장에 앉아 돌아보는 질뻐기 크롭 코스튬. 가까운 팔과 손 다섯, 먼 팔과 다리는 크롭·가림.",
+        "issue": "ok",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "얼굴의 부드러운 코·입술 음영, 가닥별 머리와 재질별 반사광 유지"
+      },
+      "regenerated": false
+    },
+    {
+      "slot": "casual8",
+      "accepted": true,
+      "observations": "정령 샘의 카키 점프수트, 한 손으로 룬을 그리며 다른 손을 폄. 양팔 연결과 손 각 다섯, 하체 크롭. 장면 속 떠 있는 책과 병.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; exit 3",
+        "arms": 2,
+        "legs": "cropped or occluded",
+        "hands": "정령 샘의 카키 점프수트, 한 손으로 룬을 그리며 다른 손을 폄. 양팔 연결과 손 각 다섯, 하체 크롭. 장면 속 떠 있는 책과 병.",
+        "issue": "ok",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "얼굴의 부드러운 코·입술 음영, 가닥별 머리와 재질별 반사광 유지"
+      },
+      "regenerated": false
+    },
+    {
+      "slot": "casual9",
+      "accepted": true,
+      "observations": "떡가게에서 양손 젓가락과 종이접시 사이로 떡이 늘어진 순간. 양팔 각각 자연스럽게 연결. 젓가락 쥔 손·접시 받친 손 일부 가려짐. 과자와 장식 분리.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; exit 3",
+        "arms": 2,
+        "legs": "cropped or occluded",
+        "hands": "떡가게에서 양손 젓가락과 종이접시 사이로 떡이 늘어진 순간. 양팔 각각 자연스럽게 연결. 젓가락 쥔 손·접시 받친 손 일부 가려짐. 과자와 장식 분리.",
+        "issue": "ok",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "얼굴의 부드러운 코·입술 음영, 가닥별 머리와 재질별 반사광 유지"
+      },
+      "regenerated": false
+    },
+    {
+      "slot": "casual10",
+      "accepted": true,
+      "observations": "네온 수족관 낮은 창에 쪼그려 앉아 문어를 봄. 유리 위 손과 무릎 위 손 각각 다섯, 두 팔과 접힌 두 다리·발 연결. 문어는 유리 뒤 별도.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; exit 3",
+        "arms": 2,
+        "legs": 2,
+        "hands": "네온 수족관 낮은 창에 쪼그려 앉아 문어를 봄. 유리 위 손과 무릎 위 손 각각 다섯, 두 팔과 접힌 두 다리·발 연결. 문어는 유리 뒤 별도.",
+        "issue": "ok",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "얼굴의 부드러운 코·입술 음영, 가닥별 머리와 재질별 반사광 유지"
+      },
+      "regenerated": false
+    },
+    {
+      "slot": "casual11",
+      "accepted": true,
+      "observations": "대회 무대 조리대의 터콰이즈 제복풍. 높은 시점과 넓은 배경, 숟가락으로 맛보고 냄비를 저음. 계획의 앉기 대신 서기로 표현됨. 양손 그립 일부 가려짐, 양다리 확인.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; exit 3",
+        "arms": 2,
+        "legs": 2,
+        "hands": "대회 무대 조리대의 터콰이즈 제복풍. 높은 시점과 넓은 배경, 숟가락으로 맛보고 냄비를 저음. 계획의 앉기 대신 서기로 표현됨. 양손 그립 일부 가려짐, 양다리 확인.",
+        "issue": "ok",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "얼굴의 부드러운 코·입술 음영, 가닥별 머리와 재질별 반사광 유지"
+      },
+      "regenerated": false
+    },
+    {
+      "slot": "casual90",
+      "accepted": true,
+      "observations": "카센터 정비 대장이 의자에 앉아 양손 소켓렌치로 볼트를 조임. 팔 둘·다리 둘 연결, 두 손 그립으로 손가락 일부 가려짐. 보라 띠 공구벨트와 커버올.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; exit 3",
+        "arms": 2,
+        "legs": 2,
+        "hands": "카센터 정비 대장이 의자에 앉아 양손 소켓렌치로 볼트를 조임. 팔 둘·다리 둘 연결, 두 손 그립으로 손가락 일부 가려짐. 보라 띠 공구벨트와 커버올.",
+        "issue": "ok",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "얼굴의 부드러운 코·입술 음영, 가닥별 머리와 재질별 반사광 유지"
+      },
+      "regenerated": false
+    }
+  ],
+  "regeneration_count": 0,
+  "exposure_censorship_regeneration": false,
+  "notes": "사소한 자세·소품 차이는 기록하고 생성 결과 보존. 자동 인체 검사기는 미설치로 실행 불가, 육안 검수."
+}
