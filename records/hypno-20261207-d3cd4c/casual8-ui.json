@@ -1,0 +1,203 @@
+{
+ "storage": {
+  "last": "슬리퍼",
+  "cards": {
+   "슬리퍼": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {
+     "body type": "willowy and long-limbed with soft curves — a full bust, rounded hips and a slender waist"
+    },
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "half_smile",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "2:3",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "balanced",
+       "source_influence": "subtle",
+       "separates_preference": "balanced"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "time": true,
+       "evkind": true,
+       "light": true,
+       "ofam": true,
+       "item": true,
+       "expose": true,
+       "ofree": true,
+       "sfree": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "use": true,
+       "legs": true,
+       "gaze": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "now",
+      "place": "museum_workshop",
+      "time": "dawn",
+      "evkind": "work_moment",
+      "light": "two_tone",
+      "ofam": "drape",
+      "item": "egyptian_linen",
+      "expose": [
+       "plunging neckline",
+       "backless"
+      ],
+      "ofree": true,
+      "sfree": true,
+      "posture": "squat",
+      "support": "none",
+      "frame": "full_body",
+      "body": "front",
+      "head": "tilt",
+      "camera": "high",
+      "right": "prop",
+      "left": "lap",
+      "use": "gun_fill",
+      "legs": "squat_heels",
+      "gaze": "at_prop",
+      "preset": "squat_prop",
+      "temper": {
+       "base": "calm",
+       "second": "mischievous"
+      }
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Hypno (슬리퍼) personified, psychic type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: willowy and long-limbed with soft curves — a full bust, rounded hips and a slender waist — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace and event: a small public planetarium at dawn, pale blue sky through its tall entry windows. At the end of her overnight star show, the presenter has accidentally lulled the last three adult visitors to sleep together while demonstrating her pendulum; their relaxed heads have just drooped in their distant seats. She notices, calmly bends her knees and reaches one hand toward the large blank master-light switch to wake the room, while continuing the tiny pendulum swing with the other hand. A few soft concentric magenta light rings fade above her wrist. This accidental end-of-shift hypnotic lull is the event, shown with its cause and the sleepy audience reaction together; the visitors are small, naturally seated background adults, never posing beside her.\nOutfit: an original planetarium-presenter event costume, an opaque ink-blue crescent-lapel bandeau with two diagonal origami-fold straps passing around the shoulders, linked at one side by a narrow sculpted ribbon bridge to a fitted ivory tulip mini skirt; a tiny star-shaped collar tab. Bare shoulders, upper back and side waist are intentional fixed openings; chest and pelvis securely covered. This crescent-lapel origami-strap two-piece and ribbon bridge construction is absent from the catalog.\nPose and arms: she stands side-on with her knees lightly bent, leaning across the aisle toward the switch. Her left upper arm extends visibly from her left shoulder to the switch, left hand open and reaching for it; her right elbow bends beside her ribs, right forearm held forward and right hand pinching the chain of a small circular pendulum. Neither arm goes behind her back. Her calm mischievous manner reads in the small deliberate squat and sly mouth corner, as if she has only just admitted the prank.\nComposition: a wide environmental view from the front-left, complete head and feet visible, her long body diagonal across the near aisle; both hands, pendulum, light switch and three distant dozing adults are readable. Dome stars, empty foreground seats and the first dawn light establish the space. One tiny Hypno key charm hangs on the empty presenter stool; no creature costume, no armor.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: subtle — her species shows only as one small accessory; the outfit keeps its own colours and patterns\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+ "plan": {
+  "cut": 8,
+  "treeV": 2,
+  "era": "now",
+  "place": "museum_workshop",
+  "ofam": "drape",
+  "item": "egyptian_linen",
+  "garments": [
+   "dress",
+   "slip"
+  ],
+  "ocolor": "",
+  "weather": "",
+  "time": "dawn",
+  "moment": "",
+  "light": "two_tone",
+  "spot": "",
+  "depth": "",
+  "view": "",
+  "posture": "squat",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front",
+  "head": "tilt",
+  "camera": "high",
+  "right": "prop",
+  "left": "lap",
+  "use": "gun_fill",
+  "legs": "squat_heels",
+  "gaze": "at_prop",
+  "preset": "squat_prop",
+  "turn": "",
+  "ostyle": "",
+  "poseBy": "",
+  "eventPose": "",
+  "expr": "half_smile",
+  "aspect": "2:3",
+  "ofree": true,
+  "sfree": true,
+  "event": "",
+  "evkind": "work_moment",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "balanced",
+   "source_influence": "subtle",
+   "separates_preference": "balanced"
+  },
+  "expose": [
+   "plunging neckline",
+   "backless"
+  ],
+  "lead": "detail",
+  "shade": "",
+  "temper": {
+   "base": "calm",
+   "second": "mischievous"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "design": "gpt_free",
+  "free_prompt": "CHARACTER: the same woman as the attached image — Hypno (슬리퍼) personified, psychic type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: willowy and long-limbed with soft curves — a full bust, rounded hips and a slender waist — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace and event: a small public planetarium at dawn, pale blue sky through its tall entry windows. At the end of her overnight star show, the presenter has accidentally lulled the last three adult visitors to sleep together while demonstrating her pendulum; their relaxed heads have just drooped in their distant seats. She notices, calmly bends her knees and reaches one hand toward the large blank master-light switch to wake the room, while continuing the tiny pendulum swing with the other hand. A few soft concentric magenta light rings fade above her wrist. This accidental end-of-shift hypnotic lull is the event, shown with its cause and the sleepy audience reaction together; the visitors are small, naturally seated background adults, never posing beside her.\nOutfit: an original planetarium-presenter event costume, an opaque ink-blue crescent-lapel bandeau with two diagonal origami-fold straps passing around the shoulders, linked at one side by a narrow sculpted ribbon bridge to a fitted ivory tulip mini skirt; a tiny star-shaped collar tab. Bare shoulders, upper back and side waist are intentional fixed openings; chest and pelvis securely covered. This crescent-lapel origami-strap two-piece and ribbon bridge construction is absent from the catalog.\nPose and arms: she stands side-on with her knees lightly bent, leaning across the aisle toward the switch. Her left upper arm extends visibly from her left shoulder to the switch, left hand open and reaching for it; her right elbow bends beside her ribs, right forearm held forward and right hand pinching the chain of a small circular pendulum. Neither arm goes behind her back. Her calm mischievous manner reads in the small deliberate squat and sly mouth corner, as if she has only just admitted the prank.\nComposition: a wide environmental view from the front-left, complete head and feet visible, her long body diagonal across the near aisle; both hands, pendulum, light switch and three distant dozing adults are readable. Dome stars, empty foreground seats and the first dawn light establish the space. One tiny Hypno key charm hangs on the empty presenter stool; no creature costume, no armor.\nEXPRESSION: one mouth corner lifted higher than the other, lips closed. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: subtle — her species shows only as one small accessory; the outfit keeps its own colours and patterns\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "brief_file": "casual8-brief.txt",
+  "why": "Explicit free-scene design: authored SCENE only, retaining fixed character, face, body, style, expression and intensity.",
+  "tool": "image_gen",
+  "reference_candidate": 6,
+  "source_sha256": "877e5724a8a256362009a74539ea9c2cbc7ffd2bd22e576aab7e876ac98e9e1b",
+  "submitted_sha256": "84b504759bb0045c6506dd19d7fca7a156a2fcc2f37aeb9d8ccf7100fc565c52",
+  "submitted_same": true,
+  "reference_sha256": "2a208812167448b6d4c5cac20e99018f9182762122ea5fbc79dbec937a4c42f1",
+  "reference": "light",
+  "reference_design": "gpt2"
+ }
+}
