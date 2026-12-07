@@ -242,6 +242,30 @@
   "source_sha256": "4a21367bcb887c885f3cd225d8260062ee4a49eb4df18f649230ca4ffee88053",
   "submitted_sha256": "b5ca37a1c192e68613efcfae25254adc9fa0e3846600542bc75f2b14a292ed85",
   "submitted_same": true,
-  "reference_sha256": "86891e5b754243cd927130e216ba9e501fe58041f2c2c52df1671af3bfd821af"
+  "reference_sha256": "86891e5b754243cd927130e216ba9e501fe58041f2c2c52df1671af3bfd821af",
+  "cosplay": {
+   "game": "dead_or_alive_5",
+   "character": "Akira Yuki",
+   "cut": "bodysuit",
+   "round": 1,
+   "outfit": {
+    "key": "gc_bodysuit__bodysuit",
+    "design": "lingerie.bodysuit",
+    "ko": "보디수트",
+    "en": "a lingerie bodysuit with a scooped neckline, wide straps and lace side panels",
+    "features": [
+     "allure",
+     "cleavage",
+     "strap",
+     "undies"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "lingerie",
+     "item": "bodysuit"
+    }
+   },
+   "source": "game"
+  }
  }
 }
