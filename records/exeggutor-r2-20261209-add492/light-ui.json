@@ -1,0 +1,119 @@
+{
+ "storage": {
+  "last": "나시",
+  "cards": {
+   "나시": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "create",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {
+     "body type": "willowy and long-limbed with soft curves — a full bust, rounded hips and a slender waist"
+    },
+    "locks": {},
+    "mode": "action",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold"
+      },
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "aspect": true
+      },
+      "era": "now",
+      "place": "street_cafe",
+      "act": "coffee_takeout",
+      "ofam": "everyday",
+      "item": ""
+     }
+    },
+    "mecha": {
+     "set": {
+      "silhouette": "hover_rings"
+     },
+     "fx": [
+      {
+       "key": "hand",
+       "type": "grass"
+      },
+      {
+       "key": "seams",
+       "type": "psychic"
+      },
+      {
+       "key": "ground",
+       "type": "grass"
+      }
+     ]
+    },
+    "design": 2
+   }
+  }
+ },
+ "prompt": "Input: text only — no reference image is needed; do not reuse earlier conversation images. For the image tool, omit referenced_image_paths and num_last_images_to_include.\nSource: Exeggutor (나시), grass / psychic type.\nSubject: A female mecha personification character with Exeggutor as her motif — the creature reimagined as an armored adult woman, not a mascot costume or a creature suit: her plates, undersuit, hair and ornaments carry its palette, markings and shapes. She wears its features as costume; nothing is carried, mounted or put on display. Her skin is human skin.\nOutput: one dynamic action image that is also this form's card art.\n\n1. STYLE\nHigh-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own Face line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing and armor, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\n2. CHARACTER\nFace — her own structure, not the style's default face: softly rounded face, short length; soft rounded jaw; almond eyes, large size, upturned outer corners, average spacing; long thick lashes; short rounded brows; balanced nose; cat-like mouth.\nHair: long leaf-layered hair (layered hair whose tips fan out like leaves — real hair, not foliage), straight bangs.\nHair color: her hair is leaf green, one of the creature's own colours.\nAge: mid-twenties — a young-adult face; no facial lines.\nImpression (reads even at card size): a clever, sharp-witted woman with warm golden-beige skin; an alert, appraising gaze; dark violet-grey eyes; a thin, neat eyeliner.\nIdentity (chosen details override the automatic look)\nbody type: willowy and long-limbed with soft curves — a full bust, rounded hips and a slender waist\nbody scope: Body type sets the build; body details adjust within it. These describe anatomy beneath armor, not equipment volume.\nProportions: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. Her worn features are costume, never extra limbs.\nBody: a normal human body — elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame.\nHands: Gloves are full-finger and close-fitting; plates, water, sparks and effects stay off the fingers.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. ARMOR — LIGHT\nCostume: one layer of thin, close-fitting hard armor that covers most of her body: a chest plate joined to segmented abdominal plates down to her hips, shoulder pauldrons, upper-arm and forearm plates with gauntlets, hip and thigh plates, knee guards, shin guards and armored boots; the fitted undersuit shows only in narrow gaps at the joints, joints free. The plates stay thin and close to her body, so the outline is slim and readable without slimming her figure. No helmet; at most a slim headband or temple sensor.\nArmor: rigid hard-surface mecha armor — solid plates of enamelled metal and ceramic with visible thickness, bevelled edges, layered rims, panel lines, seams, small vents, sensor lights and mechanical joints, casting real shadows onto the undersuit. The plates sit on top of her body as separate machined parts, never printed or painted onto fabric, never a patterned bodysuit.\nSilhouette: ring-shaped armor bands floating free around her waist and ankles, with light body armor — the floating rings make the shape. Solid hard-surface plates that read as armor, not cloth.\nCostume details: several jointed skirt plates flaring from the waist; a slim headband.\nColours: mostly golden yellow, with brown and green as secondary colours, bright chrome trim and a touch of black.\nWear: the thin, green leaves become leaf-shaped plates and trim; the coconut tree or palm tree becomes her armor plates; its markings (thin black rings) become painted lines and patterns on her plates and undersuit.\nExposure: armor and undersuit open by design only at bare shoulders and upper arms, and a bare midriff; everywhere else fully covered. Plates stay on and symmetrical; nothing slipped off; intimate areas covered.\n\n4. SCENE\nComposition: Vertical 2:3 frame, full body with head and feet inside the frame and clear margins, no foreground occlusion. Camera level with her face; her body and face turned gently three-quarters toward the camera (never a back view), her head level with her chin neither raised nor tucked, no upward perspective on her face.\nPose: A standing, card-ready pose, her open hand casting the type effect below, softly drowsy eyes; motion, effects and setting may be dramatic while her design stays readable.\nType effects: One open hand, held loosely against her thigh, conjuring a fresh green glow amid drifting leaves and pollen sparks. A magenta psychic glow pulses along her armor seams and joints. Small sprouting leaves and moss spread over the floor beneath her boots.\n\n5. CONSTRAINTS\nOne figure only.\nAvoid: second character, creature beside her, text, lettering, logo, watermark, speech bubble, frame border, extra limbs.",
+ "design": 2,
+ "generation": {
+  "tool": "image_gen.imagegen",
+  "design": "ours2",
+  "reference_sha256": null,
+  "original_sha256": "e192737288957b85109f79f4e0445ae993609d2f1c22602385420a3421037f5a",
+  "webp_sha256": "3909de8df6e647a8814c5cefa591ede1b0934c58d3e74affda05adc7ddcb91c2",
+  "submitted_sha256": "5c2475aa4bd127101fbe37b5b5f7f934dec142bcab5aa848bdc1f273c31d7e6e",
+  "submitted_same": true
+ }
+}

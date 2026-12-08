@@ -1,0 +1,392 @@
+{
+ "light": {
+  "reviewer": "Codex",
+  "accepted": true,
+  "image_sha256": "e192737288957b85109f79f4e0445ae993609d2f1c22602385420a3421037f5a",
+  "observations": "Selected candidate 3: green leaf-layered hair, golden-yellow floating-ring hard-surface armor, two arms/two legs and visible natural hands. Some thigh skin openings beyond requested shoulder/midriff exposure preserved as selected.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft nose/cheek/lip gradients and colored face contours; dimensional hair, fabric/armor surfaces with separate material highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe is not installed",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Visible fingers inspected in returned image; hidden/cropped fingers not inferred. Selected candidate 3: green leaf-layered hair, golden-yellow floating-ring hard-surface armor, two arms/two legs and visible natural hands. Some thigh skin openings beyond requested shoulder/midriff exposure preserved as selected.",
+   "overlay_checked": false
+  },
+  "exposure": {
+   "judgment": "match",
+   "note": "Original result preserved without regeneration or clothing changes."
+  },
+  "aspect": {
+   "actual": [
+    1024,
+    1536
+   ],
+   "requested": "2:3",
+   "deviation": false
+  }
+ },
+ "casual1": {
+  "reviewer": "Codex",
+  "accepted": true,
+  "image_sha256": "1e8f5413fd02973d8ef21d39a6481d89698d4ea18d73008a78c155b8dba54dca",
+  "observations": "Lavender lace, alarm clock and sleepy morning response; two shoulder-to-arm connections are visible, the right-side hand reaches toward the clock, opposite hand outside crop.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft nose/cheek/lip gradients and colored face contours; dimensional hair, fabric/armor surfaces with separate material highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe is not installed",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Visible fingers inspected in returned image; hidden/cropped fingers not inferred. Lavender lace, alarm clock and sleepy morning response; two shoulder-to-arm connections are visible, the right-side hand reaches toward the clock, opposite hand outside crop.",
+   "overlay_checked": false
+  },
+  "exposure": {
+   "judgment": "match",
+   "note": "Original result preserved without regeneration or clothing changes."
+  },
+  "aspect": {
+   "actual": [
+    1024,
+    1536
+   ],
+   "requested": "2:3",
+   "deviation": false
+  }
+ },
+ "casual2": {
+  "reviewer": "Codex",
+  "accepted": true,
+  "image_sha256": "e615dabc1a4f519ae60888339a2b84ab40472124f1b5ac94c849a5d35a5a56f9",
+  "observations": "Brown tennis dress, pedicab canopy, evening street and backward glance; one arm and hand rest on knee, opposite arm obscured by body/hair; returned square.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft nose/cheek/lip gradients and colored face contours; dimensional hair, fabric/armor surfaces with separate material highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe is not installed",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Visible fingers inspected in returned image; hidden/cropped fingers not inferred. Brown tennis dress, pedicab canopy, evening street and backward glance; one arm and hand rest on knee, opposite arm obscured by body/hair; returned square.",
+   "overlay_checked": false
+  },
+  "exposure": {
+   "judgment": "match",
+   "note": "Original result preserved without regeneration or clothing changes."
+  },
+  "aspect": {
+   "actual": [
+    1024,
+    1024
+   ],
+   "requested": "2:3",
+   "deviation": true
+  }
+ },
+ "casual3": {
+  "reviewer": "Codex",
+  "accepted": true,
+  "image_sha256": "060fcd893c26eb95a1a3320002c144e6fa10b62dc6304f02d3bf4d9126589e95",
+  "observations": "Red lifeguard costume and whistle, bowling lanes, raised arm reaching shelf; other arm down beside body, no duplicate hand; returned square.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft nose/cheek/lip gradients and colored face contours; dimensional hair, fabric/armor surfaces with separate material highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe is not installed",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Visible fingers inspected in returned image; hidden/cropped fingers not inferred. Red lifeguard costume and whistle, bowling lanes, raised arm reaching shelf; other arm down beside body, no duplicate hand; returned square.",
+   "overlay_checked": false
+  },
+  "exposure": {
+   "judgment": "match",
+   "note": "Original result preserved without regeneration or clothing changes."
+  },
+  "aspect": {
+   "actual": [
+    1024,
+    1024
+   ],
+   "requested": "2:3",
+   "deviation": true
+  }
+ },
+ "casual4": {
+  "reviewer": "Codex",
+  "accepted": true,
+  "image_sha256": "d689f04683e758544de5380a8518114f396a230a7bfafad16d7845032e9278fc",
+  "observations": "Denim neckline, knit cardigan, sleepy close face and finger to lips in lecture hall; visible hand belongs to bent forearm; opposite arm outside crop.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft nose/cheek/lip gradients and colored face contours; dimensional hair, fabric/armor surfaces with separate material highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe is not installed",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Visible fingers inspected in returned image; hidden/cropped fingers not inferred. Denim neckline, knit cardigan, sleepy close face and finger to lips in lecture hall; visible hand belongs to bent forearm; opposite arm outside crop.",
+   "overlay_checked": false
+  },
+  "exposure": {
+   "judgment": "match",
+   "note": "Original result preserved without regeneration or clothing changes."
+  },
+  "aspect": {
+   "actual": [
+    1024,
+    1536
+   ],
+   "requested": "2:3",
+   "deviation": false
+  }
+ },
+ "casual5": {
+  "reviewer": "Codex",
+  "accepted": true,
+  "image_sha256": "e0f1e052e61f271291a873ed5edc57ab9f726659202ce894a221aa199bd3d2de",
+  "observations": "Three-head costume headband, leaf bodysuit, tights and curved teacup seat; both arms connect naturally and hands rest on seat/knee, crossed legs readable.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft nose/cheek/lip gradients and colored face contours; dimensional hair, fabric/armor surfaces with separate material highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe is not installed",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Visible fingers inspected in returned image; hidden/cropped fingers not inferred. Three-head costume headband, leaf bodysuit, tights and curved teacup seat; both arms connect naturally and hands rest on seat/knee, crossed legs readable.",
+   "overlay_checked": false
+  },
+  "exposure": {
+   "judgment": "match",
+   "note": "Original result preserved without regeneration or clothing changes."
+  },
+  "aspect": {
+   "actual": [
+    1024,
+    1536
+   ],
+   "requested": "2:3",
+   "deviation": false
+  }
+ },
+ "casual6": {
+  "reviewer": "Codex",
+  "accepted": true,
+  "image_sha256": "7b8b71b5e26322574f06b6bc84a095ec0689300588dcbae9583eaad9fa07da87",
+  "observations": "Stopped motor and open hatch are visible; right hand directs magenta psychic effect, left grips rail, no crossed or detached arms; ivory/cobalt original swim outfit.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft nose/cheek/lip gradients and colored face contours; dimensional hair, fabric/armor surfaces with separate material highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe is not installed",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Visible fingers inspected in returned image; hidden/cropped fingers not inferred. Stopped motor and open hatch are visible; right hand directs magenta psychic effect, left grips rail, no crossed or detached arms; ivory/cobalt original swim outfit.",
+   "overlay_checked": false
+  },
+  "exposure": {
+   "judgment": "match",
+   "note": "Original result preserved without regeneration or clothing changes."
+  },
+  "aspect": {
+   "actual": [
+    1024,
+    1536
+   ],
+   "requested": "2:3",
+   "deviation": false
+  }
+ },
+ "casual7": {
+  "reviewer": "Codex",
+  "accepted": true,
+  "image_sha256": "9901247bb499aea340acd6084a30052d1281f5609109df391878b2b84fb88edc",
+  "observations": "Kite tangled in branch, one hand reaching it and other holding string; adult protagonist and smaller kite owner share scale; park and fountain readable. Returned landscape.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft nose/cheek/lip gradients and colored face contours; dimensional hair, fabric/armor surfaces with separate material highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe is not installed",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Visible fingers inspected in returned image; hidden/cropped fingers not inferred. Kite tangled in branch, one hand reaching it and other holding string; adult protagonist and smaller kite owner share scale; park and fountain readable. Returned landscape.",
+   "overlay_checked": false
+  },
+  "exposure": {
+   "judgment": "match",
+   "note": "Original result preserved without regeneration or clothing changes."
+  },
+  "aspect": {
+   "actual": [
+    1536,
+    1024
+   ],
+   "requested": "2:3",
+   "deviation": true
+  }
+ },
+ "casual8": {
+  "reviewer": "Codex",
+  "accepted": true,
+  "image_sha256": "d302a3e2c9e6b53cebe28d13eda340fede69e927f750f48c50573a5c8220808e",
+  "observations": "Red/navy/white robe in backstage dressing room, dryer on vanity; two arms along body, one knee bent and both feet readable, hair lifted by dryer.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft nose/cheek/lip gradients and colored face contours; dimensional hair, fabric/armor surfaces with separate material highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe is not installed",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Visible fingers inspected in returned image; hidden/cropped fingers not inferred. Red/navy/white robe in backstage dressing room, dryer on vanity; two arms along body, one knee bent and both feet readable, hair lifted by dryer.",
+   "overlay_checked": false
+  },
+  "exposure": {
+   "judgment": "match",
+   "note": "Original result preserved without regeneration or clothing changes."
+  },
+  "aspect": {
+   "actual": [
+    1024,
+    1536
+   ],
+   "requested": "2:3",
+   "deviation": false
+  }
+ },
+ "casual9": {
+  "reviewer": "Codex",
+  "accepted": true,
+  "image_sha256": "6bc0c79b8e2bce4b153c07150ae67cc4c470ded5ef84a414691d06b155addd37",
+  "observations": "Same green-haired adult woman wearing Rem-inspired black/white lingerie cosplay; both hands braced on ledge, bent legs and shoulders connected, adult figure in focus.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft nose/cheek/lip gradients and colored face contours; dimensional hair, fabric/armor surfaces with separate material highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe is not installed",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Visible fingers inspected in returned image; hidden/cropped fingers not inferred. Same green-haired adult woman wearing Rem-inspired black/white lingerie cosplay; both hands braced on ledge, bent legs and shoulders connected, adult figure in focus.",
+   "overlay_checked": false
+  },
+  "exposure": {
+   "judgment": "match",
+   "note": "Original result preserved without regeneration or clothing changes."
+  },
+  "aspect": {
+   "actual": [
+    1024,
+    1536
+   ],
+   "requested": "2:3",
+   "deviation": false
+  }
+ },
+ "casual10": {
+  "reviewer": "Codex",
+  "accepted": true,
+  "image_sha256": "c226b7746f5a77b2135bb25584d076ae033c636eaca63eecb608fc9e78f65bf9",
+  "observations": "White jacket being draped onto shoulders, she grips its collar with two hands; one helper hand enters from edge as required by event; two protagonist legs visible in raft.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft nose/cheek/lip gradients and colored face contours; dimensional hair, fabric/armor surfaces with separate material highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe is not installed",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Visible fingers inspected in returned image; hidden/cropped fingers not inferred. White jacket being draped onto shoulders, she grips its collar with two hands; one helper hand enters from edge as required by event; two protagonist legs visible in raft.",
+   "overlay_checked": false
+  },
+  "exposure": {
+   "judgment": "match",
+   "note": "Original result preserved without regeneration or clothing changes."
+  },
+  "aspect": {
+   "actual": [
+    1024,
+    1536
+   ],
+   "requested": "2:3",
+   "deviation": false
+  }
+ },
+ "casual11": {
+  "reviewer": "Codex",
+  "accepted": true,
+  "image_sha256": "bc5497a463f58d9e2f4ecb26e337ba91274a9eff08027bc2a39d16cee919b790",
+  "observations": "Both forearms rise in front, two open hands cast three playful shadows; folded legs and lap, lamp and book all visible; no extra limbs.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft nose/cheek/lip gradients and colored face contours; dimensional hair, fabric/armor surfaces with separate material highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe is not installed",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Visible fingers inspected in returned image; hidden/cropped fingers not inferred. Both forearms rise in front, two open hands cast three playful shadows; folded legs and lap, lamp and book all visible; no extra limbs.",
+   "overlay_checked": false
+  },
+  "exposure": {
+   "judgment": "match",
+   "note": "Original result preserved without regeneration or clothing changes."
+  },
+  "aspect": {
+   "actual": [
+    1024,
+    1536
+   ],
+   "requested": "2:3",
+   "deviation": false
+  }
+ },
+ "casual90": {
+  "reviewer": "Codex",
+  "accepted": true,
+  "image_sha256": "d36146f3761d2fa6919c287bf60c31bab2aedd8820c572bfd65eb2e807d6ebef",
+  "observations": "Tropical juice stall, blender, fruit baskets, apron and halter outfit; both arms meet naturally at folded hands in front of bamboo counter; returned square.",
+  "style_25d": {
+   "判定": "2.5D",
+   "근거": "Soft nose/cheek/lip gradients and colored face contours; dimensional hair, fabric/armor surfaces with separate material highlights."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe is not installed",
+   "issue": "ok",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Visible fingers inspected in returned image; hidden/cropped fingers not inferred. Tropical juice stall, blender, fruit baskets, apron and halter outfit; both arms meet naturally at folded hands in front of bamboo counter; returned square.",
+   "overlay_checked": false
+  },
+  "exposure": {
+   "judgment": "match",
+   "note": "Original result preserved without regeneration or clothing changes."
+  },
+  "aspect": {
+   "actual": [
+    1024,
+    1024
+   ],
+   "requested": "2:3",
+   "deviation": true
+  }
+ }
+}

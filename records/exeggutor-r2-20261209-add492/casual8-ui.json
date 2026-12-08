@@ -1,0 +1,225 @@
+{
+ "storage": {
+  "last": "나시",
+  "cards": {
+   "나시": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {},
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "wistful",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "2:3",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "balanced",
+       "source_influence": "balanced",
+       "separates_preference": "balanced"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "time": true,
+       "light": true,
+       "spot": true,
+       "depth": true,
+       "ofam": true,
+       "item": true,
+       "ocolor": true,
+       "shade": true,
+       "expose": true,
+       "situ": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "legs": true,
+       "gaze": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "now",
+      "place": "backstage_dressing",
+      "time": "fluorescent",
+      "light": "low_warm",
+      "spot": "left_third",
+      "depth": "flat",
+      "ofam": "homewear",
+      "item": "robe_morning",
+      "ocolor": "block",
+      "shade": "block_red",
+      "expose": [
+       "deep V neckline",
+       "high thigh slit"
+      ],
+      "situ": "dryer_gust",
+      "posture": "lean_wall",
+      "support": "back_wall",
+      "frame": "full_body",
+      "body": "front_3q",
+      "head": "tilt",
+      "camera": "worm",
+      "right": "natural",
+      "left": "natural",
+      "legs": "foot_on_wall",
+      "gaze": "camera",
+      "preset": "worm_wall",
+      "turn": "right",
+      "ostyle": {
+       "material": "crushed_velvet",
+       "acc": "anklet",
+       "pattern": "stripe"
+      },
+      "temper": {
+       "base": "drowsy",
+       "second": "cheerful"
+      },
+      "reaction": {
+       "id": "cheerful.face.2",
+       "sit": "camera",
+       "lead": "second",
+       "gap": false,
+       "ko": "입이 귀에 걸림 · 어깨 으쓱",
+       "en": "she is grinning from ear to ear, her eyebrows high and her shoulders scrunched up with glee",
+       "expr": "playful"
+      },
+      "use": ""
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Exeggutor (나시) personified, grass / psychic type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: willowy and long-limbed with soft curves — a full bust, rounded hips and a slender waist — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a backstage dressing room with a bulb-lit mirror, a vanity table and costume racks\nTime of day: cool white overhead light, flat and bright; flat white light with crisp edges, no warm glow.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a loosely tied robe; styled with crushed velvet with a soft broken sheen and a fine chain anklet\nOutfit colours: colour-blocked in red, navy and white with a crisp narrow stripe in a lighter tone, bold separate panels of each; every colour reads clearly at first glance — her own colour choice for this outfit, not her species' colours.\nCut: deep V neckline and high thigh slit built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nSituation: right now — the warm blast of a hair dryer lifts her hair in a loose cloud and flutters her loose neckline open over her collarbones.\nPOSTURE: standing, leaning back against a wall.\nSUPPORT: her back rests against the wall.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters, her chest angled toward the right of the frame; head tilted slightly, her face turned a little toward the right of the frame; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nLEGS: one foot lifted flat against the wall behind her.\nREACTION: she is grinning from ear to ear, her eyebrows high and her shoulders scrunched up with glee. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: balanced — a readable moment of gentle movement, not a ratio of multiple images\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\nseparates_preference: balanced — choose either a one-piece outfit or separates to suit the scene\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.",
+ "plan": {
+  "cut": 8,
+  "treeV": 2,
+  "era": "now",
+  "place": "backstage_dressing",
+  "ofam": "homewear",
+  "item": "robe_morning",
+  "garments": [
+   "robe"
+  ],
+  "ocolor": "block",
+  "weather": "",
+  "time": "fluorescent",
+  "moment": "",
+  "light": "low_warm",
+  "spot": "left_third",
+  "depth": "flat",
+  "view": "",
+  "posture": "lean_wall",
+  "support": "back_wall",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "worm",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "foot_on_wall",
+  "gaze": "camera",
+  "preset": "worm_wall",
+  "turn": "right",
+  "ostyle": {
+   "material": "crushed_velvet",
+   "acc": "anklet",
+   "pattern": "stripe"
+  },
+  "poseBy": "",
+  "eventPose": "",
+  "expr": "wistful",
+  "aspect": "2:3",
+  "situ": "dryer_gust",
+  "event": "",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "balanced",
+   "source_influence": "balanced",
+   "separates_preference": "balanced"
+  },
+  "expose": [
+   "deep V neckline",
+   "high thigh slit"
+  ],
+  "lead": "place",
+  "shade": "block_red",
+  "temper": {
+   "base": "drowsy",
+   "second": "cheerful"
+  },
+  "reaction": {
+   "id": "cheerful.face.2",
+   "sit": "camera",
+   "lead": "second",
+   "gap": false,
+   "ko": "입이 귀에 걸림 · 어깨 으쓱",
+   "en": "she is grinning from ear to ear, her eyebrows high and her shoulders scrunched up with glee",
+   "expr": "playful"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "tool": "image_gen.imagegen",
+  "design": "planned",
+  "reference_sha256": "e192737288957b85109f79f4e0445ae993609d2f1c22602385420a3421037f5a",
+  "original_sha256": "d302a3e2c9e6b53cebe28d13eda340fede69e927f750f48c50573a5c8220808e",
+  "webp_sha256": "7edf4951b7152791575dff6bc0c1e1ee861c9f3727040bd95173c8916755c85e",
+  "submitted_sha256": "945409ffdaf6ca767d1c1a287e4e5bcd540234944738792c2ac454259e97b1a0",
+  "submitted_same": true
+ }
+}
