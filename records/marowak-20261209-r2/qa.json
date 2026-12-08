@@ -1,0 +1,301 @@
+{
+  "card": "텅구리",
+  "style": "anime_25d_gloss_r2",
+  "selection": {
+    "candidate": 3,
+    "design": "ours2"
+  },
+  "anatomy_tool": "unavailable: mediapipe is not installed; visual inspection performed",
+  "regenerations": 0,
+  "skipped": [],
+  "comparison": {
+    "recent_cards": [
+      "탕구리",
+      "나시",
+      "아라리"
+    ],
+    "basis": "실제 최근 이미지 contact sheet와 비교; 현재 묶음은 영화관 사건·피팅룸·지하철·패러글라이딩·우주 관측·라군·마법서재·재즈바·썰매 언덕·풀장 축제·미니골프·발굴 현장으로 장소, 활동, 의상 및 구도가 구분됨"
+  },
+  "cuts": {
+    "casual1": {
+      "accepted": true,
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe is not installed; visual inspection performed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "양손 펼침, 각 5지; 어깨-팔꿈치-손목 연결.",
+        "overlay_checked": false,
+        "note": "하반신 프레임 밖은 다리 수를 관찰값으로 주장하지 않음."
+      },
+      "identity": "기준 3번의 크림색 머리·푸른 눈·얼굴 비율 유지. ",
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "코·입·턱의 부드러운 입체 음영, 가는 윤곽선과 피부·옷 소재 반사"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "계획된 피부 드러남 유지, 의상이 중요 부위를 덮음"
+      },
+      "note": "발 구르기로 바닥 금과 흩어진 팝콘·놀란 배경 인물이 읽힘. 환경 롱숏 지시보다 주인공이 크게 나옴 — 프레이밍 차이 기록."
+    },
+    "casual2": {
+      "accepted": true,
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe is not installed; visual inspection performed",
+        "arms": 2,
+        "legs": null,
+        "hands": "가까운 손 5지, 먼 손은 몸 뒤 가려짐; 거울은 동일 인물 반사.",
+        "overlay_checked": false,
+        "note": "하반신 프레임 밖은 다리 수를 관찰값으로 주장하지 않음."
+      },
+      "identity": "기준 3번의 크림색 머리·푸른 눈·얼굴 비율 유지. ",
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "코·입·턱의 부드러운 입체 음영, 가는 윤곽선과 피부·옷 소재 반사"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "계획된 피부 드러남 유지, 의상이 중요 부위를 덮음"
+      },
+      "note": "1996 피팅룸, 청색 열린 등 상의와 붉은 쇼츠, 옆뒤 구도. 거울 반사는 동일 인물."
+    },
+    "casual3": {
+      "accepted": true,
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe is not installed; visual inspection performed",
+        "arms": 2,
+        "legs": null,
+        "hands": "귀 옆 펜 잡는 손 5지 일부 굽힘·겹침, 반대 손 프레임 밖.",
+        "overlay_checked": false,
+        "note": "하반신 프레임 밖은 다리 수를 관찰값으로 주장하지 않음."
+      },
+      "identity": "기준 3번의 크림색 머리·푸른 눈·얼굴 비율 유지. 의상에 지정된 번 헤어 변형.",
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "코·입·턱의 부드러운 입체 음영, 가는 윤곽선과 피부·옷 소재 반사"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "계획된 피부 드러남 유지, 의상이 중요 부위를 덮음"
+      },
+      "note": "지하철 안 귀 뒤 펜을 잡는 손·안경·노랑과 회색 의상. 의상 줄의 번 헤어를 따름, 기준 크림색·앞머리·얼굴 유지."
+    },
+    "casual4": {
+      "accepted": true,
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe is not installed; visual inspection performed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "양손 줄을 잡아 손가락 일부 가려짐, 각 엄지 위치와 양팔 연결 확인.",
+        "overlay_checked": false,
+        "note": "하반신 프레임 밖은 다리 수를 관찰값으로 주장하지 않음."
+      },
+      "identity": "기준 3번의 크림색 머리·푸른 눈·얼굴 비율 유지. ",
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "코·입·턱의 부드러운 입체 음영, 가는 윤곽선과 피부·옷 소재 반사"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "계획된 피부 드러남 유지, 의상이 중요 부위를 덮음"
+      },
+      "note": "눈 내리는 야간 계곡 상공, 패러글라이더 하네스, 양손 줄 잡음, 가로 구도."
+    },
+    "casual5": {
+      "accepted": true,
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe is not installed; visual inspection performed",
+        "arms": 2,
+        "legs": null,
+        "hands": "귀에 닿는 손 5지 일부 머리에 가려짐, 반대 팔은 아래로 프레임 밖.",
+        "overlay_checked": false,
+        "note": "하반신 프레임 밖은 다리 수를 관찰값으로 주장하지 않음."
+      },
+      "identity": "기준 3번의 크림색 머리·푸른 눈·얼굴 비율 유지. ",
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "코·입·턱의 부드러운 입체 음영, 가는 윤곽선과 피부·옷 소재 반사"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "계획된 피부 드러남 유지, 의상이 중요 부위를 덮음"
+      },
+      "note": "우주 관측창, 진주 목선 수영복, 별과 행성, 귀 뒤로 머리를 넘기는 손."
+    },
+    "casual6": {
+      "accepted": true,
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe is not installed; visual inspection performed",
+        "arms": 2,
+        "legs": null,
+        "hands": "볼에 닿는 손 일부 겹침, 허리 손 5지; 양손 팔 연결.",
+        "overlay_checked": false,
+        "note": "하반신 프레임 밖은 다리 수를 관찰값으로 주장하지 않음."
+      },
+      "identity": "기준 3번의 크림색 머리·푸른 눈·얼굴 비율 유지. ",
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "코·입·턱의 부드러운 입체 음영, 가는 윤곽선과 피부·옷 소재 반사"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "계획된 피부 드러남 유지, 의상이 중요 부위를 덮음"
+      },
+      "note": "새벽 라군 데크, 검은 코르셋, 붉은 입술, 볼에 닿는 손과 허리 손, 정사각 구도."
+    },
+    "casual7": {
+      "accepted": true,
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe is not installed; visual inspection performed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "높은 책장 손 일부 프레임 위, 책상 손 5지; 양팔 연속 연결.",
+        "overlay_checked": false,
+        "note": "하반신 프레임 밖은 다리 수를 관찰값으로 주장하지 않음."
+      },
+      "identity": "기준 3번의 크림색 머리·푸른 눈·얼굴 비율 유지. ",
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "코·입·턱의 부드러운 입체 음영, 가는 윤곽선과 피부·옷 소재 반사"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "계획된 피부 드러남 유지, 의상이 중요 부위를 덮음"
+      },
+      "note": "떠다니는 책·분홍 케이프 수트·높은 책장 손, 다른 손은 책상. 손끝 일부 프레임 경계."
+    },
+    "casual8": {
+      "accepted": true,
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe is not installed; visual inspection performed",
+        "arms": 2,
+        "legs": null,
+        "hands": "난간 손 장갑 5지, 먼 손은 몸 뒤 가려짐.",
+        "overlay_checked": false,
+        "note": "하반신 프레임 밖은 다리 수를 관찰값으로 주장하지 않음."
+      },
+      "identity": "기준 3번의 크림색 머리·푸른 눈·얼굴 비율 유지. ",
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "코·입·턱의 부드러운 입체 음영, 가는 윤곽선과 피부·옷 소재 반사"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "계획된 피부 드러남 유지, 의상이 중요 부위를 덮음"
+      },
+      "note": "재즈바 피아노·텅구리 의상·뒤돌아본 상반신. 원작 의상 갈래의 머리장식·장갑이 보임."
+    },
+    "casual9": {
+      "accepted": true,
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe is not installed; visual inspection performed",
+        "arms": 2,
+        "legs": null,
+        "hands": "V 손 두 손가락 폄·셋 접힘, 엄지 및 손목 연결, 반대 손 프레임 밖.",
+        "overlay_checked": false,
+        "note": "하반신 프레임 밖은 다리 수를 관찰값으로 주장하지 않음."
+      },
+      "identity": "기준 3번의 크림색 머리·푸른 눈·얼굴 비율 유지. ",
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "코·입·턱의 부드러운 입체 음영, 가는 윤곽선과 피부·옷 소재 반사"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "계획된 피부 드러남 유지, 의상이 중요 부위를 덮음"
+      },
+      "note": "썰매 언덕·비·보라 모자·V 손·찌푸린 표정 얼굴 가까이."
+    },
+    "casual10": {
+      "accepted": true,
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe is not installed; visual inspection performed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "바톤 향한 손과 균형 손 각 5지, 두 팔 연결.",
+        "overlay_checked": false,
+        "note": "하반신 프레임 밖은 다리 수를 관찰값으로 주장하지 않음."
+      },
+      "identity": "기준 3번의 크림색 머리·푸른 눈·얼굴 비율 유지. ",
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "코·입·턱의 부드러운 입체 음영, 가는 윤곽선과 피부·옷 소재 반사"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "계획된 피부 드러남 유지, 의상이 중요 부위를 덮음"
+      },
+      "note": "야간 풀장 축제, 표적 종·되돌아온 뼈 모양 소프트 바톤·색종이·승리 발판. 한쪽 무릎을 올린 동작."
+    },
+    "casual11": {
+      "accepted": true,
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe is not installed; visual inspection performed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "두 손 퍼터 그립, 손가락 일부 그립·다른 손에 가려짐, 두 팔 연결.",
+        "overlay_checked": false,
+        "note": "하반신 프레임 밖은 다리 수를 관찰값으로 주장하지 않음."
+      },
+      "identity": "기준 3번의 크림색 머리·푸른 눈·얼굴 비율 유지. ",
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "코·입·턱의 부드러운 입체 음영, 가는 윤곽선과 피부·옷 소재 반사"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "계획된 피부 드러남 유지, 의상이 중요 부위를 덮음"
+      },
+      "note": "낮 실내 미니골프, 양손 퍼터·공·돌 터널·녹색 상의와 주황 스코트. 무릎 위 지시보다 전신으로 넓게 나옴 — 프레이밍 차이 기록."
+    },
+    "casual90": {
+      "accepted": true,
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe is not installed; visual inspection performed",
+        "arms": 2,
+        "legs": null,
+        "hands": "두 손 느슨하게 깍지, 손가락 일부 서로 겹쳐 가려짐, 양팔 손목 연결.",
+        "overlay_checked": false,
+        "note": "하반신 프레임 밖은 다리 수를 관찰값으로 주장하지 않음."
+      },
+      "identity": "기준 3번의 크림색 머리·푸른 눈·얼굴 비율 유지. ",
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "코·입·턱의 부드러운 입체 음영, 가는 윤곽선과 피부·옷 소재 반사"
+      },
+      "exposure": {
+        "verdict": "match",
+        "evidence": "계획된 피부 드러남 유지, 의상이 중요 부위를 덮음"
+      },
+      "note": "발굴 현장·격자줄·흙 구덩이·체·현장복·앞에 모은 손, 정사각 상반신."
+    },
+    "light": {
+      "accepted": true,
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "열린 손 손가락 5개 확인, 반대 손 주먹으로 일부 가려짐; 팔과 손 연결 확인",
+        "overlay_checked": false,
+        "issue": "ok"
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "얼굴 코·턱의 부드러운 입체 음영, 가는 윤곽선, 소재별 반사와 피부 광택"
+      },
+      "note": "User selected candidate 3 (ours2); no regeneration."
+    }
+  }
+}
