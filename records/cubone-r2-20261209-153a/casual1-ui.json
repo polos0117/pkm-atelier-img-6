@@ -1,0 +1,220 @@
+{
+  "storage": {
+    "last": "탕구리",
+    "cards": {
+      "탕구리": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {},
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "soft_smile",
+            "scene": "",
+            "outfit": "",
+            "custom": "",
+            "aspect": "3:2",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold",
+              "action_level": "balanced",
+              "source_influence": "balanced",
+              "separates_preference": "balanced"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "time": true,
+              "light": true,
+              "spot": true,
+              "ofam": true,
+              "item": true,
+              "ocolor": true,
+              "shade": true,
+              "expose": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "right": true,
+              "left": true,
+              "legs": true,
+              "gaze": true,
+              "expr": true,
+              "aspect": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "axes.action_level": true,
+              "axes.source_influence": true,
+              "axes.separates_preference": true
+            },
+            "era": "in_pokemon",
+            "place": "partner_yard",
+            "time": "noon",
+            "light": "back",
+            "spot": "left_third",
+            "ofam": "adventure",
+            "item": "pirate_corset",
+            "ocolor": "tonal",
+            "shade": "tonal_grey",
+            "expose": [
+              "deep V neckline",
+              "high-cut leg"
+            ],
+            "posture": "sit_floor",
+            "support": "none",
+            "frame": "environmental",
+            "body": "side",
+            "head": "with_body",
+            "camera": "high",
+            "right": "lap",
+            "left": "floor_brace",
+            "legs": "cross_legged",
+            "gaze": "horizon",
+            "preset": "floor_horizon",
+            "turn": "right",
+            "ostyle": {
+              "acc": "baseball_cap",
+              "pattern": "plain"
+            },
+            "temper": {
+              "base": "shy",
+              "second": "tenacious"
+            },
+            "reaction": {
+              "id": "shy.face.2+tenacious.accent",
+              "sit": "familiar",
+              "lead": "base",
+              "gap": false,
+              "ko": "고개 숙여 눈만 들어 봄 · 쥔 것을 하얗게 움켜쥠",
+              "en": "she peeks out from under her lashes with her head ducked low and a small embarrassed smile, her shoulders drawn in; her right hand keeps a white-knuckled grip on what she was holding",
+              "expr": "soft_smile"
+            },
+            "use": ""
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Cubone (탕구리) personified, ground type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a horizontal 3:2 (1536×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nWORLD: this scene happens inside the Pokémon world, as if she simply lives there — its towns, routes, buildings, props, light and weather show the world. Pokémon that live there may appear at their own natural scale, separate from her; no known trainers or characters, no logos, no text.\n\nSCENE (chosen):\nPlace: an enclosed grassy courtyard with a low wooden fence\nCompanion: her one Pokémon companion is with her in this scene, close beside her.\nTime of day: midday — bright even light; hard bright sun, crisp short shadows on the ground.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a pirate look — a loose shirt open at the neck under a laced leather corset, a long sash at the hip, short breeches and tall cuffed boots; styled with a soft baseball cap\nOutfit colours: in layered greys — dove, slate and charcoal, lighter and darker shades of one colour on different pieces; the tonal layering reads clearly at first glance — her own colour choice for this outfit, not her species' colours.\nCut: deep V neckline and high-cut leg built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nPOSTURE: sitting on the ground.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nREACTION: she peeks out from under her lashes with her head ducked low and a small embarrassed smile, her shoulders drawn in; her right hand keeps a white-knuckled grip on what she was holding. Her right arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\nLEFT HAND: her own left hand is planted on the ground beside her — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEGS: legs folded cross-legged.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: balanced — a readable moment of gentle movement, not a ratio of multiple images\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\nseparates_preference: balanced — choose either a one-piece outfit or separates to suit the scene\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE WOMAN ONLY, with exactly one Pokémon companion as the scene describes — a separate creature at its own natural scale, its body never merged with hers, not a second human and not dressed like her. No other person or creature, no text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "plan": {
+    "cut": 1,
+    "treeV": 2,
+    "era": "in_pokemon",
+    "place": "partner_yard",
+    "ofam": "adventure",
+    "item": "pirate_corset",
+    "garments": [
+      "lingerie_set",
+      "shirt"
+    ],
+    "ocolor": "tonal",
+    "weather": "",
+    "time": "noon",
+    "moment": "",
+    "light": "back",
+    "spot": "left_third",
+    "depth": "",
+    "view": "",
+    "posture": "sit_floor",
+    "support": "none",
+    "frame": "environmental",
+    "body": "side",
+    "head": "with_body",
+    "camera": "high",
+    "right": "lap",
+    "left": "floor_brace",
+    "use": "",
+    "legs": "cross_legged",
+    "gaze": "horizon",
+    "preset": "floor_horizon",
+    "turn": "right",
+    "ostyle": {
+      "acc": "baseball_cap",
+      "pattern": "plain"
+    },
+    "poseBy": "",
+    "eventPose": "",
+    "expr": "soft_smile",
+    "aspect": "3:2",
+    "event": "",
+    "evkind": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "balanced",
+      "source_influence": "balanced",
+      "separates_preference": "balanced"
+    },
+    "expose": [
+      "deep V neckline",
+      "high-cut leg"
+    ],
+    "lead": "action",
+    "shade": "tonal_grey",
+    "temper": {
+      "base": "shy",
+      "second": "tenacious"
+    },
+    "reaction": {
+      "id": "shy.face.2+tenacious.accent",
+      "sit": "familiar",
+      "lead": "base",
+      "gap": false,
+      "ko": "고개 숙여 눈만 들어 봄 · 쥔 것을 하얗게 움켜쥠",
+      "en": "she peeks out from under her lashes with her head ducked low and a small embarrassed smile, her shoulders drawn in; her right hand keeps a white-knuckled grip on what she was holding",
+      "expr": "soft_smile"
+    }
+  },
+  "manual_inputs": {},
+  "manual_why": {},
+  "generation": {
+    "tool": "built-in image_gen",
+    "design": "planned",
+    "submitted_sha256": "38d824fe1634621ac74dde6380e3ae493c563d619ce7b7c10a986f6fe870d03e",
+    "submitted_same": true,
+    "original_sha256": "60dd11bd0e059dbe69950e94443c51b6b65877d1745f57c66d35d34847661a38",
+    "output_sha256": "4af33a21e6dd248fa756e706afbc80eb341aaedd4838ea75c2746629be8d45fa",
+    "reference_sha256": "f6e494360589d59b4138cd634074eeedb0d26fbba53989a100b527c9a350cbda",
+    "selected_number": null
+  }
+}
