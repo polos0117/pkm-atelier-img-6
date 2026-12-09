@@ -1,0 +1,875 @@
+{
+ "session": "lickitung-20261209-0838",
+ "planner": "tools/casual-plan.cjs",
+ "characters": [
+  {
+   "card": "내루미",
+   "species": "lickitung-20261209",
+   "style": "anime_25d_gloss_r2",
+   "count": 11,
+   "freeEvents": 1,
+   "cuts": [
+    {
+     "cut": 1,
+     "treeV": 2,
+     "era": "now",
+     "place": "stage_convention",
+     "ofam": "game_cosplay",
+     "item": "gc_street__crop_wrap_skirt",
+     "cosplay": {
+      "game": "starcraft",
+      "character": "Zeratul",
+      "cut": "street",
+      "round": 1,
+      "outfit": {
+       "key": "gc_street__crop_wrap_skirt",
+       "design": "everyday.crop_wrap_skirt",
+       "ko": "크롭탑 + 슬릿 랩스커트",
+       "en": "a cropped top and a wrap skirt with a high slit",
+       "features": [
+        "allure"
+       ],
+       "kind": "linked",
+       "ref": {
+        "family": "everyday",
+        "item": "crop_wrap_skirt"
+       }
+      },
+      "source": "game"
+     },
+     "garments": [
+      "crop_top",
+      "skirt"
+     ],
+     "ocolor": "",
+     "weather": "",
+     "time": "lamplight",
+     "moment": "",
+     "light": "",
+     "spot": "low_small",
+     "depth": "flat",
+     "view": "foreground",
+     "posture": "sit_chair",
+     "support": "none",
+     "frame": "environmental",
+     "body": "front",
+     "head": "turn_side",
+     "camera": "eye",
+     "right": "prop",
+     "left": "lap",
+     "use": "popcorn_hold",
+     "legs": "knees_together",
+     "gaze": "screen_left",
+     "preset": "bench_sit",
+     "turn": "left",
+     "poseBy": "",
+     "eventPose": "",
+     "expr": "wistful",
+     "aspect": "2:3",
+     "event": "",
+     "evkind": "",
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly posed",
+      "source_influence": "subtle",
+      "separates_preference": "prefer separates"
+     },
+     "expose": [
+      "sweetheart neckline",
+      "side cutouts"
+     ],
+     "lead": "place",
+     "shade": "",
+     "temper": {
+      "base": "curious",
+      "second": "glutton"
+     },
+     "reaction": null,
+     "reactionWhy": "rate"
+    },
+    {
+     "cut": 2,
+     "treeV": 2,
+     "era": "release",
+     "place": "studio_art",
+     "ofam": "costume",
+     "item": "cs_ballet_tutu_jumpsuit",
+     "garments": [
+      "jumpsuit"
+     ],
+     "ocolor": "",
+     "weather": "snow",
+     "time": "dusk",
+     "moment": "",
+     "light": "",
+     "spot": "",
+     "depth": "",
+     "view": "",
+     "posture": "sit_lean",
+     "support": "none",
+     "frame": "waist_up",
+     "body": "front_3q",
+     "head": "with_body",
+     "camera": "high",
+     "right": "prop",
+     "left": "prop",
+     "use": "book_lap",
+     "legs": "",
+     "gaze": "",
+     "preset": "desk_work",
+     "turn": "",
+     "ostyle": "",
+     "poseBy": "",
+     "eventPose": "",
+     "expr": "provocative",
+     "aspect": "2:3",
+     "xfree": true,
+     "event": "",
+     "evkind": "work_moment",
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "balanced",
+      "source_influence": "subtle",
+      "separates_preference": "balanced"
+     },
+     "expose": [
+      "plunging neckline",
+      "mini length"
+     ],
+     "lead": "detail",
+     "shade": "",
+     "often": [
+      "pastry"
+     ],
+     "temper": {
+      "base": "curious",
+      "second": "glutton"
+     }
+    },
+    {
+     "cut": 3,
+     "treeV": 2,
+     "era": "now",
+     "place": "hair_salon",
+     "ofam": "subculture",
+     "item": "",
+     "garments": [
+      "shorts",
+      "sweater"
+     ],
+     "ocolor": "",
+     "weather": "",
+     "time": "noon",
+     "moment": "",
+     "light": "two_tone",
+     "spot": "",
+     "depth": "flat",
+     "view": "",
+     "posture": "stand",
+     "support": "none",
+     "frame": "chest_up",
+     "body": "side",
+     "head": "over_shoulder",
+     "camera": "low",
+     "right": "prop",
+     "left": "out",
+     "use": "dryer_blow",
+     "legs": "",
+     "gaze": "camera",
+     "preset": "lookback_raise",
+     "turn": "",
+     "ostyle": "",
+     "poseBy": "",
+     "eventPose": "",
+     "expr": "bored",
+     "aspect": "2:3",
+     "ofree": true,
+     "sfree": true,
+     "event": "",
+     "evkind": "",
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly posed",
+      "source_influence": "subtle",
+      "separates_preference": "prefer separates"
+     },
+     "expose": [
+      "deep V neckline",
+      "open back"
+     ],
+     "lead": "light",
+     "shade": "",
+     "often": [
+      "pastry"
+     ],
+     "temper": {
+      "base": "curious",
+      "second": "glutton"
+     }
+    },
+    {
+     "cut": 4,
+     "treeV": 2,
+     "era": "now",
+     "place": "lodge_terrace",
+     "ofam": "pokemon_costume",
+     "item": "pc_bodysuit",
+     "garments": [
+      "bodysuit",
+      "leggings"
+     ],
+     "ocolor": "",
+     "weather": "",
+     "time": "golden",
+     "moment": "",
+     "light": "",
+     "spot": "",
+     "depth": "deep",
+     "view": "",
+     "posture": "sit_floor",
+     "support": "none",
+     "frame": "three_quarter",
+     "body": "front_3q",
+     "head": "tilt",
+     "camera": "high",
+     "right": "prop",
+     "left": "prop",
+     "use": "melon_bite",
+     "legs": "",
+     "gaze": "",
+     "preset": "floor_both",
+     "turn": "right",
+     "poseBy": "",
+     "eventPose": "",
+     "expr": "laughing_open",
+     "aspect": "1:1",
+     "event": "",
+     "evkind": "",
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "balanced",
+      "source_influence": "strong",
+      "separates_preference": "prefer separates"
+     },
+     "expose": [
+      "sweetheart neckline",
+      "cropped hem"
+     ],
+     "lead": "action",
+     "shade": "",
+     "temper": {
+      "base": "curious",
+      "second": "glutton"
+     },
+     "reaction": null,
+     "reactionWhy": "rate"
+    },
+    {
+     "cut": 5,
+     "treeV": 2,
+     "era": "in_pokemon",
+     "place": "berry_camp",
+     "ofam": "resort",
+     "item": "aloha_knot",
+     "garments": [
+      "bikini",
+      "shirt"
+     ],
+     "ocolor": "blue",
+     "weather": "",
+     "time": "overcast",
+     "moment": "",
+     "light": "dappled",
+     "spot": "",
+     "depth": "",
+     "view": "",
+     "posture": "stand",
+     "support": "none",
+     "frame": "chest_up",
+     "body": "side",
+     "head": "tilt",
+     "camera": "low",
+     "right": "prop",
+     "left": "out",
+     "use": "lantern_hang",
+     "legs": "",
+     "gaze": "at_prop",
+     "preset": "light_check",
+     "turn": "left",
+     "poseBy": "",
+     "eventPose": "",
+     "expr": "relieved",
+     "aspect": "2:3",
+     "situ": "wind",
+     "event": "",
+     "evkind": "",
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly posed",
+      "source_influence": "strong",
+      "separates_preference": "balanced"
+     },
+     "expose": [
+      "plunging neckline",
+      "high-cut leg"
+     ],
+     "lead": "detail",
+     "shade": "",
+     "temper": {
+      "base": "curious",
+      "second": "glutton"
+     },
+     "reaction": {
+      "id": "glutton.familiar.2",
+      "sit": "familiar",
+      "lead": "second",
+      "gap": false,
+      "ko": "간식 앞 어깨 으쓱 · 볼 빵빵",
+      "en": "her shoulders are hunched happily over her snacks, her cheeks bulging as she chews",
+      "expr": "relieved"
+     }
+    },
+    {
+     "cut": 6,
+     "treeV": 2,
+     "era": "now",
+     "place": "water_pool",
+     "ofam": "swimwear",
+     "item": "yukata_over",
+     "garments": [
+      "traditional"
+     ],
+     "ocolor": "tonal",
+     "weather": "",
+     "time": "neon",
+     "moment": "",
+     "light": "side",
+     "spot": "right_third",
+     "depth": "deep",
+     "view": "",
+     "posture": "soak",
+     "support": "water",
+     "frame": "waist_up",
+     "body": "front",
+     "head": "with_body",
+     "camera": "eye",
+     "right": "",
+     "left": "",
+     "use": "",
+     "legs": "",
+     "gaze": "",
+     "preset": "soak_both",
+     "turn": "",
+     "ostyle": {
+      "material": "textured_swim",
+      "acc": "hair_clip",
+      "pattern": "gradient"
+     },
+     "poseBy": "event",
+     "expr": "focused",
+     "aspect": "1:1",
+     "event": "wear_cover_knot",
+     "evkind": "",
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active",
+      "source_influence": "strong",
+      "separates_preference": "balanced"
+     },
+     "expose": [
+      "deep V neckline",
+      "high thigh slit"
+     ],
+     "lead": "light",
+     "shade": "tonal_blue",
+     "temper": {
+      "base": "curious",
+      "second": "glutton"
+     },
+     "reaction": {
+      "id": "glutton.ev.2",
+      "sit": "ev.wonder",
+      "lead": "second",
+      "gap": false,
+      "ko": "이 와중에도 먹을 것 쪽으로 고개 · 코",
+      "en": "her head has turned toward the nearest food even in the middle of it, her nose lifted to the smell and her eyes lit up",
+      "expr": "curious"
+     }
+    },
+    {
+     "cut": 7,
+     "treeV": 2,
+     "era": "now",
+     "place": "amuse_snack",
+     "ofam": "work",
+     "item": "ww_coverall",
+     "garments": [
+      "tank"
+     ],
+     "ocolor": "block",
+     "weather": "",
+     "time": "forenoon",
+     "moment": "",
+     "light": "",
+     "spot": "",
+     "depth": "deep",
+     "view": "",
+     "posture": "stand",
+     "support": "none",
+     "frame": "environmental",
+     "body": "side",
+     "head": "with_body",
+     "camera": "eye",
+     "right": "prop",
+     "left": "prop",
+     "use": "popcorn_eat",
+     "legs": "stand_relaxed",
+     "gaze": "",
+     "preset": "stand_use",
+     "turn": "right",
+     "ostyle": {
+      "acc": "round_glasses",
+      "pattern": "plain"
+     },
+     "poseBy": "",
+     "eventPose": "",
+     "expr": "curious",
+     "aspect": "3:2",
+     "event": "",
+     "evkind": "",
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "balanced",
+      "source_influence": "strong",
+      "separates_preference": "prefer separates"
+     },
+     "expose": [
+      "sweetheart neckline",
+      "one-shoulder cut"
+     ],
+     "lead": "place",
+     "shade": "block_mint",
+     "temper": {
+      "base": "curious",
+      "second": "glutton"
+     },
+     "reaction": {
+      "id": "glutton.stranger.2",
+      "sit": "stranger",
+      "lead": "second",
+      "gap": false,
+      "ko": "음식 냄새 쪽으로 고개",
+      "en": "her nose has lifted toward the smell of food nearby, her head turning to follow it and her eyes bright",
+      "expr": "curious"
+     }
+    },
+    {
+     "cut": 8,
+     "treeV": 2,
+     "era": "release",
+     "place": "ride_pirate",
+     "ofam": "bridal",
+     "item": "bridal_prep_robe",
+     "garments": [
+      "robe",
+      "slip"
+     ],
+     "ocolor": "ivory",
+     "weather": "",
+     "time": "night",
+     "moment": "",
+     "light": "side",
+     "spot": "",
+     "depth": "",
+     "view": "",
+     "posture": "sit_chair",
+     "support": "none",
+     "frame": "face_close",
+     "body": "front_3q",
+     "head": "turn_side",
+     "camera": "top",
+     "right": "natural",
+     "left": "natural",
+     "use": "",
+     "legs": "",
+     "gaze": "screen_left",
+     "preset": "",
+     "turn": "right",
+     "poseBy": "",
+     "eventPose": "",
+     "expr": "surprised",
+     "aspect": "2:3",
+     "event": "",
+     "evkind": "",
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly posed",
+      "source_influence": "strong",
+      "separates_preference": "balanced"
+     },
+     "expose": [
+      "plunging neckline",
+      "backless"
+     ],
+     "lead": "action",
+     "shade": "",
+     "temper": {
+      "base": "curious",
+      "second": "glutton"
+     },
+     "reaction": {
+      "id": "curious.stranger.2+glutton.accent",
+      "sit": "stranger",
+      "lead": "base",
+      "gap": false,
+      "ko": "멈칫 · 고개 내밀고 손가락질 · 먹다 만 빵을 입가에",
+      "en": "she has frozen to stare at something new, her head pushed forward and her right hand pointing straight at it; her left hand holds a half-eaten pastry right by her mouth, a crumb on her lower lip",
+      "expr": "surprised"
+     }
+    },
+    {
+     "cut": 9,
+     "treeV": 2,
+     "era": "release",
+     "place": "spa_hammam",
+     "ofam": "lingerie",
+     "item": "kebaya_lace",
+     "garments": [
+      "tank"
+     ],
+     "ocolor": "pop",
+     "weather": "",
+     "time": "",
+     "moment": "",
+     "light": "",
+     "spot": "",
+     "depth": "flat",
+     "view": "",
+     "posture": "stand",
+     "support": "none",
+     "frame": "environmental",
+     "body": "front_3q",
+     "head": "with_body",
+     "camera": "high",
+     "right": "",
+     "left": "",
+     "use": "",
+     "legs": "",
+     "gaze": "",
+     "preset": "lounger_drink",
+     "turn": "",
+     "poseBy": "event",
+     "eventPose": "move",
+     "expr": "playful",
+     "aspect": "3:2",
+     "event": "x_last_dancer",
+     "evkind": "",
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active",
+      "source_influence": "strong",
+      "separates_preference": "prefer separates"
+     },
+     "expose": [
+      "deep V neckline",
+      "off-shoulder neckline"
+     ],
+     "lead": "action",
+     "shade": "camel_burgundy",
+     "temper": {
+      "base": "curious",
+      "second": "glutton"
+     },
+     "reaction": {
+      "id": "curious.ev.festive",
+      "sit": "ev.festive",
+      "lead": "base",
+      "gap": false,
+      "ko": "상체 쭉 내밀어 구경",
+      "en": "she leans her upper body far out over the edge for a better look, her neck craned",
+      "expr": "surprised"
+     }
+    },
+    {
+     "cut": 10,
+     "treeV": 2,
+     "era": "now",
+     "place": "snowboard_slope",
+     "ofam": "gothic",
+     "item": "gt_tailcoat",
+     "garments": [
+      "lingerie_set",
+      "trousers",
+      "vest"
+     ],
+     "ocolor": "",
+     "weather": "",
+     "time": "morning",
+     "moment": "",
+     "light": "",
+     "spot": "",
+     "depth": "deep",
+     "view": "",
+     "posture": "half_kneel",
+     "support": "none",
+     "frame": "full_body",
+     "body": "front_3q",
+     "head": "tilt",
+     "camera": "high",
+     "right": "prop",
+     "left": "floor_brace",
+     "use": "flute_hold",
+     "legs": "",
+     "gaze": "at_prop",
+     "preset": "half_kneel_use",
+     "turn": "left",
+     "poseBy": "",
+     "eventPose": "",
+     "expr": "wink",
+     "aspect": "2:3",
+     "ofree": true,
+     "event": "",
+     "evkind": "",
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "balanced",
+      "source_influence": "strong",
+      "separates_preference": "prefer separates"
+     },
+     "expose": [
+      "sweetheart neckline",
+      "strapless top"
+     ],
+     "lead": "detail",
+     "shade": "",
+     "temper": {
+      "base": "curious",
+      "second": "glutton"
+     },
+     "reaction": {
+      "id": "curious.familiar.2",
+      "sit": "familiar",
+      "lead": "base",
+      "gap": false,
+      "ko": "코가 닿을 듯 숙임",
+      "en": "she leans so far over her own things that her nose nearly touches them, her head tilted",
+      "expr": "curious"
+     }
+    },
+    {
+     "cut": 11,
+     "treeV": 2,
+     "era": "now",
+     "place": "boardgame_lounge",
+     "ofam": "roleplay",
+     "item": "uniform_inspired",
+     "garments": [
+      "uniform"
+     ],
+     "ocolor": "dusty",
+     "weather": "",
+     "time": "fluorescent",
+     "moment": "",
+     "light": "",
+     "spot": "left_third",
+     "depth": "flat",
+     "view": "",
+     "posture": "reach_up",
+     "support": "none",
+     "frame": "three_quarter",
+     "body": "side",
+     "head": "over_shoulder",
+     "camera": "high",
+     "right": "reach_high",
+     "left": "natural",
+     "use": "",
+     "legs": "",
+     "gaze": "camera",
+     "preset": "shelf_high_look",
+     "ostyle": {
+      "layer": "stockings_garter",
+      "pattern": "plain"
+     },
+     "poseBy": "",
+     "eventPose": "",
+     "expr": "smug",
+     "aspect": "1:1",
+     "event": "",
+     "evkind": "",
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly posed",
+      "source_influence": "strong",
+      "separates_preference": "prefer separates"
+     },
+     "expose": [
+      "plunging neckline",
+      "cutout waist"
+     ],
+     "lead": "place",
+     "shade": "muted_coral",
+     "temper": {
+      "base": "curious",
+      "second": "glutton"
+     },
+     "reaction": null,
+     "reactionWhy": "rate"
+    },
+    {
+     "treeV": 2,
+     "era": "in_pokemon",
+     "place": "pw_workshop",
+     "ofam": "everyday",
+     "prop": "0",
+     "ownProp": "a tall ice cream cone",
+     "preset": "raise_chest",
+     "use": "sig_raise",
+     "posture": "stand",
+     "support": "none",
+     "frame": "chest_up",
+     "body": "front_3q",
+     "head": "tilt",
+     "camera": "eye",
+     "right": "prop",
+     "left": "out",
+     "legs": "",
+     "gaze": "",
+     "time": "overcast",
+     "light": "low_warm",
+     "depth": "flat",
+     "view": "glass",
+     "own": "all",
+     "placeText": "an ice cream parlor — a glass freezer of flavors, pastel stools, waffle cone racks and a striped awning",
+     "scene": "she is a clerk raising a tall ice cream cone beside her face, with a small tilt of worry",
+     "outfit": "an ice cream scooper look fitted to her body — a short pastel apron over a fitted crop top and short skirt, bare midriff and legs, a plain pink paper hat",
+     "job_ko": "아이스크림 가게 점원",
+     "cut": 90,
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+     },
+     "aspect": "2:3",
+     "temper": {
+      "base": "curious",
+      "second": "glutton"
+     },
+     "expr": "candid",
+     "reaction": {
+      "id": "curious.any.2",
+      "sit": "familiar",
+      "lead": "base",
+      "gap": false,
+      "ko": "고개 확 갸웃 · 상체 내밂",
+      "en": "she tilts her head sharply to one side and pushes her upper body forward, her neck stretched",
+      "expr": "candid"
+     }
+    }
+   ],
+   "why": {
+    "tree": 2,
+    "count": 11,
+    "required": {
+     "slots": [
+      6,
+      9,
+      11
+     ],
+     "all": true
+    },
+    "costume": 4,
+    "cosplay": {
+     "cut": "street",
+     "game": "starcraft",
+     "character": "Zeratul",
+     "round": 1,
+     "outfit": {
+      "key": "gc_street__crop_wrap_skirt",
+      "design": "everyday.crop_wrap_skirt",
+      "ko": "크롭탑 + 슬릿 랩스커트",
+      "en": "a cropped top and a wrap skirt with a high slit",
+      "features": [
+       "allure"
+      ],
+      "kind": "linked",
+      "ref": {
+       "family": "everyday",
+       "item": "crop_wrap_skirt"
+      }
+     },
+     "source": "game",
+     "cutKey": "street"
+    },
+    "low": [
+     "arcade",
+     "studio",
+     "water",
+     "spa",
+     "travel",
+     "berry",
+     "fx",
+     "amusement",
+     "shop"
+    ],
+    "ofree": [
+     3,
+     10
+    ],
+    "xfree": 2,
+    "situ": {
+     "cut": 5,
+     "situ": "wind"
+    },
+    "charEvent": true,
+    "event": [
+     {
+      "cut": 9,
+      "event": "x_last_dancer",
+      "kind": "celebration"
+     },
+     {
+      "cut": 6,
+      "event": "wear_cover_knot",
+      "kind": "stillness"
+     },
+     {
+      "cut": 2,
+      "kind": "work_moment",
+      "free": true
+     }
+    ]
+   },
+   "claims": {
+    "garment": [
+     "sweater",
+     "leggings",
+     "shirt",
+     "traditional",
+     "tank",
+     "robe",
+     "slip",
+     "vest",
+     "uniform"
+    ],
+    "orient": [
+     "front+turn_side",
+     "side+over_shoulder",
+     "side+over_shoulder"
+    ],
+    "frame": [
+     "face_close"
+    ]
+   }
+  }
+ ]
+}

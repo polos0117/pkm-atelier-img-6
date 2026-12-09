@@ -1,0 +1,223 @@
+{
+ "storage": {
+  "last": "내루미",
+  "cards": {
+   "내루미": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {},
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "curious",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "3:2",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "balanced",
+       "source_influence": "strong",
+       "separates_preference": "prefer separates"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "time": true,
+       "depth": true,
+       "ofam": true,
+       "item": true,
+       "ocolor": true,
+       "shade": true,
+       "expose": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "use": true,
+       "legs": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "now",
+      "place": "amuse_snack",
+      "time": "forenoon",
+      "depth": "deep",
+      "ofam": "work",
+      "item": "ww_coverall",
+      "ocolor": "block",
+      "shade": "block_mint",
+      "expose": [
+       "sweetheart neckline",
+       "one-shoulder cut"
+      ],
+      "posture": "stand",
+      "support": "none",
+      "frame": "environmental",
+      "body": "side",
+      "head": "with_body",
+      "camera": "eye",
+      "right": "prop",
+      "left": "prop",
+      "use": "popcorn_eat",
+      "legs": "stand_relaxed",
+      "preset": "stand_use",
+      "turn": "right",
+      "ostyle": {
+       "acc": "round_glasses",
+       "pattern": "plain"
+      },
+      "temper": {
+       "base": "curious",
+       "second": "glutton"
+      },
+      "reaction": {
+       "id": "glutton.stranger.2",
+       "sit": "stranger",
+       "lead": "second",
+       "gap": false,
+       "ko": "음식 냄새 쪽으로 고개",
+       "en": "her nose has lifted toward the smell of food nearby, her head turning to follow it and her eyes bright",
+       "expr": "curious"
+      }
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Lickitung (내루미) personified, normal type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a horizontal 3:2 (1536×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: an amusement-park snack street of striped stalls selling cotton candy, churros and popcorn, little round tables in front\nTime of day: late morning — clear fresh daylight, soft short shadows; fresh low sunlight, long cool shadows.\nOutfit: fitted work coveralls with the sleeves tied at the waist over a tank top; styled with thin round wire-rimmed glasses\nOutfit colours: colour-blocked in mint, lilac and butter yellow, bold separate panels of each; every colour reads clearly at first glance — her own colour choice for this outfit, not her species' colours.\nCut: sweetheart neckline and one-shoulder cut built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nOutfit note: her own original workwear — never a copy of an existing trainer, Gym Leader or Pokémon Center uniform\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she pops a piece from a striped tub of popcorn into her mouth — her own right hand brings a piece to her lips, her own left hand holds the tub.\nLEGS: weight even on both legs.\nREACTION: her nose has lifted toward the smell of food nearby, her head turning to follow it and her eyes bright. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: balanced — a readable moment of gentle movement, not a ratio of multiple images\nsource_influence: strong — her species is clearly recognizable through a few accessories and props in the scene, never through the outfit's colours, patterns or cut; no new armor or creature anatomy\nseparates_preference: prefer separates — prefer separate top and bottom unless outfit is explicitly specified\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.",
+ "plan": {
+  "cut": 7,
+  "treeV": 2,
+  "era": "now",
+  "place": "amuse_snack",
+  "ofam": "work",
+  "item": "ww_coverall",
+  "garments": [
+   "tank"
+  ],
+  "ocolor": "block",
+  "weather": "",
+  "time": "forenoon",
+  "moment": "",
+  "light": "",
+  "spot": "",
+  "depth": "deep",
+  "view": "",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "popcorn_eat",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "preset": "stand_use",
+  "turn": "right",
+  "ostyle": {
+   "acc": "round_glasses",
+   "pattern": "plain"
+  },
+  "poseBy": "",
+  "eventPose": "",
+  "expr": "curious",
+  "aspect": "3:2",
+  "event": "",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "balanced",
+   "source_influence": "strong",
+   "separates_preference": "prefer separates"
+  },
+  "expose": [
+   "sweetheart neckline",
+   "one-shoulder cut"
+  ],
+  "lead": "place",
+  "shade": "block_mint",
+  "temper": {
+   "base": "curious",
+   "second": "glutton"
+  },
+  "reaction": {
+   "id": "glutton.stranger.2",
+   "sit": "stranger",
+   "lead": "second",
+   "gap": false,
+   "ko": "음식 냄새 쪽으로 고개",
+   "en": "her nose has lifted toward the smell of food nearby, her head turning to follow it and her eyes bright",
+   "expr": "curious"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "tool": "image_gen",
+  "design": null,
+  "selected_candidate": null,
+  "original_sha256": "2eec3cb5c46cbfd94fc267607dfa6c500b8cee9617b4134bcb4ffe94a3cc216d",
+  "prompt_sha256": "213377fb194f58662edba4df4d0984ad3123fa01d4a59c24b9ad8f0d9de59751",
+  "submitted_sha256": "213377fb194f58662edba4df4d0984ad3123fa01d4a59c24b9ad8f0d9de59751",
+  "submitted_same": true,
+  "webp_sha256": "cb7e69533e6dc33ec0354eda3390b155f2532d5413b91100ff71583694ce0382",
+  "reference": "내루미_light_anime_25d_gloss_r2_f.webp",
+  "correction": {
+   "reason": "Remove legible background stall lettering; not an exposure change",
+   "prompt": "Edit only the small background stall sign near the upper right that contains the lettering CHUROS: remove its lettering and leave a plain blank sign with the same wood surface and lighting. Preserve the entire image exactly otherwise: the adult woman, her face, body, hands, hair, outfit, pose, popcorn, amusement-park background, all objects, composition, colors, dimensions and rendering. Do not redraw or restyle her, change her clothing, crop, or alter exposure. No new text.",
+   "initial_original_sha256": "c3614d790bfd09b0d659ac90f0ca0c0813f4e4929f2f4fc47282e61f47a2bebb",
+   "initial_prompt_sha256": "213377fb194f58662edba4df4d0984ad3123fa01d4a59c24b9ad8f0d9de59751"
+  }
+ }
+}
