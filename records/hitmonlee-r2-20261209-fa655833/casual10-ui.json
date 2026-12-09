@@ -1,0 +1,224 @@
+{
+  "storage": {
+    "last": "시라소몬",
+    "cards": {
+      "시라소몬": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {
+          "body type": "athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips"
+        },
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "confident",
+            "scene": "",
+            "outfit": "",
+            "custom": "",
+            "aspect": "3:2",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold",
+              "action_level": "mostly active",
+              "source_influence": "strong",
+              "separates_preference": "prefer separates"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "weather": true,
+              "time": true,
+              "event": true,
+              "light": true,
+              "spot": true,
+              "depth": true,
+              "view": true,
+              "ofam": true,
+              "item": true,
+              "ocolor": true,
+              "shade": true,
+              "expose": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "expr": true,
+              "aspect": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "axes.action_level": true,
+              "axes.source_influence": true,
+              "axes.separates_preference": true
+            },
+            "era": "release",
+            "place": "street_shop",
+            "weather": "autumn",
+            "time": "forenoon",
+            "event": "t_crate_catch",
+            "light": "low_warm",
+            "spot": "low_small",
+            "depth": "layered",
+            "view": "foreground",
+            "ofam": "roleplay",
+            "item": "uniform_inspired",
+            "ocolor": "block",
+            "shade": "block_mint",
+            "expose": [
+              "plunging neckline",
+              "bare midriff"
+            ],
+            "posture": "stand_arch",
+            "support": "none",
+            "frame": "environmental",
+            "body": "side",
+            "head": "over_shoulder",
+            "camera": "high",
+            "ostyle": {
+              "pattern": "plain"
+            },
+            "temper": {
+              "base": "earnest",
+              "second": "nimble"
+            },
+            "reaction": {
+              "id": "nimble.ev",
+              "sit": "ev.challenge",
+              "lead": "second",
+              "gap": false,
+              "ko": "몸 휙 비틀어 피함",
+              "en": "she has already twisted clear of it in one quick sideways lean, her shoulders light and her body coiled",
+              "expr": "focused"
+            },
+            "poseBy": "event",
+            "use": ""
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Hitmonlee (시라소몬) personified, fighting type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a horizontal 3:2 (1536×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: set this scene in the real world around 1996, when her Pokémon first appeared. Clothing, hair, devices and interiors of that time, keeping two or three recognisable parts of the chosen outfit; no smartphones or modern devices that did not exist then. Period everyday fashion only, not her armor.\n\nSCENE (chosen):\nPlace: a small shop — a bookstore, record store or plant shop — with crowded shelves\nEVENT — the picture is about this instant, caught mid-way: a heavy crate has just slipped from a stack above — she has caught it one-handed without even looking, still holding her drink in the other.\nWeather / season: autumn — falling leaves and warm low light outside.\nTime of day: late morning — clear fresh daylight, soft short shadows; morning light slanting through the window across the floor.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a stylised uniform-inspired costume with crisp lapels and decorative epaulettes, no real insignia\nOutfit colours: colour-blocked in mint, lilac and butter yellow, bold separate panels of each; every colour reads clearly at first glance — her own colour choice for this outfit, not her species' colours.\nCut: plunging neckline and bare midriff built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has already twisted clear of it in one quick sideways lean, her shoulders light and her body coiled, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera slightly above, looking down at her; she is small in the lower part of the frame, the place rising above her; a second space shows beyond her through an opening — a door, an arch or a window; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: mostly active — an active mid-action moment compatible with the selected pose\nsource_influence: strong — her species is clearly recognizable through a few accessories and props in the scene, never through the outfit's colours, patterns or cut; no new armor or creature anatomy\nseparates_preference: prefer separates — prefer separate top and bottom unless outfit is explicitly specified\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; the people around her belong to the same event and react to it — the workers around her freeze in astonishment — same ground, light and style, sized for their distance, never posing beside her or facing the camera. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nMIDRIFF: wherever her stomach is bare, it shows a soft, subtle six-pack — lightly defined abdominal segments in two neat columns of three on a flat, firm, toned midriff; feminine and gently shaded, an athletic woman's abs, never a hard, deeply carved bodybuilder six-pack. If her outfit covers her stomach, keep it covered.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.",
+  "plan": {
+    "cut": 10,
+    "treeV": 2,
+    "era": "release",
+    "place": "street_shop",
+    "ofam": "roleplay",
+    "item": "uniform_inspired",
+    "garments": [
+      "uniform"
+    ],
+    "ocolor": "block",
+    "weather": "autumn",
+    "time": "forenoon",
+    "moment": "",
+    "light": "low_warm",
+    "spot": "low_small",
+    "depth": "layered",
+    "view": "foreground",
+    "posture": "stand_arch",
+    "support": "none",
+    "frame": "environmental",
+    "body": "side",
+    "head": "over_shoulder",
+    "camera": "high",
+    "right": "",
+    "left": "",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "preset": "",
+    "ostyle": {
+      "pattern": "plain"
+    },
+    "poseBy": "event",
+    "expr": "confident",
+    "aspect": "3:2",
+    "event": "t_crate_catch",
+    "evkind": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active",
+      "source_influence": "strong",
+      "separates_preference": "prefer separates"
+    },
+    "expose": [
+      "plunging neckline",
+      "bare midriff"
+    ],
+    "lead": "light",
+    "shade": "block_mint",
+    "temper": {
+      "base": "earnest",
+      "second": "nimble"
+    },
+    "reaction": {
+      "id": "nimble.ev",
+      "sit": "ev.challenge",
+      "lead": "second",
+      "gap": false,
+      "ko": "몸 휙 비틀어 피함",
+      "en": "she has already twisted clear of it in one quick sideways lean, her shoulders light and her body coiled",
+      "expr": "focused"
+    }
+  },
+  "manual_inputs": {},
+  "manual_why": {},
+  "generation": {
+    "tool": "built-in image_gen",
+    "reference_original_sha256": "1c599b15e8b8d59fd1c9836fc5204940dc3cdfc2e081a4f38e3f235ed4fe4eaa",
+    "original_sha256": "799275e492e778364d4c7916a52b3e6aceafc9a6d4f7ea2da021ccdd810d835f",
+    "submitted_sha256": "f6d83ff8002969a93e4ec6f9044ae3438e993533adf02dbca9b56cae898c60a4",
+    "submitted_same": true,
+    "output_sha256": "51c1ea9793cc6523da1e6680d9c528b9fc591bb9c941ecbac7bc437a74faa4bb",
+    "file": "시라소몬_anime_25d_gloss_r2_f_casual10.webp",
+    "original_size": [
+      1536,
+      1024
+    ],
+    "output_size": [
+      1536,
+      1024
+    ],
+    "regeneration_count": 0
+  }
+}
