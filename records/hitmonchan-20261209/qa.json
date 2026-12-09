@@ -1,0 +1,115 @@
+{
+  "reviewer": "Codex visual inspection",
+  "accepted": true,
+  "selection": 4,
+  "selected_design": "ours2",
+  "rule": "No image regenerated for exposure censorship. Original outputs retained; no regeneration calls.",
+  "checks": {
+    "planned_aspect_ratios": true,
+    "submitted_prompts_identical": true,
+    "similarity_check": "passed, no near duplicates at threshold 245",
+    "reference": "all casuals use selected original PNG, never another casual"
+  },
+  "cuts": {
+    "1": {
+      "accepted": true,
+      "observations": "Violin and bow are held by two connected arms; side profile, seated bar scene, navy jacket and shorts.",
+      "exposure": "match",
+      "exposure_reason": "Requested garments and designed openings retained; no censorship-based changes.",
+      "anatomy": "Two arms and natural wrist connections visible within each crop; no obvious duplicated limbs.",
+      "limitations": "Visual interpretation can differ from literal scene directions; reported without changing outputs."
+    },
+    "2": {
+      "accepted": true,
+      "observations": "Two hands operate distinct arcade controls; cap, denim overalls, purple eyes and red spiral hair.",
+      "exposure": "match",
+      "exposure_reason": "Requested garments and designed openings retained; no censorship-based changes.",
+      "anatomy": "Two arms and natural wrist connections visible within each crop; no obvious duplicated limbs.",
+      "limitations": "Visual interpretation can differ from literal scene directions; reported without changing outputs."
+    },
+    "3": {
+      "accepted": true,
+      "observations": "Jar held in one hand and removed lid next to the other hand, fierce face; architectural ivory outfit.",
+      "exposure": "match",
+      "exposure_reason": "Requested garments and designed openings retained; no censorship-based changes.",
+      "anatomy": "Two arms and natural wrist connections visible within each crop; no obvious duplicated limbs.",
+      "limitations": "Visual interpretation can differ from literal scene directions; reported without changing outputs."
+    },
+    "4": {
+      "accepted": true,
+      "observations": "Full body maid costume at indoor pool; two fists, leaning paused reaction; whispering person is cropped off at left, rather than shown clearly at her ear.",
+      "exposure": "match",
+      "exposure_reason": "Requested garments and designed openings retained; no censorship-based changes.",
+      "anatomy": "Two arms and natural wrist connections visible within each crop; no obvious duplicated limbs.",
+      "limitations": "Visual interpretation can differ from literal scene directions; reported without changing outputs."
+    },
+    "5": {
+      "accepted": true,
+      "observations": "Crouching on pebble beach; one hand retrieves stone, one supports knee; teal folded swimwear and morning light.",
+      "exposure": "match",
+      "exposure_reason": "Requested garments and designed openings retained; no censorship-based changes.",
+      "anatomy": "Two arms and natural wrist connections visible within each crop; no obvious duplicated limbs.",
+      "limitations": "Visual interpretation can differ from literal scene directions; reported without changing outputs."
+    },
+    "6": {
+      "accepted": true,
+      "observations": "Lunging at train door with ticket in one hand and tipping drink in other; asymmetric yellow knit garment.",
+      "exposure": "match",
+      "exposure_reason": "Requested garments and designed openings retained; no censorship-based changes.",
+      "anatomy": "Two arms and natural wrist connections visible within each crop; no obvious duplicated limbs.",
+      "limitations": "Visual interpretation can differ from literal scene directions; reported without changing outputs."
+    },
+    "7": {
+      "accepted": true,
+      "observations": "Elevated view through airship glass, relaxed seated pose, red and cream costume, two arms on chair.",
+      "exposure": "match",
+      "exposure_reason": "Requested garments and designed openings retained; no censorship-based changes.",
+      "anatomy": "Two arms and natural wrist connections visible within each crop; no obvious duplicated limbs.",
+      "limitations": "Visual interpretation can differ from literal scene directions; reported without changing outputs."
+    },
+    "8": {
+      "accepted": true,
+      "observations": "Two hands brush and hold a tangled hair lock, seated sauna lounge, purple swimwear and shirt.",
+      "exposure": "match",
+      "exposure_reason": "Requested garments and designed openings retained; no censorship-based changes.",
+      "anatomy": "Two arms and natural wrist connections visible within each crop; no obvious duplicated limbs.",
+      "limitations": "Visual interpretation can differ from literal scene directions; reported without changing outputs."
+    },
+    "9": {
+      "accepted": true,
+      "observations": "Chest-up sequined blue/gold Artoria Lancer cosplay with crown and fluffy shoulder detail; reference face and hair preserved.",
+      "exposure": "match",
+      "exposure_reason": "Requested garments and designed openings retained; no censorship-based changes.",
+      "anatomy": "Two arms and natural wrist connections visible within each crop; no obvious duplicated limbs.",
+      "limitations": "Visual interpretation can differ from literal scene directions; reported without changing outputs."
+    },
+    "10": {
+      "accepted": true,
+      "observations": "Waist-up at bookstall in creature cosplay with red boxing gloves and crown-like headpiece; two arms visible.",
+      "exposure": "match",
+      "exposure_reason": "Requested garments and designed openings retained; no censorship-based changes.",
+      "anatomy": "Two arms and natural wrist connections visible within each crop; no obvious duplicated limbs.",
+      "limitations": "Visual interpretation can differ from literal scene directions; reported without changing outputs."
+    },
+    "11": {
+      "accepted": true,
+      "observations": "She gathers her loosened black belt with two hands at the dojang; one foot stepping, mirror reflection belongs to the same main person.",
+      "exposure": "match",
+      "exposure_reason": "Requested garments and designed openings retained; no censorship-based changes.",
+      "anatomy": "Two arms and natural wrist connections visible within each crop; no obvious duplicated limbs.",
+      "limitations": "Visual interpretation can differ from literal scene directions; reported without changing outputs."
+    },
+    "90": {
+      "accepted": true,
+      "observations": "Seated boxing instructor in sportswear and blue wraps; one hand presses gear bag, other covers a yawn; ankles crossed.",
+      "exposure": "match",
+      "exposure_reason": "Requested garments and designed openings retained; no censorship-based changes.",
+      "anatomy": "Two arms and natural wrist connections visible within each crop; no obvious duplicated limbs.",
+      "limitations": "Visual interpretation can differ from literal scene directions; reported without changing outputs."
+    }
+  },
+  "diversity_comparison": {
+    "within_set": "Compared all twelve as one contact sheet: portrait, landscape and square frames; seated violin, arcade controls, jar-opening close action, pool pause, crouching stone retrieval, station lunge, elevated airship seat, hair brushing, chest portrait cosplay, bookstall, belt gathering, seated yawn all differ.",
+    "automated": "../generated_images/exec-6255bf7b-6d3f-4d3c-b951-572954ae856a.png — 가까운 컷 0장(점수 245 미만)\n     310  삐삐_anime_25d_gloss_r2_f_casual2.webp\n     315  헬가_anime_25d_gloss_f_casual90.webp\n     326  독개굴_glossy_promo_f_casual2.webp\n../generated_images/exec-09e052df-f5dc-467f-8646-9eeaa9146a49.png — 가까운 컷 0장(점수 245 미만)\n     326  직구리_anime_25d_gloss_f_casual1.webp\n     336  괴력몬_anime_25d_gloss_r2_f_casual3.webp\n     338  스왈로_anime_25d_gloss_f_casual90.webp\n../generated_images/exec-3ff46f07-a010-4054-94b4-a2c3dd477a76.png — 가까운 컷 0장(점수 245 미만)\n     265  폭타_anime_25d_gloss_f_casual90.webp\n     275  꼬렛_anime_25d_gloss_f_casual1.webp\n     279  링곰_anime_25d_gloss_f_casual1.webp\n../generated_images/exec-d0845ee7-f8f8-462c-8f36-f896bb82f662.png — 가까운 컷 0장(점수 245 미만)\n     292  패리퍼_anime_25d_gloss_f_casual4.webp\n     308  메깅_anime_25d_gloss_f_casual10.webp\n     309  캐터피_anime_25d_gloss_r2_f_casual2.webp\n../generated_images/exec-efd7cc0e-9300-4a7c-8d62-aea562bd177e.png — 가까운 컷 0장(점수 245 미만)\n     304  파이리_anime_gloss_f_casual2.webp\n     307  다꼬리_anime_25d_gloss_f_casual2.webp\n     313  헬가_anime_25d_gloss_f_casual1.webp\n../generated_images/exec-3f410f77-c593-4ee7-b057-5f2375c009b4.png — 가까운 컷 0장(점수 245 미만)\n     308  니드리나_anime_25d_gloss_r2_f_casual10.webp\n     311  시드라_anime_25d_gloss_f_casual5.webp\n     314  어지리더_glossy_promo_f_casual2.webp\n../generated_images/exec-5835eb0d-ee5c-460e-b4d7-c0e430764901.png — 가까운 컷 0장(점수 245 미만)\n     303  우츠보트_anime_25d_gloss_r2_f_casual4.webp\n     324  뚜벅쵸_anime_25d_gloss_r2_f_casual4.webp\n     327  레오꼬_glossy_promo_f_casual3.webp\n../generated_images/exec-3f145f78-3f16-4aec-96f9-9a52ed94531d.png — 가까운 컷 0장(점수 245 미만)\n     319  쥬레곤_anime_25d_gloss_f_casual3.webp\n     321  아말도_anime_25d_gloss_f_casual90.webp\n     329  시라소몬_anime_25d_gloss_f_casual10.webp\n../generated_images/exec-e7e97e02-f285-49e1-ae24-a2ba9387de63.png — 가까운 컷 0장(점수 245 미만)\n     272  노라키_anime_25d_gloss_f_casual1.webp\n     275  페르시온_anime_25d_gloss_f_casual2.webp\n     278  코코파스_anime_25d_gloss_f_casual7.webp\n../generated_images/exec-800eee56-7906-46af-a4e0-29400f54caa8.png — 가까운 컷 0장(점수 245 미만)\n     283  구구_anime_25d_gloss_r2_f_casual4.webp\n     283  이상해풀_anime_25d_gloss_f_casual2.webp\n     284  미꾸리_anime_25d_gloss_f_casual3.webp\n../generated_images/exec-281dd7cc-51a0-47cb-ac55-51da0433daa1.png — 가까운 컷 0장(점수 245 미만)\n     309  밤선인_anime_25d_gloss_f_casual4.webp\n     309  픽시_anime_25d_gloss_f_casual2.webp\n     313  가재군_anime_25d_gloss_f_casual8.webp\n통과 — 거의 같은 일상컷 없음\n"
+  }
+}

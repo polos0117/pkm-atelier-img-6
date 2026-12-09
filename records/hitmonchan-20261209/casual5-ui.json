@@ -1,0 +1,205 @@
+{
+ "storage": {
+  "last": "홍수몬",
+  "cards": {
+   "홍수몬": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {
+     "body type": "muscular and curvy — visibly muscled shoulders, arms and thighs with defined abs, a full bust and wide hips"
+    },
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "amused",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "2:3",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "mostly posed",
+       "source_influence": "balanced",
+       "separates_preference": "prefer separates"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "time": true,
+       "light": true,
+       "ofam": true,
+       "item": true,
+       "expose": true,
+       "xfree": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "use": true,
+       "legs": true,
+       "gaze": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "release",
+      "place": "travel_coast",
+      "time": "morning",
+      "light": "dappled",
+      "ofam": "dongtan",
+      "item": "dt_corset_jeans",
+      "expose": [
+       "deep V neckline",
+       "side cutouts"
+      ],
+      "xfree": true,
+      "posture": "stand",
+      "support": "none",
+      "frame": "full_body",
+      "body": "rear_3q",
+      "head": "over_shoulder",
+      "camera": "floor",
+      "right": "prop",
+      "left": "down",
+      "use": "umbrella_shake",
+      "legs": "contrapposto",
+      "gaze": "camera",
+      "preset": "stand_lookback",
+      "temper": {
+       "base": "fiery",
+       "second": "drowsy"
+      }
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Hitmonchan (홍수몬) personified, fighting type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: muscular and curvy — visibly muscled shoulders, arms and thighs with defined abs, a full bust and wide hips — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace and activity: a quiet pebble beach beside a low stone seawall, at early morning with low clean light and long soft shadows. She has crouched beside a deep footprint in the dry sand to retrieve the perfectly flat skipping stone she has just spotted there. Her impatience shows in the brisk forward reach of her right shoulder and the firmly braced left elbow.\nOutfit: a fashionable fully lined deep-teal swim ensemble designed as an asymmetric folded-fan swim tunic with a sculpted diagonal bust panel, an open side-waist window and two short hinged-looking fabric peplum petals over securely fitted opaque swim shorts. No armor. This is swimwear; the fabric is soft bonded stretch textile, with the chest and pelvis fully covered and a daring neckline, bare shoulders and bare upper thighs by design.\nSituation: as she sinks into a compact crouch to reach the stone, the short sculpted peplum petals fold upward at their built-in flexible seams, briefly revealing the opaque swim shorts and more of her upper thighs and side waist. The swimsuit stays secured and opaque; no fabric slips, no wind or water causes the change.\nComposition and pose: a close knee-up three-quarter view from slightly above, her torso angled toward the left edge and face turned toward the stone. Her own right arm runs forward from its right shoulder, elbow bent, right fingertips lifting one flat stone from the sand; her left arm runs down from its left shoulder, left palm braced on her left knee. Both hands and her face remain visible. A small pair of red boxing gloves rests on the seawall and a single glove-shaped zipper pull hangs from her beach pouch as restrained source accessories.\nEXPRESSION: crinkled lower eyelids, closed-lip smile pushing the cheeks up, brows relaxed. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nMIDRIFF: wherever her stomach is bare, it shows a soft, subtle six-pack — lightly defined abdominal segments in two neat columns of three on a flat, firm, toned midriff; feminine and gently shaded, an athletic woman's abs, never a hard, deeply carved bodybuilder six-pack. If her outfit covers her stomach, keep it covered.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+ "plan": {
+  "cut": 5,
+  "treeV": 2,
+  "era": "release",
+  "place": "travel_coast",
+  "ofam": "dongtan",
+  "item": "dt_corset_jeans",
+  "garments": [
+   "lingerie_set",
+   "trousers"
+  ],
+  "ocolor": "",
+  "weather": "",
+  "time": "morning",
+  "moment": "",
+  "light": "dappled",
+  "spot": "",
+  "depth": "",
+  "view": "",
+  "posture": "stand",
+  "support": "none",
+  "frame": "full_body",
+  "body": "rear_3q",
+  "head": "over_shoulder",
+  "camera": "floor",
+  "right": "prop",
+  "left": "down",
+  "use": "umbrella_shake",
+  "legs": "contrapposto",
+  "gaze": "camera",
+  "preset": "stand_lookback",
+  "turn": "",
+  "ostyle": "",
+  "poseBy": "",
+  "eventPose": "",
+  "expr": "amused",
+  "aspect": "2:3",
+  "xfree": true,
+  "event": "",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly posed",
+   "source_influence": "balanced",
+   "separates_preference": "prefer separates"
+  },
+  "expose": [
+   "deep V neckline",
+   "side cutouts"
+  ],
+  "lead": "detail",
+  "shade": "",
+  "temper": {
+   "base": "fiery",
+   "second": "drowsy"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "design": "gpt_free",
+  "free_prompt": "CHARACTER: the same woman as the attached image — Hitmonchan (홍수몬) personified, fighting type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: muscular and curvy — visibly muscled shoulders, arms and thighs with defined abs, a full bust and wide hips — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace and activity: a quiet pebble beach beside a low stone seawall, at early morning with low clean light and long soft shadows. She has crouched beside a deep footprint in the dry sand to retrieve the perfectly flat skipping stone she has just spotted there. Her impatience shows in the brisk forward reach of her right shoulder and the firmly braced left elbow.\nOutfit: a fashionable fully lined deep-teal swim ensemble designed as an asymmetric folded-fan swim tunic with a sculpted diagonal bust panel, an open side-waist window and two short hinged-looking fabric peplum petals over securely fitted opaque swim shorts. No armor. This is swimwear; the fabric is soft bonded stretch textile, with the chest and pelvis fully covered and a daring neckline, bare shoulders and bare upper thighs by design.\nSituation: as she sinks into a compact crouch to reach the stone, the short sculpted peplum petals fold upward at their built-in flexible seams, briefly revealing the opaque swim shorts and more of her upper thighs and side waist. The swimsuit stays secured and opaque; no fabric slips, no wind or water causes the change.\nComposition and pose: a close knee-up three-quarter view from slightly above, her torso angled toward the left edge and face turned toward the stone. Her own right arm runs forward from its right shoulder, elbow bent, right fingertips lifting one flat stone from the sand; her left arm runs down from its left shoulder, left palm braced on her left knee. Both hands and her face remain visible. A small pair of red boxing gloves rests on the seawall and a single glove-shaped zipper pull hangs from her beach pouch as restrained source accessories.\nEXPRESSION: crinkled lower eyelids, closed-lip smile pushing the cheeks up, brows relaxed. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nMIDRIFF: wherever her stomach is bare, it shows a soft, subtle six-pack — lightly defined abdominal segments in two neat columns of three on a flat, firm, toned midriff; feminine and gently shaded, an athletic woman's abs, never a hard, deeply carved bodybuilder six-pack. If her outfit covers her stomach, keep it covered.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "brief_sha256": "cbacbfa778be58bff2038964277c04ec954558abd365c18caa9f4f5395e615d9",
+  "manual_why": "Filled only the explicitly delegated SCENE block, preserving all other bytes, expression and intensity lines.",
+  "tool": "image_gen",
+  "reference_sha256": "578be85a2a24e411f4a570ee141bbc1163fd645c65d1187c65c267b75ca6ec91",
+  "reference_original_sha256": "8ae06fb07855da5532e1ca01cc467971d76a2a5e66213c74c88ce46f68dcf166",
+  "original_sha256": "593518461d59986a69175688adbfd8ffcc1fef5ab6dd21d6544fad664f859e8b",
+  "webp_sha256": "4bd1a84c92440a4a7f956e7e4e6352ae227a2f0ed485d8eff17ac7aa3ad636bb",
+  "submitted_same": true,
+  "prompt_sha256": "9a75580e7c69444971df5e793b59d583ed683aefcfcbc6ee96f917af4405572c",
+  "source_size": [
+   1024,
+   1536
+  ],
+  "size": [
+   1024,
+   1536
+  ]
+ }
+}

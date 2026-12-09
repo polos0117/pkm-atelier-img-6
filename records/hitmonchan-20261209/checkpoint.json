@@ -1,0 +1,358 @@
+{
+  "card": "홍수몬",
+  "no": 107,
+  "style": "anime_25d_gloss_r2",
+  "stage": "generated_all",
+  "code_repo": "/workspace/scratch/a5d87da2f50d/hitmonchan",
+  "branch": "work/hitmonchan-20261209",
+  "image_repository": "polos0117/pkm-atelier-img-6",
+  "selection": [
+    {
+      "number": 1,
+      "design": "ours1",
+      "image": "candidates/mecha-1.webp",
+      "original_path": "/workspace/scratch/a5d87da2f50d/generated_images/exec-b303788b-47db-4643-9923-2a4a832bdbaf.png",
+      "original_sha256": "883e3df21d08d1ba8410afd0c8ba6d2cb67baba5ac9180283213ec50040b1e03",
+      "size": [
+        1024,
+        1536
+      ],
+      "submitted_same": true
+    },
+    {
+      "number": 2,
+      "design": "ours1",
+      "image": "candidates/mecha-2.webp",
+      "original_path": "/workspace/scratch/a5d87da2f50d/generated_images/exec-03a5cc04-5c9e-4e87-90a9-c3dd5a9fd49b.png",
+      "original_sha256": "ea0592c736201326aa17cbfbdc72fc5c14f8c84ab9b46b38bcaf2875f6dc8d13",
+      "size": [
+        1024,
+        1536
+      ],
+      "submitted_same": true
+    },
+    {
+      "number": 3,
+      "design": "ours2",
+      "image": "candidates/mecha-3.webp",
+      "original_path": "/workspace/scratch/a5d87da2f50d/generated_images/exec-b1bf1347-789d-4d1a-b1f7-77ee311eb0de.png",
+      "original_sha256": "977f29bb1ad086dbdb07704cdb92020be10936d22d17fe27fc152fc611fee158",
+      "size": [
+        1024,
+        1536
+      ],
+      "submitted_same": true
+    },
+    {
+      "number": 4,
+      "design": "ours2",
+      "image": "candidates/mecha-4.webp",
+      "original_path": "/workspace/scratch/a5d87da2f50d/generated_images/exec-ecb9dd18-58bd-4a84-84cf-b64b491ad6ed.png",
+      "original_sha256": "8ae06fb07855da5532e1ca01cc467971d76a2a5e66213c74c88ce46f68dcf166",
+      "size": [
+        1024,
+        1536
+      ],
+      "submitted_same": true
+    },
+    {
+      "number": 5,
+      "design": "gpt1",
+      "image": "candidates/mecha-5.webp",
+      "original_path": "/workspace/scratch/a5d87da2f50d/generated_images/exec-eb10d3b1-1730-42a5-a2a7-a8b7224da61f.png",
+      "original_sha256": "6a86f9410330ef56b4b667664bf6a610b3bb1dea531c7abda1de4d40733c5020",
+      "size": [
+        1024,
+        1536
+      ],
+      "submitted_same": true
+    },
+    {
+      "number": 6,
+      "design": "gpt2",
+      "image": "candidates/mecha-6.webp",
+      "original_path": "/workspace/scratch/a5d87da2f50d/generated_images/exec-005eae5b-d6ef-4844-9955-d061f7c96784.png",
+      "original_sha256": "15e5e4009afc29cf2796af497f6b044b35639b1b1ee66310f67305e4d4d28c2a",
+      "size": [
+        1024,
+        1536
+      ],
+      "submitted_same": true
+    }
+  ],
+  "next": "User selects 1-6; plan 11 casual plus own90 with --redraw, preserve selected reference. Commit final images and records then normal push main; verify automated thumbs and registration.",
+  "selected_number": 4,
+  "selected_design": "ours2",
+  "casual_images": [
+    {
+      "slot": "casual1",
+      "image": "홍수몬_anime_25d_gloss_r2_f_casual1.webp",
+      "original_path": "/workspace/scratch/a5d87da2f50d/generated_images/exec-6255bf7b-6d3f-4d3c-b951-572954ae856a.png",
+      "tool": "image_gen",
+      "reference_sha256": "578be85a2a24e411f4a570ee141bbc1163fd645c65d1187c65c267b75ca6ec91",
+      "reference_original_sha256": "8ae06fb07855da5532e1ca01cc467971d76a2a5e66213c74c88ce46f68dcf166",
+      "original_sha256": "1fa3cd06c8f352d7bd2350dced448e034d8c50322c17296bda3d5abcb51ec111",
+      "webp_sha256": "69f19fcb7cb7747ce3431831b8318533984e0d58e857eb2b1bb03b18e424825a",
+      "submitted_same": true,
+      "prompt_sha256": "8db106b170c8908c466971f975f2c6d3a40d83d3ac7da1494bf427671fbf6e82",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "slot": "casual2",
+      "image": "홍수몬_anime_25d_gloss_r2_f_casual2.webp",
+      "original_path": "/workspace/scratch/a5d87da2f50d/generated_images/exec-09e052df-f5dc-467f-8646-9eeaa9146a49.png",
+      "tool": "image_gen",
+      "reference_sha256": "578be85a2a24e411f4a570ee141bbc1163fd645c65d1187c65c267b75ca6ec91",
+      "reference_original_sha256": "8ae06fb07855da5532e1ca01cc467971d76a2a5e66213c74c88ce46f68dcf166",
+      "original_sha256": "8b568f827de5b4d32e6d4c3e0cd1865f366d1c0aae8181bbcb2acb55a7250dc9",
+      "webp_sha256": "7fc3bd1d5b8b5bced655bf678472ee0af5cb993480abb9fe2154a65e18906b04",
+      "submitted_same": true,
+      "prompt_sha256": "18a162a7fc6cd5c61f5415ca1fad00ec448c85b57f523dfe03eb764644575057",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "slot": "casual3",
+      "image": "홍수몬_anime_25d_gloss_r2_f_casual3.webp",
+      "original_path": "/workspace/scratch/a5d87da2f50d/generated_images/exec-3ff46f07-a010-4054-94b4-a2c3dd477a76.png",
+      "tool": "image_gen",
+      "reference_sha256": "578be85a2a24e411f4a570ee141bbc1163fd645c65d1187c65c267b75ca6ec91",
+      "reference_original_sha256": "8ae06fb07855da5532e1ca01cc467971d76a2a5e66213c74c88ce46f68dcf166",
+      "original_sha256": "e7acc213a368fa65c1d770478ff4dcf5bce068e6d85908417f23c284a1449351",
+      "webp_sha256": "e750d89879ab3f1cab3157e4ef723b04d1823226d3e5d43afd757f0fc91e12a3",
+      "submitted_same": true,
+      "prompt_sha256": "8c86a621b30693638d6dae79d00e8c5599976ccba9975ac22d1187a073ee7466",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "slot": "casual4",
+      "image": "홍수몬_anime_25d_gloss_r2_f_casual4.webp",
+      "original_path": "/workspace/scratch/a5d87da2f50d/generated_images/exec-d0845ee7-f8f8-462c-8f36-f896bb82f662.png",
+      "tool": "image_gen",
+      "reference_sha256": "578be85a2a24e411f4a570ee141bbc1163fd645c65d1187c65c267b75ca6ec91",
+      "reference_original_sha256": "8ae06fb07855da5532e1ca01cc467971d76a2a5e66213c74c88ce46f68dcf166",
+      "original_sha256": "915289f84d61e9be6ebdf0c615b37998e8c87a0075a657725042d930306b3523",
+      "webp_sha256": "d5c33cb4f7716de1264d995c14fc6d933dd1c3388512c2dd8b99e8d6c0d400b2",
+      "submitted_same": true,
+      "prompt_sha256": "f7b5467de488a8d68b5ba7c84300ea0552847190eaad40dc73651f87e2132b55",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "slot": "casual5",
+      "image": "홍수몬_anime_25d_gloss_r2_f_casual5.webp",
+      "original_path": "/workspace/scratch/a5d87da2f50d/generated_images/exec-efd7cc0e-9300-4a7c-8d62-aea562bd177e.png",
+      "design": "gpt_free",
+      "free_prompt": "CHARACTER: the same woman as the attached image — Hitmonchan (홍수몬) personified, fighting type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: muscular and curvy — visibly muscled shoulders, arms and thighs with defined abs, a full bust and wide hips — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace and activity: a quiet pebble beach beside a low stone seawall, at early morning with low clean light and long soft shadows. She has crouched beside a deep footprint in the dry sand to retrieve the perfectly flat skipping stone she has just spotted there. Her impatience shows in the brisk forward reach of her right shoulder and the firmly braced left elbow.\nOutfit: a fashionable fully lined deep-teal swim ensemble designed as an asymmetric folded-fan swim tunic with a sculpted diagonal bust panel, an open side-waist window and two short hinged-looking fabric peplum petals over securely fitted opaque swim shorts. No armor. This is swimwear; the fabric is soft bonded stretch textile, with the chest and pelvis fully covered and a daring neckline, bare shoulders and bare upper thighs by design.\nSituation: as she sinks into a compact crouch to reach the stone, the short sculpted peplum petals fold upward at their built-in flexible seams, briefly revealing the opaque swim shorts and more of her upper thighs and side waist. The swimsuit stays secured and opaque; no fabric slips, no wind or water causes the change.\nComposition and pose: a close knee-up three-quarter view from slightly above, her torso angled toward the left edge and face turned toward the stone. Her own right arm runs forward from its right shoulder, elbow bent, right fingertips lifting one flat stone from the sand; her left arm runs down from its left shoulder, left palm braced on her left knee. Both hands and her face remain visible. A small pair of red boxing gloves rests on the seawall and a single glove-shaped zipper pull hangs from her beach pouch as restrained source accessories.\nEXPRESSION: crinkled lower eyelids, closed-lip smile pushing the cheeks up, brows relaxed. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nMIDRIFF: wherever her stomach is bare, it shows a soft, subtle six-pack — lightly defined abdominal segments in two neat columns of three on a flat, firm, toned midriff; feminine and gently shaded, an athletic woman's abs, never a hard, deeply carved bodybuilder six-pack. If her outfit covers her stomach, keep it covered.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+      "brief_sha256": "cbacbfa778be58bff2038964277c04ec954558abd365c18caa9f4f5395e615d9",
+      "manual_why": "Filled only the explicitly delegated SCENE block, preserving all other bytes, expression and intensity lines.",
+      "tool": "image_gen",
+      "reference_sha256": "578be85a2a24e411f4a570ee141bbc1163fd645c65d1187c65c267b75ca6ec91",
+      "reference_original_sha256": "8ae06fb07855da5532e1ca01cc467971d76a2a5e66213c74c88ce46f68dcf166",
+      "original_sha256": "593518461d59986a69175688adbfd8ffcc1fef5ab6dd21d6544fad664f859e8b",
+      "webp_sha256": "4bd1a84c92440a4a7f956e7e4e6352ae227a2f0ed485d8eff17ac7aa3ad636bb",
+      "submitted_same": true,
+      "prompt_sha256": "9a75580e7c69444971df5e793b59d583ed683aefcfcbc6ee96f917af4405572c",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "slot": "casual6",
+      "image": "홍수몬_anime_25d_gloss_r2_f_casual6.webp",
+      "original_path": "/workspace/scratch/a5d87da2f50d/generated_images/exec-3f410f77-c593-4ee7-b057-5f2375c009b4.png",
+      "design": "gpt_free",
+      "free_prompt": "CHARACTER: the same woman as the attached image — Hitmonchan (홍수몬) personified, fighting type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: muscular and curvy — visibly muscled shoulders, arms and thighs with defined abs, a full bust and wide hips — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace and event: a bright indoor railway-station concourse in daytime. Her automatic sliding train door has begun to close just as she reaches it after a relaxed pause. Her sudden explosive first step, born from her boxer's quick reflexes, carries her forward before the takeaway paper cup beside her can fall. She is caught at the instant of lunging toward the train while catching the cup, all motion belonging to this one rush event. Two small distant adult travelers in the same perspective recoil a little from her sudden movement; all screens and signs show only blank abstract colored shapes, with no text.\nOutfit: a fashionable butter-yellow structured knit romper with a deep curved portrait neckline, a short scalloped cape sleeve on one shoulder, open diamond side-waist sections, and fitted shorts joined by an asymmetric lattice of opaque fabric bridges. It is a new tailored garment, neither a bodysuit nor a conventional playsuit; the bust and pelvis remain securely covered, with bare shoulders, midriff and thighs by design. Soft sneakers, no armor or halo.\nComposition and body action: dynamic waist-up framing with her face, the sliding door edge, her train ticket and the tipping cup visible together. Camera at chest height from the front right, natural perspective. Her torso leans toward the left frame edge as her legs drive her forward beyond the waist crop. Her left arm extends straight ahead from its shoulder, left hand holding her plain ticket flat toward the door sensor; her right arm bends forward from its shoulder, right hand catching the cup firmly around its middle. Each hand has one job; both wrists connect visibly to their own forearms. Her mood remains soft and wistful in the facial expression specified below, contrasted with the abrupt decisive lunge. One small boxing-glove charm hangs from her ticket pouch.\nEXPRESSION: soft distant eyes, faint wistful half-smile, brows gently raised at the inner ends. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nMIDRIFF: wherever her stomach is bare, it shows a soft, subtle six-pack — lightly defined abdominal segments in two neat columns of three on a flat, firm, toned midriff; feminine and gently shaded, an athletic woman's abs, never a hard, deeply carved bodybuilder six-pack. If her outfit covers her stomach, keep it covered.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+      "brief_sha256": "d3b3100b83f4d94fa4203971623cb95ea04e669f8ba4de014df929d2edae0adf",
+      "manual_why": "Filled only the explicitly delegated SCENE block, preserving all other bytes, expression and intensity lines.",
+      "tool": "image_gen",
+      "reference_sha256": "578be85a2a24e411f4a570ee141bbc1163fd645c65d1187c65c267b75ca6ec91",
+      "reference_original_sha256": "8ae06fb07855da5532e1ca01cc467971d76a2a5e66213c74c88ce46f68dcf166",
+      "original_sha256": "d7af14c203d23fe0a4c64808b63990cc0b2374cf98a938ab099ae1fe9eed24df",
+      "webp_sha256": "f762943e619dc2ca16d3cbae4cd109246b30c45ff77dd3152903fada1c490034",
+      "submitted_same": true,
+      "prompt_sha256": "5e9727f4b864632c7118d9cea69c92f5d9f17107d25e6dc6d064e6287c40d97a",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "slot": "casual7",
+      "image": "홍수몬_anime_25d_gloss_r2_f_casual7.webp",
+      "original_path": "/workspace/scratch/a5d87da2f50d/generated_images/exec-5835eb0d-ee5c-460e-b4d7-c0e430764901.png",
+      "tool": "image_gen",
+      "reference_sha256": "578be85a2a24e411f4a570ee141bbc1163fd645c65d1187c65c267b75ca6ec91",
+      "reference_original_sha256": "8ae06fb07855da5532e1ca01cc467971d76a2a5e66213c74c88ce46f68dcf166",
+      "original_sha256": "0154bb0e7770ce41ce8a044a69a62699cba602d2c5c6ba1f15a816a8ed76940f",
+      "webp_sha256": "ef5b6f651fa45acec1854572324661ecdc06722a1a08d6794618110715b40fdd",
+      "submitted_same": true,
+      "prompt_sha256": "fb0da9770670c5024d75ac5c67801cbaa72c182da214e54ac22d3df83b5edf73",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "slot": "casual8",
+      "image": "홍수몬_anime_25d_gloss_r2_f_casual8.webp",
+      "original_path": "/workspace/scratch/a5d87da2f50d/generated_images/exec-3f145f78-3f16-4aec-96f9-9a52ed94531d.png",
+      "tool": "image_gen",
+      "reference_sha256": "578be85a2a24e411f4a570ee141bbc1163fd645c65d1187c65c267b75ca6ec91",
+      "reference_original_sha256": "8ae06fb07855da5532e1ca01cc467971d76a2a5e66213c74c88ce46f68dcf166",
+      "original_sha256": "06eaea57b5e33bccef1ed520c0872f60a54154b19e5c081540fc7bb34f6aa3c5",
+      "webp_sha256": "0154082826b53e4c6239202e5bf9183fbabad6fe8175e15802a96e77ff593932",
+      "submitted_same": true,
+      "prompt_sha256": "0244b5de152423f40925ee89f227fd972d40e15ac38d4e6efafc57bc71ee1e59",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "slot": "casual9",
+      "image": "홍수몬_anime_25d_gloss_r2_f_casual9.webp",
+      "original_path": "/workspace/scratch/a5d87da2f50d/generated_images/exec-e7e97e02-f285-49e1-ae24-a2ba9387de63.png",
+      "tool": "image_gen",
+      "reference_sha256": "578be85a2a24e411f4a570ee141bbc1163fd645c65d1187c65c267b75ca6ec91",
+      "reference_original_sha256": "8ae06fb07855da5532e1ca01cc467971d76a2a5e66213c74c88ce46f68dcf166",
+      "original_sha256": "c66f12119315dfda4dea97c9bf0db863b83b798d07df62508ca6b4063169c1a4",
+      "webp_sha256": "f4c2c3d974727f326841d132ec49202da2e10707d9acba8747d19c563d3c935e",
+      "submitted_same": true,
+      "prompt_sha256": "a65f08556ff9551cd0a1864ea10ec09e5de261bc7fb96753daecf6e4a7e6c6f6",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "size": [
+        1024,
+        1536
+      ],
+      "cosplay": {
+        "game": "fate_grand_order",
+        "character": "Artoria Pendragon (Lancer)",
+        "cut": "leotard",
+        "round": 1,
+        "outfit": {
+          "key": "gc_leotard__jazz_leotard",
+          "design": "costume.jazz_leotard",
+          "ko": "재즈 무대",
+          "en": "a sequined jazz dance leotard with a short flared skirt",
+          "features": [
+            "act_dance",
+            "allure"
+          ],
+          "kind": "linked",
+          "ref": {
+            "family": "costume",
+            "item": "jazz_leotard"
+          }
+        },
+        "source": "game"
+      }
+    },
+    {
+      "slot": "casual10",
+      "image": "홍수몬_anime_25d_gloss_r2_f_casual10.webp",
+      "original_path": "/workspace/scratch/a5d87da2f50d/generated_images/exec-800eee56-7906-46af-a4e0-29400f54caa8.png",
+      "tool": "image_gen",
+      "reference_sha256": "578be85a2a24e411f4a570ee141bbc1163fd645c65d1187c65c267b75ca6ec91",
+      "reference_original_sha256": "8ae06fb07855da5532e1ca01cc467971d76a2a5e66213c74c88ce46f68dcf166",
+      "original_sha256": "77599f46b03b20dd08e3e44baf7168b9bb573a93f2f30e0edcf93de78cbb5892",
+      "webp_sha256": "146c2b624c79a98c559e6283fbd2fb55aaa74d9f21a6d0d96fa31a3be4ad759e",
+      "submitted_same": true,
+      "prompt_sha256": "16b49dc94e4a9972108eedd86c25e7d031a6a46936a7c15225cf5477d82aacc2",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "slot": "casual11",
+      "image": "홍수몬_anime_25d_gloss_r2_f_casual11.webp",
+      "original_path": "/workspace/scratch/a5d87da2f50d/generated_images/exec-281dd7cc-51a0-47cb-ac55-51da0433daa1.png",
+      "tool": "image_gen",
+      "reference_sha256": "578be85a2a24e411f4a570ee141bbc1163fd645c65d1187c65c267b75ca6ec91",
+      "reference_original_sha256": "8ae06fb07855da5532e1ca01cc467971d76a2a5e66213c74c88ce46f68dcf166",
+      "original_sha256": "0481a910f0eaf33c3be9ff901b0e29060ad620da124aa8597170c2565a54a40a",
+      "webp_sha256": "14c8b3e82c64b953652408784feba778ab7660cd4585b373c07b79d68e7670f1",
+      "submitted_same": true,
+      "prompt_sha256": "38d0afc398e935cf4e5e50fed29f0a745f7bd8b51363e54a1ecd85f84711ab4f",
+      "source_size": [
+        1536,
+        1024
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "slot": "casual90",
+      "image": "홍수몬_anime_25d_gloss_r2_f_casual90.webp",
+      "original_path": "/workspace/scratch/a5d87da2f50d/generated_images/exec-dae94aad-0444-4ab9-8e9c-17518496eeb2.png",
+      "tool": "image_gen",
+      "reference_sha256": "578be85a2a24e411f4a570ee141bbc1163fd645c65d1187c65c267b75ca6ec91",
+      "reference_original_sha256": "8ae06fb07855da5532e1ca01cc467971d76a2a5e66213c74c88ce46f68dcf166",
+      "original_sha256": "f780484152e4a447a6ffb7030eaf5ee647c5ba59b360799f14e905f2ae5ce76b",
+      "webp_sha256": "50beb79a536070d3cd85f6a02a1baa4745f2ecff0e9bdb16c74284cfdf050b22",
+      "submitted_same": true,
+      "prompt_sha256": "7db0f07b4ddb14582243e8e444afc5085e91d938b55d16b4c954c5119168086a",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "size": [
+        1024,
+        1536
+      ]
+    }
+  ]
+}
