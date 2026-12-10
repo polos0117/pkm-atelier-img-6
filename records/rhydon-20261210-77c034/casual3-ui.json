@@ -1,0 +1,218 @@
+{
+ "storage": {
+  "last": "코뿌리",
+  "cards": {
+   "코뿌리": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {
+     "body type": "pear-shaped and curvaceous — slimmer shoulders over a narrow waist, full rounded hips and thick thighs, a full bust"
+    },
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "serious",
+      "scene": "",
+      "outfit": "a petrol-teal tailored split-bib romper: two broad curved bib panels meet at the waist to form a secure deep V over opaque bust cups, with an oval open back, bare shoulders, a fitted waistband and short asymmetric culotte legs; flat lace-up sneakers",
+      "custom": "",
+      "aspect": "2:3",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "balanced",
+       "source_influence": "balanced",
+       "separates_preference": "balanced"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "weather": true,
+       "time": true,
+       "light": true,
+       "spot": true,
+       "ofam": true,
+       "item": true,
+       "expose": true,
+       "ofree": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "use": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "now",
+      "place": "ekick_scooter",
+      "weather": "fog",
+      "time": "overcast",
+      "light": "dappled",
+      "spot": "right_third",
+      "ofam": "retro",
+      "item": "disco_halter",
+      "expose": [
+       "deep V neckline",
+       "high thigh slit"
+      ],
+      "ofree": true,
+      "posture": "half_kneel",
+      "support": "none",
+      "frame": "three_quarter",
+      "body": "front_3q",
+      "head": "tilt",
+      "camera": "eye",
+      "right": "prop",
+      "left": "prop",
+      "use": "cap_puton",
+      "preset": "half_kneel_both",
+      "turn": "right",
+      "temper": {
+       "base": "bold",
+       "second": "calm"
+      },
+      "reaction": {
+       "id": "bold.stranger.1",
+       "sit": "stranger",
+       "lead": "base",
+       "gap": false,
+       "ko": "어깨 젖히고 턱 듦 · 자리 차지",
+       "en": "she squares up to the crowd with her shoulders thrown back and her chin up, taking up all the space around her",
+       "expr": "confident"
+      }
+     }
+    },
+    "design": 2
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Rhydon (코뿌리) personified, ground / rock type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: pear-shaped and curvaceous — slimmer shoulders over a narrow waist, full rounded hips and thick thighs, a full bust — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a smooth riverside promenade, an electric kick scooter under her feet and the water glittering beside her\nWeather / season: a misty morning — soft fog outside.\nTime of day: an overcast day — soft, shadowless grey-white light; soft even light, colours calm, no hard shadows.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a petrol-teal tailored split-bib romper: two broad curved bib panels meet at the waist to form a secure deep V over opaque bust cups, with an oval open back, bare shoulders, a fitted waistband and short asymmetric culotte legs; flat lace-up sneakers\nCut: deep V neckline and high thigh slit built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nPOSTURE: kneeling on one knee, the other foot planted flat in front of her.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the right of the frame; head tilted slightly, her face turned a little toward the right of the frame; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she pulls a soft baseball cap snugly onto her head — her own right hand holds the brim, her own left hand presses the back of the crown.\nREACTION: she squares up to the crowd with her shoulders thrown back and her chin up, taking up all the space around her. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: balanced — a readable moment of gentle movement, not a ratio of multiple images\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\nseparates_preference: balanced — choose either a one-piece outfit or separates to suit the scene\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.",
+ "plan": {
+  "cut": 3,
+  "treeV": 2,
+  "era": "now",
+  "place": "ekick_scooter",
+  "ofam": "retro",
+  "item": "disco_halter",
+  "garments": [
+   "jumpsuit"
+  ],
+  "ocolor": "",
+  "weather": "fog",
+  "time": "overcast",
+  "moment": "",
+  "light": "dappled",
+  "spot": "right_third",
+  "depth": "",
+  "view": "",
+  "posture": "half_kneel",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "cap_puton",
+  "legs": "",
+  "gaze": "",
+  "preset": "half_kneel_both",
+  "turn": "right",
+  "poseBy": "",
+  "eventPose": "",
+  "expr": "serious",
+  "aspect": "2:3",
+  "ofree": true,
+  "event": "",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "balanced",
+   "source_influence": "balanced",
+   "separates_preference": "balanced"
+  },
+  "expose": [
+   "deep V neckline",
+   "high thigh slit"
+  ],
+  "lead": "light",
+  "shade": "",
+  "temper": {
+   "base": "bold",
+   "second": "calm"
+  },
+  "reaction": {
+   "id": "bold.stranger.1",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": false,
+   "ko": "어깨 젖히고 턱 듦 · 자리 차지",
+   "en": "she squares up to the crowd with her shoulders thrown back and her chin up, taking up all the space around her",
+   "expr": "confident"
+  }
+ },
+ "manual_inputs": {
+  "outfit": "a petrol-teal tailored split-bib romper: two broad curved bib panels meet at the waist to form a secure deep V over opaque bust cups, with an oval open back, bare shoulders, a fitted waistband and short asymmetric culotte legs; flat lace-up sneakers"
+ },
+ "manual_why": {
+  "outfit": "계획된 옷 자유(ofree) 칸: 목록에 없는 곡선 두 장의 split-bib와 비대칭 큐롯을 결합한 원피스 구조. 장소·활동·손·구도는 계획대로 유지."
+ },
+ "generation": {
+  "tool": "image_gen.imagegen",
+  "reference": "코뿌리_light_anime_25d_gloss_r2_f.webp",
+  "design": "planned",
+  "submitted_same": true,
+  "submitted_sha256": "a4fd659d5bdbd5c35538fc7724deb14261b60ee65cde399f4d60dfcb9f544803",
+  "original_sha256": "d16bfa76a63acf3494e7ddcab50ff925e54c49bc05c85f85e187ea7309318615",
+  "webp_sha256": "5f9f27971d7fa9a62084d1e26f7714a30565d42ba13eb73ee4817727901db6cd",
+  "tries": 1,
+  "blocked": []
+ },
+ "design": 2
+}

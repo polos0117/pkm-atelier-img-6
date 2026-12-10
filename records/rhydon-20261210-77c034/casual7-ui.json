@@ -1,0 +1,269 @@
+{
+ "storage": {
+  "last": "코뿌리",
+  "cards": {
+   "코뿌리": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {
+     "body type": "pear-shaped and curvaceous — slimmer shoulders over a narrow waist, full rounded hips and thick thighs, a full bust"
+    },
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "lip_bite",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "2:3",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "balanced",
+       "source_influence": "balanced",
+       "separates_preference": "balanced"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "time": true,
+       "ofam": true,
+       "item": true,
+       "expose": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "use": true,
+       "gaze": true,
+       "expr": true,
+       "cosplay": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "now",
+      "place": "amuse_carousel",
+      "time": "neon",
+      "ofam": "game_cosplay",
+      "item": "gc_sheer_robe__lg_kimono_robe",
+      "expose": [
+       "plunging neckline",
+       "backless"
+      ],
+      "posture": "half_kneel",
+      "support": "none",
+      "frame": "full_body",
+      "body": "front_3q",
+      "head": "tilt",
+      "camera": "high",
+      "right": "prop",
+      "left": "floor_brace",
+      "use": "ic_turn",
+      "gaze": "at_prop",
+      "preset": "half_kneel_use",
+      "cosplay": {
+       "game": "genshin_impact",
+       "character": "Dehya",
+       "cut": "sheer_robe",
+       "round": 1,
+       "outfit": {
+        "key": "gc_sheer_robe__lg_kimono_robe",
+        "design": "cosplay.sheer_robe.lg_kimono_robe",
+        "ko": "와이드 소매 숏 로브 + 홀터 세트",
+        "en": "an open sheer short robe with wide sleeves over an opaque-lined halter bralette and high-leg briefs",
+        "features": [
+         "act_robe",
+         "allure",
+         "cleavage",
+         "strap",
+         "undies"
+        ],
+        "kind": "variation",
+        "ref": {
+         "family": "lingerie",
+         "item": "lg_kimono_robe"
+        }
+       },
+       "source": "game"
+      },
+      "turn": "left",
+      "temper": {
+       "base": "bold",
+       "second": "calm"
+      },
+      "reaction": null
+     }
+    },
+    "design": 2
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Rhydon (코뿌리) personified, ground / rock type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: pear-shaped and curvaceous — slimmer shoulders over a narrow waist, full rounded hips and thick thighs, a full bust — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her wearing the game cosplay chosen in SCENE — a daring adult cosplay of the named video-game character, as worn to a cosplay convention, a photo shoot or a night in. In this cut the outfit itself shows that game character: its recognisable colours, shapes and parts. She is a woman wearing that character's cosplay — she is not that character. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: an amusement-park carousel at rest, painted wooden horses on brass poles under a ring of warm bulb lights\nTime of day: night under neon and signage light, coloured reflections.\nOutfit: a daring adult cosplay of Dehya from Genshin Impact, reinterpreted as an open sheer short robe with wide sleeves over an opaque-lined halter bralette and high-leg briefs; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette\nSignature item: whatever the cut, keep Dehya's single most recognisable signature item or detail — the prop, weapon, headpiece, emblem or garment piece fans know them by — clearly visible and true to the original.\nCut: plunging neckline and backless built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nPOSTURE: kneeling on one knee, the other foot planted flat in front of her.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters, her chest angled toward the left of the frame; head tilted slightly, her face turned a little toward the left of the frame; camera slightly above, looking down at her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is planted on the ground beside her — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she turns an ice cream cone to catch a drip before it reaches her fingers; it is all she holds.\nGAZE: her eyes rest on what she holds.\nEXPRESSION: lower lip caught lightly between her teeth, eyes half-lidded and steady. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: balanced — a readable moment of gentle movement, not a ratio of multiple images\nseparates_preference: balanced — choose either a one-piece outfit or separates to suit the scene\n\nWARDROBE: change her clothes completely into the cosplay SCENE describes. From the attached image take only her face and hair — not its armor, garment, jewelry, hair ornaments or background. The cosplay must read at first glance as that game character's look, rebuilt as a glamorous adult outfit; her face and hair colour stay exactly as in the attached image and her body follows the BODY TYPE line — never the character's face, hair colour or body, no wig, no logo or readable text.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.",
+ "plan": {
+  "cut": 7,
+  "treeV": 2,
+  "era": "now",
+  "place": "amuse_carousel",
+  "ofam": "game_cosplay",
+  "item": "gc_sheer_robe__lg_kimono_robe",
+  "cosplay": {
+   "game": "genshin_impact",
+   "character": "Dehya",
+   "cut": "sheer_robe",
+   "round": 1,
+   "outfit": {
+    "key": "gc_sheer_robe__lg_kimono_robe",
+    "design": "cosplay.sheer_robe.lg_kimono_robe",
+    "ko": "와이드 소매 숏 로브 + 홀터 세트",
+    "en": "an open sheer short robe with wide sleeves over an opaque-lined halter bralette and high-leg briefs",
+    "features": [
+     "act_robe",
+     "allure",
+     "cleavage",
+     "strap",
+     "undies"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "lingerie",
+     "item": "lg_kimono_robe"
+    }
+   },
+   "source": "game"
+  },
+  "garments": [
+   "crop_top",
+   "robe"
+  ],
+  "ocolor": "",
+  "weather": "",
+  "time": "neon",
+  "moment": "",
+  "light": "",
+  "spot": "",
+  "depth": "",
+  "view": "",
+  "posture": "half_kneel",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "high",
+  "right": "prop",
+  "left": "floor_brace",
+  "use": "ic_turn",
+  "legs": "",
+  "gaze": "at_prop",
+  "preset": "half_kneel_use",
+  "turn": "left",
+  "poseBy": "",
+  "eventPose": "",
+  "expr": "lip_bite",
+  "aspect": "2:3",
+  "event": "",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "balanced",
+   "source_influence": "balanced",
+   "separates_preference": "balanced"
+  },
+  "expose": [
+   "plunging neckline",
+   "backless"
+  ],
+  "lead": "action",
+  "shade": "",
+  "temper": {
+   "base": "bold",
+   "second": "calm"
+  },
+  "reaction": null,
+  "reactionWhy": "rate"
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "tool": "image_gen.imagegen",
+  "reference": "코뿌리_light_anime_25d_gloss_r2_f.webp",
+  "design": "planned",
+  "submitted_same": true,
+  "submitted_sha256": "311a380f20461375aa71a30c8616fc726d4468aa60f60ce956451bc9ce2b626a",
+  "original_sha256": "e5489836318994fc5fb807d624cce91ded545c0598372f1daf6a7ada51477ef2",
+  "webp_sha256": "58538de1515f68d1c1b7ec4cd87e289f15f94dfd7c1e6f40a5459f944b68a0e5",
+  "tries": 1,
+  "blocked": [],
+  "cosplay": {
+   "game": "genshin_impact",
+   "character": "Dehya",
+   "cut": "sheer_robe",
+   "round": 1,
+   "outfit": {
+    "key": "gc_sheer_robe__lg_kimono_robe",
+    "design": "cosplay.sheer_robe.lg_kimono_robe",
+    "ko": "와이드 소매 숏 로브 + 홀터 세트",
+    "en": "an open sheer short robe with wide sleeves over an opaque-lined halter bralette and high-leg briefs",
+    "features": [
+     "act_robe",
+     "allure",
+     "cleavage",
+     "strap",
+     "undies"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "lingerie",
+     "item": "lg_kimono_robe"
+    }
+   },
+   "source": "game"
+  }
+ },
+ "design": 2
+}
