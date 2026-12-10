@@ -1,0 +1,231 @@
+{
+  "card": "쏘드라",
+  "selected_candidate": 6,
+  "reference_design": "gpt2",
+  "generation_tool": "built-in image_gen",
+  "originals_preserved": true,
+  "exposure_regenerations": 0,
+  "anatomy_tool": "unavailable: mediapipe not installed; visual review performed",
+  "cuts": {
+    "light": {
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Blended nose and cheek shadows, rendered hair strands and bevelled plate highlights."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; visual review performed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Both gloved hands attach to forearms; open casting hand and lowered hand. Five-finger silhouettes, some overlap from pose.",
+        "overlay_checked": false,
+        "note": "Mechanical coil is equipment at waist, distinct from the two human legs."
+      },
+      "selection": "User chose 6."
+    },
+    "casual1": {
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft face gradients and nose/cheek modelling remain consistent with reference; dimensional hair and cloth shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; visual review performed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible fingers reviewed; hidden fingers not claimed counted. See note.",
+        "overlay_checked": false,
+        "note": "Two arms visible: right hand holds sunglasses, left supports her on the deck. Finger tips partly overlap the grip; no detached hand. Knees visible; lower legs outside crop. Sari-inspired grey and hot-pink cloth and yacht wheel visible."
+      },
+      "result": "accepted",
+      "exposure_regenerated": false
+    },
+    "casual2": {
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft face gradients and nose/cheek modelling remain consistent with reference; dimensional hair and cloth shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; visual review performed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible fingers reviewed; hidden fingers not claimed counted. See note.",
+        "overlay_checked": false,
+        "note": "Two continuous arms: one hand pinches the ribbon, the other rests on the counter. Paper seahorse and giver fingertips visible. Lower legs outside crop. Orange-white lined swimwear and pool context visible."
+      },
+      "result": "accepted",
+      "exposure_regenerated": false
+    },
+    "casual3": {
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft face gradients and nose/cheek modelling remain consistent with reference; dimensional hair and cloth shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; visual review performed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible fingers reviewed; hidden fingers not claimed counted. See note.",
+        "overlay_checked": false,
+        "note": "One hand grips the ice-pop stick; finger tips overlap by grip. Other hand and lower body outside the close crop. Both shoulder origins visible. Aviatrix collar and goggles visible."
+      },
+      "result": "accepted",
+      "exposure_regenerated": false
+    },
+    "casual4": {
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft face gradients and nose/cheek modelling remain consistent with reference; dimensional hair and cloth shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; visual review performed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible fingers reviewed; hidden fingers not claimed counted. See note.",
+        "overlay_checked": false,
+        "note": "Two continuous arms and hands, bent fingers partly hidden. Coin is shown over one knuckle rather than in the middle of walking across knuckles. Lower body outside crop. Preserved composition variation."
+      },
+      "result": "accepted",
+      "exposure_regenerated": false
+    },
+    "casual5": {
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft face gradients and nose/cheek modelling remain consistent with reference; dimensional hair and cloth shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; visual review performed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible fingers reviewed; hidden fingers not claimed counted. See note.",
+        "overlay_checked": false,
+        "note": "One arm bends up to the shoulder holding shoe straps; the other leaves the close crop. Fingers partly hidden by grip. Apricot folded fabric neckline and berry market visible."
+      },
+      "result": "accepted",
+      "exposure_regenerated": false
+    },
+    "casual6": {
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft face gradients and nose/cheek modelling remain consistent with reference; dimensional hair and cloth shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; visual review performed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible fingers reviewed; hidden fingers not claimed counted. See note.",
+        "overlay_checked": false,
+        "note": "Two arms, one holding cheering sticks and the other raised in a claw gesture. Two crossed legs and both shoes. Black headband, tactical accents and fitted cutout mini-dress visible."
+      },
+      "result": "accepted",
+      "exposure_regenerated": false
+    },
+    "casual7": {
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft face gradients and nose/cheek modelling remain consistent with reference; dimensional hair and cloth shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; visual review performed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible fingers reviewed; hidden fingers not claimed counted. See note.",
+        "overlay_checked": false,
+        "note": "Two arms: raised open hand has five visible fingers, other hand grips water toy. Two bent legs and two sandals; toes partly overlapped by sandals. Creature-motif headpiece and blue costume visible."
+      },
+      "result": "accepted",
+      "exposure_regenerated": false
+    },
+    "casual8": {
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft face gradients and nose/cheek modelling remain consistent with reference; dimensional hair and cloth shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; visual review performed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible fingers reviewed; hidden fingers not claimed counted. See note.",
+        "overlay_checked": false,
+        "note": "Two arms extend for balance; near fingers visible, far hand foreshortened. One leg raised, opposite leg enters water; submerged foot not independently visible. Water splash and burgundy floral swimwear visible."
+      },
+      "result": "accepted",
+      "exposure_regenerated": false
+    },
+    "casual9": {
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft face gradients and nose/cheek modelling remain consistent with reference; dimensional hair and cloth shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; visual review performed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible fingers reviewed; hidden fingers not claimed counted. See note.",
+        "overlay_checked": false,
+        "note": "Two arms: berry held between pinching fingers, opposite hand supports body. Two legs with one folded beneath; folded foot partly hidden. Mint satin shirt, glasses and separate Horsea companion visible."
+      },
+      "result": "accepted",
+      "exposure_regenerated": false
+    },
+    "casual10": {
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft face gradients and nose/cheek modelling remain consistent with reference; dimensional hair and cloth shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; visual review performed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible fingers reviewed; hidden fingers not claimed counted. See note.",
+        "overlay_checked": false,
+        "note": "Two arms each hold a distinct sheet corner; fingers curled around fabric. Two legs and two sandals. Raspberry playsuit, rooftop night light and laundry line visible."
+      },
+      "result": "accepted",
+      "exposure_regenerated": false
+    },
+    "casual11": {
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft face gradients and nose/cheek modelling remain consistent with reference; dimensional hair and cloth shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; visual review performed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible fingers reviewed; hidden fingers not claimed counted. See note.",
+        "overlay_checked": false,
+        "note": "Two arms terminate at hands on knees; fingers overlap naturally. Two crossed legs and two shoes. White/teal fairy costume, floating notebook and orbital window visible."
+      },
+      "result": "accepted",
+      "exposure_regenerated": false
+    },
+    "casual90": {
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft face gradients and nose/cheek modelling remain consistent with reference; dimensional hair and cloth shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed; visual review performed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible fingers reviewed; hidden fingers not claimed counted. See note.",
+        "overlay_checked": false,
+        "note": "Two arms both hold a brush; finger tips partly occluded by the shaft. Two legs and two shoes. Inverted ceramic bowl on head, ink mark and calligraphy classroom visible."
+      },
+      "result": "accepted",
+      "exposure_regenerated": false
+    }
+  }
+}
