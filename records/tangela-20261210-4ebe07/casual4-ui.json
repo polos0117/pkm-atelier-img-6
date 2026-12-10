@@ -1,0 +1,209 @@
+{
+  "storage": {
+    "last": "덩쿠리",
+    "cards": {
+      "덩쿠리": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {},
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "laughing_open",
+            "scene": "",
+            "outfit": "",
+            "custom": "",
+            "aspect": "2:3",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold",
+              "action_level": "mostly active",
+              "source_influence": "strong",
+              "separates_preference": "prefer separates"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "time": true,
+              "light": true,
+              "ofam": true,
+              "item": true,
+              "expose": true,
+              "ofree": true,
+              "sfree": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "right": true,
+              "left": true,
+              "use": true,
+              "legs": true,
+              "gaze": true,
+              "expr": true,
+              "aspect": true,
+              "often": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "axes.action_level": true,
+              "axes.source_influence": true,
+              "axes.separates_preference": true
+            },
+            "era": "now",
+            "place": "ski_slope",
+            "time": "dawn",
+            "light": "dappled",
+            "ofam": "work",
+            "item": "workshop_apron",
+            "expose": [
+              "sweetheart neckline",
+              "one-shoulder cut"
+            ],
+            "ofree": true,
+            "sfree": true,
+            "posture": "walk",
+            "support": "none",
+            "frame": "three_quarter",
+            "body": "rear_3q",
+            "head": "over_shoulder",
+            "camera": "eye",
+            "right": "prop",
+            "left": "down",
+            "use": "sled_tow",
+            "legs": "walk_pause",
+            "gaze": "camera",
+            "preset": "walk_lookback",
+            "often": [
+              "pastry"
+            ],
+            "temper": {
+              "base": "shy",
+              "second": "wary"
+            }
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Tangela (덩쿠리) personified, grass type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: an empty lakeside reed boardwalk at dawn, cool first light over still water and dew on the reeds. She has brought a tightly rolled picnic mat and just flicked it open; a harmless cloud of fluffy reed seeds rises around her curls, making her laugh with surprise. Her own right arm extends forward, right hand gripping the outer edge of the unfurling mat; her own left elbow bends beside her waist, left hand holding the mat's other edge, both arms clearly joined to their shoulders. She stands with one foot a small step back, shoulders drawn in shyly, laughing at the drifting seeds. The mat and seed cloud echo Tangela's tangled vegetation without changing her human body.\nOutfit: a pearl-ivory origami-pleated halter playsuit, its bodice formed from interlocking fan-fold panels with a deep V neckline, an open back and a short asymmetric envelope hem over fully opaque fitted shorts; bare shoulders, upper waist openings and bare thighs; no blue or red clothing. Flat woven sandals and a small blue vine-loop wrist charm.\nCOMPOSITION: knees-up, face and both working hands visible; camera level with her shoulders, a side three-quarter view with her face turning toward the airborne seeds. The boardwalk makes a diagonal through the lower frame, and pale mist and reeds fill the distance.\nEXPRESSION: mouth open wide in a laugh with teeth showing and cheeks raised, eyes open and engaged with lids only slightly narrowed. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: strong — her species is clearly recognizable through a few accessories and props in the scene, never through the outfit's colours, patterns or cut; no new armor or creature anatomy\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "plan": {
+    "cut": 4,
+    "treeV": 2,
+    "era": "now",
+    "place": "ski_slope",
+    "ofam": "work",
+    "item": "workshop_apron",
+    "garments": [
+      "apron",
+      "shirt"
+    ],
+    "ocolor": "",
+    "weather": "",
+    "time": "dawn",
+    "moment": "",
+    "light": "dappled",
+    "spot": "",
+    "depth": "",
+    "view": "",
+    "posture": "walk",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "rear_3q",
+    "head": "over_shoulder",
+    "camera": "eye",
+    "right": "prop",
+    "left": "down",
+    "use": "sled_tow",
+    "legs": "walk_pause",
+    "gaze": "camera",
+    "preset": "walk_lookback",
+    "turn": "",
+    "ostyle": "",
+    "poseBy": "",
+    "eventPose": "",
+    "expr": "laughing_open",
+    "aspect": "2:3",
+    "ofree": true,
+    "sfree": true,
+    "event": "",
+    "evkind": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active",
+      "source_influence": "strong",
+      "separates_preference": "prefer separates"
+    },
+    "expose": [
+      "sweetheart neckline",
+      "one-shoulder cut"
+    ],
+    "lead": "detail",
+    "shade": "",
+    "often": [
+      "pastry"
+    ],
+    "temper": {
+      "base": "shy",
+      "second": "wary"
+    }
+  },
+  "manual_inputs": {},
+  "manual_why": {},
+  "generation": {
+    "tool": "image_gen",
+    "style": "anime_25d_gloss_r2",
+    "reference": "덩쿠리_light_anime_25d_gloss_r2_f.webp",
+    "reference_sha256": "1eb3ee94488ac27a36763a7c0d8b7d8f8917d593ea30bb7abb32370b4bbfffaf",
+    "original_sha256": "e64b7bc12c7654090a9c93a647220fc34898033f84374d4119f5d8a071fd94ce",
+    "webp_sha256": "c46c3f4d74e9383cc0e9ce2fd0b8f743c59d0be743f211458e5fad95e9441094",
+    "submitted_sha256": "2f5f8cac5566afca14b740c1af7b9cd89f790cdcfd5015a78de38d42f8cf61e6",
+    "submitted_same": true,
+    "size": [
+      1024,
+      1536
+    ],
+    "design": "gpt_free",
+    "at": "2026-12-10T13:01:26.918759+00:00",
+    "free_prompt": "CHARACTER: the same woman as the attached image — Tangela (덩쿠리) personified, grass type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: an empty lakeside reed boardwalk at dawn, cool first light over still water and dew on the reeds. She has brought a tightly rolled picnic mat and just flicked it open; a harmless cloud of fluffy reed seeds rises around her curls, making her laugh with surprise. Her own right arm extends forward, right hand gripping the outer edge of the unfurling mat; her own left elbow bends beside her waist, left hand holding the mat's other edge, both arms clearly joined to their shoulders. She stands with one foot a small step back, shoulders drawn in shyly, laughing at the drifting seeds. The mat and seed cloud echo Tangela's tangled vegetation without changing her human body.\nOutfit: a pearl-ivory origami-pleated halter playsuit, its bodice formed from interlocking fan-fold panels with a deep V neckline, an open back and a short asymmetric envelope hem over fully opaque fitted shorts; bare shoulders, upper waist openings and bare thighs; no blue or red clothing. Flat woven sandals and a small blue vine-loop wrist charm.\nCOMPOSITION: knees-up, face and both working hands visible; camera level with her shoulders, a side three-quarter view with her face turning toward the airborne seeds. The boardwalk makes a diagonal through the lower frame, and pale mist and reeds fill the distance.\nEXPRESSION: mouth open wide in a laugh with teeth showing and cheeks raised, eyes open and engaged with lids only slightly narrowed. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: strong — her species is clearly recognizable through a few accessories and props in the scene, never through the outfit's colours, patterns or cut; no new armor or creature anatomy\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n"
+  }
+}
