@@ -1,0 +1,218 @@
+{
+  "storage": {
+    "last": "또도가스",
+    "cards": {
+      "또도가스": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {},
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "candid",
+            "scene": "",
+            "outfit": "",
+            "custom": "",
+            "aspect": "1:1",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold",
+              "action_level": "mostly posed",
+              "source_influence": "subtle",
+              "separates_preference": "prefer separates"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "time": true,
+              "light": true,
+              "depth": true,
+              "ofam": true,
+              "item": true,
+              "expose": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "right": true,
+              "left": true,
+              "gaze": true,
+              "expr": true,
+              "aspect": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "axes.action_level": true,
+              "axes.source_influence": true,
+              "axes.separates_preference": true
+            },
+            "era": "now",
+            "place": "ride_coaster",
+            "time": "golden",
+            "light": "back",
+            "depth": "deep",
+            "ofam": "pokemon_costume",
+            "item": "pc_corset",
+            "expose": [
+              "deep V neckline",
+              "strapless top"
+            ],
+            "posture": "sit_chair",
+            "support": "back_seat",
+            "frame": "three_quarter",
+            "body": "front_3q",
+            "head": "with_body",
+            "camera": "high",
+            "right": "bar_both",
+            "left": "bar_both",
+            "gaze": "horizon",
+            "preset": "ride_bar_high",
+            "turn": "right",
+            "ostyle": {
+              "pattern": "plain"
+            },
+            "temper": {
+              "base": "aloof",
+              "second": "bravado"
+            },
+            "reaction": {
+              "id": "aloof.stranger.1",
+              "sit": "stranger",
+              "lead": "base",
+              "gap": false,
+              "ko": "소란에 등 반쯤 · 고개 돌림",
+              "en": "she has turned her back halfway on the bustle, her shoulders loose and her head turned away",
+              "expr": "unimpressed"
+            },
+            "use": ""
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Weezing (또도가스) personified, poison type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: willowy and long-limbed with soft curves — a full bust, rounded hips and a slender waist — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her wearing the costume chosen in SCENE — a daring adult costume version of her source creature, as worn to a costume party, convention or photo shoot. In this cut her species shows in the outfit itself: its recognisable colours, shapes and parts. Everything else follows SCENE (chosen).\n\nFRAME: a square 1:1 (1024×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: the front car of a roller coaster at the top of its first climb, a padded lap bar across her and the track dropping away ahead\nTime of day: golden hour — warm low sun, long shadows; the warm low sun rim-lighting her hair.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult costume version of Weezing itself — purple colours; its thin tube, two spherical heads, prominent eyebrows, two flat teeth rebuilt as costume pieces (ears or headband, hood, tail, gloves, fabric prints), never painted on her own skin, cut as a laced corset bustier with a short flared skirt\nCut: deep V neckline and strapless top built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nPOSTURE: seated on a chair.\nSUPPORT: her back rests against the seat back.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the right of the frame; head turned with her body, the tip of her nose pointing toward the right of the frame; camera slightly above, looking down at her; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nBOTH HANDS: both hands grip the bar in front of her.\nREACTION: she has turned her back halfway on the bustle, her shoulders loose and her head turned away. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: mostly posed — a paused or held moment of the selected activity\nseparates_preference: prefer separates — prefer separate top and bottom unless outfit is explicitly specified\n\nWARDROBE: change her clothes completely into the costume SCENE describes. From the attached image take only her face and hair — not its armor, garment, jewelry, hair ornaments or background. The costume must read at first glance as that creature's look, rebuilt as a glamorous adult outfit; she is a real woman in a costume — never the creature itself, its face on her face, fur or scales on her skin, a logo or readable text.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "plan": {
+    "cut": 1,
+    "treeV": 2,
+    "era": "now",
+    "place": "ride_coaster",
+    "ofam": "pokemon_costume",
+    "item": "pc_corset",
+    "garments": [
+      "lingerie_set",
+      "skirt"
+    ],
+    "ocolor": "",
+    "weather": "",
+    "time": "golden",
+    "moment": "",
+    "light": "back",
+    "spot": "",
+    "depth": "deep",
+    "view": "",
+    "posture": "sit_chair",
+    "support": "back_seat",
+    "frame": "three_quarter",
+    "body": "front_3q",
+    "head": "with_body",
+    "camera": "high",
+    "right": "bar_both",
+    "left": "bar_both",
+    "use": "",
+    "legs": "",
+    "gaze": "horizon",
+    "preset": "ride_bar_high",
+    "turn": "right",
+    "ostyle": {
+      "pattern": "plain"
+    },
+    "poseBy": "",
+    "eventPose": "",
+    "expr": "candid",
+    "aspect": "1:1",
+    "event": "",
+    "evkind": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly posed",
+      "source_influence": "subtle",
+      "separates_preference": "prefer separates"
+    },
+    "expose": [
+      "deep V neckline",
+      "strapless top"
+    ],
+    "lead": "place",
+    "shade": "",
+    "temper": {
+      "base": "aloof",
+      "second": "bravado"
+    },
+    "reaction": {
+      "id": "aloof.stranger.1",
+      "sit": "stranger",
+      "lead": "base",
+      "gap": false,
+      "ko": "소란에 등 반쯤 · 고개 돌림",
+      "en": "she has turned her back halfway on the bustle, her shoulders loose and her head turned away",
+      "expr": "unimpressed"
+    }
+  },
+  "manual_inputs": {},
+  "manual_why": {},
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "style": "anime_25d_gloss_r2",
+    "reference": "또도가스_light_anime_25d_gloss_r2_f.webp",
+    "reference_sha256": "cfd3e213fabd02f4a5ab702478e17247156382d98225e4e3b501b06fde415c56",
+    "original_sha256": "73c823a69947516267052e27d7baf01a3bf9608b6b4f21e523d9cc3d2dd99ac2",
+    "webp_sha256": "83843f83ea8f02c268f5fa0de06d22933f1ffb82d4b108b50af2be5be0bb464e",
+    "submitted_sha256": "fb5929bf5a7d3d5a7489c8303d21ecf64d700366ba53cae629189625e8a1a094",
+    "submitted_same": true,
+    "size": [
+      1024,
+      1024
+    ],
+    "design": "planner",
+    "at": "2026-12-10T12:13:41.288636+00:00"
+  }
+}

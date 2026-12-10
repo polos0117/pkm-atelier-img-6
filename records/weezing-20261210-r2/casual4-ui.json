@@ -1,0 +1,291 @@
+{
+  "storage": {
+    "last": "또도가스",
+    "cards": {
+      "또도가스": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {},
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "proud",
+            "scene": "",
+            "outfit": "",
+            "custom": "",
+            "aspect": "2:3",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold",
+              "action_level": "mostly posed",
+              "source_influence": "subtle",
+              "separates_preference": "balanced"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "light": true,
+              "depth": true,
+              "view": true,
+              "ofam": true,
+              "item": true,
+              "expose": true,
+              "situ": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "right": true,
+              "left": true,
+              "gaze": true,
+              "expr": true,
+              "cosplay": true,
+              "aspect": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "axes.action_level": true,
+              "axes.source_influence": true,
+              "axes.separates_preference": true
+            },
+            "era": "now",
+            "place": "home_bedroom",
+            "light": "back",
+            "depth": "layered",
+            "view": "foreground",
+            "ofam": "game_cosplay",
+            "item": "gc_sheer_robe__lg_feather_robe",
+            "expose": [
+              "deep V neckline",
+              "cutout waist"
+            ],
+            "situ": "sheer_light",
+            "posture": "stand",
+            "support": "none",
+            "frame": "waist_up",
+            "body": "side",
+            "head": "with_body",
+            "camera": "eye",
+            "right": "natural",
+            "left": "natural",
+            "gaze": "window",
+            "preset": "stand_window",
+            "cosplay": {
+              "game": "the_king_of_fighters_2002",
+              "character": "Mature",
+              "cut": "sheer_robe",
+              "round": 1,
+              "outfit": {
+                "key": "gc_sheer_robe__lg_feather_robe",
+                "design": "cosplay.sheer_robe.lg_feather_robe",
+                "ko": "깃털 트림 숏 로브 + 새틴 세트",
+                "en": "an open sheer short robe with feather-trimmed cuffs over an opaque satin bralette and briefs",
+                "features": [
+                  "act_robe",
+                  "allure",
+                  "cleavage",
+                  "strap",
+                  "undies"
+                ],
+                "kind": "variation",
+                "ref": {
+                  "family": "lingerie",
+                  "item": "lg_feather_robe"
+                }
+              },
+              "source": "game"
+            },
+            "turn": "left",
+            "temper": {
+              "base": "aloof",
+              "second": "bravado"
+            },
+            "reaction": {
+              "id": "bravado.familiar.1",
+              "sit": "familiar",
+              "lead": "second",
+              "gap": false,
+              "ko": "트로피처럼 듦 · 웃음 흔들",
+              "en": "she holds up her own thing in her right hand like a trophy, her chin high, while her smile wobbles a little",
+              "expr": "proud"
+            },
+            "use": ""
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Weezing (또도가스) personified, poison type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: willowy and long-limbed with soft curves — a full bust, rounded hips and a slender waist — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her wearing the game cosplay chosen in SCENE — a daring adult cosplay of the named video-game character, as worn to a cosplay convention, a photo shoot or a night in. In this cut the outfit itself shows that game character: its recognisable colours, shapes and parts. She is a woman wearing that character's cosplay — she is not that character. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image. Both shoulders and upper arms show and run on past the edge — never an armless torso.\n\nSCENE (chosen):\nPlace: her bedroom, an unmade bed and soft window light\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a daring adult cosplay of Mature from The King of Fighters 2002, reinterpreted as an open sheer short robe with feather-trimmed cuffs over an opaque satin bralette and briefs; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette\nSignature item: whatever the cut, keep Mature's single most recognisable signature item or detail — the prop, weapon, headpiece, emblem or garment piece fans know them by — clearly visible and true to the original.\nCut: deep V neckline and cutout waist built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nSituation: right now — strong light from behind passes through the thin outer fabric, so the outline of her figure shows as a soft silhouette inside it; the inner layer stays fully opaque.\nPOSTURE: standing.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body in side profile, her face in profile too, not turned toward the camera, facing the left of the frame, so her own left side is toward the camera; camera at her eye level; a second space shows beyond her through an opening — a door, an arch or a window; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nREACTION: she holds up her own thing in her right hand like a trophy, her chin high, while her smile wobbles a little. Her right arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — her near arm, on the camera side.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — more shoulder, neckline and upper-back exposure inside the crop; cover the chest\naction_level: mostly posed — a paused or held moment of the selected activity\nseparates_preference: balanced — choose either a one-piece outfit or separates to suit the scene\n\nWARDROBE: change her clothes completely into the cosplay SCENE describes. From the attached image take only her face and hair — not its armor, garment, jewelry, hair ornaments or background. The cosplay must read at first glance as that game character's look, rebuilt as a glamorous adult outfit; her face and hair colour stay exactly as in the attached image and her body follows the BODY TYPE line — never the character's face, hair colour or body, no wig, no logo or readable text.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "plan": {
+    "cut": 4,
+    "treeV": 2,
+    "era": "now",
+    "place": "home_bedroom",
+    "ofam": "game_cosplay",
+    "item": "gc_sheer_robe__lg_feather_robe",
+    "cosplay": {
+      "game": "the_king_of_fighters_2002",
+      "character": "Mature",
+      "cut": "sheer_robe",
+      "round": 1,
+      "outfit": {
+        "key": "gc_sheer_robe__lg_feather_robe",
+        "design": "cosplay.sheer_robe.lg_feather_robe",
+        "ko": "깃털 트림 숏 로브 + 새틴 세트",
+        "en": "an open sheer short robe with feather-trimmed cuffs over an opaque satin bralette and briefs",
+        "features": [
+          "act_robe",
+          "allure",
+          "cleavage",
+          "strap",
+          "undies"
+        ],
+        "kind": "variation",
+        "ref": {
+          "family": "lingerie",
+          "item": "lg_feather_robe"
+        }
+      },
+      "source": "game"
+    },
+    "garments": [
+      "crop_top",
+      "robe"
+    ],
+    "ocolor": "",
+    "weather": "",
+    "time": "",
+    "moment": "",
+    "light": "back",
+    "spot": "",
+    "depth": "layered",
+    "view": "foreground",
+    "posture": "stand",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "side",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "natural",
+    "left": "natural",
+    "use": "",
+    "legs": "",
+    "gaze": "window",
+    "preset": "stand_window",
+    "turn": "left",
+    "poseBy": "",
+    "eventPose": "",
+    "expr": "proud",
+    "aspect": "2:3",
+    "situ": "sheer_light",
+    "event": "",
+    "evkind": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly posed",
+      "source_influence": "subtle",
+      "separates_preference": "balanced"
+    },
+    "expose": [
+      "deep V neckline",
+      "cutout waist"
+    ],
+    "lead": "light",
+    "shade": "",
+    "temper": {
+      "base": "aloof",
+      "second": "bravado"
+    },
+    "reaction": {
+      "id": "bravado.familiar.1",
+      "sit": "familiar",
+      "lead": "second",
+      "gap": false,
+      "ko": "트로피처럼 듦 · 웃음 흔들",
+      "en": "she holds up her own thing in her right hand like a trophy, her chin high, while her smile wobbles a little",
+      "expr": "proud"
+    }
+  },
+  "manual_inputs": {},
+  "manual_why": {},
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "style": "anime_25d_gloss_r2",
+    "reference": "또도가스_light_anime_25d_gloss_r2_f.webp",
+    "reference_sha256": "cfd3e213fabd02f4a5ab702478e17247156382d98225e4e3b501b06fde415c56",
+    "original_sha256": "fd79ae87e06fbf51b729f75baff14309eb97dda92f32667fb10ddaa45947740b",
+    "webp_sha256": "7f0eabc7cc1afd6e506617499e85e223b2e0d1b951e2f41de3868d58024b56dd",
+    "submitted_sha256": "c0cb8210f4d93b8e7e56b661a5a086831df4242a22057492aaf4726ece714e09",
+    "submitted_same": true,
+    "size": [
+      1024,
+      1536
+    ],
+    "design": "planner",
+    "at": "2026-12-10T12:13:42.782031+00:00",
+    "cosplay": {
+      "game": "the_king_of_fighters_2002",
+      "character": "Mature",
+      "cut": "sheer_robe",
+      "round": 1,
+      "outfit": {
+        "key": "gc_sheer_robe__lg_feather_robe",
+        "design": "cosplay.sheer_robe.lg_feather_robe",
+        "ko": "깃털 트림 숏 로브 + 새틴 세트",
+        "en": "an open sheer short robe with feather-trimmed cuffs over an opaque satin bralette and briefs",
+        "features": [
+          "act_robe",
+          "allure",
+          "cleavage",
+          "strap",
+          "undies"
+        ],
+        "kind": "variation",
+        "ref": {
+          "family": "lingerie",
+          "item": "lg_feather_robe"
+        }
+      },
+      "source": "game"
+    }
+  }
+}
