@@ -1,0 +1,214 @@
+{
+  "storage": {
+    "last": "또가스",
+    "cards": {
+      "또가스": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {},
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "sleepy",
+            "scene": "",
+            "outfit": "",
+            "custom": "",
+            "aspect": "3:2",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold",
+              "action_level": "mostly posed",
+              "source_influence": "balanced",
+              "separates_preference": "prefer separates"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "time": true,
+              "light": true,
+              "depth": true,
+              "view": true,
+              "ofam": true,
+              "item": true,
+              "ocolor": true,
+              "expose": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "right": true,
+              "left": true,
+              "legs": true,
+              "gaze": true,
+              "expr": true,
+              "aspect": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "axes.action_level": true,
+              "axes.source_influence": true,
+              "axes.separates_preference": true
+            },
+            "era": "release",
+            "place": "amuse_wheel",
+            "time": "dusk",
+            "light": "two_tone",
+            "depth": "layered",
+            "view": "glass",
+            "ofam": "roleplay",
+            "item": "rodeo_cowgirl",
+            "ocolor": "blue",
+            "expose": [
+              "deep V neckline",
+              "one-shoulder cut"
+            ],
+            "posture": "chair_straddle",
+            "support": "none",
+            "frame": "environmental",
+            "body": "front",
+            "head": "over_shoulder",
+            "camera": "top",
+            "right": "natural",
+            "left": "natural",
+            "legs": "astride_chair",
+            "gaze": "screen_right",
+            "temper": {
+              "base": "mischievous",
+              "second": "bravado"
+            },
+            "reaction": {
+              "id": "mischievous.any.1",
+              "sit": "stranger",
+              "lead": "base",
+              "gap": false,
+              "ko": "어깨 으쓱 · 몸 삐딱",
+              "en": "her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked",
+              "expr": "knowing_smirk"
+            },
+            "use": ""
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Koffing (또가스) personified, poison type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a horizontal 3:2 (1536×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: set this scene in the real world around 1996, when her Pokémon first appeared. Clothing, hair, devices and interiors of that time, keeping two or three recognisable parts of the chosen outfit; no smartphones or modern devices that did not exist then. Period everyday fashion only, not her armor.\n\nSCENE (chosen):\nPlace: the cabin of a Ferris wheel high above an amusement park, a bench seat and wide windows onto the park far below\nTime of day: dusk — blue hour, lights coming on; the first lamps lit inside, blue dusk in the window.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a rodeo cowgirl costume — a fringed cropped vest, a western hat, short denim and cowboy boots\nOutfit colours: sky blue and navy — her own colour choice for this outfit, not her species' colours.\nCut: deep V neckline and one-shoulder cut built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nPOSTURE: sitting astride a chair turned backwards, leaning her chest lightly toward its backrest.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; head turned back over her shoulder; camera directly above her, looking straight down; a second space shows beyond her through an opening — a door, an arch or a window; the camera stands outside, looking in at her through a large pane of clear glass — one edge of its frame shows at a side of the image and faint reflections lie on its surface, while she is inside the lit space beyond.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nLEGS: one leg on each side of the chair seat, feet planted on the floor.\nREACTION: her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: mostly posed — a paused or held moment of the selected activity\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\nseparates_preference: prefer separates — prefer separate top and bottom unless outfit is explicitly specified\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "plan": {
+    "cut": 10,
+    "treeV": 2,
+    "era": "release",
+    "place": "amuse_wheel",
+    "ofam": "roleplay",
+    "item": "rodeo_cowgirl",
+    "garments": [
+      "vest"
+    ],
+    "ocolor": "blue",
+    "weather": "",
+    "time": "dusk",
+    "moment": "",
+    "light": "two_tone",
+    "spot": "",
+    "depth": "layered",
+    "view": "glass",
+    "posture": "chair_straddle",
+    "support": "none",
+    "frame": "environmental",
+    "body": "front",
+    "head": "over_shoulder",
+    "camera": "top",
+    "right": "natural",
+    "left": "natural",
+    "use": "",
+    "legs": "astride_chair",
+    "gaze": "screen_right",
+    "preset": "",
+    "poseBy": "",
+    "eventPose": "",
+    "expr": "sleepy",
+    "aspect": "3:2",
+    "event": "",
+    "evkind": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly posed",
+      "source_influence": "balanced",
+      "separates_preference": "prefer separates"
+    },
+    "expose": [
+      "deep V neckline",
+      "one-shoulder cut"
+    ],
+    "lead": "action",
+    "shade": "",
+    "temper": {
+      "base": "mischievous",
+      "second": "bravado"
+    },
+    "reaction": {
+      "id": "mischievous.any.1",
+      "sit": "stranger",
+      "lead": "base",
+      "gap": false,
+      "ko": "어깨 으쓱 · 몸 삐딱",
+      "en": "her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked",
+      "expr": "knowing_smirk"
+    }
+  },
+  "manual_inputs": {},
+  "manual_why": {},
+  "generation": {
+    "tool": "image_gen",
+    "style": "anime_25d_gloss_r2",
+    "reference": "또가스_light_anime_25d_gloss_r2_f.webp",
+    "reference_sha256": "0318677a0ec446dae56b91634c256cdfb09b7fa1e24bfd69d5a8ad96070c81d7",
+    "original_sha256": "aff65a244de1c06ccf6fefd4d9bcfd874f5e570c0e79ff7e33be1c280619fb65",
+    "webp_sha256": "361acb12de8cbffdce0ff7396540df9a3199990a41df85d9e1f51ae4caab9d4d",
+    "submitted_sha256": "77e2df54453e1b0887423f931bd13cc4fe7668d392e86a0beb55ef3167cd43ab",
+    "submitted_same": true,
+    "size": [
+      1536,
+      1024
+    ],
+    "at": "2026-12-10T11:46:18.174369+00:00",
+    "design": "planner"
+  }
+}

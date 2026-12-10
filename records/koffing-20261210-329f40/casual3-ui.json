@@ -1,0 +1,213 @@
+{
+  "storage": {
+    "last": "또가스",
+    "cards": {
+      "또가스": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {},
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "confident",
+            "scene": "",
+            "outfit": "a rust-red suede necktie-halter crop waistcoat, its narrow front panels fitted securely over the bust and tied behind the neck above a large oval open back, with a black stretch-denim asymmetric wrap miniskirt fastened by a row of brass hooks; bare shoulders, upper back and waist, opaque and securely fitted, with 1996 platform ankle boots",
+            "custom": "",
+            "aspect": "2:3",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold",
+              "action_level": "mostly posed",
+              "source_influence": "balanced",
+              "separates_preference": "prefer separates"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "spot": true,
+              "ofam": true,
+              "item": true,
+              "expose": true,
+              "ofree": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "right": true,
+              "left": true,
+              "gaze": true,
+              "expr": true,
+              "aspect": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "axes.action_level": true,
+              "axes.source_influence": true,
+              "axes.separates_preference": true
+            },
+            "era": "release",
+            "place": "car_door",
+            "spot": "left_third",
+            "ofam": "everyday",
+            "item": "hoodie_leggings",
+            "expose": [
+              "plunging neckline",
+              "cropped hem"
+            ],
+            "ofree": true,
+            "posture": "stand",
+            "support": "none",
+            "frame": "waist_up",
+            "body": "rear_3q",
+            "head": "over_shoulder",
+            "camera": "eye",
+            "right": "natural",
+            "left": "natural",
+            "gaze": "camera",
+            "preset": "close_lookback",
+            "temper": {
+              "base": "mischievous",
+              "second": "bravado"
+            },
+            "reaction": {
+              "id": "bravado.face.1",
+              "sit": "camera",
+              "lead": "second",
+              "gap": false,
+              "ko": "큰소리 웃음 · 눈썹 떨림",
+              "en": "she puts on a big confident grin while one eyebrow twitches nervously",
+              "expr": "confident"
+            },
+            "use": ""
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Koffing (또가스) personified, poison type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image. Both shoulders and upper arms show and run on past the edge — never an armless torso.\n\nERA: set this scene in the real world around 1996, when her Pokémon first appeared. Clothing, hair, devices and interiors of that time, keeping two or three recognisable parts of the chosen outfit; no smartphones or modern devices that did not exist then. Period everyday fashion only, not her armor.\n\nSCENE (chosen):\nPlace: a city street at dusk, the door of a small car swung open beside her as she steps out onto the pavement\nOutfit: a rust-red suede necktie-halter crop waistcoat, its narrow front panels fitted securely over the bust and tied behind the neck above a large oval open back, with a black stretch-denim asymmetric wrap miniskirt fastened by a row of brass hooks; bare shoulders, upper back and waist, opaque and securely fitted, with 1996 platform ankle boots\nCut: plunging neckline and cropped hem built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nPOSTURE: standing.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters away from the camera; looking back over her own left shoulder — the shoulder on the image's left side: her chin comes to rest just above that shoulder, which dips slightly toward the camera, and her upper back turns a little with her head so her shoulder blade and the curve of her spine show, while her hips stay turned away — a natural, unhurried glance back; camera at her eye level; her chest stays turned away — never a full twist that squares her chest to the camera; the look-back comes from her head and a slight turn of her upper back only; she is placed in the left third of the frame, open space of the place to her right.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty — her far arm, on the image's right side, mostly hidden behind her body — at most its hand shows beside her hip.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — her near arm, on the image's left side toward the camera.\nREACTION: she puts on a big confident grin while one eyebrow twitches nervously. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — more shoulder, neckline and upper-back exposure inside the crop; cover the chest\naction_level: mostly posed — a paused or held moment of the selected activity\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\nseparates_preference: prefer separates — prefer separate top and bottom unless outfit is explicitly specified\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; the part of that outfit inside the crop must read at first glance in its own colours. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nLOOK-BACK: her back is toward the camera and her head turns at most a quarter turn over one shoulder — the face shows in profile or three-quarter view, never full-front on a back-facing torso. Her chin sits just above the near shoulder, the far eye and cheek may be partly hidden, the side of the neck shows the turn and the shoulder line continues behind the head. Where her eyes go follows GAZE.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "plan": {
+    "cut": 3,
+    "treeV": 2,
+    "era": "release",
+    "place": "car_door",
+    "ofam": "everyday",
+    "item": "hoodie_leggings",
+    "garments": [
+      "leggings",
+      "sweater"
+    ],
+    "ocolor": "",
+    "weather": "",
+    "time": "",
+    "moment": "",
+    "light": "",
+    "spot": "left_third",
+    "depth": "",
+    "view": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "rear_3q",
+    "head": "over_shoulder",
+    "camera": "eye",
+    "right": "natural",
+    "left": "natural",
+    "use": "",
+    "legs": "",
+    "gaze": "camera",
+    "preset": "close_lookback",
+    "poseBy": "",
+    "eventPose": "",
+    "expr": "confident",
+    "aspect": "2:3",
+    "ofree": true,
+    "event": "",
+    "evkind": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly posed",
+      "source_influence": "balanced",
+      "separates_preference": "prefer separates"
+    },
+    "expose": [
+      "plunging neckline",
+      "cropped hem"
+    ],
+    "lead": "action",
+    "shade": "",
+    "temper": {
+      "base": "mischievous",
+      "second": "bravado"
+    },
+    "reaction": {
+      "id": "bravado.face.1",
+      "sit": "camera",
+      "lead": "second",
+      "gap": false,
+      "ko": "큰소리 웃음 · 눈썹 떨림",
+      "en": "she puts on a big confident grin while one eyebrow twitches nervously",
+      "expr": "confident"
+    }
+  },
+  "manual_inputs": {
+    "outfit": "a rust-red suede necktie-halter crop waistcoat, its narrow front panels fitted securely over the bust and tied behind the neck above a large oval open back, with a black stretch-denim asymmetric wrap miniskirt fastened by a row of brass hooks; bare shoulders, upper back and waist, opaque and securely fitted, with 1996 platform ankle boots"
+  },
+  "manual_why": {
+    "outfit": "Required free-outfit slot: original necktie-halter waistcoat construction absent from catalog, matching the 1996 car-door scene."
+  },
+  "generation": {
+    "tool": "image_gen",
+    "style": "anime_25d_gloss_r2",
+    "reference": "또가스_light_anime_25d_gloss_r2_f.webp",
+    "reference_sha256": "0318677a0ec446dae56b91634c256cdfb09b7fa1e24bfd69d5a8ad96070c81d7",
+    "original_sha256": "33392d14cf59474ec75c9822c6dff307289d1d9c1ca880f356af14f1609ac4a7",
+    "webp_sha256": "05c36baa9e05155498d6d85ecd7942662fdea910b2ab6f92a6c89b02ea047fd9",
+    "submitted_sha256": "1286e042adc3d2f975bbfc28996aa814a70ff506cf59f45f1af184ab923eef47",
+    "submitted_same": true,
+    "size": [
+      1024,
+      1536
+    ],
+    "at": "2026-12-10T11:46:15.296102+00:00",
+    "design": "planner"
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "storage": {
+    "last": "또가스",
+    "cards": {
+      "또가스": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {},
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "sensual",
+            "scene": "",
+            "outfit": "",
+            "custom": "",
+            "aspect": "2:3",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold",
+              "action_level": "mostly posed",
+              "source_influence": "balanced",
+              "separates_preference": "balanced"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "time": true,
+              "light": true,
+              "ofam": true,
+              "expose": true,
+              "xfree": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "right": true,
+              "left": true,
+              "expr": true,
+              "aspect": true,
+              "often": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "axes.action_level": true,
+              "axes.source_influence": true,
+              "axes.separates_preference": true
+            },
+            "era": "now",
+            "place": "sup_cove",
+            "time": "golden",
+            "light": "side",
+            "ofam": "retro",
+            "expose": [
+              "deep V neckline",
+              "high-cut leg"
+            ],
+            "xfree": true,
+            "posture": "soak",
+            "support": "water",
+            "frame": "chest_up",
+            "body": "front",
+            "head": "over_shoulder",
+            "camera": "eye",
+            "right": "natural",
+            "left": "natural",
+            "often": [
+              "pastry"
+            ],
+            "temper": {
+              "base": "mischievous",
+              "second": "bravado"
+            },
+            "use": ""
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Koffing (또가스) personified, poison type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a waterfront amphitheatre used for an adult soap-bubble illusion show, at golden hour; the low sun illuminates the thin film of a huge bubble arch while the river and empty folding seats recede behind her.\nActivity: she has challenged herself to pass through an enormous upright soap bubble without breaking it. She steps sideways through its centre with both arms raised in a broad V, wrists apart, hands open and naturally connected to their shoulders. Her right leg has crossed the low padded hoop base and her left foot pushes off behind her. The bubble stretches around her raised arms and a few violet bubbles drift away; this is a mischievous show-off attempt, not a pose for the camera.\nOutfit: an original adult bubble-illusionist event costume: a coral-orange fitted bodice made of narrow fan-pleated opaque satin panels radiating from a small centre clasp, securely covering her bust with a deep scalloped neckline; a short stiff petal-shaped shoulder capelet fixed to the bodice at two points, open under the arms; matching fitted high-waisted culotte shorts with an asymmetric sculpted petal waistband. Her shoulders, side waist and legs are bare by the costume's design. Bronze flat stage sandals. This precise fan-panel bodice and petal culotte construction is an original design outside the catalog.\nMomentary situation: reaching upward to clear the bubble's upper rim extends both arms fully, revealing the underarms and the open side arches of the fixed capelet; the secure costume itself stays in place, opaque, with no loose fastenings or wardrobe failure. This movement-created glimpse is separate from wet clothes, wind, loosened closures, slipping straps and skirt slits.\nSpecies details: a small violet spherical charm at her belt and a cream bubble-fluid canister by the padded hoop base, with no creature motifs in her orange costume.\nComposition: a low three-quarter environmental view from the river-side aisle, her entire figure and bubble arch visible, the raised arms clearly separate. Warm low sun creates long shadows and luminous soap-film reflections.\n\nEXPRESSION: heavy-lidded eyes, lips slightly parted and relaxed, brow smooth. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "plan": {
+    "cut": 4,
+    "treeV": 2,
+    "era": "now",
+    "place": "sup_cove",
+    "ofam": "retro",
+    "item": "",
+    "garments": [
+      "lingerie_set"
+    ],
+    "ocolor": "",
+    "weather": "",
+    "time": "golden",
+    "moment": "",
+    "light": "side",
+    "spot": "",
+    "depth": "",
+    "view": "",
+    "posture": "soak",
+    "support": "water",
+    "frame": "chest_up",
+    "body": "front",
+    "head": "over_shoulder",
+    "camera": "eye",
+    "right": "natural",
+    "left": "natural",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "preset": "",
+    "turn": "",
+    "ostyle": "",
+    "poseBy": "",
+    "eventPose": "",
+    "expr": "sensual",
+    "aspect": "2:3",
+    "xfree": true,
+    "event": "",
+    "evkind": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly posed",
+      "source_influence": "balanced",
+      "separates_preference": "balanced"
+    },
+    "expose": [
+      "deep V neckline",
+      "high-cut leg"
+    ],
+    "lead": "light",
+    "shade": "",
+    "often": [
+      "pastry"
+    ],
+    "temper": {
+      "base": "mischievous",
+      "second": "bravado"
+    }
+  },
+  "manual_inputs": {},
+  "manual_why": {},
+  "generation": {
+    "tool": "image_gen",
+    "style": "anime_25d_gloss_r2",
+    "reference": "또가스_light_anime_25d_gloss_r2_f.webp",
+    "reference_sha256": "0318677a0ec446dae56b91634c256cdfb09b7fa1e24bfd69d5a8ad96070c81d7",
+    "original_sha256": "67e67b3f367be2df3972d956d0003f006f3dd0d3a6c9fa012b77b9d13e9941a7",
+    "webp_sha256": "cee29c7b44d727974326072f1809fe4d5696cf6eabfdefb0d280322884524525",
+    "submitted_sha256": "a4a7d4da075f6901cbf4ff007a5f8f5ad2393284ea1d45a4ce3339d96de97233",
+    "submitted_same": false,
+    "size": [
+      1024,
+      1536
+    ],
+    "at": "2026-12-10T11:46:15.773336+00:00",
+    "design": "gpt_free",
+    "free_prompt": "CHARACTER: the same woman as the attached image — Koffing (또가스) personified, poison type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a waterfront amphitheatre used for an adult soap-bubble illusion show, at golden hour; the low sun illuminates the thin film of a huge bubble arch while the river and empty folding seats recede behind her.\nActivity: she has challenged herself to pass through an enormous upright soap bubble without breaking it. She steps sideways through its centre with both arms raised in a broad V, wrists apart, hands open and naturally connected to their shoulders. Her right leg has crossed the low padded hoop base and her left foot pushes off behind her. The bubble stretches around her raised arms and a few violet bubbles drift away; this is a mischievous show-off attempt, not a pose for the camera.\nOutfit: an original adult bubble-illusionist event costume: a coral-orange fitted bodice made of narrow fan-pleated opaque satin panels radiating from a small centre clasp, securely covering her bust with a deep scalloped neckline; a short stiff petal-shaped shoulder capelet fixed to the bodice at two points, open under the arms; matching fitted high-waisted culotte shorts with an asymmetric sculpted petal waistband. Her shoulders, side waist and legs are bare by the costume's design. Bronze flat stage sandals. This precise fan-panel bodice and petal culotte construction is an original design outside the catalog.\nMomentary situation: reaching upward to clear the bubble's upper rim extends both arms fully, revealing the underarms and the open side arches of the fixed capelet; the secure costume itself stays in place, opaque, with no loose fastenings or wardrobe failure. This movement-created glimpse is separate from wet clothes, wind, loosened closures, slipping straps and skirt slits.\nSpecies details: a small violet spherical charm at her belt and a cream bubble-fluid canister by the padded hoop base, with no creature motifs in her orange costume.\nComposition: a low three-quarter environmental view from the river-side aisle, her entire figure and bubble arch visible, the raised arms clearly separate. Warm low sun creates long shadows and luminous soap-film reflections.\n\nEXPRESSION: heavy-lidded eyes, lips slightly parted and relaxed, brow smooth. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n"
+  }
+}
