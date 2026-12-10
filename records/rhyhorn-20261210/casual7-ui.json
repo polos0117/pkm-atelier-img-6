@@ -1,0 +1,217 @@
+{
+  "storage": {
+    "last": "뿔카노",
+    "cards": {
+      "뿔카노": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {
+          "body type": "toned athletic-curvy, full-busted with rounded hips"
+        },
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "smug",
+            "scene": "",
+            "outfit": "an original 1996 studio-fashion ensemble of ivory cotton sateen: a folded double-lapel bandeau with two wide triangular lapels crossing just below a deep V neckline, a single flat tie across the upper back and open sides at the ribs; separate fitted high-waisted culotte shorts with two narrow pleated kimono-collar panels tucked into the waistband and ending at mid-thigh. Bare shoulders and back; opaque chest and pelvis coverage, no conventional robe or sash",
+            "custom": "",
+            "aspect": "2:3",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold",
+              "action_level": "mostly posed",
+              "source_influence": "strong",
+              "separates_preference": "balanced"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "time": true,
+              "ofam": true,
+              "item": true,
+              "expose": true,
+              "ofree": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "right": true,
+              "left": true,
+              "gaze": true,
+              "expr": true,
+              "aspect": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "axes.action_level": true,
+              "axes.source_influence": true,
+              "axes.separates_preference": true
+            },
+            "era": "release",
+            "place": "photo_studio",
+            "time": "lamplight",
+            "ofam": "bath",
+            "item": "bath_yukata",
+            "expose": [
+              "deep V neckline",
+              "side cutouts"
+            ],
+            "ofree": true,
+            "posture": "lie_front",
+            "support": "front_floor",
+            "frame": "chest_up",
+            "body": "front",
+            "head": "with_body",
+            "camera": "floor",
+            "right": "chin_both",
+            "left": "chin_both",
+            "gaze": "camera",
+            "preset": "lie_front_face",
+            "turn": "front",
+            "temper": {
+              "base": "bold",
+              "second": "clumsy"
+            },
+            "reaction": {
+              "id": "bold.camera.4",
+              "sit": "camera",
+              "lead": "base",
+              "gap": false,
+              "ko": "고개 살짝 젖히고 거만한 웃음",
+              "en": "she tips her head back a little and looks down the lens with a cocky smile, her shoulders thrown back",
+              "expr": "smug"
+            },
+            "use": ""
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Rhyhorn (뿔카노) personified, ground / rock type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: toned athletic-curvy, full-busted with rounded hips — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nCROP: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image. Both shoulders and upper arms show and run on past the edge — never an armless torso.\n\nERA: set this scene in the real world around 1996, when her Pokémon first appeared. Clothing, hair, devices and interiors of that time, keeping two or three recognisable parts of the chosen outfit; no smartphones or modern devices that did not exist then. Period everyday fashion only, not her armor.\n\nSCENE (chosen):\nPlace: a photo studio with a seamless paper backdrop sweeping onto the floor, softbox lights on stands, a round reflector and a posing stool\nTime of day: warm lamplight or candlelight indoors, the rest in shadow; warm pools of lamplight, soft shadow beyond.\nOutfit: an original 1996 studio-fashion ensemble of ivory cotton sateen: a folded double-lapel bandeau with two wide triangular lapels crossing just below a deep V neckline, a single flat tie across the upper back and open sides at the ribs; separate fitted high-waisted culotte shorts with two narrow pleated kimono-collar panels tucked into the waistband and ending at mid-thigh. Bare shoulders and back; opaque chest and pelvis coverage, no conventional robe or sash\nCut: deep V neckline and side cutouts built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nPOSTURE: lying on her front.\nSUPPORT: she lies on her front, propped on her forearms.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body facing the camera; head facing the camera straight on, both ears about equally visible; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nBOTH HANDS: both hands cup her chin, her forearms propped beneath her.\nREACTION: she tips her head back a little and looks down the lens with a cocky smile, her shoulders thrown back. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — more shoulder, neckline and upper-back exposure inside the crop; cover the chest\naction_level: mostly posed — a paused or held moment of the selected activity\nsource_influence: strong — her species is clearly recognizable through a few accessories and props in the scene, never through the outfit's colours, patterns or cut; no new armor or creature anatomy\nseparates_preference: balanced — choose either a one-piece outfit or separates to suit the scene\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; the part of that outfit inside the crop must read at first glance in its own colours. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "plan": {
+    "cut": 7,
+    "treeV": 2,
+    "era": "release",
+    "place": "photo_studio",
+    "ofam": "bath",
+    "item": "bath_yukata",
+    "garments": [
+      "traditional"
+    ],
+    "ocolor": "",
+    "weather": "",
+    "time": "lamplight",
+    "moment": "",
+    "light": "",
+    "spot": "",
+    "depth": "",
+    "view": "",
+    "posture": "lie_front",
+    "support": "front_floor",
+    "frame": "chest_up",
+    "body": "front",
+    "head": "with_body",
+    "camera": "floor",
+    "right": "chin_both",
+    "left": "chin_both",
+    "use": "",
+    "legs": "",
+    "gaze": "camera",
+    "preset": "lie_front_face",
+    "turn": "front",
+    "poseBy": "",
+    "eventPose": "",
+    "expr": "smug",
+    "aspect": "2:3",
+    "ofree": true,
+    "event": "",
+    "evkind": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly posed",
+      "source_influence": "strong",
+      "separates_preference": "balanced"
+    },
+    "expose": [
+      "deep V neckline",
+      "side cutouts"
+    ],
+    "lead": "detail",
+    "shade": "",
+    "temper": {
+      "base": "bold",
+      "second": "clumsy"
+    },
+    "reaction": {
+      "id": "bold.camera.4",
+      "sit": "camera",
+      "lead": "base",
+      "gap": false,
+      "ko": "고개 살짝 젖히고 거만한 웃음",
+      "en": "she tips her head back a little and looks down the lens with a cocky smile, her shoulders thrown back",
+      "expr": "smug"
+    }
+  },
+  "manual_inputs": {
+    "outfit": "an original 1996 studio-fashion ensemble of ivory cotton sateen: a folded double-lapel bandeau with two wide triangular lapels crossing just below a deep V neckline, a single flat tie across the upper back and open sides at the ribs; separate fitted high-waisted culotte shorts with two narrow pleated kimono-collar panels tucked into the waistband and ending at mid-thigh. Bare shoulders and back; opaque chest and pelvis coverage, no conventional robe or sash"
+  },
+  "manual_why": {
+    "outfit": "Required free-outfit slot: double-lapel bandeau and pleated collar-panel culottes absent from catalog, a traditional textile reinterpretation suitable for the planned 1996 studio portrait."
+  },
+  "generation": {
+    "tool": "image_gen",
+    "style": "anime_25d_gloss_r2",
+    "reference": "뿔카노_light_anime_25d_gloss_r2_f.webp",
+    "reference_sha256": "b259e51b7f8b71653cbb1c0053e452ffa9b30fc7cb9d141306296d1bbb9cfe93",
+    "original_sha256": "45cb1edf02a1566126575fb32c1894d7004046140008093e2190ea01b279f0e4",
+    "webp_sha256": "a6b8866b55c9c963e34e97e4b76b0fee72bfa8b4694829b7c6262b4edf0a659a",
+    "submitted_sha256": "7c57b9e4fb36c0ea4c77b3ce2df221b34db48a09caa3e45577d0f57f3bf3062e",
+    "submitted_same": true,
+    "design": "planner",
+    "size": [
+      1024,
+      1536
+    ],
+    "at": "2026-12-10T12:22:31.749826+00:00",
+    "tries": 1
+  }
+}

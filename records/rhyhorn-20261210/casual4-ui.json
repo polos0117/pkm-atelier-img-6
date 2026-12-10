@@ -1,0 +1,204 @@
+{
+  "storage": {
+    "last": "뿔카노",
+    "cards": {
+      "뿔카노": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {
+          "body type": "toned athletic-curvy, full-busted with rounded hips"
+        },
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "half_smile",
+            "scene": "",
+            "outfit": "",
+            "custom": "",
+            "aspect": "2:3",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold",
+              "action_level": "mostly posed",
+              "source_influence": "balanced",
+              "separates_preference": "prefer separates"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "light": true,
+              "spot": true,
+              "depth": true,
+              "view": true,
+              "ofam": true,
+              "item": true,
+              "expose": true,
+              "xfree": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "right": true,
+              "left": true,
+              "use": true,
+              "gaze": true,
+              "expr": true,
+              "aspect": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "axes.action_level": true,
+              "axes.source_influence": true,
+              "axes.separates_preference": true
+            },
+            "era": "now",
+            "place": "orbit_lounge",
+            "light": "dappled",
+            "spot": "right_third",
+            "depth": "deep",
+            "view": "glass_space",
+            "ofam": "subculture",
+            "item": "rock_leather",
+            "expose": [
+              "sweetheart neckline",
+              "one-shoulder cut"
+            ],
+            "xfree": true,
+            "posture": "float_zg",
+            "support": "zero_g",
+            "frame": "waist_up",
+            "body": "front_3q",
+            "head": "tilt",
+            "camera": "eye",
+            "right": "prop",
+            "left": "natural",
+            "use": "pouch_hold",
+            "gaze": "camera",
+            "preset": "zg_hold",
+            "temper": {
+              "base": "bold",
+              "second": "clumsy"
+            }
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Rhyhorn (뿔카노) personified, ground / rock type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: toned athletic-curvy, full-busted with rounded hips — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a bright indoor water-play gallery at a resort, where transparent shallow fountains form a sequence of water arches above a dry stepping path. Tall windows cast soft daylight, with tiled pools and empty lounge chairs in the background.\nActivity: she has boldly tried to walk under the lowest water arch without ducking enough. A harmless stream taps the very top of her head and scatters into a crown of bright droplets. She lifts her torso tall and steps backward in a broad, awkward balancing step, raising both arms overhead to catch the lower rim of a fixed transparent arch frame. Each arm runs visibly from its own shoulder to its own wrist; the hands are spaced apart on the frame, gripping lightly. Her head turns three-quarters toward the window, eyes glancing up, while her long dark lower hair layers hang behind her.\nOutfit category: modern swimwear. An original opaque cobalt-blue and ivory sculptural swim set: the fitted top is formed by two broad curved swim-fabric leaves overlapping into a low heart neckline, joined to an ivory band that travels diagonally beneath the ribs and closes on the back; a matching fitted high-waisted swim short has small accordion-folded wing panels fixed flat at both hips. The separate top and short leave her shoulders, midriff and legs bare. No ruffles, metallic cups, rings, strings or conventional triangle bikini; the leaf overlap and diagonal under-rib band with folded swim-short wings are a new construction outside the catalog. Chest and pelvis securely covered, opaque and stable during movement.\nMomentary situation: her overhead stretch fully opens the shoulder and side arches of the fixed swim top, revealing the underarms and the natural side of the waist more clearly than when her arms rest down. The garment itself never moves or loosens, the material is not transparent, and there is no wind, slipping strap, opened closure or lifted skirt. The revealing moment comes from her reaching posture.\nSpecies details: a small grey triangular charm on a wrist bracelet, and a separate pebble-shaped bath mat at the dry path entrance. The bathing outfit keeps its own cobalt and ivory colours.\nComposition: a slightly low, wide environmental three-quarter angle, full figure and both overhead hands inside the vertical frame, her raised knee and backward step readable. The fixed arch frame and falling water show what she is reacting to. Her expression stays a mild closed-lip asymmetric grin; lively, slightly clumsy confidence through the large action.\n\nEXPRESSION: one mouth corner lifted higher than the other, lips closed. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "plan": {
+    "cut": 4,
+    "treeV": 2,
+    "era": "now",
+    "place": "orbit_lounge",
+    "ofam": "subculture",
+    "item": "rock_leather",
+    "garments": [
+      "skirt",
+      "vest"
+    ],
+    "ocolor": "",
+    "weather": "",
+    "time": "",
+    "moment": "",
+    "light": "dappled",
+    "spot": "right_third",
+    "depth": "deep",
+    "view": "glass_space",
+    "posture": "float_zg",
+    "support": "zero_g",
+    "frame": "waist_up",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "prop",
+    "left": "natural",
+    "use": "pouch_hold",
+    "legs": "",
+    "gaze": "camera",
+    "preset": "zg_hold",
+    "turn": "",
+    "ostyle": "",
+    "poseBy": "",
+    "eventPose": "",
+    "expr": "half_smile",
+    "aspect": "2:3",
+    "xfree": true,
+    "event": "",
+    "evkind": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly posed",
+      "source_influence": "balanced",
+      "separates_preference": "prefer separates"
+    },
+    "expose": [
+      "sweetheart neckline",
+      "one-shoulder cut"
+    ],
+    "lead": "action",
+    "shade": "",
+    "temper": {
+      "base": "bold",
+      "second": "clumsy"
+    }
+  },
+  "manual_inputs": {},
+  "manual_why": {},
+  "generation": {
+    "tool": "image_gen",
+    "style": "anime_25d_gloss_r2",
+    "reference": "뿔카노_light_anime_25d_gloss_r2_f.webp",
+    "reference_sha256": "b259e51b7f8b71653cbb1c0053e452ffa9b30fc7cb9d141306296d1bbb9cfe93",
+    "original_sha256": "9a7d7a06f8eb95564db3d559a5eb2573c272fea76ac28ecf225ba0c14cad9d24",
+    "webp_sha256": "9e52f0c290362764ce479d45420ee4ebf56f554d99dcf327c627539e2f61438b",
+    "submitted_sha256": "8debd46c123d774cef4f87e8e2ff930f1aa50caa354685b2a556c007bbde1e71",
+    "submitted_same": false,
+    "design": "gpt_free",
+    "size": [
+      1024,
+      1536
+    ],
+    "at": "2026-12-10T12:22:30.777898+00:00",
+    "tries": 1,
+    "free_prompt": "CHARACTER: the same woman as the attached image — Rhyhorn (뿔카노) personified, ground / rock type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: toned athletic-curvy, full-busted with rounded hips — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a bright indoor water-play gallery at a resort, where transparent shallow fountains form a sequence of water arches above a dry stepping path. Tall windows cast soft daylight, with tiled pools and empty lounge chairs in the background.\nActivity: she has boldly tried to walk under the lowest water arch without ducking enough. A harmless stream taps the very top of her head and scatters into a crown of bright droplets. She lifts her torso tall and steps backward in a broad, awkward balancing step, raising both arms overhead to catch the lower rim of a fixed transparent arch frame. Each arm runs visibly from its own shoulder to its own wrist; the hands are spaced apart on the frame, gripping lightly. Her head turns three-quarters toward the window, eyes glancing up, while her long dark lower hair layers hang behind her.\nOutfit category: modern swimwear. An original opaque cobalt-blue and ivory sculptural swim set: the fitted top is formed by two broad curved swim-fabric leaves overlapping into a low heart neckline, joined to an ivory band that travels diagonally beneath the ribs and closes on the back; a matching fitted high-waisted swim short has small accordion-folded wing panels fixed flat at both hips. The separate top and short leave her shoulders, midriff and legs bare. No ruffles, metallic cups, rings, strings or conventional triangle bikini; the leaf overlap and diagonal under-rib band with folded swim-short wings are a new construction outside the catalog. Chest and pelvis securely covered, opaque and stable during movement.\nMomentary situation: her overhead stretch fully opens the shoulder and side arches of the fixed swim top, revealing the underarms and the natural side of the waist more clearly than when her arms rest down. The garment itself never moves or loosens, the material is not transparent, and there is no wind, slipping strap, opened closure or lifted skirt. The revealing moment comes from her reaching posture.\nSpecies details: a small grey triangular charm on a wrist bracelet, and a separate pebble-shaped bath mat at the dry path entrance. The bathing outfit keeps its own cobalt and ivory colours.\nComposition: a slightly low, wide environmental three-quarter angle, full figure and both overhead hands inside the vertical frame, her raised knee and backward step readable. The fixed arch frame and falling water show what she is reacting to. Her expression stays a mild closed-lip asymmetric grin; lively, slightly clumsy confidence through the large action.\n\nEXPRESSION: one mouth corner lifted higher than the other, lips closed. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n"
+  }
+}
