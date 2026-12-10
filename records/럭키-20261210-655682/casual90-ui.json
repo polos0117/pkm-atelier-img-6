@@ -1,0 +1,189 @@
+{
+ "storage": {
+  "last": "럭키",
+  "cards": {
+   "럭키": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {},
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "",
+      "scene": "she is a nurse sitting sideways on a chair beside the bed, smoothing a folded warm blanket with both hands",
+      "outfit": "a nurse look fitted to her body — a fitted short-sleeved nurse dress with a short hem and a cap, bare legs, a small egg-shaped pin on her cap",
+      "custom": "",
+      "aspect": "2:3",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "time": true,
+       "depth": true,
+       "view": true,
+       "ofam": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "use": true,
+       "legs": true,
+       "gaze": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true
+      },
+      "era": "in_pokemon",
+      "place": "pw_room",
+      "time": "dusk",
+      "depth": "flat",
+      "view": "foreground",
+      "ofam": "everyday",
+      "posture": "sit_chair",
+      "support": "none",
+      "frame": "full_body",
+      "body": "side",
+      "head": "with_body",
+      "camera": "eye",
+      "right": "prop",
+      "left": "prop",
+      "use": "sig_both",
+      "legs": "knees_together",
+      "gaze": "at_prop",
+      "preset": "side_chair_read",
+      "temper": {
+       "base": "gentle",
+       "second": "nimble"
+      },
+      "reaction": {
+       "id": "nimble.familiar.2",
+       "sit": "familiar",
+       "lead": "second",
+       "gap": false,
+       "ko": "벌써 다음으로 고개",
+       "en": "her shoulders are light and her head quick, already turning to the next thing before the last is done",
+       "expr": "focused"
+      },
+      "own": "all",
+      "placeText": "a hospital ward — a neat bed with white sheets, a medicine cart, a heart-rate monitor stand and a pastel curtain",
+      "prop": "0",
+      "ownProp": "a folded warm blanket"
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Chansey (럭키) personified, normal type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nWORLD: this scene happens inside the Pokémon world, as if she simply lives there — its towns, routes, buildings, props, light and weather show the world. Pokémon that live there may appear at their own natural scale, separate from her; no known trainers or characters, no logos, no text.\n\nSCENE (chosen):\nPlace: a hospital ward — a neat bed with white sheets, a medicine cart, a heart-rate monitor stand and a pastel curtain\nTime of day: dusk — blue hour, lights coming on; the first lamps lit inside, blue dusk in the window.\nOutfit: a nurse look fitted to her body — a fitted short-sleeved nurse dress with a short hem and a cap, bare legs, a small egg-shaped pin on her cap\nPOSTURE: seated on a chair.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; a wall or backdrop of the place close behind her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a folded warm blanket in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nLEGS: knees together, feet slightly apart.\nREACTION: her shoulders are light and her head quick, already turning to the next thing before the last is done. Her face shape and features stay exactly as in the attached image.\nScene note: she is a nurse sitting sideways on a chair beside the bed, smoothing a folded warm blanket with both hands\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+ "plan": {
+  "treeV": 2,
+  "era": "in_pokemon",
+  "place": "pw_room",
+  "ofam": "everyday",
+  "prop": "0",
+  "ownProp": "a folded warm blanket",
+  "preset": "side_chair_read",
+  "use": "sig_both",
+  "posture": "sit_chair",
+  "support": "none",
+  "frame": "full_body",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "legs": "knees_together",
+  "gaze": "at_prop",
+  "time": "dusk",
+  "depth": "flat",
+  "view": "foreground",
+  "own": "all",
+  "placeText": "a hospital ward — a neat bed with white sheets, a medicine cart, a heart-rate monitor stand and a pastel curtain",
+  "scene": "she is a nurse sitting sideways on a chair beside the bed, smoothing a folded warm blanket with both hands",
+  "outfit": "a nurse look fitted to her body — a fitted short-sleeved nurse dress with a short hem and a cap, bare legs, a small egg-shaped pin on her cap",
+  "job_ko": "간호사",
+  "cut": 90,
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "temper": {
+   "base": "gentle",
+   "second": "nimble"
+  },
+  "reaction": {
+   "id": "nimble.familiar.2",
+   "sit": "familiar",
+   "lead": "second",
+   "gap": false,
+   "ko": "벌써 다음으로 고개",
+   "en": "her shoulders are light and her head quick, already turning to the next thing before the last is done",
+   "expr": "focused"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "own": {
+  "job_ko": "간호사",
+  "level": "bold"
+ },
+ "generation": {
+  "tool": "image_gen",
+  "style": "anime_25d_gloss_r2",
+  "original_sha256": "17cc09008b7720a0c3b24a8d45ed3f4cf2c3d6b4c7a79b6605b92809c2bbd414",
+  "webp_sha256": "db5c2be7eb49fb0215610d284af0264745bcdb507d718a3000ff5958a2415717",
+  "submitted_sha256": "a7de89c57fd6046ec0505bc3544a7d522926ebcd058781a56e5a1dacf0cf450b",
+  "submitted_same": true,
+  "file": "럭키_anime_25d_gloss_r2_f_casual90.webp",
+  "reference_sha256": "0ed51e0f1d7f9c82913271910a16f8fdb2ecf293726aa2c41486304ac92329ee",
+  "own": {
+   "level": "bold",
+   "tries": 1,
+   "blocked": []
+  }
+ }
+}
