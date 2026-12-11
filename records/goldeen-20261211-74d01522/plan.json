@@ -1,0 +1,892 @@
+{
+ "session": "goldeen-74d01522-20261211",
+ "planner": "tools/casual-plan.cjs",
+ "characters": [
+  {
+   "card": "콘치",
+   "species": "goldeen-20261211",
+   "style": "anime_25d_gloss_r2",
+   "count": 11,
+   "freeEvents": 1,
+   "cuts": [
+    {
+     "cut": 1,
+     "treeV": 2,
+     "era": "now",
+     "place": "orbit_elevator_top",
+     "ofam": "swimwear",
+     "item": "",
+     "garments": [
+      "bikini",
+      "dress",
+      "shirt"
+     ],
+     "ocolor": "block",
+     "weather": "",
+     "time": "night",
+     "moment": "",
+     "light": "",
+     "spot": "",
+     "depth": "flat",
+     "view": "glass_space",
+     "posture": "float_zg",
+     "support": "zero_g",
+     "frame": "chest_up",
+     "body": "side",
+     "head": "with_body",
+     "camera": "eye",
+     "right": "wall_palm",
+     "left": "natural",
+     "use": "",
+     "legs": "",
+     "gaze": "window",
+     "preset": "zg_window_close",
+     "turn": "right",
+     "ostyle": {
+      "material": "textured_swim",
+      "pattern": "dot"
+     },
+     "poseBy": "",
+     "eventPose": "",
+     "expr": "pensive",
+     "aspect": "2:3",
+     "event": "",
+     "evkind": "",
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly posed",
+      "source_influence": "subtle",
+      "separates_preference": "balanced"
+     },
+     "expose": [
+      "sweetheart neckline",
+      "strapless top"
+     ],
+     "lead": "place",
+     "shade": "block_fuchsia",
+     "temper": {
+      "base": "cheerful",
+      "second": "nimble"
+     },
+     "reaction": {
+      "id": "cheerful.gap.2",
+      "sit": "familiar",
+      "lead": "base",
+      "gap": true,
+      "ko": "기분 반전 — 조용히 생각에",
+      "en": "for once she is quiet and thoughtful, her shoulders dropped and her eyes lowered",
+      "expr": "pensive"
+     }
+    },
+    {
+     "cut": 2,
+     "treeV": 2,
+     "era": "release",
+     "place": "car_kerb",
+     "ofam": "dongtan",
+     "item": "dongtan_tube_leggings",
+     "garments": [
+      "cardigan",
+      "leggings"
+     ],
+     "ocolor": "neon",
+     "weather": "fog",
+     "time": "overcast",
+     "moment": "",
+     "light": "",
+     "spot": "right_third",
+     "depth": "deep",
+     "view": "foreground",
+     "posture": "kneel",
+     "support": "none",
+     "frame": "full_body",
+     "body": "rear_3q",
+     "head": "over_shoulder",
+     "camera": "eye",
+     "right": "natural",
+     "left": "natural",
+     "use": "",
+     "legs": "kneel_sit",
+     "gaze": "camera",
+     "preset": "kneel_lookback",
+     "ostyle": {
+      "acc": "bangles",
+      "pattern": "plain"
+     },
+     "poseBy": "",
+     "eventPose": "",
+     "expr": "calm",
+     "aspect": "2:3",
+     "event": "",
+     "evkind": "",
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "balanced",
+      "source_influence": "balanced",
+      "separates_preference": "prefer separates"
+     },
+     "expose": [
+      "deep V neckline",
+      "off-shoulder neckline"
+     ],
+     "lead": "light",
+     "shade": "neon_orange",
+     "temper": {
+      "base": "cheerful",
+      "second": "nimble"
+     },
+     "reaction": null,
+     "reactionWhy": "rate"
+    },
+    {
+     "cut": 3,
+     "treeV": 2,
+     "era": "release",
+     "place": "plane_window",
+     "ofam": "gothic",
+     "item": "gt_tailcoat",
+     "garments": [
+      "lingerie_set",
+      "trousers",
+      "vest"
+     ],
+     "ocolor": "deep",
+     "weather": "",
+     "time": "fluorescent",
+     "moment": "flour_cheek",
+     "light": "back",
+     "spot": "",
+     "depth": "",
+     "view": "glass",
+     "posture": "sit_lean",
+     "support": "none",
+     "frame": "three_quarter",
+     "body": "side",
+     "head": "with_body",
+     "camera": "eye",
+     "right": "prop",
+     "left": "prop",
+     "use": "book_mark",
+     "legs": "knees_together",
+     "gaze": "",
+     "preset": "table_lean_use",
+     "turn": "left",
+     "ostyle": {
+      "material": "lace_trim",
+      "pattern": "plain"
+     },
+     "poseBy": "",
+     "eventPose": "",
+     "expr": "playful",
+     "aspect": "1:1",
+     "situ": "strap",
+     "event": "",
+     "evkind": "",
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "balanced",
+      "source_influence": "balanced",
+      "separates_preference": "prefer separates"
+     },
+     "expose": [
+      "plunging neckline",
+      "cutout waist"
+     ],
+     "lead": "action",
+     "shade": "espresso",
+     "temper": {
+      "base": "cheerful",
+      "second": "nimble"
+     },
+     "reaction": {
+      "id": "cheerful.face.2",
+      "sit": "stranger",
+      "lead": "base",
+      "gap": false,
+      "ko": "입이 귀에 걸림 · 어깨 으쓱",
+      "en": "she is grinning from ear to ear, her eyebrows high and her shoulders scrunched up with glee",
+      "expr": "playful"
+     }
+    },
+    {
+     "cut": 4,
+     "treeV": 2,
+     "era": "now",
+     "place": "amuse_coaster",
+     "ofam": "game_cosplay",
+     "item": "gc_latex__zip_catsuit",
+     "cosplay": {
+      "game": "cowboy_bebop",
+      "character": "Faye Valentine",
+      "cut": "latex",
+      "round": 1,
+      "outfit": {
+       "key": "gc_latex__zip_catsuit",
+       "design": "cosplay.latex.zip_catsuit",
+       "ko": "지퍼 라텍스 캣수트",
+       "en": "a glossy latex catsuit with a front zipper opened to the sternum",
+       "features": [
+        "allure",
+        "cleavage"
+       ],
+       "kind": "dedicated"
+      },
+      "source": "anime"
+     },
+     "garments": [
+      "bodysuit"
+     ],
+     "ocolor": "",
+     "weather": "",
+     "time": "morning",
+     "moment": "",
+     "light": "side",
+     "spot": "left_third",
+     "depth": "flat",
+     "view": "foreground",
+     "posture": "lean_rail",
+     "support": "none",
+     "frame": "waist_up",
+     "body": "front",
+     "head": "tilt",
+     "camera": "low",
+     "right": "rail",
+     "left": "hair_tuck",
+     "use": "",
+     "legs": "",
+     "gaze": "up",
+     "preset": "rail_sky_low",
+     "turn": "front",
+     "poseBy": "",
+     "eventPose": "",
+     "expr": "lip_bite",
+     "aspect": "2:3",
+     "event": "",
+     "evkind": "",
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "balanced",
+      "source_influence": "balanced",
+      "separates_preference": "balanced"
+     },
+     "expose": [
+      "sweetheart neckline",
+      "mini length"
+     ],
+     "lead": "detail",
+     "shade": "",
+     "temper": {
+      "base": "cheerful",
+      "second": "nimble"
+     },
+     "reaction": null,
+     "reactionWhy": "rate"
+    },
+    {
+     "cut": 5,
+     "treeV": 2,
+     "era": "now",
+     "place": "stair_landing",
+     "ofam": "pokemon_costume",
+     "item": "pc_hoodie",
+     "garments": [
+      "dress"
+     ],
+     "ocolor": "",
+     "weather": "",
+     "time": "forenoon",
+     "moment": "",
+     "light": "",
+     "spot": "",
+     "depth": "layered",
+     "view": "",
+     "posture": "sit_edge",
+     "support": "hip_edge",
+     "frame": "three_quarter",
+     "body": "rear_3q",
+     "head": "with_body",
+     "camera": "eye",
+     "right": "",
+     "left": "",
+     "use": "",
+     "legs": "",
+     "gaze": "",
+     "preset": "edge_rear",
+     "ostyle": {
+      "acc": "hair_ribbon",
+      "pattern": "plain"
+     },
+     "poseBy": "event",
+     "expr": "mildly_annoyed",
+     "aspect": "1:1",
+     "event": "cos_tail_door",
+     "evkind": "",
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active",
+      "source_influence": "balanced",
+      "separates_preference": "balanced"
+     },
+     "expose": [
+      "deep V neckline",
+      "high thigh slit"
+     ],
+     "lead": "place",
+     "shade": "",
+     "temper": {
+      "base": "cheerful",
+      "second": "nimble"
+     },
+     "reaction": {
+      "id": "nimble.ev",
+      "sit": "ev.mishap",
+      "lead": "second",
+      "gap": false,
+      "ko": "몸 휙 비틀어 피함",
+      "en": "she has already twisted clear of it in one quick sideways lean, her shoulders light and her body coiled",
+      "expr": "focused"
+     }
+    },
+    {
+     "cut": 6,
+     "treeV": 2,
+     "era": "now",
+     "place": "bookstore_aisle",
+     "ofam": "resort",
+     "item": "rs_halter_romper",
+     "garments": [
+      "jumpsuit"
+     ],
+     "ocolor": "",
+     "weather": "",
+     "time": "day_indoor",
+     "moment": "",
+     "light": "top",
+     "spot": "",
+     "depth": "",
+     "view": "",
+     "posture": "reach_up",
+     "support": "none",
+     "frame": "full_body",
+     "body": "rear_3q",
+     "head": "turn_side",
+     "camera": "floor",
+     "right": "reach_high",
+     "left": "natural",
+     "use": "",
+     "legs": "stand_relaxed",
+     "gaze": "down",
+     "preset": "shelf_rear",
+     "turn": "",
+     "ostyle": "",
+     "poseBy": "",
+     "eventPose": "",
+     "expr": "surprised",
+     "aspect": "2:3",
+     "xfree": true,
+     "event": "",
+     "evkind": "",
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly posed",
+      "source_influence": "balanced",
+      "separates_preference": "balanced"
+     },
+     "expose": [
+      "plunging neckline",
+      "backless"
+     ],
+     "lead": "action",
+     "shade": "",
+     "often": [
+      "bubble"
+     ],
+     "temper": {
+      "base": "cheerful",
+      "second": "nimble"
+     }
+    },
+    {
+     "cut": 7,
+     "treeV": 2,
+     "era": "now",
+     "place": "ride_teacup",
+     "ofam": "roleplay",
+     "item": "lifeguard_event",
+     "garments": [
+      "swimsuit"
+     ],
+     "ocolor": "red",
+     "weather": "",
+     "time": "golden",
+     "moment": "",
+     "light": "dappled",
+     "spot": "",
+     "depth": "",
+     "view": "",
+     "posture": "sit_chair",
+     "support": "back_seat",
+     "frame": "waist_up",
+     "body": "front_3q",
+     "head": "tilt",
+     "camera": "high",
+     "right": "",
+     "left": "",
+     "use": "",
+     "legs": "",
+     "gaze": "",
+     "preset": "chair_3q_high",
+     "turn": "",
+     "ostyle": {
+      "acc": "hair_clip",
+      "pattern": "plain"
+     },
+     "poseBy": "event",
+     "expr": "focused",
+     "aspect": "1:1",
+     "event": "wear_guard_whistle",
+     "evkind": "",
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active",
+      "source_influence": "balanced",
+      "separates_preference": "balanced"
+     },
+     "expose": [
+      "sweetheart neckline",
+      "halter neck"
+     ],
+     "lead": "detail",
+     "shade": "",
+     "temper": {
+      "base": "cheerful",
+      "second": "nimble"
+     },
+     "reaction": {
+      "id": "cheerful.any.1",
+      "sit": "ev.challenge",
+      "lead": "base",
+      "gap": false,
+      "ko": "어깨 들고 몸 통통",
+      "en": "her shoulders are lifted high and her whole upper body bounces along with the moment",
+      "expr": "soft_smile"
+     }
+    },
+    {
+     "cut": 8,
+     "treeV": 2,
+     "era": "now",
+     "place": "football_stands",
+     "ofam": "halloween",
+     "item": "hw_sheer_ghost",
+     "garments": [
+      "slip"
+     ],
+     "ocolor": "",
+     "weather": "snow",
+     "time": "dusk",
+     "moment": "",
+     "light": "dappled",
+     "spot": "right_third",
+     "depth": "",
+     "view": "",
+     "posture": "step_up",
+     "support": "none",
+     "frame": "full_body",
+     "body": "front_3q",
+     "head": "turn_side",
+     "camera": "low",
+     "right": "hip",
+     "left": "natural",
+     "use": "",
+     "legs": "",
+     "gaze": "horizon",
+     "preset": "step_pause",
+     "turn": "left",
+     "poseBy": "",
+     "eventPose": "",
+     "expr": "laughing_open",
+     "aspect": "2:3",
+     "ofree": true,
+     "event": "",
+     "evkind": "",
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly posed",
+      "source_influence": "balanced",
+      "separates_preference": "balanced"
+     },
+     "expose": [
+      "deep V neckline",
+      "open back"
+     ],
+     "lead": "light",
+     "shade": "",
+     "temper": {
+      "base": "cheerful",
+      "second": "nimble"
+     },
+     "reaction": {
+      "id": "nimble.stranger.2",
+      "sit": "stranger",
+      "lead": "second",
+      "gap": false,
+      "ko": "발끝에 무게 · 가뿐",
+      "en": "she is light on her feet, her weight on her toes and her shoulders loose, ready to slip through the crowd",
+      "expr": "focused"
+     }
+    },
+    {
+     "cut": 9,
+     "treeV": 2,
+     "era": "now",
+     "place": "home_veranda",
+     "ofam": "lingerie",
+     "item": "lg_kimono_robe",
+     "garments": [
+      "lingerie_set",
+      "robe",
+      "traditional"
+     ],
+     "ocolor": "twotone",
+     "weather": "",
+     "time": "dawn",
+     "moment": "",
+     "light": "",
+     "spot": "low_small",
+     "depth": "",
+     "view": "",
+     "posture": "reach_up",
+     "support": "none",
+     "frame": "environmental",
+     "body": "side",
+     "head": "over_shoulder",
+     "camera": "high",
+     "right": "",
+     "left": "",
+     "use": "",
+     "legs": "",
+     "gaze": "",
+     "preset": "shelf_high_look",
+     "ostyle": {
+      "pattern": "plain"
+     },
+     "poseBy": "event",
+     "expr": "amused",
+     "aspect": "3:2",
+     "event": "x_sofa_lift",
+     "evkind": "",
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active",
+      "source_influence": "balanced",
+      "separates_preference": "balanced"
+     },
+     "expose": [
+      "deep V neckline",
+      "cropped hem"
+     ],
+     "lead": "place",
+     "shade": "green_ivory",
+     "temper": {
+      "base": "cheerful",
+      "second": "nimble"
+     },
+     "reaction": {
+      "id": "cheerful.face.1",
+      "sit": "ev.challenge",
+      "lead": "base",
+      "gap": false,
+      "ko": "환한 웃음 · 눈이 반달",
+      "en": "her face lights up with a bright open smile, her eyes creased into happy crescents and her head tipped to one side",
+      "expr": "soft_smile"
+     }
+    },
+    {
+     "cut": 10,
+     "treeV": 2,
+     "era": "fantasy",
+     "place": "spirit_spring",
+     "ofam": "editorial",
+     "item": "ed_origami_top",
+     "garments": [
+      "skirt"
+     ],
+     "ocolor": "pop",
+     "weather": "",
+     "time": "",
+     "moment": "",
+     "light": "",
+     "spot": "",
+     "depth": "deep",
+     "view": "",
+     "posture": "sit_sideways",
+     "support": "none",
+     "frame": "environmental",
+     "body": "rear_3q",
+     "head": "turn_side",
+     "camera": "top",
+     "right": "",
+     "left": "",
+     "use": "",
+     "legs": "",
+     "gaze": "",
+     "preset": "",
+     "ostyle": {
+      "material": "vinyl",
+      "pattern": "plain"
+     },
+     "poseBy": "event",
+     "expr": "soft_smile",
+     "aspect": "3:2",
+     "event": "qt_cold_cup_cheek",
+     "evkind": "",
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active",
+      "source_influence": "balanced",
+      "separates_preference": "prefer separates"
+     },
+     "expose": [
+      "plunging neckline",
+      "bare midriff"
+     ],
+     "lead": "detail",
+     "shade": "grey_pink",
+     "temper": {
+      "base": "cheerful",
+      "second": "nimble"
+     },
+     "reaction": null,
+     "reactionWhy": "rate"
+    },
+    {
+     "cut": 11,
+     "treeV": 2,
+     "era": "release",
+     "place": "festival_booth",
+     "ofam": "traditional",
+     "item": "kebaya_daily",
+     "garments": [
+      "blouse"
+     ],
+     "ocolor": "",
+     "weather": "spring",
+     "time": "noon",
+     "moment": "",
+     "light": "back",
+     "spot": "",
+     "depth": "flat",
+     "view": "",
+     "posture": "sit_chair",
+     "support": "none",
+     "frame": "environmental",
+     "body": "side",
+     "head": "tilt",
+     "camera": "low",
+     "right": "natural",
+     "left": "natural",
+     "use": "",
+     "legs": "cross_legs",
+     "gaze": "screen_left",
+     "preset": "",
+     "turn": "",
+     "ostyle": "",
+     "poseBy": "",
+     "eventPose": "",
+     "expr": "serious",
+     "aspect": "2:3",
+     "ofree": true,
+     "sfree": true,
+     "event": "",
+     "evkind": "seasonal",
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly posed",
+      "source_influence": "balanced",
+      "separates_preference": "prefer separates"
+     },
+     "expose": [
+      "sweetheart neckline",
+      "side cutouts"
+     ],
+     "lead": "action",
+     "shade": "",
+     "often": [
+      "bubble"
+     ],
+     "temper": {
+      "base": "cheerful",
+      "second": "nimble"
+     }
+    },
+    {
+     "treeV": 2,
+     "era": "in_pokemon",
+     "place": "pw_workshop",
+     "ofam": "everyday",
+     "prop": "0",
+     "ownProp": "a measuring tape",
+     "preset": "half_kneel_use",
+     "use": "sig_hold",
+     "posture": "half_kneel",
+     "support": "none",
+     "frame": "full_body",
+     "body": "front_3q",
+     "head": "tilt",
+     "camera": "high",
+     "right": "prop",
+     "left": "floor_brace",
+     "legs": "",
+     "gaze": "at_prop",
+     "time": "overcast",
+     "own": "all",
+     "placeText": "a bridal dress shop — white gowns on mannequins, a fitting platform, a tall mirror and bolts of lace",
+     "scene": "she is an apprentice kneeling on one knee to measure a hem with a tape, nervous about the numbers",
+     "outfit": "a bridal seamstress look fitted to her body — a fitted silky sleeveless top and short flared skirt with a pincushion bracelet, bare shoulders and legs, a plain pincushion on her wrist",
+     "job_ko": "웨딩드레스 샵 견습",
+     "cut": 90,
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+     },
+     "aspect": "2:3",
+     "temper": {
+      "base": "cheerful",
+      "second": "nimble"
+     },
+     "expr": "laughing",
+     "reaction": {
+      "id": "cheerful.any.2",
+      "sit": "familiar",
+      "lead": "base",
+      "gap": false,
+      "ko": "고개 젖혀 웃음 · 몸 흔들",
+      "en": "she has thrown her head back with a laugh, her shoulders shaking and her whole upper body swaying",
+      "expr": "laughing"
+     }
+    }
+   ],
+   "why": {
+    "tree": 2,
+    "count": 11,
+    "required": {
+     "slots": [
+      1,
+      7,
+      9
+     ],
+     "all": true
+    },
+    "costume": 5,
+    "cosplay": {
+     "cut": "latex",
+     "game": "cowboy_bebop",
+     "character": "Faye Valentine",
+     "round": 1,
+     "outfit": {
+      "key": "gc_latex__zip_catsuit",
+      "design": "cosplay.latex.zip_catsuit",
+      "ko": "지퍼 라텍스 캣수트",
+      "en": "a glossy latex catsuit with a front zipper opened to the sternum",
+      "features": [
+       "allure",
+       "cleavage"
+      ],
+      "kind": "dedicated"
+     },
+     "source": "anime",
+     "cutKey": "latex"
+    },
+    "low": [
+     "amusement",
+     "play",
+     "winter",
+     "shop",
+     "stadium",
+     "campus",
+     "ride",
+     "sky",
+     "rides",
+     "orbit",
+     "magic"
+    ],
+    "ofree": [
+     8,
+     11
+    ],
+    "xfree": 6,
+    "situ": {
+     "cut": 3,
+     "situ": "strap"
+    },
+    "charEvent": true,
+    "event": [
+     {
+      "cut": 9,
+      "event": "x_sofa_lift",
+      "kind": "challenge"
+     },
+     {
+      "cut": 7,
+      "event": "wear_guard_whistle",
+      "kind": "work_moment"
+     },
+     {
+      "cut": 5,
+      "event": "cos_tail_door",
+      "kind": "mishap"
+     },
+     {
+      "cut": 10,
+      "event": "qt_cold_cup_cheek",
+      "kind": "weather"
+     },
+     {
+      "cut": 11,
+      "kind": "seasonal",
+      "free": true
+     }
+    ]
+   },
+   "claims": {
+    "garment": [
+     "bikini",
+     "dress",
+     "shirt",
+     "cardigan",
+     "leggings",
+     "lingerie_set",
+     "trousers",
+     "vest",
+     "bodysuit",
+     "jumpsuit",
+     "swimsuit",
+     "slip",
+     "robe",
+     "traditional",
+     "blouse"
+    ],
+    "orient": [
+     "side+with_body",
+     "side+with_body",
+     "rear_3q+turn_side",
+     "rear_3q+turn_side",
+     "side+tilt"
+    ],
+    "frame": []
+   }
+  }
+ ]
+}

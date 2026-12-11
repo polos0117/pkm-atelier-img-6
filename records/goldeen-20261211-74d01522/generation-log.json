@@ -1,0 +1,21 @@
+{
+  "tool": "image_gen",
+  "reference_candidate": 1,
+  "initial_group": {
+    "slots": [
+      "casual1",
+      "casual2",
+      "casual3",
+      "casual4",
+      "casual5",
+      "casual6"
+    ],
+    "result": "one moderation rejection aborted grouped call; no returned output files from the group",
+    "request_id": "3a716887-9726-4c72-b1a3-5ebb44033764",
+    "slot_of_rejection": "unknown",
+    "recovery": "Verified no returned files, then submitted each unchanged prompt once more with independent result handling; all returned successfully."
+  },
+  "received_image_regenerations": 0,
+  "reference_images": "Every casual call directly attached the original selected light image.",
+  "metadata_access": "Sparse checkout of settings/reservations, Git tree image filenames; unrelated image bodies not downloaded."
+}
