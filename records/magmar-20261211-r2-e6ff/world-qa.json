@@ -1,0 +1,18 @@
+{
+  "stage": "candidate selection",
+  "tool": "built-in image_gen",
+  "prompt_validation": "ours exact prompt; GPT filled prompts passed world-fill-check for both designs",
+  "anatomy": {
+    "tool": "unavailable: mediapipe is not installed",
+    "review": "visual review of all six candidates",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Each image has one open gloved hand with five visible digits and one fist with folded digits partly occluded; no obvious extra hands or limbs.",
+    "overlay_checked": false,
+    "issue": "ok"
+  },
+  "notes": {
+    "4": "Fire effect is at the fist instead of open palm; head angle differs slightly. Preserved without regeneration."
+  },
+  "regeneration_count": 0
+}
