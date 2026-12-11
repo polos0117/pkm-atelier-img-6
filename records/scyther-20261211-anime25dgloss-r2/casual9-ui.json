@@ -1,0 +1,254 @@
+{
+ "storage": {
+  "last": "스라크",
+  "cards": {
+   "스라크": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {
+     "body type": "lean and toned — a slim, firm waist with softly defined vertical abs and lightly sculpted arms and shoulders, a full bust"
+    },
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "mischievous",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "2:3",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "mostly posed",
+       "source_influence": "subtle",
+       "separates_preference": "balanced"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "time": true,
+       "ofam": true,
+       "item": true,
+       "expose": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "legs": true,
+       "gaze": true,
+       "expr": true,
+       "cosplay": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "now",
+      "place": "photo_studio",
+      "time": "lamplight",
+      "ofam": "game_cosplay",
+      "item": "gc_latex__zip_catsuit",
+      "expose": [
+       "plunging neckline",
+       "one-shoulder cut"
+      ],
+      "posture": "sit_edge",
+      "support": "hip_edge",
+      "frame": "three_quarter",
+      "body": "rear_3q",
+      "head": "with_body",
+      "camera": "eye",
+      "right": "natural",
+      "left": "natural",
+      "legs": "dangle_far",
+      "gaze": "horizon",
+      "preset": "edge_rear",
+      "cosplay": {
+       "game": "overlord",
+       "character": "Albedo",
+       "cut": "latex",
+       "round": 1,
+       "outfit": {
+        "key": "gc_latex__zip_catsuit",
+        "design": "cosplay.latex.zip_catsuit",
+        "ko": "지퍼 라텍스 캣수트",
+        "en": "a glossy latex catsuit with a front zipper opened to the sternum",
+        "features": [
+         "allure",
+         "cleavage"
+        ],
+        "kind": "dedicated"
+       },
+       "source": "anime"
+      },
+      "temper": {
+       "base": "bold",
+       "second": "wary"
+      },
+      "reaction": {
+       "id": "bold.gap",
+       "sit": "stranger",
+       "lead": "base",
+       "gap": true,
+       "ko": "기분 반전 — 뒷목 긁으며 움츠림",
+       "en": "for once she hangs back, shoulders drawn in, her right hand rubbing the back of her neck, her head ducked",
+       "expr": "flustered"
+      },
+      "use": ""
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Scyther (스라크) personified, bug / flying type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: lean and toned — a slim, firm waist with softly defined vertical abs and lightly sculpted arms and shoulders, a full bust — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her wearing the anime or manga cosplay chosen in SCENE — a daring adult cosplay of the named anime or manga character, as worn to a cosplay convention, a photo shoot or a night in. In this cut the outfit itself shows that character: its recognisable colours, shapes and parts. She is a woman wearing that character's cosplay — she is not that character. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a photo studio with a seamless paper backdrop sweeping onto the floor, softbox lights on stands, a round reflector and a posing stool\nTime of day: warm lamplight or candlelight indoors, the rest in shadow; warm pools of lamplight, soft shadow beyond.\nOutfit: a daring adult cosplay of Albedo from Overlord, reinterpreted as a glossy latex catsuit with a front zipper opened to the sternum; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette\nSignature item: whatever the cut, keep Albedo's single most recognisable signature item or detail — the prop, weapon, headpiece, emblem or garment piece fans know them by — clearly visible and true to the original.\nCut: plunging neckline and one-shoulder cut built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nPOSTURE: perched on a ledge or edge.\nSUPPORT: she sits on the edge, her weight on her hips.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters away from the camera, her face turned away with her body too — only her cheek line and the edge of her profile show; camera at her eye level; her shoulders, chest and hips turn away from the camera together, no twist at the waist; her chest stays turned away.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nREACTION: for once she hangs back, shoulders drawn in, her right hand rubbing the back of her neck, her head ducked. Her right arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — her near arm, on the image's left side toward the camera.\nLEGS: she sits squarely on the edge facing away from the camera, her legs hanging down the far side of it, out of sight behind the edge — only her hips and the tops of her thighs rest on it.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: mostly posed — a paused or held moment of the selected activity\nseparates_preference: balanced — choose either a one-piece outfit or separates to suit the scene\n\nWARDROBE: change her clothes completely into the cosplay SCENE describes. From the attached image take only her face and hair — not its armor, garment, jewelry, hair ornaments or background. The cosplay must read at first glance as that anime or manga character's look, rebuilt as a glamorous adult outfit; her face and hair colour stay exactly as in the attached image and her body follows the BODY TYPE line — never the character's face, hair colour or body, no wig, no logo or readable text.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.",
+ "plan": {
+  "cut": 9,
+  "treeV": 2,
+  "era": "now",
+  "place": "photo_studio",
+  "ofam": "game_cosplay",
+  "item": "gc_latex__zip_catsuit",
+  "cosplay": {
+   "game": "overlord",
+   "character": "Albedo",
+   "cut": "latex",
+   "round": 1,
+   "outfit": {
+    "key": "gc_latex__zip_catsuit",
+    "design": "cosplay.latex.zip_catsuit",
+    "ko": "지퍼 라텍스 캣수트",
+    "en": "a glossy latex catsuit with a front zipper opened to the sternum",
+    "features": [
+     "allure",
+     "cleavage"
+    ],
+    "kind": "dedicated"
+   },
+   "source": "anime"
+  },
+  "garments": [
+   "bodysuit"
+  ],
+  "ocolor": "",
+  "weather": "",
+  "time": "lamplight",
+  "moment": "",
+  "light": "",
+  "spot": "",
+  "depth": "",
+  "view": "",
+  "posture": "sit_edge",
+  "support": "hip_edge",
+  "frame": "three_quarter",
+  "body": "rear_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "dangle_far",
+  "gaze": "horizon",
+  "preset": "edge_rear",
+  "poseBy": "",
+  "eventPose": "",
+  "expr": "mischievous",
+  "aspect": "2:3",
+  "event": "",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly posed",
+   "source_influence": "subtle",
+   "separates_preference": "balanced"
+  },
+  "expose": [
+   "plunging neckline",
+   "one-shoulder cut"
+  ],
+  "lead": "detail",
+  "shade": "",
+  "temper": {
+   "base": "bold",
+   "second": "wary"
+  },
+  "reaction": {
+   "id": "bold.gap",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": true,
+   "ko": "기분 반전 — 뒷목 긁으며 움츠림",
+   "en": "for once she hangs back, shoulders drawn in, her right hand rubbing the back of her neck, her head ducked",
+   "expr": "flustered"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "tool": "image_gen",
+  "reference": "스라크_light_anime_25d_gloss_r2_f.webp",
+  "reference_sha256": "ec5e43df62f4e66c999a736936e6b62f600c8b4a9481f570b99bbaa45d39f930",
+  "original_sha256": "67763e9e87fe242c7403234fd1c599037409aee6ffbfe2f0c63743d47da3867e",
+  "cosplay": {
+   "game": "overlord",
+   "character": "Albedo",
+   "cut": "latex",
+   "round": 1,
+   "outfit": {
+    "key": "gc_latex__zip_catsuit",
+    "design": "cosplay.latex.zip_catsuit",
+    "ko": "지퍼 라텍스 캣수트",
+    "en": "a glossy latex catsuit with a front zipper opened to the sternum",
+    "features": [
+     "allure",
+     "cleavage"
+    ],
+    "kind": "dedicated"
+   },
+   "source": "anime"
+  }
+ }
+}
