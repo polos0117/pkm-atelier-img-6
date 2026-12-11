@@ -1,0 +1,206 @@
+{
+ "storage": {
+  "last": "아쿠스타",
+  "cards": {
+   "아쿠스타": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {},
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "wink",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "2:3",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "mostly posed",
+       "source_influence": "balanced",
+       "separates_preference": "balanced"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "weather": true,
+       "time": true,
+       "light": true,
+       "ofam": true,
+       "item": true,
+       "expose": true,
+       "xfree": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "gaze": true,
+       "expr": true,
+       "aspect": true,
+       "often": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "in_pokemon",
+      "place": "pw_workshop",
+      "weather": "spring",
+      "time": "dawn",
+      "light": "back",
+      "ofam": "dongtan",
+      "item": "dt_ribbed_maxi",
+      "expose": [
+       "deep V neckline",
+       "strapless top"
+      ],
+      "xfree": true,
+      "posture": "reach_up",
+      "support": "none",
+      "frame": "three_quarter",
+      "body": "side",
+      "head": "over_shoulder",
+      "camera": "high",
+      "right": "reach_high",
+      "left": "natural",
+      "gaze": "camera",
+      "preset": "shelf_high_look",
+      "often": [
+       "bubble"
+      ],
+      "temper": {
+       "base": "aloof",
+       "second": "nimble"
+      },
+      "use": ""
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Starmie (아쿠스타) personified, water / psychic type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: the open upper deck of a small coastal ferry at dawn, pale silver light on the quiet harbour, a narrow boarding gangway beside her.\nActivity and situation: she steps from the gangway onto the ferry, one knee lifted over the raised threshold while stretching her right arm up to grasp the overhead boarding rail. This upward reach and a gentle turn of her torso show the swimsuit's deliberately open side and her bare waist; the outfit stays completely secure, opaque and dry. No wardrobe accident. She makes the nimble step seem effortless, giving the boarding attendant a small playful wink.\nOutfit: original sculpted swimwear — a warm ochre two-piece whose supportive opaque bust panels fold into two shallow crescent ridges, joined by a small rectangular bridge below the neckline; narrow straps form a low rectangular back yoke. Matching high-waisted swim shorts have two offset curved waistband layers and short crisp folded hems. Bare shoulders, upper back, waist and thighs; chest and pelvis securely covered. Simple flat deck sandals. This is fabric swimwear, never armor.\nPose and arms: a full-body three-quarter view with her head turned toward the viewer and level, her right arm visibly reaching up from the right shoulder to the overhead rail, her left upper arm beside her body and left forearm extended slightly forward holding one plain boarding ticket; each hand has only that job. Her supporting leg is straight on the deck, her other knee lifted over the threshold. Her cool, aloof ease appears in her relaxed shoulders despite the precise high step.\nComposition: full figure with head, raised hand and feet inside the vertical frame. The raised threshold and boarding rail are both visible so her movement reads naturally. Soft dawn illumination and the harbour behind her. A small red star-gem ear stud and one star-shaped navigation fitting on the ferry carry her species motif; no motif in the clothing.\nEXPRESSION: one eye closed in a playful wink while the other stays open and bright, one mouth corner lifted in a small smile, brows relaxed. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+ "plan": {
+  "cut": 2,
+  "treeV": 2,
+  "era": "in_pokemon",
+  "place": "pw_workshop",
+  "ofam": "dongtan",
+  "item": "dt_ribbed_maxi",
+  "garments": [
+   "dress"
+  ],
+  "ocolor": "",
+  "weather": "spring",
+  "time": "dawn",
+  "moment": "",
+  "light": "back",
+  "spot": "",
+  "depth": "",
+  "view": "",
+  "posture": "reach_up",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "over_shoulder",
+  "camera": "high",
+  "right": "reach_high",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "preset": "shelf_high_look",
+  "turn": "",
+  "ostyle": "",
+  "poseBy": "",
+  "eventPose": "",
+  "expr": "wink",
+  "aspect": "2:3",
+  "xfree": true,
+  "event": "",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly posed",
+   "source_influence": "balanced",
+   "separates_preference": "balanced"
+  },
+  "expose": [
+   "deep V neckline",
+   "strapless top"
+  ],
+  "lead": "action",
+  "shade": "",
+  "often": [
+   "bubble"
+  ],
+  "temper": {
+   "base": "aloof",
+   "second": "nimble"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "design": "gpt_free",
+  "free_prompt": "CHARACTER: the same woman as the attached image — Starmie (아쿠스타) personified, water / psychic type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: the open upper deck of a small coastal ferry at dawn, pale silver light on the quiet harbour, a narrow boarding gangway beside her.\nActivity and situation: she steps from the gangway onto the ferry, one knee lifted over the raised threshold while stretching her right arm up to grasp the overhead boarding rail. This upward reach and a gentle turn of her torso show the swimsuit's deliberately open side and her bare waist; the outfit stays completely secure, opaque and dry. No wardrobe accident. She makes the nimble step seem effortless, giving the boarding attendant a small playful wink.\nOutfit: original sculpted swimwear — a warm ochre two-piece whose supportive opaque bust panels fold into two shallow crescent ridges, joined by a small rectangular bridge below the neckline; narrow straps form a low rectangular back yoke. Matching high-waisted swim shorts have two offset curved waistband layers and short crisp folded hems. Bare shoulders, upper back, waist and thighs; chest and pelvis securely covered. Simple flat deck sandals. This is fabric swimwear, never armor.\nPose and arms: a full-body three-quarter view with her head turned toward the viewer and level, her right arm visibly reaching up from the right shoulder to the overhead rail, her left upper arm beside her body and left forearm extended slightly forward holding one plain boarding ticket; each hand has only that job. Her supporting leg is straight on the deck, her other knee lifted over the threshold. Her cool, aloof ease appears in her relaxed shoulders despite the precise high step.\nComposition: full figure with head, raised hand and feet inside the vertical frame. The raised threshold and boarding rail are both visible so her movement reads naturally. Soft dawn illumination and the harbour behind her. A small red star-gem ear stud and one star-shaped navigation fitting on the ferry carry her species motif; no motif in the clothing.\nEXPRESSION: one eye closed in a playful wink while the other stays open and bright, one mouth corner lifted in a small smile, brows relaxed. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "free_design": {
+   "kind": "xfree",
+   "scene": "Place: the open upper deck of a small coastal ferry at dawn, pale silver light on the quiet harbour, a narrow boarding gangway beside her.\nActivity and situation: she steps from the gangway onto the ferry, one knee lifted over the raised threshold while stretching her right arm up to grasp the overhead boarding rail. This upward reach and a gentle turn of her torso show the swimsuit's deliberately open side and her bare waist; the outfit stays completely secure, opaque and dry. No wardrobe accident. She makes the nimble step seem effortless, giving the boarding attendant a small playful wink.\nOutfit: original sculpted swimwear — a warm ochre two-piece whose supportive opaque bust panels fold into two shallow crescent ridges, joined by a small rectangular bridge below the neckline; narrow straps form a low rectangular back yoke. Matching high-waisted swim shorts have two offset curved waistband layers and short crisp folded hems. Bare shoulders, upper back, waist and thighs; chest and pelvis securely covered. Simple flat deck sandals. This is fabric swimwear, never armor.\nPose and arms: a full-body three-quarter view with her head turned toward the viewer and level, her right arm visibly reaching up from the right shoulder to the overhead rail, her left upper arm beside her body and left forearm extended slightly forward holding one plain boarding ticket; each hand has only that job. Her supporting leg is straight on the deck, her other knee lifted over the threshold. Her cool, aloof ease appears in her relaxed shoulders despite the precise high step.\nComposition: full figure with head, raised hand and feet inside the vertical frame. The raised threshold and boarding rail are both visible so her movement reads naturally. Soft dawn illumination and the harbour behind her. A small red star-gem ear stud and one star-shaped navigation fitting on the ferry carry her species motif; no motif in the clothing."
+  },
+  "reason": "Free scene brief filled as required by IMAGE_RULES; rules outside SCENE preserved.",
+  "tool": "image_gen",
+  "reference": "아쿠스타_light_anime_25d_gloss_r2_f.webp",
+  "source_sha256": "fef1d43485cca2f33c3f029e8313d948350aff9f5caa51ebcf53c5c4343d285f",
+  "webp_sha256": "36c6c3e7f73127a3c249740adcf00e0e1d24c59952b6076d8e1f14a8ec2b6c2c",
+  "size": [
+   1024,
+   1536
+  ],
+  "submitted_sha256": "20f75f8f29c1b251a011dfa7ccd61f1fc5a53882c90818ef09b27f0bddd452c0",
+  "submitted_same": true
+ }
+}
