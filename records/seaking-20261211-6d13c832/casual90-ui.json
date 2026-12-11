@@ -1,0 +1,192 @@
+{
+ "storage": {
+  "last": "왕콘치",
+  "cards": {
+   "왕콘치": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {},
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "gentle",
+      "scene": "she is a designer sitting sideways on a chair, measuring a length of lace with a tape held in both hands, delighted",
+      "outfit": "a bridal seamstress look fitted to her body — a fitted silky sleeveless top and short flared skirt with a pincushion bracelet, bare shoulders and legs, a flowing ribbon tail trailing from her sash",
+      "custom": "",
+      "aspect": "2:3",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "time": true,
+       "depth": true,
+       "view": true,
+       "ofam": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "use": true,
+       "legs": true,
+       "gaze": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true
+      },
+      "era": "in_pokemon",
+      "place": "pw_room",
+      "time": "night",
+      "depth": "deep",
+      "view": "glass",
+      "ofam": "everyday",
+      "posture": "sit_chair",
+      "support": "none",
+      "frame": "full_body",
+      "body": "side",
+      "head": "with_body",
+      "camera": "eye",
+      "right": "prop",
+      "left": "prop",
+      "use": "sig_both",
+      "legs": "knees_together",
+      "gaze": "at_prop",
+      "preset": "side_chair_read",
+      "temper": {
+       "base": "earnest",
+       "second": "caring"
+      },
+      "reaction": {
+       "id": "caring.face.1",
+       "sit": "familiar",
+       "lead": "second",
+       "gap": false,
+       "ko": "걱정스러운 눈썹 · 고개 기울임",
+       "en": "her brows are lifted with concern, her head tilted gently as if checking that all is well",
+       "expr": "gentle"
+      },
+      "own": "all",
+      "placeText": "a bridal dress shop — white gowns on mannequins, a fitting platform, a tall mirror and bolts of lace",
+      "prop": "0",
+      "ownProp": "a measuring tape"
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Seaking (왕콘치) personified, water type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nWORLD: this scene happens inside the Pokémon world, as if she simply lives there — its towns, routes, buildings, props, light and weather show the world. Pokémon that live there may appear at their own natural scale, separate from her; no known trainers or characters, no logos, no text.\n\nSCENE (chosen):\nPlace: a bridal dress shop — white gowns on mannequins, a fitting platform, a tall mirror and bolts of lace\nTime of day: night — the scene lit by lamps, screens or windows, dark outside; lamps lit inside, the window dark with night.\nOutfit: a bridal seamstress look fitted to her body — a fitted silky sleeveless top and short flared skirt with a pincushion bracelet, bare shoulders and legs, a flowing ribbon tail trailing from her sash\nPOSTURE: seated on a chair.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; the space runs far back behind her, its lines receding into the distance; the camera stands outside, looking in at her through a large pane of clear glass — one edge of its frame shows at a side of the image and faint reflections lie on its surface, while she is inside the lit space beyond.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a measuring tape in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nLEGS: knees together, feet slightly apart.\nREACTION: her brows are lifted with concern, her head tilted gently as if checking that all is well. Her face shape and features stay exactly as in the attached image.\nScene note: she is a designer sitting sideways on a chair, measuring a length of lace with a tape held in both hands\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+ "plan": {
+  "treeV": 2,
+  "era": "in_pokemon",
+  "place": "pw_room",
+  "ofam": "everyday",
+  "prop": "0",
+  "ownProp": "a measuring tape",
+  "preset": "side_chair_read",
+  "use": "sig_both",
+  "posture": "sit_chair",
+  "support": "none",
+  "frame": "full_body",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "legs": "knees_together",
+  "gaze": "at_prop",
+  "time": "night",
+  "depth": "deep",
+  "view": "glass",
+  "own": "all",
+  "placeText": "a bridal dress shop — white gowns on mannequins, a fitting platform, a tall mirror and bolts of lace",
+  "scene": "she is a designer sitting sideways on a chair, measuring a length of lace with a tape held in both hands, delighted",
+  "outfit": "a bridal seamstress look fitted to her body — a fitted silky sleeveless top and short flared skirt with a pincushion bracelet, bare shoulders and legs, a flowing ribbon tail trailing from her sash",
+  "job_ko": "웨딩드레스 샵 드레스 디자이너",
+  "cut": 90,
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "temper": {
+   "base": "earnest",
+   "second": "caring"
+  },
+  "expr": "gentle",
+  "reaction": {
+   "id": "caring.face.1",
+   "sit": "familiar",
+   "lead": "second",
+   "gap": false,
+   "ko": "걱정스러운 눈썹 · 고개 기울임",
+   "en": "her brows are lifted with concern, her head tilted gently as if checking that all is well",
+   "expr": "gentle"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "own": {
+  "job_ko": "웨딩드레스 샵 드레스 디자이너",
+  "level": "bold"
+ },
+ "generation": {
+  "tool": "image_gen",
+  "design": "planned",
+  "reference": {
+   "slot": "light",
+   "original_sha256": "a8143e4571e3ebc7321d28761cb23f35dbabc78290a48e12cf6ce49b891c379f"
+  },
+  "own": {
+   "level": "bold",
+   "tries": 2,
+   "blocked": []
+  },
+  "original_sha256": "208e2a82c2f919c974190785d70049db620b49926350bfdcbe2beaa580524545",
+  "submitted_sha256": "6cee16ba8fcccc4ac9a9394170819ecc83403cbde7bc60ea2db2766780c3aba8",
+  "submitted_same": true
+ }
+}
