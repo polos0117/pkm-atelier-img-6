@@ -1,0 +1,215 @@
+{
+  "storage": {
+    "last": "폴리곤",
+    "cards": {
+      "폴리곤": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {
+          "body type": "willowy and long-limbed with soft curves — a full bust, rounded hips and a slender waist"
+        },
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "heavy_lidded",
+            "scene": "",
+            "outfit": "",
+            "custom": "",
+            "aspect": "1:1",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold",
+              "action_level": "mostly posed",
+              "source_influence": "strong",
+              "separates_preference": "balanced"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "time": true,
+              "spot": true,
+              "depth": true,
+              "ofam": true,
+              "item": true,
+              "ocolor": true,
+              "shade": true,
+              "expose": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "right": true,
+              "left": true,
+              "gaze": true,
+              "expr": true,
+              "aspect": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "axes.action_level": true,
+              "axes.source_influence": true,
+              "axes.separates_preference": true
+            },
+            "era": "release",
+            "place": "glider_launch",
+            "time": "morning",
+            "spot": "right_third",
+            "depth": "deep",
+            "ofam": "swimwear",
+            "item": "sw_polka_highwaist",
+            "ocolor": "twotone",
+            "shade": "cobalt_lemon",
+            "expose": [
+              "sweetheart neckline",
+              "high-cut leg"
+            ],
+            "posture": "stand",
+            "support": "none",
+            "frame": "waist_up",
+            "body": "front_3q",
+            "head": "turn_side",
+            "camera": "eye",
+            "right": "cheek",
+            "left": "hip",
+            "gaze": "screen_left",
+            "preset": "cheek_hip_waist",
+            "turn": "left",
+            "ostyle": {
+              "acc": "sunglasses"
+            },
+            "temper": {
+              "base": "earnest",
+              "second": "tidy"
+            },
+            "reaction": {
+              "id": "earnest.familiar.2",
+              "sit": "familiar",
+              "lead": "base",
+              "gap": false,
+              "ko": "물건을 한 줄로 맞춰 놓음",
+              "en": "she lines her own things up in a perfectly straight row with her left hand, her back straight and her head bent over them",
+              "expr": "serious"
+            },
+            "use": ""
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Porygon (폴리곤) personified, normal type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: willowy and long-limbed with soft curves — a full bust, rounded hips and a slender waist — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a square 1:1 (1024×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image. Both shoulders and upper arms show and run on past the edge — never an armless torso.\n\nERA: set this scene in the real world around 1996, when her Pokémon first appeared. Clothing, hair, devices and interiors of that time, keeping two or three recognisable parts of the chosen outfit; no smartphones or modern devices that did not exist then. Period everyday fashion only, not her armor.\n\nSCENE (chosen):\nPlace: a grassy hilltop launch ramp above a wide valley, a hang glider's bright wing above her and its control bar in front of her\nTime of day: early morning — low clean light, long soft shadows; fresh low sunlight, long cool shadows.\nOutfit: a polka-dot halter bikini with ruched high-waisted bikini bottoms and a bow at the bust; styled with dark oversized sunglasses\nOutfit colours: in two clearly contrasting colours, cobalt blue and lemon yellow, each on its own piece or panel; both colours read clearly at first glance — her own colour choice for this outfit, not her species' colours.\nCut: sweetheart neckline and high-cut leg built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nPOSTURE: standing.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters, her chest angled toward the left of the frame; head turned so the tip of her nose points toward the left of the frame; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right fingertips rest lightly on her cheek — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nREACTION: she lines her own things up in a perfectly straight row with her left hand, her back straight and her head bent over them. Her left arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — more shoulder, neckline and upper-back exposure inside the crop; cover the chest\naction_level: mostly posed — a paused or held moment of the selected activity\nsource_influence: strong — her species is clearly recognizable through a few accessories and props in the scene, never through the outfit's colours, patterns or cut; no new armor or creature anatomy\nseparates_preference: balanced — choose either a one-piece outfit or separates to suit the scene\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; the part of that outfit inside the crop must read at first glance in its own colours. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "plan": {
+    "cut": 10,
+    "treeV": 2,
+    "era": "release",
+    "place": "glider_launch",
+    "ofam": "swimwear",
+    "item": "sw_polka_highwaist",
+    "garments": [
+      "bikini"
+    ],
+    "ocolor": "twotone",
+    "weather": "",
+    "time": "morning",
+    "moment": "",
+    "light": "",
+    "spot": "right_third",
+    "depth": "deep",
+    "view": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "front_3q",
+    "head": "turn_side",
+    "camera": "eye",
+    "right": "cheek",
+    "left": "hip",
+    "use": "",
+    "legs": "",
+    "gaze": "screen_left",
+    "preset": "cheek_hip_waist",
+    "turn": "left",
+    "ostyle": {
+      "acc": "sunglasses"
+    },
+    "poseBy": "",
+    "eventPose": "",
+    "expr": "heavy_lidded",
+    "aspect": "1:1",
+    "event": "",
+    "evkind": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly posed",
+      "source_influence": "strong",
+      "separates_preference": "balanced"
+    },
+    "expose": [
+      "sweetheart neckline",
+      "high-cut leg"
+    ],
+    "lead": "light",
+    "shade": "cobalt_lemon",
+    "temper": {
+      "base": "earnest",
+      "second": "tidy"
+    },
+    "reaction": {
+      "id": "earnest.familiar.2",
+      "sit": "familiar",
+      "lead": "base",
+      "gap": false,
+      "ko": "물건을 한 줄로 맞춰 놓음",
+      "en": "she lines her own things up in a perfectly straight row with her left hand, her back straight and her head bent over them",
+      "expr": "serious"
+    }
+  },
+  "manual_inputs": {},
+  "manual_why": {},
+  "generation": {
+    "tool": "image_gen",
+    "reference": "폴리곤_light_anime_25d_gloss_r2_f.webp",
+    "original_sha256": "350f01c6671846b6b2f64c8bdaf51bbe03eef4b4dd21d6006ff3f6f45afc276e",
+    "webp_sha256": "c0fac5f5e8967ded84b1ff364ce3d24cc3d6762651f2ea81d641d5ce163e95a3",
+    "submitted_sha256": "3c731a3477989b32cb72f00acd005c07c38af3519deff3c8d53e456e8c9caf30",
+    "submitted_same": true
+  }
+}

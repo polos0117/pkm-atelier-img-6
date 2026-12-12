@@ -1,0 +1,364 @@
+{
+  "casual1": {
+    "scene": {
+      "judgement": "match",
+      "evidence": "벨벳 커튼과 거울이 있는 피팅룸, 줄무늬 라일락 로브를 입고 스툴에 앉아 옆을 봄."
+    },
+    "identity": {
+      "judgement": "match",
+      "evidence": "선택된 6번의 긴 딥핑크 생머리·일자 앞머리·보라색 눈과 부드러운 얼굴 윤곽이 유지됨."
+    },
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed; checker exited 3",
+      "issue": "ok",
+      "arms": 2,
+      "legs": 2,
+      "hands": "가까운 손은 스툴에 다섯 손가락을 편 채 짚고 반대 손은 허벅지 뒤에 일부 가려짐.",
+      "overlay_checked": false,
+      "note": "화면 밖과 의상·소품에 가려진 부분은 보이지 않음으로 기록; 보이는 팔다리 연결과 손을 눈으로 점검."
+    },
+    "exposure": {
+      "judgement": "match",
+      "evidence": "어깨·쇄골·가슴선·허벅지가 드러나고 가슴과 골반은 로브로 덮임."
+    },
+    "style_25d": {
+      "judgement": "match",
+      "evidence": "코·입술·턱의 부드러운 그라데이션과 머리 가닥 하이라이트, 직물과 피부의 입체 음영이 보임."
+    },
+    "note": "계획보다 옆모습·앞가슴이 더 보임; 프레이밍·방향 차이만 기록."
+  },
+  "casual2": {
+    "scene": {
+      "judgement": "match",
+      "evidence": "계단식 강의실, 청록 겹주름 홀터와 회색 접힘 하의를 입고 어깨 너머로 돌아보며 미소."
+    },
+    "identity": {
+      "judgement": "match",
+      "evidence": "선택된 6번의 긴 딥핑크 생머리·일자 앞머리·보라색 눈과 부드러운 얼굴 윤곽이 유지됨."
+    },
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed; checker exited 3",
+      "issue": "ok",
+      "arms": 2,
+      "legs": 2,
+      "hands": "가까운 팔이 어깨에서 팔꿈치·손목으로 이어져 책상 위에 손을 둠; 먼 팔은 몸 뒤 가림.",
+      "overlay_checked": false,
+      "note": "화면 밖과 의상·소품에 가려진 부분은 보이지 않음으로 기록; 보이는 팔다리 연결과 손을 눈으로 점검."
+    },
+    "exposure": {
+      "judgement": "match",
+      "evidence": "어깨·등과 옆 가슴선이 드러남; 의상은 불투명하게 가림."
+    },
+    "style_25d": {
+      "judgement": "match",
+      "evidence": "코·입술·턱의 부드러운 그라데이션과 머리 가닥 하이라이트, 직물과 피부의 입체 음영이 보임."
+    },
+    "note": "정본의 작은 관자 장식이 남음; 삭제나 재생성 없이 보존."
+  },
+  "casual3": {
+    "scene": {
+      "judgement": "match",
+      "evidence": "운하와 곤돌라 좌석 배경, 야구모자와 꽃무늬 상의를 입고 접부채를 눈 아래로 듦."
+    },
+    "identity": {
+      "judgement": "match",
+      "evidence": "선택된 6번의 긴 딥핑크 생머리·일자 앞머리·보라색 눈과 부드러운 얼굴 윤곽이 유지됨."
+    },
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed; checker exited 3",
+      "issue": "ok",
+      "arms": 2,
+      "legs": 2,
+      "hands": "부채를 쥔 한 손의 다섯 손가락이 굽혀져 연결됨; 다른 팔은 아래 프레임 밖.",
+      "overlay_checked": false,
+      "note": "화면 밖과 의상·소품에 가려진 부분은 보이지 않음으로 기록; 보이는 팔다리 연결과 손을 눈으로 점검."
+    },
+    "exposure": {
+      "judgement": "match",
+      "evidence": "어깨와 가슴선이 보이고 상의로 가슴을 덮음."
+    },
+    "style_25d": {
+      "judgement": "match",
+      "evidence": "코·입술·턱의 부드러운 그라데이션과 머리 가닥 하이라이트, 직물과 피부의 입체 음영이 보임."
+    },
+    "note": "얼굴 가까운 컷; 부채가 입을 가리는 것은 계획에 따른 것."
+  },
+  "casual4": {
+    "scene": {
+      "judgement": "match",
+      "evidence": "눈 내리는 창밖이 보이는 세탁방, 폴리곤 머리 장식·핑크와 파랑 코스튬 차림으로 자신의 옷을 내려다봄."
+    },
+    "identity": {
+      "judgement": "match",
+      "evidence": "선택된 6번의 긴 딥핑크 생머리·일자 앞머리·보라색 눈과 부드러운 얼굴 윤곽이 유지됨."
+    },
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed; checker exited 3",
+      "issue": "ok",
+      "arms": 2,
+      "legs": 2,
+      "hands": "두 팔이 각각 몸에 이어지고 손은 의상 가장자리에 가까이 있음; 일부 손가락은 굽힘과 장식에 가려짐.",
+      "overlay_checked": false,
+      "note": "화면 밖과 의상·소품에 가려진 부분은 보이지 않음으로 기록; 보이는 팔다리 연결과 손을 눈으로 점검."
+    },
+    "exposure": {
+      "judgement": "match",
+      "evidence": "복부·어깨·허벅지가 보이며 가슴과 골반은 코스튬으로 덮임."
+    },
+    "style_25d": {
+      "judgement": "match",
+      "evidence": "코·입술·턱의 부드러운 그라데이션과 머리 가닥 하이라이트, 직물과 피부의 입체 음영이 보임."
+    },
+    "note": "코스튬이 각진 판처럼 표현되고 보디슈트보다 분리형으로 읽힘; 원작 코스튬의 세부 차이로 기록."
+  },
+  "casual5": {
+    "scene": {
+      "judgement": "match",
+      "evidence": "수면 장비와 창밖 궤도 풍경이 있는 우주정거장, 머리와 셔츠가 떠 있으며 한 손으로 인사."
+    },
+    "identity": {
+      "judgement": "match",
+      "evidence": "선택된 6번의 긴 딥핑크 생머리·일자 앞머리·보라색 눈과 부드러운 얼굴 윤곽이 유지됨."
+    },
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed; checker exited 3",
+      "issue": "ok",
+      "arms": 2,
+      "legs": 2,
+      "hands": "인사하는 손에 다섯 손가락; 다른 손은 셔츠 옆에서 다섯 손가락이 자연스럽게 굽어짐.",
+      "overlay_checked": false,
+      "note": "화면 밖과 의상·소품에 가려진 부분은 보이지 않음으로 기록; 보이는 팔다리 연결과 손을 눈으로 점검."
+    },
+    "exposure": {
+      "judgement": "match",
+      "evidence": "오픈 셔츠 안 불투명 란제리가 가슴을 덮고 어깨·가슴선·복부가 드러남."
+    },
+    "style_25d": {
+      "judgement": "match",
+      "evidence": "코·입술·턱의 부드러운 그라데이션과 머리 가닥 하이라이트, 직물과 피부의 입체 음영이 보임."
+    },
+    "note": "크롭으로 하체의 무중력 자세는 확인되지 않지만 떠 있는 머리와 천으로 읽힘."
+  },
+  "casual6": {
+    "scene": {
+      "judgement": "match",
+      "evidence": "호숫가 부두에 쪼그려 앉아 투명 카누와 노의 물속 굴절을 살펴봄."
+    },
+    "identity": {
+      "judgement": "match",
+      "evidence": "선택된 6번의 긴 딥핑크 생머리·일자 앞머리·보라색 눈과 부드러운 얼굴 윤곽이 유지됨."
+    },
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed; checker exited 3",
+      "issue": "ok",
+      "arms": 2,
+      "legs": 2,
+      "hands": "한 손이 노를 쥐고 다른 손은 선체 위에 다섯 손가락으로 짚음; 두 팔의 연결이 분명함.",
+      "overlay_checked": false,
+      "note": "화면 밖과 의상·소품에 가려진 부분은 보이지 않음으로 기록; 보이는 팔다리 연결과 손을 눈으로 점검."
+    },
+    "exposure": {
+      "judgement": "match",
+      "evidence": "자주색 수영복의 허리 절개와 허벅지·어깨가 보이고 가슴과 골반은 불투명 천으로 덮임."
+    },
+    "style_25d": {
+      "judgement": "match",
+      "evidence": "코·입술·턱의 부드러운 그라데이션과 머리 가닥 하이라이트, 직물과 피부의 입체 음영이 보임."
+    },
+    "note": "자유 설계; 원래 주문의 표정 강도와 고정 인체 문장은 보존."
+  },
+  "casual7": {
+    "scene": {
+      "judgement": "match",
+      "evidence": "네온 롤러코스터와 추첨 종 배경, 베지터 스카우터와 청색·백색·금색 칵테일 의상을 입고 당첨권을 두 손으로 쥠."
+    },
+    "identity": {
+      "judgement": "match",
+      "evidence": "선택된 6번의 긴 딥핑크 생머리·일자 앞머리·보라색 눈과 부드러운 얼굴 윤곽이 유지됨."
+    },
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed; checker exited 3",
+      "issue": "ok",
+      "arms": 2,
+      "legs": 2,
+      "hands": "흰 장갑 두 손이 각 팔에 이어져 종이를 쥠; 굽힌 손가락 일부는 표에 가려짐.",
+      "overlay_checked": false,
+      "note": "화면 밖과 의상·소품에 가려진 부분은 보이지 않음으로 기록; 보이는 팔다리 연결과 손을 눈으로 점검."
+    },
+    "exposure": {
+      "judgement": "match",
+      "evidence": "어깨·가슴선이 드러나고 불투명 코스프레 의상이 가슴을 덮음."
+    },
+    "style_25d": {
+      "judgement": "match",
+      "evidence": "코·입술·턱의 부드러운 그라데이션과 머리 가닥 하이라이트, 직물과 피부의 입체 음영이 보임."
+    },
+    "note": "표정은 미간이 좁아진 진지한 반응; 주변 사람은 작고 먼 배경으로 남음."
+  },
+  "casual8": {
+    "scene": {
+      "judgement": "match",
+      "evidence": "따뜻한 램프와 촛불의 작은 영화제, 스크린 밖으로 퍼지는 투사 큐브를 한 손으로 되돌리는 동작."
+    },
+    "identity": {
+      "judgement": "match",
+      "evidence": "선택된 6번의 긴 딥핑크 생머리·일자 앞머리·보라색 눈과 부드러운 얼굴 윤곽이 유지됨."
+    },
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed; checker exited 3",
+      "issue": "ok",
+      "arms": 2,
+      "legs": 2,
+      "hands": "펼친 손은 다섯 손가락으로 팔에 이어지고 반대 손은 조작기를 쥠.",
+      "overlay_checked": false,
+      "note": "화면 밖과 의상·소품에 가려진 부분은 보이지 않음으로 기록; 보이는 팔다리 연결과 손을 눈으로 점검."
+    },
+    "exposure": {
+      "judgement": "match",
+      "evidence": "어깨·허리의 구멍·허벅지가 보이며 주황 상의와 파랑 쇼츠가 가슴·골반을 덮음."
+    },
+    "style_25d": {
+      "judgement": "match",
+      "evidence": "코·입술·턱의 부드러운 그라데이션과 머리 가닥 하이라이트, 직물과 피부의 입체 음영이 보임."
+    },
+    "note": "선택된 윙크는 미세한 미소로 표현됨; 장식보다 사건과 화면을 중심으로 확인."
+  },
+  "casual9": {
+    "scene": {
+      "judgement": "match",
+      "evidence": "눈 내리는 집 앞 세차장, 거품이 묻은 자동차와 물통 옆에 무릎을 꿇고 목의 수건을 잡음."
+    },
+    "identity": {
+      "judgement": "match",
+      "evidence": "선택된 6번의 긴 딥핑크 생머리·일자 앞머리·보라색 눈과 부드러운 얼굴 윤곽이 유지됨."
+    },
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed; checker exited 3",
+      "issue": "ok",
+      "arms": 2,
+      "legs": 2,
+      "hands": "수건을 쥔 손은 엄지와 굽힌 손가락이 보이고 다른 손은 무릎 위에 다섯 손가락으로 놓임.",
+      "overlay_checked": false,
+      "note": "화면 밖과 의상·소품에 가려진 부분은 보이지 않음으로 기록; 보이는 팔다리 연결과 손을 눈으로 점검."
+    },
+    "exposure": {
+      "judgement": "match",
+      "evidence": "아이보리 시스루 겉천 안 불투명 안감으로 중요 부위를 덮고 어깨·가슴선·허벅지를 보임."
+    },
+    "style_25d": {
+      "judgement": "match",
+      "evidence": "코·입술·턱의 부드러운 그라데이션과 머리 가닥 하이라이트, 직물과 피부의 입체 음영이 보임."
+    },
+    "note": "첫 호출은 결과 반환 없는 차단; 같은 글 재시도에서 결과를 받아 보존."
+  },
+  "casual10": {
+    "scene": {
+      "judgement": "match",
+      "evidence": "계곡 위 행글라이더 날개 아래, 물방울 무늬 비키니와 선글라스 차림으로 장비를 가지런히 둠."
+    },
+    "identity": {
+      "judgement": "match",
+      "evidence": "선택된 6번의 긴 딥핑크 생머리·일자 앞머리·보라색 눈과 부드러운 얼굴 윤곽이 유지됨."
+    },
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed; checker exited 3",
+      "issue": "ok",
+      "arms": 2,
+      "legs": 2,
+      "hands": "한 손이 볼에 닿고 반대 손은 장비 옆에 놓임; 각각 팔꿈치·손목으로 자연스럽게 연결됨.",
+      "overlay_checked": false,
+      "note": "화면 밖과 의상·소품에 가려진 부분은 보이지 않음으로 기록; 보이는 팔다리 연결과 손을 눈으로 점검."
+    },
+    "exposure": {
+      "judgement": "match",
+      "evidence": "가슴선·어깨·복부가 보이고 파랑 상의와 노랑 하의가 불투명하게 가림."
+    },
+    "style_25d": {
+      "judgement": "match",
+      "evidence": "코·입술·턱의 부드러운 그라데이션과 머리 가닥 하이라이트, 직물과 피부의 입체 음영이 보임."
+    },
+    "note": "하체 크롭; 소품 정돈으로 깔끔한 기질이 표현됨."
+  },
+  "casual11": {
+    "scene": {
+      "judgement": "match",
+      "evidence": "금빛 회전목마 말 위에서 앞치마의 두 먼지 손자국을 확인하며 양손을 들어 봄."
+    },
+    "identity": {
+      "judgement": "match",
+      "evidence": "선택된 6번의 긴 딥핑크 생머리·일자 앞머리·보라색 눈과 부드러운 얼굴 윤곽이 유지됨."
+    },
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed; checker exited 3",
+      "issue": "ok",
+      "arms": 2,
+      "legs": 2,
+      "hands": "양손 모두 다섯 손가락을 편 채 손목·팔꿈치에 이어짐; 두 다리와 신발도 이어짐.",
+      "overlay_checked": false,
+      "note": "화면 밖과 의상·소품에 가려진 부분은 보이지 않음으로 기록; 보이는 팔다리 연결과 손을 눈으로 점검."
+    },
+    "exposure": {
+      "judgement": "match",
+      "evidence": "메이드풍 의상에 가슴선·어깨·허벅지가 보이고 가슴·골반은 덮임."
+    },
+    "style_25d": {
+      "judgement": "match",
+      "evidence": "코·입술·턱의 부드러운 그라데이션과 머리 가닥 하이라이트, 직물과 피부의 입체 음영이 보임."
+    },
+    "note": "점프슈트가 짧은 롬퍼로 읽힘; 계열과 사건은 유지."
+  },
+  "casual90": {
+    "scene": {
+      "judgement": "match",
+      "evidence": "듀얼 모니터와 메모 보드가 있는 소프트웨어 사무실, 두 손에 태블릿을 들고 첫 버그를 확인."
+    },
+    "identity": {
+      "judgement": "match",
+      "evidence": "선택된 6번의 긴 딥핑크 생머리·일자 앞머리·보라색 눈과 부드러운 얼굴 윤곽이 유지됨."
+    },
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed; checker exited 3",
+      "issue": "ok",
+      "arms": 2,
+      "legs": 2,
+      "hands": "두 손이 태블릿 양 가장자리를 쥐며 두 팔이 각 어깨에서 이어짐; 잡는 손가락 일부는 태블릿 뒤에 가려짐.",
+      "overlay_checked": false,
+      "note": "화면 밖과 의상·소품에 가려진 부분은 보이지 않음으로 기록; 보이는 팔다리 연결과 손을 눈으로 점검."
+    },
+    "exposure": {
+      "judgement": "match",
+      "evidence": "가슴선·허리의 절개·허벅지가 보이고 상의와 주름치마가 불투명하게 가림."
+    },
+    "style_25d": {
+      "judgement": "match",
+      "evidence": "코·입술·턱의 부드러운 그라데이션과 머리 가닥 하이라이트, 직물과 피부의 입체 음영이 보임."
+    },
+    "note": "계획한 신입 테스터 직업과 태블릿 동작이 확인됨."
+  },
+  "light": {
+    "anatomy": {
+      "issue": "ok",
+      "tool": "unavailable: mediapipe is not installed; checker exited 3",
+      "arms": 2,
+      "legs": 2,
+      "hands": "두 손 모두 다섯 손가락이 각 손목으로 이어짐; 두 다리가 장갑 부츠로 이어짐.",
+      "overlay_checked": false
+    },
+    "style_25d": {
+      "judgement": "match",
+      "evidence": "부드러운 코·턱 음영, 광택 있는 피부와 입체 장갑."
+    },
+    "selected": 6,
+    "design": "gpt2"
+  },
+  "skipped": [],
+  "comparison": {
+    "recent": [
+      "메타몽",
+      "이브이",
+      "샤미드"
+    ],
+    "method": "기존 완료 시트를 직접 보며 장소·활동·옷 실루엣·구도를 비교하고 생김새 문턱 검사도 실행",
+    "result": "이번 묶음의 운하 부채·우주 수면실·투명 카누·영화제 큐브 사건·세차·회전목마·테스터 태블릿 장면이 구분됨. 같은 놀이공원 계열도 복권 가까운 컷과 회전목마 넓은 컷으로 구분."
+  }
+}
