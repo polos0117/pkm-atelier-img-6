@@ -1,0 +1,325 @@
+{
+  "reviewer": "Codex",
+  "reference": {
+    "selected_number": 3,
+    "design": "ours2",
+    "sha256": "47ab9517c2adab773620bdfb8c61f34c375d131c1719ec13b01e464d7bbd0958"
+  },
+  "generation_tool": "built-in image_gen",
+  "regenerations": 0,
+  "anatomy_tool": "unavailable: mediapipe is not installed; visual review used",
+  "diversity_comparison": {
+    "compared_characters": [
+      "루주라",
+      "마그마",
+      "에레브"
+    ],
+    "actual_images": [
+      "루주라_anime_25d_gloss_r2_f_casual1.webp",
+      "마그마_anime_25d_gloss_r2_f_casual1.webp",
+      "에레브_anime_25d_gloss_r2_f_casual1.webp"
+    ],
+    "observations": "Compared the three recent published thumbnails with the 12-cut contact sheet. Prior shots are a seated fairground ride, a paper-lantern release and a cafe lightbulb scene. This set uses airfield stairs, glossy red library fashion, care-room towels, a climbing traverse, waterfall drape, a gull stealing a snack, pumpkin toss at harvest fair, bakery ghost fabric, a firefly balcony, carousel cosplay, velodrome chain work and claw-machine attendant. Locations, actions and outfit silhouettes distinguish the scenes. Warm lighting repeats in some shots but activities and framing differ."
+  },
+  "cuts": {
+    "light": {
+      "image_sha256": "9f537d2afaf8c044d5ff8eefb5b28d4ca1279db50143ed697b3ef320a3d1d770",
+      "accepted": true,
+      "observations": "Selected candidate 3; full figure and two human arms/legs. Wingless spiral armor, lime drill sidelocks, warm tan skin and green eyes retained as reference.",
+      "style_25d": {
+        "judgement": "2.5D",
+        "evidence": "Softly painted nose, cheeks and lips with dimensional skin gradients; armor or fabric has material highlights and cast shadows."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible digits checked; grip and crop occlusions described in observations",
+        "note": "Selected candidate 3; full figure and two human arms/legs. Wingless spiral armor, lime drill sidelocks, warm tan skin and green eyes retained as reference."
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "format": "WEBP"
+    },
+    "casual1": {
+      "image_sha256": "5a6e3ed38cc8ae2f7be18d484a172850139037fdebd09e75c4ea33a52ae7bb77",
+      "accepted": true,
+      "observations": "Full-body costumed plane-stairs scene; both arms visible, pointing hand glove partly obscures finger joints. Costume remains brown as the required creature-costume exception.",
+      "style_25d": {
+        "judgement": "2.5D",
+        "evidence": "Softly painted nose, cheeks and lips with dimensional skin gradients; armor or fabric has material highlights and cast shadows."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible digits checked; grip and crop occlusions described in observations",
+        "note": "Full-body costumed plane-stairs scene; both arms visible, pointing hand glove partly obscures finger joints. Costume remains brown as the required creature-costume exception."
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "format": "WEBP"
+    },
+    "casual2": {
+      "image_sha256": "9a4d4242601432d2b3d900efdc27443c65427e09e48513f84730f403ec4caf53",
+      "accepted": true,
+      "observations": "Library three-quarter fashion; two arms joined to shoulders, right hand at hip with five digits and lowered left hand partly obscured. Reference horn ornament recurs as a minor wardrobe deviation.",
+      "style_25d": {
+        "judgement": "2.5D",
+        "evidence": "Softly painted nose, cheeks and lips with dimensional skin gradients; armor or fabric has material highlights and cast shadows."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible digits checked; grip and crop occlusions described in observations",
+        "note": "Library three-quarter fashion; two arms joined to shoulders, right hand at hip with five digits and lowered left hand partly obscured. Reference horn ornament recurs as a minor wardrobe deviation."
+      },
+      "size": [
+        1024,
+        1024
+      ],
+      "format": "WEBP"
+    },
+    "casual3": {
+      "image_sha256": "3fb2fd1daa9542370cad8101b7ac5a4601731c364ecaba725e506c2403d4d26a",
+      "accepted": true,
+      "observations": "Care-room towel work, two arms and two flat hands each with five digits; waist crop hides legs.",
+      "style_25d": {
+        "judgement": "2.5D",
+        "evidence": "Softly painted nose, cheeks and lips with dimensional skin gradients; armor or fabric has material highlights and cast shadows."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible digits checked; grip and crop occlusions described in observations",
+        "note": "Care-room towel work, two arms and two flat hands each with five digits; waist crop hides legs."
+      },
+      "size": [
+        1024,
+        1024
+      ],
+      "format": "WEBP"
+    },
+    "casual4": {
+      "image_sha256": "c81a952a4cd09b82530a75f05baebac3c8855a22b42e74520dce2bd020862771",
+      "accepted": true,
+      "observations": "Low climbing traverse: raised arm pinches paired hold, near arm presses broad hold, one knee raised; five fingers per hand or grip occlusion. Original free-outfit silhouette is visible.",
+      "style_25d": {
+        "judgement": "2.5D",
+        "evidence": "Softly painted nose, cheeks and lips with dimensional skin gradients; armor or fabric has material highlights and cast shadows."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible digits checked; grip and crop occlusions described in observations",
+        "note": "Low climbing traverse: raised arm pinches paired hold, near arm presses broad hold, one knee raised; five fingers per hand or grip occlusion. Original free-outfit silhouette is visible."
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "format": "WEBP"
+    },
+    "casual5": {
+      "image_sha256": "0ada851fd399cdec3b0d2c1ebb085b202c6634bcbc468c07f01b1dd46e48de42",
+      "accepted": true,
+      "observations": "Waist-up waterfall drape; raised hand at temple and lowered hand near pool; two arms, visible fingers five with overlap.",
+      "style_25d": {
+        "judgement": "2.5D",
+        "evidence": "Softly painted nose, cheeks and lips with dimensional skin gradients; armor or fabric has material highlights and cast shadows."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible digits checked; grip and crop occlusions described in observations",
+        "note": "Waist-up waterfall drape; raised hand at temple and lowered hand near pool; two arms, visible fingers five with overlap."
+      },
+      "size": [
+        1024,
+        1024
+      ],
+      "format": "WEBP"
+    },
+    "casual6": {
+      "image_sha256": "3911b999400ae8e072e6a9149fc18d0c25e3a9c986cf5b409d58ff3eb2968521",
+      "accepted": true,
+      "observations": "Chest-up lake event; seagull and stolen snack visible; raised empty hand has five fingers, both shoulders connect to upper arms, other hand outside crop.",
+      "style_25d": {
+        "judgement": "2.5D",
+        "evidence": "Softly painted nose, cheeks and lips with dimensional skin gradients; armor or fabric has material highlights and cast shadows."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible digits checked; grip and crop occlusions described in observations",
+        "note": "Chest-up lake event; seagull and stolen snack visible; raised empty hand has five fingers, both shoulders connect to upper arms, other hand outside crop."
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "format": "WEBP"
+    },
+    "casual7": {
+      "image_sha256": "daf82bd7be78765c25484b309934d55aa1b74eaf9a27222866017cf5f574e770",
+      "accepted": true,
+      "observations": "Pumpkin airborne over straw target, throwing follow-through and adult stallkeepers reacting; both hands five digits; three visible forward-foot digits overlap sandal straps.",
+      "style_25d": {
+        "judgement": "2.5D",
+        "evidence": "Softly painted nose, cheeks and lips with dimensional skin gradients; armor or fabric has material highlights and cast shadows."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible digits checked; grip and crop occlusions described in observations",
+        "note": "Pumpkin airborne over straw target, throwing follow-through and adult stallkeepers reacting; both hands five digits; three visible forward-foot digits overlap sandal straps."
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "format": "WEBP"
+    },
+    "casual8": {
+      "image_sha256": "1f35e51c71fbafe971873972b0878f749049bf4ede0ca9e4722283473dbb52ea",
+      "accepted": true,
+      "observations": "Bakery profile close crop with ghost fabric; raised visible hand has five digits, near arm connects naturally to shoulder; other arm and lower body out of frame.",
+      "style_25d": {
+        "judgement": "2.5D",
+        "evidence": "Softly painted nose, cheeks and lips with dimensional skin gradients; armor or fabric has material highlights and cast shadows."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible digits checked; grip and crop occlusions described in observations",
+        "note": "Bakery profile close crop with ghost fabric; raised visible hand has five digits, near arm connects naturally to shoulder; other arm and lower body out of frame."
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "format": "WEBP"
+    },
+    "casual9": {
+      "image_sha256": "84293ed0b0133db3d290120781e1dadb486b2d180c5210de9d6ad7588e9b8ce1",
+      "accepted": true,
+      "observations": "Wide balcony firefly event: both cupped palms, two arms and legs, toes partly occluded by slippers.",
+      "style_25d": {
+        "judgement": "2.5D",
+        "evidence": "Softly painted nose, cheeks and lips with dimensional skin gradients; armor or fabric has material highlights and cast shadows."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible digits checked; grip and crop occlusions described in observations",
+        "note": "Wide balcony firefly event: both cupped palms, two arms and legs, toes partly occluded by slippers."
+      },
+      "size": [
+        1536,
+        1024
+      ],
+      "format": "WEBP"
+    },
+    "casual10": {
+      "image_sha256": "e49fb9a8d15b31e7620b124aefb57aedd2192051ad05e00d6a98ca96f770f18c",
+      "accepted": true,
+      "observations": "Adult Chi-Chi cosplay at carousel: seated glance back, two arms end in hands resting on seat; thigh and upper-arm costume shapes read. Hairstyle keeps lime drill locks with a temporary updo for cosplay.",
+      "style_25d": {
+        "judgement": "2.5D",
+        "evidence": "Softly painted nose, cheeks and lips with dimensional skin gradients; armor or fabric has material highlights and cast shadows."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible digits checked; grip and crop occlusions described in observations",
+        "note": "Adult Chi-Chi cosplay at carousel: seated glance back, two arms end in hands resting on seat; thigh and upper-arm costume shapes read. Hairstyle keeps lime drill locks with a temporary updo for cosplay."
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "format": "WEBP"
+    },
+    "casual11": {
+      "image_sha256": "0fe1a6c6751da505a5caa0de5c6dcf325f6f5f396da491169b5005a6a103aaef",
+      "accepted": true,
+      "observations": "Wide velodrome chain event; crouched legs and two arms visibly join, fingers partly occluded gripping chain; bicycle chain topology has illustrative simplification.",
+      "style_25d": {
+        "judgement": "2.5D",
+        "evidence": "Softly painted nose, cheeks and lips with dimensional skin gradients; armor or fabric has material highlights and cast shadows."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible digits checked; grip and crop occlusions described in observations",
+        "note": "Wide velodrome chain event; crouched legs and two arms visibly join, fingers partly occluded gripping chain; bicycle chain topology has illustrative simplification."
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "format": "WEBP"
+    },
+    "casual90": {
+      "image_sha256": "1454d57b8487a33c343a86d97ba294d761b5143eda5c583eb8bf1048b6daddc6",
+      "accepted": true,
+      "observations": "Arcade attendant in profile, tokens in one hand, other hand rests on counter; both arms and visible fingers anatomically readable; legs outside planned waist-up crop.",
+      "style_25d": {
+        "judgement": "2.5D",
+        "evidence": "Softly painted nose, cheeks and lips with dimensional skin gradients; armor or fabric has material highlights and cast shadows."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "overlay_checked": false,
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible digits checked; grip and crop occlusions described in observations",
+        "note": "Arcade attendant in profile, tokens in one hand, other hand rests on counter; both arms and visible fingers anatomically readable; legs outside planned waist-up crop."
+      },
+      "size": [
+        1024,
+        1024
+      ],
+      "format": "WEBP"
+    }
+  }
+}

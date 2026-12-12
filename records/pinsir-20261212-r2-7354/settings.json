@@ -1,0 +1,242 @@
+{
+ "version": 5,
+ "card": "쁘사이저",
+ "no": 127,
+ "style": "anime_25d_gloss_r2",
+ "plan": "/workspace/scratch/7354b1a14aaa/pinsir-pack/PLAN.json",
+ "note": "고칠 수 있는 칸만 있다. 자리마다 고정인 것(출력·인물 기준·장갑 폼·폭주 기준·첨부)은 tools/prompt-pack.cjs 가 정한다. 다 쓰면 build.",
+ "slots": {
+  "light": {
+   "motifs": "",
+   "formOverride": "",
+   "headFeature": "",
+   "faceDesignOn": true,
+   "params": {
+    "body type": "an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy"
+   },
+   "scene": {
+    "expr": "",
+    "pose": "",
+    "orient": "",
+    "frame": "",
+    "lens": "",
+    "aspect": "2:3",
+    "camera": "",
+    "scene": "",
+    "outfit": "",
+    "custom": "",
+    "action": {
+     "category": "",
+     "example": "",
+     "timing": "",
+     "equipment": "",
+     "power": "",
+     "effects": "",
+     "speed": "",
+     "environment": ""
+    }
+   },
+   "exposure": "",
+   "exposure_why": "",
+   "mecha": {
+    "set": {
+     "silhouette": "wing_binder"
+    },
+    "fx": [
+     {
+      "key": "hand",
+      "type": "bug"
+     },
+     {
+      "key": "seams",
+      "type": "bug"
+     },
+     {
+      "key": "trail",
+      "type": "bug"
+     }
+    ]
+   },
+   "mecha_auto": {
+    "set": {
+     "silhouette": "wing_binder"
+    },
+    "fx": [
+     {
+      "key": "hand",
+      "type": "bug"
+     },
+     {
+      "key": "seams",
+      "type": "bug"
+     },
+     {
+      "key": "trail",
+      "type": "bug"
+     }
+    ]
+   },
+   "mecha_recent": [],
+   "mecha_why": "",
+   "mecha_alt": {
+    "set": {
+     "silhouette": "spiral_bands"
+    },
+    "fx": [
+     {
+      "key": "hand",
+      "type": "bug"
+     },
+     {
+      "key": "seams",
+      "type": "bug"
+     },
+     {
+      "key": "trail",
+      "type": "bug"
+     }
+    ]
+   },
+   "mecha_alt_auto": {
+    "set": {
+     "silhouette": "spiral_bands"
+    },
+    "fx": [
+     {
+      "key": "hand",
+      "type": "bug"
+     },
+     {
+      "key": "seams",
+      "type": "bug"
+     },
+     {
+      "key": "trail",
+      "type": "bug"
+     }
+    ]
+   },
+   "mecha_alt_why": ""
+  },
+  "casual1": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "",
+   "why": {},
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual2": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "",
+   "why": {},
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual3": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "",
+   "why": {},
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual4": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "Detailed free scene: at a bright indoor bouldering gym under cool white overhead lamps, she is traversing a low practice wall a short distance above a thick landing mat, concentrating on a powerful pincer grip. Her left arm reaches up-left from its shoulder, left fingertips pinching a narrow paired hold; her right forearm extends forward from its shoulder to press a separate broad hold. Her right foot is set on a low foothold and her left knee is lifted toward another; a clear strong body movement rather than a pose for the viewer. Medium-wide three-quarter frontal view with both hands and her body visible. New outfit outside the catalog: a fully opaque cobalt-blue stretch-satin playsuit made from a sculpted deep-V bib panel crossing diagonally at the waist into short split-hem culottes, secured by one broad shoulder strap and a narrow opposite strap, with open side-waist arcs; a sewn-in supportive bodice and fully covering shorts stay firmly in place. Chalk pouch with a small pincer-shaped clasp at her hip; paired pinch holds subtly echo her species. No armor, horn headband or original accessories. This is an ordinary focused training moment, no accident or second event.",
+   "why": {
+    "custom": "Required free-scene slot: design a new daily activity and outfit outside the catalog, preserving the fixed white overhead light, expression and intensity."
+   },
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual5": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "",
+   "why": {},
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual6": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "",
+   "why": {},
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual7": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "Detailed free scene: a lively secular autumn harvest fair at night lit by hanging paper lamps. She has just swung an oversized harvest pumpkin into a straw-lined tossing target using the explosive pincer-like strength of her species; the pumpkin is still airborne just above the basket, loose straw leaping up as a smaller pumpkin bounces out. She is caught at the end of the throw, weight over her forward foot, right arm extended along the throwing direction from her shoulder, left hand open beside her ribs as balance; she remains in three-quarter frontal view, wearing the specified faint smile with unsmiling eyes. Two distant adult stallkeepers lean back in delighted surprise at the same target. Environmental wide composition, full figure at left and the airborne pumpkin and target at right, all cause and reaction visible. Required adult role-play/event-fashion category, new harvest strongwoman costume outside the catalog: an opaque wine-red structured cropped tabard with a low square plunge and broad crossed back bands, paired with opaque high-rise gold-satin split culottes and an asymmetric detachable fan of stiff pleated silk panels at one hip. Her stride stretches the designed side-waist opening and separates the rigid hip panels, briefly revealing more of the outer thigh while fully covering chest and pelvis; no fabric slips or becomes transparent, and no gust, wetness or wardrobe failure. One small claw-shaped earring and a painted wooden pincer game lever on the stall lightly recall her species. No armor or reference ornaments.",
+   "why": {
+    "custom": "Required free category and situation slot: a seasonal harvest-fair event caused by her strength, with a new opaque event costume and an original movement-based exposure situation. Fixed night, expression and intensity retained."
+   },
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual8": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "",
+   "why": {},
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual9": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "",
+   "why": {},
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual10": {
+   "scene": "",
+   "outfit": "",
+   "camera": "",
+   "custom": "",
+   "why": {},
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  },
+  "casual11": {
+   "scene": "",
+   "outfit": "a fully opaque silver and ink-black technical riding set with a sculpted deep-V shoulder-yoke top whose two broad straps meet a rigid underbust band, bare side-waist panels, and fitted padded shorts beneath two short overlapping trapezoid overskirt panels; slim reflective seams and flat cycling shoes; the supportive top and padded shorts remain secure as she crouches to replace the chain",
+   "camera": "",
+   "custom": "",
+   "why": {
+    "outfit": "Required free-outfit slot: a new yoke-top and padded overskirt riding set outside the catalog; preserves the velodrome chain-repair event and all planned framing and actions."
+   },
+   "exposure": "",
+   "exposure_why": "",
+   "situ": ""
+  }
+ },
+ "reference_body": {
+  "value": "athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips",
+  "why": "User selected candidate 3, design ours2. Match the selected reference body; protected design table is unchanged."
+ }
+}
