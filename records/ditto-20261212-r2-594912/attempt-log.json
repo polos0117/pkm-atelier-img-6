@@ -1,0 +1,28 @@
+{
+  "casual10": [
+    {
+      "attempt": 1,
+      "original_sha256": "fffe5b6271cf1ef6e4dd5b126658ad6b78facc52e6231aa11ad24d3efe5d8897",
+      "submitted_sha256": "96c3862637d273fdfe2f037be630d449b830b03475e86966c8fb826a9f367254",
+      "selected": false,
+      "reason": "앞사람 어깨에 손이 닿는 인물 접촉 오류",
+      "exposure_regeneration": false
+    },
+    {
+      "attempt": 2,
+      "original_sha256": "4a91ef8c936b00c96be1117883526c23573909145f14d4bb7444fe75a77841cb",
+      "submitted_sha256": "96c3862637d273fdfe2f037be630d449b830b03475e86966c8fb826a9f367254",
+      "selected": false,
+      "reason": "앞사람 어깨에 손이 닿는 인물 접촉 오류",
+      "exposure_regeneration": false
+    },
+    {
+      "attempt": 3,
+      "original_sha256": "7670ee69bad99705a803d1c64cdc703574f132e26fcc71e8238ecde7ceb7a9f6",
+      "submitted_sha256": "4ae30a469c2783cd20fc4e70dd27664bc824d36ceba1281d8e16107ef67b9c47",
+      "selected": true,
+      "reason": "settings scene에 손 위치와 인물 간격 보충 후 접촉 해결",
+      "exposure_regeneration": false
+    }
+  ]
+}
