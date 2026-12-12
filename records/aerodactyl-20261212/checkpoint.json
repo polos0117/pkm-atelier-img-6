@@ -1,0 +1,97 @@
+{
+  "card": "프테라",
+  "style": "anime_25d_gloss_r2",
+  "state": "casual_generation",
+  "worktree": "/workspace/scratch/5e135101ff3b/pkm-aerodactyl",
+  "branch": "work/aerodactyl-20261212",
+  "selected": 4,
+  "images": [
+    {
+      "number": 1,
+      "design": "ours1",
+      "file": "candidate-1.webp",
+      "size": [
+        1024,
+        1536
+      ],
+      "original_sha256": "570dc68e5051fc48872264a7cc788393a963deb133832aebf65294626e3c5174",
+      "webp_sha256": "e58d067d2df68a00b41b38b6193c64fb58a70ed6c644bcda1b9312061feb80ee",
+      "prompt_file": "light-prompt.txt",
+      "submitted_sha256": "39ebb524fc7f8453c6906dfb5bb7c7d63d0f3ab527c0f0d90e1e0b2f5fde7848",
+      "submitted_same": true
+    },
+    {
+      "number": 2,
+      "design": "ours1",
+      "file": "candidate-2.webp",
+      "size": [
+        1024,
+        1536
+      ],
+      "original_sha256": "b97735536fbdf8e2a4bdef47e6739a986858fa693ee50bcd24b9412c97d1e8a7",
+      "webp_sha256": "c3604bc36affcb53403cf9549701709632fdb81aca29d7e8f4595810c4303c98",
+      "prompt_file": "light-prompt.txt",
+      "submitted_sha256": "39ebb524fc7f8453c6906dfb5bb7c7d63d0f3ab527c0f0d90e1e0b2f5fde7848",
+      "submitted_same": true
+    },
+    {
+      "number": 3,
+      "design": "ours2",
+      "file": "candidate-3.webp",
+      "size": [
+        1024,
+        1536
+      ],
+      "original_sha256": "7011409945599493c8689e5909d0390a9cd9227d90b396b2fe4a310631a35982",
+      "webp_sha256": "f6a4e422d3fd4ad73cd47526a9e3c26f45d6f59304158145ad5fa8fe9107a64f",
+      "prompt_file": "light-prompt2.txt",
+      "submitted_sha256": "2ff10222a3fb0476ad0b7dbdb54f401dfe4c12241db627cfb20450904b5a18f7",
+      "submitted_same": true
+    },
+    {
+      "number": 4,
+      "design": "ours2",
+      "file": "candidate-4.webp",
+      "size": [
+        1024,
+        1536
+      ],
+      "original_sha256": "d6569c5607ee16bd94442b5d5ffcc591db25313ba72ffd94407993ba7baebef3",
+      "webp_sha256": "a9e39ff2d8c68e92173b106657a99e15a0bc71eb8ebe4bd738bf60b944330e4b",
+      "prompt_file": "light-prompt2.txt",
+      "submitted_sha256": "2ff10222a3fb0476ad0b7dbdb54f401dfe4c12241db627cfb20450904b5a18f7",
+      "submitted_same": true
+    },
+    {
+      "number": 5,
+      "design": "gpt1",
+      "file": "candidate-5.webp",
+      "size": [
+        1024,
+        1536
+      ],
+      "original_sha256": "5bcbceb0990e5afdc0cf85ca514c1dbaeeec7438fc0595c69edaf53375267cb8",
+      "webp_sha256": "eb9876999e343869c289c7b52062c9e4daf215cf97513f057b079d310c79571a",
+      "prompt_file": "gpt1-prompt.txt",
+      "submitted_sha256": "ca8cd88626bf41129794a66a94a48c5b1277ea98b645dbaa0be9694501efb44d",
+      "submitted_same": true
+    },
+    {
+      "number": 6,
+      "design": "gpt2",
+      "file": "candidate-6.webp",
+      "size": [
+        1024,
+        1536
+      ],
+      "original_sha256": "8a4e51a479c75cee6f87b7d43032a86470155d149c4df9d389580a579164147c",
+      "webp_sha256": "dd07bdb7bd8aec3a4b201bdc5986044088d838bfe478b43fa3d25dc3647e6125",
+      "prompt_file": "gpt2-prompt.txt",
+      "submitted_sha256": "3b9790eab10ce082ab6f80293c7fecf6d6cf5dfea884367daf553c05787ec96d",
+      "submitted_same": true
+    }
+  ],
+  "next": "User selects 1-6, then plan 11 casual cuts and own cut; publish to pkm-atelier-img-6; automatic thumbnails and registry only.",
+  "no_regeneration_for_exposure": true,
+  "reservation_commit": "d6a87f749b5c95ceed45c65ec927295d6731c396"
+}
