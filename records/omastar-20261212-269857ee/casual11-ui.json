@@ -1,0 +1,206 @@
+{
+  "storage": {
+    "last": "암스타",
+    "cards": {
+      "암스타": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {
+          "body type": "hourglass-figured — full bust and hips, distinctly narrow-waisted"
+        },
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "calm",
+            "scene": "",
+            "outfit": "",
+            "custom": "",
+            "aspect": "2:3",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold",
+              "action_level": "mostly active",
+              "source_influence": "strong",
+              "separates_preference": "balanced"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "weather": true,
+              "time": true,
+              "event": true,
+              "spot": true,
+              "depth": true,
+              "ofam": true,
+              "item": true,
+              "expose": true,
+              "ofree": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "expr": true,
+              "aspect": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "axes.action_level": true,
+              "axes.source_influence": true,
+              "axes.separates_preference": true
+            },
+            "era": "now",
+            "place": "spa_footbath",
+            "weather": "rain",
+            "time": "overcast",
+            "event": "fam_ba_turban_slip",
+            "spot": "low_small",
+            "depth": "deep",
+            "ofam": "bath",
+            "item": "ba_onsen_haori",
+            "expose": [
+              "plunging neckline",
+              "backless"
+            ],
+            "ofree": true,
+            "posture": "sit_edge",
+            "support": "hip_edge",
+            "frame": "environmental",
+            "body": "rear_3q",
+            "head": "with_body",
+            "camera": "top",
+            "temper": {
+              "base": "calm",
+              "second": "glutton"
+            },
+            "reaction": {
+              "id": "calm.any.2",
+              "sit": "ev.mishap",
+              "lead": "base",
+              "gap": false,
+              "ko": "숨 고르고 어깨 내려앉음",
+              "en": "she draws one slow breath, her shoulders settling and her back straight, perfectly composed",
+              "expr": "calm"
+            },
+            "poseBy": "event",
+            "use": ""
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Omastar (암스타) personified, rock / water type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: hourglass-figured — full bust and hips, distinctly narrow-waisted — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a hot-spring town footbath under a wooden roof\nEVENT — the picture is about this instant, caught mid-way: the towel twisted up around her wet hair has just started to slide loose — she is catching it at the back of her head with one hand, a damp strand falling across her cheek.\nWeather / season: a rainy day — rain falls outside and streaks any window; surfaces are wet where she is outdoors.\nTime of day: an overcast day — soft, shadowless grey-white light; the rain-wet ground mirroring the light around her.\nOutfit: an original rose-pink cotton-terry sleeveless short robe with a fitted crossover bodice, deep V neckline, wide curved shoulder bands joined by a low nape yoke leaving her upper back bare, and a secure wide sash. Two angular pleated skirt panels overlap over built-in matching short culottes; the short hem shows her legs while chest and pelvis remain fully covered. Tiny tonal piping emphasizes the stepped yoke and asymmetrical front pleats; no haori or draped towel around the torso.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she draws one slow breath, her shoulders settling and her back straight, perfectly composed, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera directly above her, looking straight down; she is small in the lower part of the frame, the place rising above her; the space runs far back behind her, its lines receding into the distance; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: mostly active — an active mid-action moment compatible with the selected pose\nsource_influence: strong — her species is clearly recognizable through a few accessories and props in the scene, never through the outfit's colours, patterns or cut; no new armor or creature anatomy\nseparates_preference: balanced — choose either a one-piece outfit or separates to suit the scene\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.",
+  "plan": {
+    "cut": 11,
+    "treeV": 2,
+    "era": "now",
+    "place": "spa_footbath",
+    "ofam": "bath",
+    "item": "ba_onsen_haori",
+    "garments": [
+      "robe"
+    ],
+    "ocolor": "",
+    "weather": "rain",
+    "time": "overcast",
+    "moment": "",
+    "light": "",
+    "spot": "low_small",
+    "depth": "deep",
+    "view": "",
+    "posture": "sit_edge",
+    "support": "hip_edge",
+    "frame": "environmental",
+    "body": "rear_3q",
+    "head": "with_body",
+    "camera": "top",
+    "right": "",
+    "left": "",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "preset": "",
+    "poseBy": "event",
+    "expr": "calm",
+    "aspect": "2:3",
+    "ofree": true,
+    "event": "fam_ba_turban_slip",
+    "evkind": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active",
+      "source_influence": "strong",
+      "separates_preference": "balanced"
+    },
+    "expose": [
+      "plunging neckline",
+      "backless"
+    ],
+    "lead": "action",
+    "shade": "",
+    "temper": {
+      "base": "calm",
+      "second": "glutton"
+    },
+    "reaction": {
+      "id": "calm.any.2",
+      "sit": "ev.mishap",
+      "lead": "base",
+      "gap": false,
+      "ko": "숨 고르고 어깨 내려앉음",
+      "en": "she draws one slow breath, her shoulders settling and her back straight, perfectly composed",
+      "expr": "calm"
+    }
+  },
+  "manual_inputs": {},
+  "manual_why": {},
+  "generation": {
+    "design": "outfit_free",
+    "free_outfit": "Outfit: an original rose-pink cotton-terry sleeveless short robe with a fitted crossover bodice, deep V neckline, wide curved shoulder bands joined by a low nape yoke leaving her upper back bare, and a secure wide sash. Two angular pleated skirt panels overlap over built-in matching short culottes; the short hem shows her legs while chest and pelvis remain fully covered. Tiny tonal piping emphasizes the stepped yoke and asymmetrical front pleats; no haori or draped towel around the torso.",
+    "change_reason": "Explicit Outfit free-design delegation; all other lines preserved.",
+    "tool": "image_gen.imagegen",
+    "reference": "암스타_light_anime_25d_gloss_r2_f.webp",
+    "reference_sha256": "bc6bbba28be03cc1fb81d8aa172e14ee16d0b124c749daebf750eea4f879ec51",
+    "original_sha256": "bc4b38d2123b8ffe17ad58208dcac39faa852816d5a50a12e70290bf9cb7b512",
+    "submitted_sha256": "cb63cd4168786b420d7e687c16285d26c9ef1fa7f97cbc9ccf8fa0a2202bebf7",
+    "submitted_same": true
+  }
+}
