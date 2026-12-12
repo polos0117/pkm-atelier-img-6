@@ -1,0 +1,22 @@
+{
+  "batch_error": {
+    "request_id": "033b4066-e4bb-458d-a983-67288d88d6b7",
+    "image_returned": false,
+    "pending_slots": [
+      7,
+      9,
+      90
+    ]
+  },
+  "casual7": {
+    "blocked_request_ids": [
+      "836397ea-5610-4eda-b6d7-03e9595563a4",
+      "890835eb-b6b1-4110-835e-16a77e4f85e8"
+    ],
+    "image_returned": false,
+    "exact_retry": true,
+    "fallback": "moderate",
+    "fallback_success": true
+  },
+  "regeneration_of_returned_images": false
+}
