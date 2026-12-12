@@ -1,8 +1,11 @@
 {
   "selected": 4,
+  "design": "ours2",
+  "total_images": 13,
   "casual_completed": 11,
-  "pending": [
-    "casual90"
-  ],
-  "notes": "Per-cut QA in casualN-qa.json; no exposure-driven regeneration. Existing images and data/img.json untouched."
+  "own_completed": true,
+  "pending": [],
+  "anatomy_tool": "unavailable: mediapipe not installed; visual checks recorded per cut",
+  "notes": "No exposure-driven regeneration; deviations retained per IMAGE_RULES; no data/img.json or thumbnails manually edited.",
+  "diversity": "See diversity-comparison.json"
 }

@@ -1,7 +1,7 @@
 {
   "card": "프테라",
   "style": "anime_25d_gloss_r2",
-  "state": "casual_generation",
+  "state": "all_generated_registration_pending",
   "worktree": "/workspace/scratch/5e135101ff3b/pkm-aerodactyl",
   "branch": "work/aerodactyl-20261212",
   "selected": 4,
@@ -93,5 +93,25 @@
   ],
   "next": "User selects 1-6, then plan 11 casual cuts and own cut; publish to pkm-atelier-img-6; automatic thumbnails and registry only.",
   "no_regeneration_for_exposure": true,
-  "reservation_commit": "d6a87f749b5c95ceed45c65ec927295d6731c396"
+  "reservation_commit": "d6a87f749b5c95ceed45c65ec927295d6731c396",
+  "image_commit": "aa2aff35dcd0cfcb358f1722d4c59e279f15206e",
+  "generation_completed": [
+    "light",
+    "casual1",
+    "casual2",
+    "casual3",
+    "casual4",
+    "casual5",
+    "casual6",
+    "casual7",
+    "casual8",
+    "casual9",
+    "casual10",
+    "casual11",
+    "casual90"
+  ],
+  "pending": [],
+  "quota_reset_at": "2026-12-12T22:31:13+09:00",
+  "first_image_commit": "aa2aff35dcd0cfcb358f1722d4c59e279f15206e",
+  "first_registration_commit": "d91a09b"
 }
