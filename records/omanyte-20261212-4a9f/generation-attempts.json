@@ -1,0 +1,16 @@
+{
+  "first_batch": {
+    "slots": [
+      "casual1",
+      "casual2",
+      "casual3",
+      "casual4"
+    ],
+    "status": "output_not_returned",
+    "error": "moderation_blocked at output",
+    "request_id": "a32d1730-17bb-4d97-87da-c218f10e5332",
+    "note": "First Promise.all rejected before any result was stored; no image bytes returned to session, none on disk. Individual slot of rejection was not exposed. Remaining promises ended with the execution cell.",
+    "followup": "The four slots used generated moderate exposure settings, without resubmitting rejected text. No completed output was regenerated."
+  },
+  "completed_images_regenerated": 0
+}
