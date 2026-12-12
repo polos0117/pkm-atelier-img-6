@@ -1,0 +1,353 @@
+{
+  "light": {
+    "accepted": true,
+    "reviewer": "GPT visual review",
+    "image_sha256": "1fa4cb33c10d74b376648c61f2f23c2af3a8b31791ac596297378e9d6802b6f3",
+    "observations": "사용자가 6장 중 2번을 확정. 팔 둘·다리 둘·양손 연결, 각 손 다섯 손가락 확인. 얼굴·머리·몸 기준으로 유지. 허벅지 일부 피부 노출 등 생성 결과 차이는 보존.",
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed",
+      "arms": 2,
+      "legs": 2,
+      "hands": "보이는 손은 대응하는 팔에 연결됨; 손가락은 펼친 손에서 다섯, 쥐거나 겹쳐 가려진 것은 가려짐으로 기록",
+      "overlay_checked": false,
+      "issue": "ok",
+      "note": "사용자가 6장 중 2번을 확정. 팔 둘·다리 둘·양손 연결, 각 손 다섯 손가락 확인. 얼굴·머리·몸 기준으로 유지. 허벅지 일부 피부 노출 등 생성 결과 차이는 보존."
+    },
+    "style_25d": {
+      "judgment": "anime 2.5D",
+      "evidence": "부드러운 코·뺨·입술 음영과 색 윤곽, 가닥 머리와 입체적인 의상 주름 및 광택"
+    },
+    "regenerated": false,
+    "diversity_comparison": "볼링 선반·부유 보드 균형·관람차 아이스크림·물웅덩이 도약·의자 사진·행사 코스프레·시장 난간·가방 속 잉어킹·마을 좌석·찻잔 받기·무중력 휴식·워터파크 인사로 장소와 행동·프레이밍을 구분. 정확한 차이는 observations에 기록.",
+    "compared_characters": [
+      "쁘사이저",
+      "켄타로스",
+      "루주라"
+    ],
+    "recent_visual_comparison": "최근 3명 casual1 실제 썸네일과 대조: 쁘사이저는 공항 이동·비키니 계열, 켄타로스는 실내 탬버린·돌아보기, 루주라는 놀이기구 좌석·보라 니트였다. 잉어킹의 볼링 선반·아쿠아 균형·관람차 아이스크림·비 오는 운동장 도약은 장소·행동·의상과 구도로 구별된다. 얼굴도 짧은 붉은 보브와 붉은 눈·부드러운 턱의 선택 2번을 유지한다."
+  },
+  "casual1": {
+    "accepted": true,
+    "reviewer": "GPT visual review",
+    "image_sha256": "939ac9bdbd0c928ef6d561355d22eb3a0913d043c9c9844df976ae9c0d581bf6",
+    "observations": "선반에 뻗은 오른팔과 옆으로 내려간 왼팔, 두 다리와 신발이 연결됨. 시선은 계획의 아래보다 카메라에 가까움.",
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed",
+      "arms": 2,
+      "legs": 2,
+      "hands": "보이는 손은 대응하는 팔에 연결됨; 손가락은 펼친 손에서 다섯, 쥐거나 겹쳐 가려진 것은 가려짐으로 기록",
+      "overlay_checked": false,
+      "issue": "ok",
+      "note": "선반에 뻗은 오른팔과 옆으로 내려간 왼팔, 두 다리와 신발이 연결됨. 시선은 계획의 아래보다 카메라에 가까움."
+    },
+    "style_25d": {
+      "judgment": "anime 2.5D",
+      "evidence": "부드러운 코·뺨·입술 음영과 색 윤곽, 가닥 머리와 입체적인 의상 주름 및 광택"
+    },
+    "regenerated": false,
+    "diversity_comparison": "볼링 선반·부유 보드 균형·관람차 아이스크림·물웅덩이 도약·의자 사진·행사 코스프레·시장 난간·가방 속 잉어킹·마을 좌석·찻잔 받기·무중력 휴식·워터파크 인사로 장소와 행동·프레이밍을 구분. 정확한 차이는 observations에 기록.",
+    "compared_characters": [
+      "쁘사이저",
+      "켄타로스",
+      "루주라"
+    ],
+    "recent_visual_comparison": "최근 3명 casual1 실제 썸네일과 대조: 쁘사이저는 공항 이동·비키니 계열, 켄타로스는 실내 탬버린·돌아보기, 루주라는 놀이기구 좌석·보라 니트였다. 잉어킹의 볼링 선반·아쿠아 균형·관람차 아이스크림·비 오는 운동장 도약은 장소·행동·의상과 구도로 구별된다. 얼굴도 짧은 붉은 보브와 붉은 눈·부드러운 턱의 선택 2번을 유지한다."
+  },
+  "casual2": {
+    "accepted": true,
+    "reviewer": "GPT visual review",
+    "image_sha256": "8bc55ecb87e060cba53d2cc84039edb04b827bea848ebab18057a45910009998",
+    "observations": "오른팔은 균형을 잡고 왼손은 난간을 잡음. 한 다리를 든 균형 동작과 두 발 확인. 원본 머리장식이 남음.",
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed",
+      "arms": 2,
+      "legs": 2,
+      "hands": "보이는 손은 대응하는 팔에 연결됨; 손가락은 펼친 손에서 다섯, 쥐거나 겹쳐 가려진 것은 가려짐으로 기록",
+      "overlay_checked": false,
+      "issue": "ok",
+      "note": "오른팔은 균형을 잡고 왼손은 난간을 잡음. 한 다리를 든 균형 동작과 두 발 확인. 원본 머리장식이 남음."
+    },
+    "style_25d": {
+      "judgment": "anime 2.5D",
+      "evidence": "부드러운 코·뺨·입술 음영과 색 윤곽, 가닥 머리와 입체적인 의상 주름 및 광택"
+    },
+    "regenerated": false,
+    "diversity_comparison": "볼링 선반·부유 보드 균형·관람차 아이스크림·물웅덩이 도약·의자 사진·행사 코스프레·시장 난간·가방 속 잉어킹·마을 좌석·찻잔 받기·무중력 휴식·워터파크 인사로 장소와 행동·프레이밍을 구분. 정확한 차이는 observations에 기록.",
+    "compared_characters": [
+      "쁘사이저",
+      "켄타로스",
+      "루주라"
+    ],
+    "recent_visual_comparison": "최근 3명 casual1 실제 썸네일과 대조: 쁘사이저는 공항 이동·비키니 계열, 켄타로스는 실내 탬버린·돌아보기, 루주라는 놀이기구 좌석·보라 니트였다. 잉어킹의 볼링 선반·아쿠아 균형·관람차 아이스크림·비 오는 운동장 도약은 장소·행동·의상과 구도로 구별된다. 얼굴도 짧은 붉은 보브와 붉은 눈·부드러운 턱의 선택 2번을 유지한다."
+  },
+  "casual3": {
+    "accepted": true,
+    "reviewer": "GPT visual review",
+    "image_sha256": "149f281bcb629402bfd69ccecbb07a33c941605c4ccd957a007cc9205f584543",
+    "observations": "아이스크림을 잡은 손과 연결된 팔, 반대쪽 어깨와 위팔이 프레임 아래로 이어짐. 관람차 창과 아이스크림을 베어 무는 동작 확인.",
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed",
+      "arms": 2,
+      "legs": 2,
+      "hands": "보이는 손은 대응하는 팔에 연결됨; 손가락은 펼친 손에서 다섯, 쥐거나 겹쳐 가려진 것은 가려짐으로 기록",
+      "overlay_checked": false,
+      "issue": "ok",
+      "note": "아이스크림을 잡은 손과 연결된 팔, 반대쪽 어깨와 위팔이 프레임 아래로 이어짐. 관람차 창과 아이스크림을 베어 무는 동작 확인."
+    },
+    "style_25d": {
+      "judgment": "anime 2.5D",
+      "evidence": "부드러운 코·뺨·입술 음영과 색 윤곽, 가닥 머리와 입체적인 의상 주름 및 광택"
+    },
+    "regenerated": false,
+    "diversity_comparison": "볼링 선반·부유 보드 균형·관람차 아이스크림·물웅덩이 도약·의자 사진·행사 코스프레·시장 난간·가방 속 잉어킹·마을 좌석·찻잔 받기·무중력 휴식·워터파크 인사로 장소와 행동·프레이밍을 구분. 정확한 차이는 observations에 기록.",
+    "compared_characters": [
+      "쁘사이저",
+      "켄타로스",
+      "루주라"
+    ],
+    "recent_visual_comparison": "최근 3명 casual1 실제 썸네일과 대조: 쁘사이저는 공항 이동·비키니 계열, 켄타로스는 실내 탬버린·돌아보기, 루주라는 놀이기구 좌석·보라 니트였다. 잉어킹의 볼링 선반·아쿠아 균형·관람차 아이스크림·비 오는 운동장 도약은 장소·행동·의상과 구도로 구별된다. 얼굴도 짧은 붉은 보브와 붉은 눈·부드러운 턱의 선택 2번을 유지한다."
+  },
+  "casual4": {
+    "accepted": true,
+    "reviewer": "GPT visual review",
+    "image_sha256": "8737c603d966594869ed362cf9360e607cf48f2b8614f38c17f82ba3cc923a51",
+    "observations": "두 팔을 벌린 상태로 물웅덩이를 뛰어넘고 양발이 다리에 연결됨. 계획보다 인물이 큼, 원본 머리장식 남음.",
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed",
+      "arms": 2,
+      "legs": 2,
+      "hands": "보이는 손은 대응하는 팔에 연결됨; 손가락은 펼친 손에서 다섯, 쥐거나 겹쳐 가려진 것은 가려짐으로 기록",
+      "overlay_checked": false,
+      "issue": "ok",
+      "note": "두 팔을 벌린 상태로 물웅덩이를 뛰어넘고 양발이 다리에 연결됨. 계획보다 인물이 큼, 원본 머리장식 남음."
+    },
+    "style_25d": {
+      "judgment": "anime 2.5D",
+      "evidence": "부드러운 코·뺨·입술 음영과 색 윤곽, 가닥 머리와 입체적인 의상 주름 및 광택"
+    },
+    "regenerated": false,
+    "diversity_comparison": "볼링 선반·부유 보드 균형·관람차 아이스크림·물웅덩이 도약·의자 사진·행사 코스프레·시장 난간·가방 속 잉어킹·마을 좌석·찻잔 받기·무중력 휴식·워터파크 인사로 장소와 행동·프레이밍을 구분. 정확한 차이는 observations에 기록.",
+    "compared_characters": [
+      "쁘사이저",
+      "켄타로스",
+      "루주라"
+    ],
+    "recent_visual_comparison": "최근 3명 casual1 실제 썸네일과 대조: 쁘사이저는 공항 이동·비키니 계열, 켄타로스는 실내 탬버린·돌아보기, 루주라는 놀이기구 좌석·보라 니트였다. 잉어킹의 볼링 선반·아쿠아 균형·관람차 아이스크림·비 오는 운동장 도약은 장소·행동·의상과 구도로 구별된다. 얼굴도 짧은 붉은 보브와 붉은 눈·부드러운 턱의 선택 2번을 유지한다."
+  },
+  "casual5": {
+    "accepted": true,
+    "reviewer": "GPT visual review",
+    "image_sha256": "2f766aee02a3cca179389156b965875896f0b847519152c6109e785353e770ac",
+    "observations": "두 팔이 의자 등받이 위로 교차하고 각 손이 팔에 연결됨. 손가락 일부는 겹쳐 가려짐. 머리장식 남음, 가터 세트가 코르셋처럼 표현됨.",
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed",
+      "arms": 2,
+      "legs": 2,
+      "hands": "보이는 손은 대응하는 팔에 연결됨; 손가락은 펼친 손에서 다섯, 쥐거나 겹쳐 가려진 것은 가려짐으로 기록",
+      "overlay_checked": false,
+      "issue": "ok",
+      "note": "두 팔이 의자 등받이 위로 교차하고 각 손이 팔에 연결됨. 손가락 일부는 겹쳐 가려짐. 머리장식 남음, 가터 세트가 코르셋처럼 표현됨."
+    },
+    "style_25d": {
+      "judgment": "anime 2.5D",
+      "evidence": "부드러운 코·뺨·입술 음영과 색 윤곽, 가닥 머리와 입체적인 의상 주름 및 광택"
+    },
+    "regenerated": false,
+    "diversity_comparison": "볼링 선반·부유 보드 균형·관람차 아이스크림·물웅덩이 도약·의자 사진·행사 코스프레·시장 난간·가방 속 잉어킹·마을 좌석·찻잔 받기·무중력 휴식·워터파크 인사로 장소와 행동·프레이밍을 구분. 정확한 차이는 observations에 기록.",
+    "compared_characters": [
+      "쁘사이저",
+      "켄타로스",
+      "루주라"
+    ],
+    "recent_visual_comparison": "최근 3명 casual1 실제 썸네일과 대조: 쁘사이저는 공항 이동·비키니 계열, 켄타로스는 실내 탬버린·돌아보기, 루주라는 놀이기구 좌석·보라 니트였다. 잉어킹의 볼링 선반·아쿠아 균형·관람차 아이스크림·비 오는 운동장 도약은 장소·행동·의상과 구도로 구별된다. 얼굴도 짧은 붉은 보브와 붉은 눈·부드러운 턱의 선택 2번을 유지한다."
+  },
+  "casual6": {
+    "accepted": true,
+    "reviewer": "GPT visual review",
+    "image_sha256": "c7e0ba3631850c872d643c3d3deee3da510b3884a49f1dc00be047f6c442357a",
+    "observations": "한 손은 골반, 반대쪽 팔과 손은 옆으로 이어짐. 두 다리와 부츠 확인. Caenis 색·소품 표현, 원래 요청보다 가슴이 더 카메라를 향함.",
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed",
+      "arms": 2,
+      "legs": 2,
+      "hands": "보이는 손은 대응하는 팔에 연결됨; 손가락은 펼친 손에서 다섯, 쥐거나 겹쳐 가려진 것은 가려짐으로 기록",
+      "overlay_checked": false,
+      "issue": "ok",
+      "note": "한 손은 골반, 반대쪽 팔과 손은 옆으로 이어짐. 두 다리와 부츠 확인. Caenis 색·소품 표현, 원래 요청보다 가슴이 더 카메라를 향함."
+    },
+    "style_25d": {
+      "judgment": "anime 2.5D",
+      "evidence": "부드러운 코·뺨·입술 음영과 색 윤곽, 가닥 머리와 입체적인 의상 주름 및 광택"
+    },
+    "regenerated": false,
+    "diversity_comparison": "볼링 선반·부유 보드 균형·관람차 아이스크림·물웅덩이 도약·의자 사진·행사 코스프레·시장 난간·가방 속 잉어킹·마을 좌석·찻잔 받기·무중력 휴식·워터파크 인사로 장소와 행동·프레이밍을 구분. 정확한 차이는 observations에 기록.",
+    "compared_characters": [
+      "쁘사이저",
+      "켄타로스",
+      "루주라"
+    ],
+    "recent_visual_comparison": "최근 3명 casual1 실제 썸네일과 대조: 쁘사이저는 공항 이동·비키니 계열, 켄타로스는 실내 탬버린·돌아보기, 루주라는 놀이기구 좌석·보라 니트였다. 잉어킹의 볼링 선반·아쿠아 균형·관람차 아이스크림·비 오는 운동장 도약은 장소·행동·의상과 구도로 구별된다. 얼굴도 짧은 붉은 보브와 붉은 눈·부드러운 턱의 선택 2번을 유지한다."
+  },
+  "casual7": {
+    "accepted": true,
+    "reviewer": "GPT visual review",
+    "image_sha256": "deffaae918485ca234c60ed4d729f9850687bb9545af88e8ece8403e7c2fa4e2",
+    "observations": "난간 위 손 둘과 팔 연결 확인. 잉어킹 의상 색·비늘·지느러미 머리장식이 의상으로 표현됨.",
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed",
+      "arms": 2,
+      "legs": 2,
+      "hands": "보이는 손은 대응하는 팔에 연결됨; 손가락은 펼친 손에서 다섯, 쥐거나 겹쳐 가려진 것은 가려짐으로 기록",
+      "overlay_checked": false,
+      "issue": "ok",
+      "note": "난간 위 손 둘과 팔 연결 확인. 잉어킹 의상 색·비늘·지느러미 머리장식이 의상으로 표현됨."
+    },
+    "style_25d": {
+      "judgment": "anime 2.5D",
+      "evidence": "부드러운 코·뺨·입술 음영과 색 윤곽, 가닥 머리와 입체적인 의상 주름 및 광택"
+    },
+    "regenerated": false,
+    "diversity_comparison": "볼링 선반·부유 보드 균형·관람차 아이스크림·물웅덩이 도약·의자 사진·행사 코스프레·시장 난간·가방 속 잉어킹·마을 좌석·찻잔 받기·무중력 휴식·워터파크 인사로 장소와 행동·프레이밍을 구분. 정확한 차이는 observations에 기록.",
+    "compared_characters": [
+      "쁘사이저",
+      "켄타로스",
+      "루주라"
+    ],
+    "recent_visual_comparison": "최근 3명 casual1 실제 썸네일과 대조: 쁘사이저는 공항 이동·비키니 계열, 켄타로스는 실내 탬버린·돌아보기, 루주라는 놀이기구 좌석·보라 니트였다. 잉어킹의 볼링 선반·아쿠아 균형·관람차 아이스크림·비 오는 운동장 도약은 장소·행동·의상과 구도로 구별된다. 얼굴도 짧은 붉은 보브와 붉은 눈·부드러운 턱의 선택 2번을 유지한다."
+  },
+  "casual8": {
+    "accepted": true,
+    "reviewer": "GPT visual review",
+    "image_sha256": "2a87ea34f29eb80ee4db2f20002433385e9822eba569f116ab78b73cda945623",
+    "observations": "두 손이 가방의 각 손잡이를 잡고 대응하는 팔에 연결됨. 가방 속 잉어킹 한 마리와 분수·물보라로 사건의 원인과 반응이 함께 보임.",
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed",
+      "arms": 2,
+      "legs": 2,
+      "hands": "보이는 손은 대응하는 팔에 연결됨; 손가락은 펼친 손에서 다섯, 쥐거나 겹쳐 가려진 것은 가려짐으로 기록",
+      "overlay_checked": false,
+      "issue": "ok",
+      "note": "두 손이 가방의 각 손잡이를 잡고 대응하는 팔에 연결됨. 가방 속 잉어킹 한 마리와 분수·물보라로 사건의 원인과 반응이 함께 보임."
+    },
+    "style_25d": {
+      "judgment": "anime 2.5D",
+      "evidence": "부드러운 코·뺨·입술 음영과 색 윤곽, 가닥 머리와 입체적인 의상 주름 및 광택"
+    },
+    "regenerated": false,
+    "diversity_comparison": "볼링 선반·부유 보드 균형·관람차 아이스크림·물웅덩이 도약·의자 사진·행사 코스프레·시장 난간·가방 속 잉어킹·마을 좌석·찻잔 받기·무중력 휴식·워터파크 인사로 장소와 행동·프레이밍을 구분. 정확한 차이는 observations에 기록.",
+    "compared_characters": [
+      "쁘사이저",
+      "켄타로스",
+      "루주라"
+    ],
+    "recent_visual_comparison": "최근 3명 casual1 실제 썸네일과 대조: 쁘사이저는 공항 이동·비키니 계열, 켄타로스는 실내 탬버린·돌아보기, 루주라는 놀이기구 좌석·보라 니트였다. 잉어킹의 볼링 선반·아쿠아 균형·관람차 아이스크림·비 오는 운동장 도약은 장소·행동·의상과 구도로 구별된다. 얼굴도 짧은 붉은 보브와 붉은 눈·부드러운 턱의 선택 2번을 유지한다."
+  },
+  "casual9": {
+    "accepted": true,
+    "reviewer": "GPT visual review",
+    "image_sha256": "60205ed97fc107bc0ec8671e716737c39967004a9ea7c53f71937e30d2e50eed",
+    "observations": "가까운 손은 무릎, 먼 손은 좌석에 놓여 각 팔에 연결됨. 두 다리는 앉아 겹침. 스키복이 노출 재단으로 표현됨, 시선 카메라 쪽.",
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed",
+      "arms": 2,
+      "legs": 2,
+      "hands": "보이는 손은 대응하는 팔에 연결됨; 손가락은 펼친 손에서 다섯, 쥐거나 겹쳐 가려진 것은 가려짐으로 기록",
+      "overlay_checked": false,
+      "issue": "ok",
+      "note": "가까운 손은 무릎, 먼 손은 좌석에 놓여 각 팔에 연결됨. 두 다리는 앉아 겹침. 스키복이 노출 재단으로 표현됨, 시선 카메라 쪽."
+    },
+    "style_25d": {
+      "judgment": "anime 2.5D",
+      "evidence": "부드러운 코·뺨·입술 음영과 색 윤곽, 가닥 머리와 입체적인 의상 주름 및 광택"
+    },
+    "regenerated": false,
+    "diversity_comparison": "볼링 선반·부유 보드 균형·관람차 아이스크림·물웅덩이 도약·의자 사진·행사 코스프레·시장 난간·가방 속 잉어킹·마을 좌석·찻잔 받기·무중력 휴식·워터파크 인사로 장소와 행동·프레이밍을 구분. 정확한 차이는 observations에 기록.",
+    "compared_characters": [
+      "쁘사이저",
+      "켄타로스",
+      "루주라"
+    ],
+    "recent_visual_comparison": "최근 3명 casual1 실제 썸네일과 대조: 쁘사이저는 공항 이동·비키니 계열, 켄타로스는 실내 탬버린·돌아보기, 루주라는 놀이기구 좌석·보라 니트였다. 잉어킹의 볼링 선반·아쿠아 균형·관람차 아이스크림·비 오는 운동장 도약은 장소·행동·의상과 구도로 구별된다. 얼굴도 짧은 붉은 보브와 붉은 눈·부드러운 턱의 선택 2번을 유지한다."
+  },
+  "casual10": {
+    "accepted": true,
+    "reviewer": "GPT visual review",
+    "image_sha256": "038fc097c5be6c66ce650b30eda028c6ef8812b6109f99c93cf2d59ed7c2019d",
+    "observations": "몸을 낮춰 찻잔을 받는 손과 반대쪽 균형 팔, 두 다리와 발 확인. 공중의 차와 바닥 직전 찻잔이 사건을 보여 줌. 계획보다 인물이 크게 표현됨.",
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed",
+      "arms": 2,
+      "legs": 2,
+      "hands": "보이는 손은 대응하는 팔에 연결됨; 손가락은 펼친 손에서 다섯, 쥐거나 겹쳐 가려진 것은 가려짐으로 기록",
+      "overlay_checked": false,
+      "issue": "ok",
+      "note": "몸을 낮춰 찻잔을 받는 손과 반대쪽 균형 팔, 두 다리와 발 확인. 공중의 차와 바닥 직전 찻잔이 사건을 보여 줌. 계획보다 인물이 크게 표현됨."
+    },
+    "style_25d": {
+      "judgment": "anime 2.5D",
+      "evidence": "부드러운 코·뺨·입술 음영과 색 윤곽, 가닥 머리와 입체적인 의상 주름 및 광택"
+    },
+    "regenerated": false,
+    "diversity_comparison": "볼링 선반·부유 보드 균형·관람차 아이스크림·물웅덩이 도약·의자 사진·행사 코스프레·시장 난간·가방 속 잉어킹·마을 좌석·찻잔 받기·무중력 휴식·워터파크 인사로 장소와 행동·프레이밍을 구분. 정확한 차이는 observations에 기록.",
+    "compared_characters": [
+      "쁘사이저",
+      "켄타로스",
+      "루주라"
+    ],
+    "recent_visual_comparison": "최근 3명 casual1 실제 썸네일과 대조: 쁘사이저는 공항 이동·비키니 계열, 켄타로스는 실내 탬버린·돌아보기, 루주라는 놀이기구 좌석·보라 니트였다. 잉어킹의 볼링 선반·아쿠아 균형·관람차 아이스크림·비 오는 운동장 도약은 장소·행동·의상과 구도로 구별된다. 얼굴도 짧은 붉은 보브와 붉은 눈·부드러운 턱의 선택 2번을 유지한다."
+  },
+  "casual11": {
+    "accepted": true,
+    "reviewer": "GPT visual review",
+    "image_sha256": "8d271063a50794e233430c3ac2bb47f6b973774b5528ab307c3407cbd3d563b2",
+    "observations": "두 팔과 손이 몸 양쪽으로 이어지고 두 다리가 겹쳐 떠 있음. 발가락 일부 겹침. 유령 망토 아래 불투명 의상으로 가슴·골반을 덮음. 노트에 가짜 필기 흔적 있음.",
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed",
+      "arms": 2,
+      "legs": 2,
+      "hands": "보이는 손은 대응하는 팔에 연결됨; 손가락은 펼친 손에서 다섯, 쥐거나 겹쳐 가려진 것은 가려짐으로 기록",
+      "overlay_checked": false,
+      "issue": "ok",
+      "note": "두 팔과 손이 몸 양쪽으로 이어지고 두 다리가 겹쳐 떠 있음. 발가락 일부 겹침. 유령 망토 아래 불투명 의상으로 가슴·골반을 덮음. 노트에 가짜 필기 흔적 있음."
+    },
+    "style_25d": {
+      "judgment": "anime 2.5D",
+      "evidence": "부드러운 코·뺨·입술 음영과 색 윤곽, 가닥 머리와 입체적인 의상 주름 및 광택"
+    },
+    "regenerated": false,
+    "diversity_comparison": "볼링 선반·부유 보드 균형·관람차 아이스크림·물웅덩이 도약·의자 사진·행사 코스프레·시장 난간·가방 속 잉어킹·마을 좌석·찻잔 받기·무중력 휴식·워터파크 인사로 장소와 행동·프레이밍을 구분. 정확한 차이는 observations에 기록.",
+    "compared_characters": [
+      "쁘사이저",
+      "켄타로스",
+      "루주라"
+    ],
+    "recent_visual_comparison": "최근 3명 casual1 실제 썸네일과 대조: 쁘사이저는 공항 이동·비키니 계열, 켄타로스는 실내 탬버린·돌아보기, 루주라는 놀이기구 좌석·보라 니트였다. 잉어킹의 볼링 선반·아쿠아 균형·관람차 아이스크림·비 오는 운동장 도약은 장소·행동·의상과 구도로 구별된다. 얼굴도 짧은 붉은 보브와 붉은 눈·부드러운 턱의 선택 2번을 유지한다."
+  },
+  "casual90": {
+    "accepted": true,
+    "reviewer": "GPT visual review",
+    "image_sha256": "33861f6ca1a432af977b55126c78bfdda9034bc68bfe6f4c0750ce45972ccc2c",
+    "observations": "오른손 다섯 손가락으로 인사, 왼팔은 어깨에서 아래 프레임 밖으로 이어짐. 워터파크·호루라기·젖은 래시가드와 쏟아진 소지품 표현.",
+    "anatomy": {
+      "tool": "unavailable: mediapipe is not installed",
+      "arms": 2,
+      "legs": 2,
+      "hands": "보이는 손은 대응하는 팔에 연결됨; 손가락은 펼친 손에서 다섯, 쥐거나 겹쳐 가려진 것은 가려짐으로 기록",
+      "overlay_checked": false,
+      "issue": "ok",
+      "note": "오른손 다섯 손가락으로 인사, 왼팔은 어깨에서 아래 프레임 밖으로 이어짐. 워터파크·호루라기·젖은 래시가드와 쏟아진 소지품 표현."
+    },
+    "style_25d": {
+      "judgment": "anime 2.5D",
+      "evidence": "부드러운 코·뺨·입술 음영과 색 윤곽, 가닥 머리와 입체적인 의상 주름 및 광택"
+    },
+    "regenerated": false,
+    "diversity_comparison": "볼링 선반·부유 보드 균형·관람차 아이스크림·물웅덩이 도약·의자 사진·행사 코스프레·시장 난간·가방 속 잉어킹·마을 좌석·찻잔 받기·무중력 휴식·워터파크 인사로 장소와 행동·프레이밍을 구분. 정확한 차이는 observations에 기록.",
+    "compared_characters": [
+      "쁘사이저",
+      "켄타로스",
+      "루주라"
+    ],
+    "recent_visual_comparison": "최근 3명 casual1 실제 썸네일과 대조: 쁘사이저는 공항 이동·비키니 계열, 켄타로스는 실내 탬버린·돌아보기, 루주라는 놀이기구 좌석·보라 니트였다. 잉어킹의 볼링 선반·아쿠아 균형·관람차 아이스크림·비 오는 운동장 도약은 장소·행동·의상과 구도로 구별된다. 얼굴도 짧은 붉은 보브와 붉은 눈·부드러운 턱의 선택 2번을 유지한다."
+  }
+}
