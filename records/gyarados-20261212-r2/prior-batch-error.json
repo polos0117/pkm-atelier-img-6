@@ -1,0 +1,22 @@
+{
+  "status": "generation_batch_interrupted",
+  "error": "moderation_blocked at output stage",
+  "request_id": "4128a3b7-de70-40be-af32-560ea1b3316d",
+  "cut": "not identified by batch error; inspecting returned outputs before any further call",
+  "requested_cuts": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    90
+  ],
+  "retry": false,
+  "note": "No new output files found yet. All original generation requests remain unresolved except one returned moderation error. No repeated generation calls made."
+}

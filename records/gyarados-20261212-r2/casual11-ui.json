@@ -1,0 +1,223 @@
+{
+  "storage": {
+    "last": "갸라도스",
+    "cards": {
+      "갸라도스": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {},
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "mildly_annoyed",
+            "scene": "",
+            "outfit": "",
+            "custom": "",
+            "aspect": "3:2",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold",
+              "action_level": "mostly active",
+              "source_influence": "subtle",
+              "separates_preference": "balanced"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "time": true,
+              "spot": true,
+              "ofam": true,
+              "item": true,
+              "ocolor": true,
+              "shade": true,
+              "expose": true,
+              "situ": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "right": true,
+              "left": true,
+              "gaze": true,
+              "expr": true,
+              "aspect": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "axes.action_level": true,
+              "axes.source_influence": true,
+              "axes.separates_preference": true
+            },
+            "era": "in_pokemon",
+            "place": "pw_lodge",
+            "time": "lamplight",
+            "spot": "low_small",
+            "ofam": "active",
+            "item": "ski_suit",
+            "ocolor": "grey",
+            "shade": "dove",
+            "expose": [
+              "sweetheart neckline",
+              "cutout waist"
+            ],
+            "situ": "tie_loose",
+            "posture": "walk",
+            "support": "none",
+            "frame": "environmental",
+            "body": "front",
+            "head": "tilt",
+            "camera": "low",
+            "right": "natural",
+            "left": "natural",
+            "gaze": "horizon",
+            "turn": "front",
+            "ostyle": {
+              "fit": "cropped",
+              "pattern": "stripe"
+            },
+            "temper": {
+              "base": "fiery",
+              "second": "tenacious"
+            },
+            "reaction": {
+              "id": "fiery.stranger.1+tenacious.accent",
+              "sit": "stranger",
+              "lead": "base",
+              "gap": false,
+              "ko": "돌아서서 손가락으로 따짐 · 쥔 것을 하얗게 움켜쥠",
+              "en": "she has rounded on someone just out of frame, her right hand jabbing a finger at them, her shoulders pushed forward; her left hand keeps a white-knuckled grip on what she was holding",
+              "expr": "mildly_annoyed"
+            },
+            "use": ""
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Gyarados (갸라도스) personified, water / flying type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a horizontal 3:2 (1536×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nWORLD: this scene happens inside the Pokémon world, as if she simply lives there — its towns, routes, buildings, props, light and weather show the world. Pokémon that live there may appear at their own natural scale, separate from her; no known trainers or characters, no logos, no text.\n\nSCENE (chosen):\nPlace: a trainers' lodge lounge at night with a fireplace, a small bar counter and wooden tables\nTime of day: warm lamplight or candlelight indoors, the rest in shadow; warm pools of lamplight, soft shadow beyond.\nOutfit: a sleek fitted one-piece ski suit with goggles pushed up on her head; styled with a slightly cropped cut\nOutfit colours: soft dove grey with a crisp narrow stripe in a lighter tone — her own colour choice for this outfit, not her species' colours.\nCut: sweetheart neckline and cutout waist built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nSituation: right now — she has pulled her tie or neck scarf loose and let it hang open, the collar unfastened over her collarbones.\nPOSTURE: walking.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly below, looking up at her; she is small in the lower part of the frame, the place rising above her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nREACTION: she has rounded on someone just out of frame, her right hand jabbing a finger at them, her shoulders pushed forward; her left hand keeps a white-knuckled grip on what she was holding. Each arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: mostly active — an active mid-action moment compatible with the selected pose\nsource_influence: subtle — her species shows only as one small accessory; the outfit keeps its own colours and patterns\nseparates_preference: balanced — choose either a one-piece outfit or separates to suit the scene\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "plan": {
+    "cut": 11,
+    "treeV": 2,
+    "era": "in_pokemon",
+    "place": "pw_lodge",
+    "ofam": "active",
+    "item": "ski_suit",
+    "garments": [
+      "swimsuit"
+    ],
+    "ocolor": "grey",
+    "weather": "",
+    "time": "lamplight",
+    "moment": "",
+    "light": "",
+    "spot": "low_small",
+    "depth": "",
+    "view": "",
+    "posture": "walk",
+    "support": "none",
+    "frame": "environmental",
+    "body": "front",
+    "head": "tilt",
+    "camera": "low",
+    "right": "natural",
+    "left": "natural",
+    "use": "",
+    "legs": "",
+    "gaze": "horizon",
+    "preset": "",
+    "turn": "front",
+    "ostyle": {
+      "fit": "cropped",
+      "pattern": "stripe"
+    },
+    "poseBy": "",
+    "eventPose": "",
+    "expr": "mildly_annoyed",
+    "aspect": "3:2",
+    "situ": "tie_loose",
+    "event": "",
+    "evkind": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active",
+      "source_influence": "subtle",
+      "separates_preference": "balanced"
+    },
+    "expose": [
+      "sweetheart neckline",
+      "cutout waist"
+    ],
+    "lead": "detail",
+    "shade": "dove",
+    "temper": {
+      "base": "fiery",
+      "second": "tenacious"
+    },
+    "reaction": {
+      "id": "fiery.stranger.1+tenacious.accent",
+      "sit": "stranger",
+      "lead": "base",
+      "gap": false,
+      "ko": "돌아서서 손가락으로 따짐 · 쥔 것을 하얗게 움켜쥠",
+      "en": "she has rounded on someone just out of frame, her right hand jabbing a finger at them, her shoulders pushed forward; her left hand keeps a white-knuckled grip on what she was holding",
+      "expr": "mildly_annoyed"
+    }
+  },
+  "manual_inputs": {},
+  "manual_why": {},
+  "generation": {
+    "design": "generator",
+    "tool": "image_gen",
+    "selected_candidate": 5,
+    "original_sha256": "f57572de30e1e52348f9a28a1439dc8caa88037cc3024e02aeb1b35ce49ace18",
+    "original_size": [
+      1536,
+      1024
+    ],
+    "submitted_sha256": "86e1adfe3aa186a77c75247c8429ce3e499774c7a0d7ff2c225e2ac69f0149e6",
+    "submitted_same": true,
+    "reference": "갸라도스_light_anime_25d_gloss_r2_f.webp",
+    "reference_original_sha256": "e76a4cfdcc4669ea01d91f83388eafe87f2390c14b2e565e2834f566f67c17ad",
+    "original_storage": "session_only",
+    "original_path": "/workspace/scratch/0e34d13b46d7/generated_images/exec-c01e6f1d-2e24-431f-ad62-69e50d5b8cc2.png"
+  }
+}
