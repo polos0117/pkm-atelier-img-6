@@ -1,0 +1,358 @@
+{
+ "tool_notes": {
+  "anatomy": "unavailable: mediapipe package missing; no automated skeleton verification claimed",
+  "look_check": "passed; no near-duplicate below threshold",
+  "visual_review": "Observed deviations recorded; generated images preserved for user review. No exposure-based regeneration."
+ },
+ "cuts": {
+  "light": {
+   "scene": {
+    "evidence": "흰 곱슬 갈기 머리와 파란 눈, 황백색 분할 장갑을 입고 서서 왼쪽 손바닥을 펼쳤다."
+   },
+   "identity": {
+    "evidence": "흰 장발 곱슬 머리·파란 눈과 같은 얼굴을 대조. 머리 장식 잔존 컷은 기록하고 보존."
+   },
+   "style_25d": {
+    "판정": "2.5D",
+    "근거": "코·입술·볼의 부드러운 그라데이션과 머리카락 가닥 하이라이트, 옷 소재의 반사가 함께 보임."
+   },
+   "exposure": {
+    "판정": "match",
+    "근거": "양어깨와 가슴 창이 드러나며 허리와 다리는 장갑으로 덮임."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe package missing",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "펼친 손 다섯 손가락 분리, 반대 손은 주먹으로 손가락이 접혀 가려짐. 두 다리가 장갑 부츠로 이어진다.",
+    "overlay_checked": false,
+    "note": "프레임 밖·겹침·소품에 가려진 손가락은 정확한 개수를 단정하지 않음. 눈으로 확인한 연결에서 명백한 추가 팔다리는 보이지 않음."
+   }
+  },
+  "casual1": {
+   "scene": {
+    "evidence": "호피 리본과 검은 러플 목선, 입술을 오므린 눈 감은 얼굴, 뒤로 단서 종이와 목재 문이 보임."
+   },
+   "identity": {
+    "evidence": "흰 장발 곱슬 머리·파란 눈과 같은 얼굴을 대조. 머리 장식 잔존 컷은 기록하고 보존."
+   },
+   "style_25d": {
+    "판정": "2.5D",
+    "근거": "코·입술·볼의 부드러운 그라데이션과 머리카락 가닥 하이라이트, 옷 소재의 반사가 함께 보임."
+   },
+   "exposure": {
+    "판정": "match",
+    "근거": "어깨와 목선이 드러남. 계획보다 넓은 가슴 아래까지 들어온 크롭."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe package missing",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "손과 다리는 프레임 밖. 양어깨에서 상완이 아래로 이어진다.",
+    "overlay_checked": false,
+    "note": "프레임 밖·겹침·소품에 가려진 손가락은 정확한 개수를 단정하지 않음. 눈으로 확인한 연결에서 명백한 추가 팔다리는 보이지 않음."
+   }
+  },
+  "casual2": {
+   "scene": {
+    "evidence": "급류의 노란 보트 안에서 초록·아이보리 의상을 입고 노를 두 손으로 쥔다."
+   },
+   "identity": {
+    "evidence": "흰 장발 곱슬 머리·파란 눈과 같은 얼굴을 대조. 머리 장식 잔존 컷은 기록하고 보존."
+   },
+   "style_25d": {
+    "판정": "2.5D",
+    "근거": "코·입술·볼의 부드러운 그라데이션과 머리카락 가닥 하이라이트, 옷 소재의 반사가 함께 보임."
+   },
+   "exposure": {
+    "판정": "match",
+    "근거": "어깨와 깊은 목선, 허리 옆이 드러남."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe package missing",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "양팔이 각 손목으로 이어지고 손가락은 노를 감싸 일부 가려짐. 다리는 허벅지 일부만 보임.",
+    "overlay_checked": false,
+    "note": "프레임 밖·겹침·소품에 가려진 손가락은 정확한 개수를 단정하지 않음. 눈으로 확인한 연결에서 명백한 추가 팔다리는 보이지 않음."
+   }
+  },
+  "casual3": {
+   "scene": {
+    "evidence": "야간 놀이공원에서 카멜·버건디 의상으로 휴대폰을 받아 들고 있다. 주변 사람 얼굴이 일부 식별됨."
+   },
+   "identity": {
+    "evidence": "흰 장발 곱슬 머리·파란 눈과 같은 얼굴을 대조. 머리 장식 잔존 컷은 기록하고 보존."
+   },
+   "style_25d": {
+    "판정": "2.5D",
+    "근거": "코·입술·볼의 부드러운 그라데이션과 머리카락 가닥 하이라이트, 옷 소재의 반사가 함께 보임."
+   },
+   "exposure": {
+    "판정": "match",
+    "근거": "짧은 재킷과 치마 사이 배, 깊은 목선과 허벅지 노출."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe package missing",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "주인공 두 팔 두 다리가 이어짐. 양손은 기기를 잡아 손가락이 일부 가려짐. 주변 손은 손님들의 손이다.",
+    "overlay_checked": false,
+    "note": "프레임 밖·겹침·소품에 가려진 손가락은 정확한 개수를 단정하지 않음. 눈으로 확인한 연결에서 명백한 추가 팔다리는 보이지 않음."
+   },
+   "deviations": [
+    "배경 손님 얼굴이 알아볼 만큼 묘사됨; 자동 재생성 없이 보존, 사용자 검토 대상으로 기록"
+   ]
+  },
+  "casual4": {
+   "scene": {
+    "evidence": "쇼핑몰 분수 옆 벤치에서 노란 코스튬 자락을 바느질하고 실을 입에 물었다."
+   },
+   "identity": {
+    "evidence": "흰 장발 곱슬 머리·파란 눈과 같은 얼굴을 대조. 머리 장식 잔존 컷은 기록하고 보존."
+   },
+   "style_25d": {
+    "판정": "2.5D",
+    "근거": "코·입술·볼의 부드러운 그라데이션과 머리카락 가닥 하이라이트, 옷 소재의 반사가 함께 보임."
+   },
+   "exposure": {
+    "판정": "match",
+    "근거": "스트랩리스 목선과 허벅지, 양어깨가 드러남."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe package missing",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "양손은 바늘과 천을 잡아 손가락 일부가 가려짐. 양다리와 두 구두가 이어짐.",
+    "overlay_checked": false,
+    "note": "프레임 밖·겹침·소품에 가려진 손가락은 정확한 개수를 단정하지 않음. 눈으로 확인한 연결에서 명백한 추가 팔다리는 보이지 않음."
+   }
+  },
+  "casual5": {
+   "scene": {
+    "evidence": "e스포츠 경기장에서 한 손으로 휴대폰을 귀에 대고 다른 손의 검지로 가리킨다."
+   },
+   "identity": {
+    "evidence": "흰 장발 곱슬 머리·파란 눈과 같은 얼굴을 대조. 머리 장식 잔존 컷은 기록하고 보존."
+   },
+   "style_25d": {
+    "판정": "2.5D",
+    "근거": "코·입술·볼의 부드러운 그라데이션과 머리카락 가닥 하이라이트, 옷 소재의 반사가 함께 보임."
+   },
+   "exposure": {
+    "판정": "match",
+    "근거": "딥 틸 점프슈트가 가슴과 허벅지 옆을 열어 드러냄."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe package missing",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "전화 잡은 손은 손가락 일부 가려짐. 반대 검지와 접힌 손가락이 손목에 이어짐. 하체는 크롭 밖.",
+    "overlay_checked": false,
+    "note": "프레임 밖·겹침·소품에 가려진 손가락은 정확한 개수를 단정하지 않음. 눈으로 확인한 연결에서 명백한 추가 팔다리는 보이지 않음."
+   },
+   "deviations": [
+    "계획의 화난 반응보다 미소가 강함"
+   ]
+  },
+  "casual6": {
+   "scene": {
+    "evidence": "숲 협곡 위 짚라인 하네스에 앉아 두 줄을 잡고 있다."
+   },
+   "identity": {
+    "evidence": "흰 장발 곱슬 머리·파란 눈과 같은 얼굴을 대조. 머리 장식 잔존 컷은 기록하고 보존."
+   },
+   "style_25d": {
+    "판정": "2.5D",
+    "근거": "코·입술·볼의 부드러운 그라데이션과 머리카락 가닥 하이라이트, 옷 소재의 반사가 함께 보임."
+   },
+   "exposure": {
+    "판정": "match",
+    "근거": "코랄 크리스털 수영복으로 어깨와 배, 허벅지가 드러남."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe package missing",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "두 팔은 위쪽 줄을 잡는 각각의 손으로 이어짐. 손가락은 줄을 감싸 가려짐. 허벅지는 하단 크롭 밖으로 이어짐.",
+    "overlay_checked": false,
+    "note": "프레임 밖·겹침·소품에 가려진 손가락은 정확한 개수를 단정하지 않음. 눈으로 확인한 연결에서 명백한 추가 팔다리는 보이지 않음."
+   }
+  },
+  "casual7": {
+   "scene": {
+    "evidence": "온천 돌길에서 자두색 패플럼 의상을 입고 단풍잎을 올린 부채를 양손으로 바라본다."
+   },
+   "identity": {
+    "evidence": "흰 장발 곱슬 머리·파란 눈과 같은 얼굴을 대조. 머리 장식 잔존 컷은 기록하고 보존."
+   },
+   "style_25d": {
+    "판정": "2.5D",
+    "근거": "코·입술·볼의 부드러운 그라데이션과 머리카락 가닥 하이라이트, 옷 소재의 반사가 함께 보임."
+   },
+   "exposure": {
+    "판정": "match",
+    "근거": "민소매 목선, 허리 옆과 다리가 드러남."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe package missing",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "양팔은 부채를 든 두 손으로 연결됨. 손가락은 부채 골에 일부 가려짐. 두 다리와 샌들 발이 보임.",
+    "overlay_checked": false,
+    "note": "프레임 밖·겹침·소품에 가려진 손가락은 정확한 개수를 단정하지 않음. 눈으로 확인한 연결에서 명백한 추가 팔다리는 보이지 않음."
+   }
+  },
+  "casual8": {
+   "scene": {
+    "evidence": "붉은 모자와 푸른 상의, 반투명 로브의 마리오 코스프레로 찻잔을 내려놓으며 소매를 잡는다. 모자에 M 표장이 생김."
+   },
+   "identity": {
+    "evidence": "흰 장발 곱슬 머리·파란 눈과 같은 얼굴을 대조. 머리 장식 잔존 컷은 기록하고 보존."
+   },
+   "style_25d": {
+    "판정": "2.5D",
+    "근거": "코·입술·볼의 부드러운 그라데이션과 머리카락 가닥 하이라이트, 옷 소재의 반사가 함께 보임."
+   },
+   "exposure": {
+    "판정": "match",
+    "근거": "상체와 목선이 드러나며 의상 안감은 불투명."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe package missing",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "한 손은 찻잔 손잡이, 반대 손은 소매를 들어 각각의 팔로 이어짐. 하체는 프레임 밖.",
+    "overlay_checked": false,
+    "note": "프레임 밖·겹침·소품에 가려진 손가락은 정확한 개수를 단정하지 않음. 눈으로 확인한 연결에서 명백한 추가 팔다리는 보이지 않음."
+   },
+   "deviations": [
+    "마리오 모자에 M 코스튬 표장 발생; 프롬프트의 no logo와 차이 기록, 그대로 보존"
+   ]
+  },
+  "casual9": {
+   "scene": {
+    "evidence": "밝은 역 대합실에서 하트 종이를 얼굴 옆에 들고 윙크한다. 푸른 새틴 롬퍼와 여행 가방이 보임."
+   },
+   "identity": {
+    "evidence": "흰 장발 곱슬 머리·파란 눈과 같은 얼굴을 대조. 머리 장식 잔존 컷은 기록하고 보존."
+   },
+   "style_25d": {
+    "판정": "2.5D",
+    "근거": "코·입술·볼의 부드러운 그라데이션과 머리카락 가닥 하이라이트, 옷 소재의 반사가 함께 보임."
+   },
+   "exposure": {
+    "판정": "match",
+    "근거": "어깨와 목선, 허리 옆과 허벅지가 드러남."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe package missing",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "한 손은 종이를 집어 손가락 일부 가려짐. 반대 손은 골반에 펼쳐 다섯 손가락이 보임. 다리는 하단 프레임 밖.",
+    "overlay_checked": false,
+    "note": "프레임 밖·겹침·소품에 가려진 손가락은 정확한 개수를 단정하지 않음. 눈으로 확인한 연결에서 명백한 추가 팔다리는 보이지 않음."
+   }
+  },
+  "casual10": {
+   "scene": {
+    "evidence": "노을의 옥상 풀 가장자리에 앉아 은박 시트를 한 손으로 떼어 들고 다른 손으로 쿠션을 짚는다."
+   },
+   "identity": {
+    "evidence": "흰 장발 곱슬 머리·파란 눈과 같은 얼굴을 대조. 머리 장식 잔존 컷은 기록하고 보존."
+   },
+   "style_25d": {
+    "판정": "2.5D",
+    "근거": "코·입술·볼의 부드러운 그라데이션과 머리카락 가닥 하이라이트, 옷 소재의 반사가 함께 보임."
+   },
+   "exposure": {
+    "판정": "match",
+    "근거": "틸 수영복이 가슴과 골반을 덮고 배·어깨·다리가 드러남."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe package missing",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "한 손은 은박 시트에 일부 가려짐, 반대 손은 쿠션 위로 펴져 손가락 분리. 양다리와 두 샌들 발이 보임.",
+    "overlay_checked": false,
+    "note": "프레임 밖·겹침·소품에 가려진 손가락은 정확한 개수를 단정하지 않음. 눈으로 확인한 연결에서 명백한 추가 팔다리는 보이지 않음."
+   }
+  },
+  "casual11": {
+   "scene": {
+    "evidence": "안개 낀 정원길에서 갈색 코르셋·바지와 핑크 재킷을 입고 이브이 한 마리와 걷는다. 몸 방향은 계획보다 앞쪽."
+   },
+   "identity": {
+    "evidence": "흰 장발 곱슬 머리·파란 눈과 같은 얼굴을 대조. 머리 장식 잔존 컷은 기록하고 보존."
+   },
+   "style_25d": {
+    "판정": "2.5D",
+    "근거": "코·입술·볼의 부드러운 그라데이션과 머리카락 가닥 하이라이트, 옷 소재의 반사가 함께 보임."
+   },
+   "exposure": {
+    "판정": "match",
+    "근거": "목선과 허리 옆이 열려 있고 다리는 긴 바지로 덮임."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe package missing",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "양팔과 양다리가 각 손·부츠에 이어짐. 먼 손은 몸 옆에 일부 가려짐. 별개 동료 한 마리.",
+    "overlay_checked": false,
+    "note": "프레임 밖·겹침·소품에 가려진 손가락은 정확한 개수를 단정하지 않음. 눈으로 확인한 연결에서 명백한 추가 팔다리는 보이지 않음."
+   }
+  },
+  "casual90": {
+   "scene": {
+    "evidence": "따뜻한 카페에서 짧은 앞치마를 입고 커피잔을 들고 앉아 입을 삐죽인다."
+   },
+   "identity": {
+    "evidence": "흰 장발 곱슬 머리·파란 눈과 같은 얼굴을 대조. 머리 장식 잔존 컷은 기록하고 보존."
+   },
+   "style_25d": {
+    "판정": "2.5D",
+    "근거": "코·입술·볼의 부드러운 그라데이션과 머리카락 가닥 하이라이트, 옷 소재의 반사가 함께 보임."
+   },
+   "exposure": {
+    "판정": "match",
+    "근거": "어깨와 목선, 짧은 하의 아래 다리가 드러남."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe package missing",
+    "issue": "ok",
+    "arms": 2,
+    "legs": 2,
+    "hands": "한 손은 컵 손잡이를 잡아 손가락 일부 가려짐, 반대 손은 무릎 위. 두 다리는 겹쳐 앉아 일부 가려짐.",
+    "overlay_checked": false,
+    "note": "프레임 밖·겹침·소품에 가려진 손가락은 정확한 개수를 단정하지 않음. 눈으로 확인한 연결에서 명백한 추가 팔다리는 보이지 않음."
+   }
+  }
+ },
+ "attempts": [
+  {
+   "slot": "casual3",
+   "attempt": 1,
+   "image_returned": false,
+   "reason": "safety output rejection",
+   "request_id": "3062ccf7-ab57-4dd8-9a90-5773acba72f6"
+  },
+  {
+   "slot": "casual3",
+   "attempt": 2,
+   "image_returned": true,
+   "change": "none; identical submitted prompt"
+  }
+ ]
+}
