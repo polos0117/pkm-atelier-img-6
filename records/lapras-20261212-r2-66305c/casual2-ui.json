@@ -1,0 +1,228 @@
+{
+  "storage": {
+    "last": "라프라스",
+    "cards": {
+      "라프라스": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {
+          "body type": "willowy and long-limbed with soft curves — a full bust, rounded hips and a slender waist"
+        },
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "serious",
+            "scene": "",
+            "outfit": "",
+            "custom": "",
+            "aspect": "3:2",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold",
+              "action_level": "mostly posed",
+              "source_influence": "strong",
+              "separates_preference": "balanced"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "time": true,
+              "moment": true,
+              "light": true,
+              "ofam": true,
+              "item": true,
+              "ocolor": true,
+              "shade": true,
+              "expose": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "right": true,
+              "left": true,
+              "gaze": true,
+              "expr": true,
+              "aspect": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "axes.action_level": true,
+              "axes.source_influence": true,
+              "axes.separates_preference": true
+            },
+            "era": "now",
+            "place": "zipline",
+            "time": "dawn",
+            "moment": "grass_skirt",
+            "light": "dappled",
+            "ofam": "swimwear",
+            "item": "underboob_bikini",
+            "ocolor": "twotone",
+            "shade": "choc_pink",
+            "expose": [
+              "sweetheart neckline",
+              "cutout waist"
+            ],
+            "posture": "sit_harness",
+            "support": "none",
+            "frame": "three_quarter",
+            "body": "side",
+            "head": "tilt",
+            "camera": "low",
+            "right": "lines_both",
+            "left": "lines_both",
+            "gaze": "camera",
+            "preset": "harness_side",
+            "turn": "right",
+            "ostyle": {
+              "material": "glossy_swim",
+              "layer": "sheer_shirt",
+              "pattern": "stripe"
+            },
+            "temper": {
+              "base": "gentle",
+              "second": "calm"
+            },
+            "reaction": {
+              "id": "calm.camera.4",
+              "sit": "camera",
+              "lead": "second",
+              "gap": false,
+              "ko": "조용히 렌즈를 봄",
+              "en": "she regards the lens with a quiet, level look, her shoulders still and her head unhurried",
+              "expr": "serious"
+            },
+            "use": ""
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Lapras (라프라스) personified, water / ice type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: willowy and long-limbed with soft curves — a full bust, rounded hips and a slender waist — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a horizontal 3:2 (1536×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a zipline across a forested gorge, a steel cable stretching ahead and treetops far below\nTime of day: dawn — the first pale light, cool and quiet, the sky just turning; a pale lilac sky, mist low on the ground.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nSmall moment: a few blades of grass cling to the hem of her clothes.\nOutfit: a bikini with a short bandeau top cut high at the underbust so the soft lower curve of her bust shows beneath it, with high-cut bottoms; styled with a glossy wet-look swim fabric and a sheer button-up shirt worn open over it\nOutfit colours: in two clearly contrasting colours, chocolate brown and powder pink with a crisp narrow stripe in a lighter tone, each on its own piece or panel; both colours read clearly at first glance — her own colour choice for this outfit, not her species' colours.\nCut: sweetheart neckline and cutout waist built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nPOSTURE: seated in the flight harness high above the ground, her legs hanging free.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body in side profile, facing the right of the frame, so her own right side is toward the camera; head tilted slightly; camera slightly below, looking up at her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nBOTH HANDS: both hands hold the lines above her shoulders.\nREACTION: she regards the lens with a quiet, level look, her shoulders still and her head unhurried. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: mostly posed — a paused or held moment of the selected activity\nsource_influence: strong — her species is clearly recognizable through a few accessories and props in the scene, never through the outfit's colours, patterns or cut; no new armor or creature anatomy\nseparates_preference: balanced — choose either a one-piece outfit or separates to suit the scene\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "plan": {
+    "cut": 2,
+    "treeV": 2,
+    "era": "now",
+    "place": "zipline",
+    "ofam": "swimwear",
+    "item": "underboob_bikini",
+    "garments": [
+      "bikini",
+      "crop_top"
+    ],
+    "ocolor": "twotone",
+    "weather": "",
+    "time": "dawn",
+    "moment": "grass_skirt",
+    "light": "dappled",
+    "spot": "",
+    "depth": "",
+    "view": "",
+    "posture": "sit_harness",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "side",
+    "head": "tilt",
+    "camera": "low",
+    "right": "lines_both",
+    "left": "lines_both",
+    "use": "",
+    "legs": "",
+    "gaze": "camera",
+    "preset": "harness_side",
+    "turn": "right",
+    "ostyle": {
+      "material": "glossy_swim",
+      "layer": "sheer_shirt",
+      "pattern": "stripe"
+    },
+    "poseBy": "",
+    "eventPose": "",
+    "expr": "serious",
+    "aspect": "3:2",
+    "event": "",
+    "evkind": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly posed",
+      "source_influence": "strong",
+      "separates_preference": "balanced"
+    },
+    "expose": [
+      "sweetheart neckline",
+      "cutout waist"
+    ],
+    "lead": "detail",
+    "shade": "choc_pink",
+    "temper": {
+      "base": "gentle",
+      "second": "calm"
+    },
+    "reaction": {
+      "id": "calm.camera.4",
+      "sit": "camera",
+      "lead": "second",
+      "gap": false,
+      "ko": "조용히 렌즈를 봄",
+      "en": "she regards the lens with a quiet, level look, her shoulders still and her head unhurried",
+      "expr": "serious"
+    }
+  },
+  "manual_inputs": {},
+  "manual_why": {},
+  "generation": {
+    "design": "generator",
+    "tool": "image_gen",
+    "selected_candidate": 6,
+    "original_sha256": "24a7f4f9862e61594cbf35af7c855c8098995854f6ea0eb38db1250fe5e566b8",
+    "original_size": [
+      1536,
+      1024
+    ],
+    "submitted_sha256": "43a6eda1934cd7675e42859b3c3303f8aab782be299b3faf7aa45ad604a437c1",
+    "submitted_same": true,
+    "reference": "라프라스_light_anime_25d_gloss_r2_f.webp",
+    "reference_original_sha256": "a3d69c0a1da0d9b6b5b37b2f304eea61223b3bc549b781417f2fca2febb8eb48",
+    "original_storage": "session_only",
+    "attempts": 1
+  }
+}
