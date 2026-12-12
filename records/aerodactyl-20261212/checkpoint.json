@@ -1,7 +1,7 @@
 {
   "card": "프테라",
   "style": "anime_25d_gloss_r2",
-  "state": "all_generated_registration_pending",
+  "state": "complete",
   "worktree": "/workspace/scratch/5e135101ff3b/pkm-aerodactyl",
   "branch": "work/aerodactyl-20261212",
   "selected": 4,
@@ -113,5 +113,36 @@
   "pending": [],
   "quota_reset_at": "2026-12-12T22:31:13+09:00",
   "first_image_commit": "aa2aff35dcd0cfcb358f1722d4c59e279f15206e",
-  "first_registration_commit": "d91a09b"
+  "first_registration_commit": "d91a09b",
+  "verification": {
+    "status": "registration_complete",
+    "count": 13,
+    "thumbnails": 13,
+    "where": 5,
+    "image_commits": [
+      "aa2aff35dcd0cfcb358f1722d4c59e279f15206e",
+      "184d794391353f053dfe3fc23a6122e9c3462cb2"
+    ],
+    "code_commit": "46832c9892798f4db94fdb41b1f2fcceadc4c380",
+    "workflows": {
+      "thumbnail": 48980322960,
+      "registration": 48980550187
+    },
+    "all_success": true,
+    "files": [
+      "프테라_anime_25d_gloss_r2_f_casual1.webp",
+      "프테라_anime_25d_gloss_r2_f_casual2.webp",
+      "프테라_anime_25d_gloss_r2_f_casual3.webp",
+      "프테라_anime_25d_gloss_r2_f_casual4.webp",
+      "프테라_anime_25d_gloss_r2_f_casual5.webp",
+      "프테라_anime_25d_gloss_r2_f_casual6.webp",
+      "프테라_anime_25d_gloss_r2_f_casual7.webp",
+      "프테라_anime_25d_gloss_r2_f_casual8.webp",
+      "프테라_anime_25d_gloss_r2_f_casual9.webp",
+      "프테라_anime_25d_gloss_r2_f_casual10.webp",
+      "프테라_anime_25d_gloss_r2_f_casual11.webp",
+      "프테라_anime_25d_gloss_r2_f_casual90.webp",
+      "프테라_light_anime_25d_gloss_r2_f.webp"
+    ]
+  }
 }
