@@ -1,0 +1,217 @@
+{
+ "storage": {
+  "last": "썬더",
+  "cards": {
+   "썬더": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {},
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "determined",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "2:3",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "balanced",
+       "source_influence": "strong",
+       "separates_preference": "prefer separates"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "time": true,
+       "light": true,
+       "ofam": true,
+       "item": true,
+       "ocolor": true,
+       "shade": true,
+       "expose": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "use": true,
+       "gaze": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "now",
+      "place": "wave_pool_surf",
+      "time": "forenoon",
+      "light": "side",
+      "ofam": "lingerie",
+      "item": "lg_out_bralette_suit",
+      "ocolor": "tonal",
+      "shade": "tonal_blue",
+      "expose": [
+       "plunging neckline",
+       "cutout waist"
+      ],
+      "posture": "half_kneel",
+      "support": "none",
+      "frame": "full_body",
+      "body": "front_3q",
+      "head": "tilt",
+      "camera": "high",
+      "right": "prop",
+      "left": "floor_brace",
+      "use": "towel_neck",
+      "gaze": "at_prop",
+      "preset": "half_kneel_use",
+      "turn": "left",
+      "ostyle": {
+       "acc": "bangles"
+      },
+      "temper": {
+       "base": "fiery",
+       "second": "bold"
+      },
+      "reaction": {
+       "id": "fiery.stranger.2",
+       "sit": "stranger",
+       "lead": "base",
+       "gap": false,
+       "ko": "어깨 웅크리고 턱 내밀어 들이댐",
+       "en": "she has rounded on the crowd with her shoulders bunched and her chin thrust out, ready to push through",
+       "expr": "determined"
+      }
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Zapdos (썬더) personified, electric / flying type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a water park surf pool, a smooth machine-made wave curling along a long tiled lagoon, bodyboards racked by the edge\nTime of day: late morning — clear fresh daylight, soft short shadows; light glittering off the water, dappling her skin.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a lace bralette under an open double-breasted jacket with matching tailored shorts; styled with a few thin stacked bangles on one wrist\nOutfit colours: in layered blues — sky, cornflower and navy, lighter and darker shades of one colour on different pieces; the tonal layering reads clearly at first glance — her own colour choice for this outfit, not her species' colours.\nCut: plunging neckline and cutout waist built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nPOSTURE: kneeling on one knee, the other foot planted flat in front of her.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters, her chest angled toward the left of the frame; head tilted slightly, her face turned a little toward the left of the frame; camera slightly above, looking down at her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is planted on the ground beside her — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own right hand she holds one end of a towel hung around her neck; it is all she holds.\nREACTION: she has rounded on the crowd with her shoulders bunched and her chin thrust out, ready to push through. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: balanced — a readable moment of gentle movement, not a ratio of multiple images\nsource_influence: strong — her species is clearly recognizable through a few accessories and props in the scene, never through the outfit's colours, patterns or cut; no new armor or creature anatomy\nseparates_preference: prefer separates — prefer separate top and bottom unless outfit is explicitly specified\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.",
+ "plan": {
+  "cut": 2,
+  "treeV": 2,
+  "era": "now",
+  "place": "wave_pool_surf",
+  "ofam": "lingerie",
+  "item": "lg_out_bralette_suit",
+  "garments": [
+   "crop_top",
+   "jacket",
+   "shorts"
+  ],
+  "ocolor": "tonal",
+  "weather": "",
+  "time": "forenoon",
+  "moment": "",
+  "light": "side",
+  "spot": "",
+  "depth": "",
+  "view": "",
+  "posture": "half_kneel",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "high",
+  "right": "prop",
+  "left": "floor_brace",
+  "use": "towel_neck",
+  "legs": "",
+  "gaze": "at_prop",
+  "preset": "half_kneel_use",
+  "turn": "left",
+  "ostyle": {
+   "acc": "bangles"
+  },
+  "poseBy": "",
+  "eventPose": "",
+  "expr": "determined",
+  "aspect": "2:3",
+  "event": "",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "balanced",
+   "source_influence": "strong",
+   "separates_preference": "prefer separates"
+  },
+  "expose": [
+   "plunging neckline",
+   "cutout waist"
+  ],
+  "lead": "place",
+  "shade": "tonal_blue",
+  "temper": {
+   "base": "fiery",
+   "second": "bold"
+  },
+  "reaction": {
+   "id": "fiery.stranger.2",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": false,
+   "ko": "어깨 웅크리고 턱 내밀어 들이댐",
+   "en": "she has rounded on the crowd with her shoulders bunched and her chin thrust out, ready to push through",
+   "expr": "determined"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "tool": "image_gen",
+  "reference": "썬더_light_anime_25d_gloss_r2_f.webp",
+  "reference_sha256": "9308050367a56ff85c1db22ef3f1a9cc1d0f4a751e390b2267efe7fbc4c0264c",
+  "source_sha256": "31aca1d254325912f73898b6acce125abc0a6f60a025bb13e286e2cfbd4e5a49",
+  "webp_sha256": "4bbc23a9fecba10d05bdc15ca0ef0339c4571a5ad07f294fb76c74bb55d12346",
+  "submitted_sha256": "4e645fcad279e0208b98a2f8b145c888d750b500ee913dddca25095ad1407672",
+  "submitted_same": true,
+  "image_returned": true,
+  "actual_observation": "Surf pool, blue lace bralette and tailored shorts, towel over neck, kneeling. Five fingers on planted hand, gripping hand partly hidden."
+ }
+}
