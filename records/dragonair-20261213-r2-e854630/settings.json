@@ -1,0 +1,963 @@
+{
+  "version": 5,
+  "card": "신뇽",
+  "no": 148,
+  "style": "anime_25d_gloss_r2",
+  "plan": "/workspace/scratch/e854630b7b08/dragonair-final-pack/PLAN.json",
+  "note": "고칠 수 있는 칸만 있다. 자리마다 고정인 것(출력·인물 기준·장갑 폼·폭주 기준·첨부)은 tools/prompt-pack.cjs 가 정한다. 다 쓰면 build.",
+  "slots": {
+    "light": {
+      "motifs": "",
+      "formOverride": "",
+      "headFeature": "",
+      "faceDesignOn": true,
+      "params": {
+        "body type": "an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy"
+      },
+      "scene": {
+        "expr": "",
+        "pose": "",
+        "orient": "",
+        "frame": "",
+        "lens": "",
+        "aspect": "2:3",
+        "camera": "",
+        "scene": "",
+        "outfit": "",
+        "custom": "",
+        "action": {
+          "category": "",
+          "example": "",
+          "timing": "",
+          "equipment": "",
+          "power": "",
+          "effects": "",
+          "speed": "",
+          "environment": ""
+        }
+      },
+      "exposure": "",
+      "exposure_why": "",
+      "mecha": {
+        "set": {
+          "silhouette": "knight_plate"
+        },
+        "fx": [
+          {
+            "key": "hand",
+            "type": "dragon"
+          },
+          {
+            "key": "aura",
+            "type": "dragon"
+          },
+          {
+            "key": "trail",
+            "type": "dragon"
+          }
+        ]
+      },
+      "mecha_auto": {
+        "set": {
+          "silhouette": "knight_plate"
+        },
+        "fx": [
+          {
+            "key": "hand",
+            "type": "dragon"
+          },
+          {
+            "key": "aura",
+            "type": "dragon"
+          },
+          {
+            "key": "trail",
+            "type": "dragon"
+          }
+        ]
+      },
+      "mecha_recent": [],
+      "mecha_why": "",
+      "mecha_alt": {
+        "set": {
+          "silhouette": "dorsal_fins"
+        },
+        "fx": [
+          {
+            "key": "hand",
+            "type": "dragon"
+          },
+          {
+            "key": "aura",
+            "type": "dragon"
+          },
+          {
+            "key": "trail",
+            "type": "dragon"
+          }
+        ]
+      },
+      "mecha_alt_auto": {
+        "set": {
+          "silhouette": "dorsal_fins"
+        },
+        "fx": [
+          {
+            "key": "hand",
+            "type": "dragon"
+          },
+          {
+            "key": "aura",
+            "type": "dragon"
+          },
+          {
+            "key": "trail",
+            "type": "dragon"
+          }
+        ]
+      },
+      "mecha_alt_why": ""
+    },
+    "casual1": {
+      "scene": "",
+      "outfit": "",
+      "camera": "",
+      "custom": "",
+      "why": {},
+      "exposure": "",
+      "exposure_why": "",
+      "situ": "",
+      "guide": {
+        "tree": 2,
+        "path": "fantasy / spirit_spring / swimwear / stand / chest_up",
+        "v2": {
+          "era": {
+            "key": "fantasy",
+            "ko": "무대·환상",
+            "en": "a stylised stage, editorial or fantasy setting not bound to a real year"
+          },
+          "place": {
+            "key": "spirit_spring",
+            "ko": "정령의 샘",
+            "en": "a clear spring glowing with soft blue light in a mossy grotto, tiny spirit creatures of light hovering over the water"
+          },
+          "role": null,
+          "use": null,
+          "ofam": {
+            "key": "swimwear",
+            "ko": "수영복",
+            "en": "modern swimwear, fully lined and secure during movement"
+          },
+          "item": {
+            "key": "",
+            "ko": "자동 — 계열 안에서 장면에 맞게",
+            "en": ""
+          },
+          "posture": {
+            "key": "stand",
+            "ko": "서기",
+            "en": "standing"
+          },
+          "frame": "chest_up",
+          "body": {
+            "key": "front_3q",
+            "ko": "3/4 정면",
+            "en": "body turned three-quarters toward the camera"
+          },
+          "hands": "AUTO · AUTO"
+        },
+        "garments": [
+          "coat",
+          "swimsuit"
+        ],
+        "expose": [
+          "plunging neckline",
+          "high-cut leg"
+        ],
+        "lead": "place",
+        "color": {
+          "key": "pop",
+          "ko": "뉴트럴 + 포인트",
+          "en": "a neutral base with one bright accent piece, such as crisp white with a cherry-red piece",
+          "words": [],
+          "shade": {
+            "key": "white_red",
+            "ko": "화이트 + 레드 포인트",
+            "en": "mostly crisp white with one bright cherry-red piece or trim"
+          }
+        },
+        "situ": null,
+        "free": "",
+        "cosplay": null
+      }
+    },
+    "casual2": {
+      "scene": "",
+      "outfit": "",
+      "camera": "",
+      "custom": "",
+      "why": {},
+      "exposure": "",
+      "exposure_why": "",
+      "situ": "",
+      "guide": {
+        "tree": 2,
+        "path": "in_pokemon / berry_camp / homewear / robe_morning / sit_chair / face_close / lipstick_apply",
+        "v2": {
+          "era": {
+            "key": "in_pokemon",
+            "ko": "포켓몬 세계 안",
+            "en": "inside the Pokémon world, as if she simply lives there"
+          },
+          "place": {
+            "key": "berry_camp",
+            "ko": "야영 조리장",
+            "en": "an outdoor cooking site at a campsite with a camp stove and a folding table"
+          },
+          "role": null,
+          "use": {
+            "key": "lipstick_apply",
+            "ko": "립스틱을 바른다",
+            "en": "glides a slim tube of deep-red lipstick slowly across her lower lip",
+            "prop": "립스틱"
+          },
+          "ofam": {
+            "key": "homewear",
+            "ko": "홈웨어",
+            "en": "soft homewear or loungewear"
+          },
+          "item": {
+            "key": "robe_morning",
+            "ko": "아침 로브",
+            "en": "a loosely tied robe"
+          },
+          "posture": {
+            "key": "sit_chair",
+            "ko": "의자에 앉기",
+            "en": "seated on a chair"
+          },
+          "frame": "face_close",
+          "body": {
+            "key": "front_3q",
+            "ko": "3/4 정면",
+            "en": "body turned three-quarters toward the camera"
+          },
+          "hands": "prop · out"
+        },
+        "garments": [
+          "robe"
+        ],
+        "expose": [
+          "deep V neckline",
+          "mini length"
+        ],
+        "lead": "detail",
+        "color": {
+          "key": "neon",
+          "ko": "네온 · 형광",
+          "en": "one fluorescent neon colour such as neon lime, hot pink or electric blue",
+          "words": [
+            "neon",
+            "fluorescent",
+            "hot pink",
+            "electric blue",
+            "lime",
+            "acid",
+            "ultraviolet"
+          ],
+          "shade": {
+            "key": "acid_yellow",
+            "ko": "애시드 옐로",
+            "en": "acid neon yellow"
+          }
+        },
+        "situ": null,
+        "free": "",
+        "cosplay": null
+      }
+    },
+    "casual3": {
+      "scene": "At dusk on a lakeside recreation deck, she is in the deciding instant of a balance challenge, keeping a long ribbon of light spiralling inside a narrow hoop without touching it. Her calm, elegant action is one measured torso stretch. The hoop and both working hands stay visibly connected to her two arms. One orb-shaped charm on her wrist and a small dragon-shaped float on the lake echo her species. Momentary situation: reaching up to keep the hoop level extends the hinged back pleat of her swim top and reveals the triangular side-waist opening beneath it; the garment stays anchored and opaque, with no slipping or wardrobe failure.",
+      "outfit": "A fully opaque rust-red swim two-piece with a folded square-neck top built from three interlocking padded tabs, a hinged fan pleat across the upper back, and high-waisted swim shorts with a single triangular side-waist opening; bare shoulders, a deep structured neckline, secure chest and pelvis coverage. No creature motifs or armor.",
+      "camera": "",
+      "custom": "",
+      "why": {
+        "scene": "The planner assigned a free-design slot. This fills its authorised outfit/scene design with a novel construction after checking the outfit catalog; other planned choices stay as generated.",
+        "outfit": "The planner assigned a free-design slot. This fills its authorised outfit/scene design with a novel construction after checking the outfit catalog; other planned choices stay as generated."
+      },
+      "exposure": "",
+      "exposure_why": "",
+      "situ": "",
+      "guide": {
+        "tree": 2,
+        "path": "release / wake_lake / subculture / sc_rockabilly / board_stand / full_body",
+        "v2": {
+          "era": {
+            "key": "release",
+            "ko": "첫 등장 무렵 현실",
+            "en": "the real world around the year her Pokémon first appeared"
+          },
+          "place": {
+            "key": "wake_lake",
+            "ko": "웨이크보드 호수",
+            "en": "a calm lake behind a tow boat, a long white wake curling behind it and pines along the shore"
+          },
+          "role": null,
+          "use": null,
+          "ofam": {
+            "key": "subculture",
+            "ko": "서브컬처",
+            "en": "a subculture street look"
+          },
+          "item": {
+            "key": "sc_rockabilly",
+            "ko": "로커빌리",
+            "en": "a swing skirt with a fitted knotted blouse and a neck scarf"
+          },
+          "posture": {
+            "key": "board_stand",
+            "ko": "보드 위에 균형 잡고 서기",
+            "en": "standing balanced on her board, feet set apart across it, knees softly bent, her silhouette steady"
+          },
+          "frame": "full_body",
+          "body": {
+            "key": "front",
+            "ko": "정면",
+            "en": "body facing the camera"
+          },
+          "hands": "rope_both · rope_both"
+        },
+        "garments": [
+          "blouse",
+          "skirt"
+        ],
+        "expose": [
+          "sweetheart neckline",
+          "halter neck"
+        ],
+        "lead": "light",
+        "color": null,
+        "situ": null,
+        "free": "갈래 · 상황 자유(자유 장면)",
+        "cosplay": null
+      }
+    },
+    "casual4": {
+      "scene": "",
+      "outfit": "A copper-coloured fitted suede saddle-yoke halter with two narrow shoulder bridges, a deep squared neckline and a split curved plastron stopping above the waist, over a fully opaque matching bandeau; high-waisted charcoal culottes. The folded plastron leaves both side ribs and shoulders bare while the bandeau covers the chest securely. A tactile art-studio fashion design, no armor, no creature colour scheme.",
+      "camera": "",
+      "custom": "",
+      "why": {
+        "outfit": "The planner assigned a free-design slot. This fills its authorised outfit/scene design with a novel construction after checking the outfit catalog; other planned choices stay as generated."
+      },
+      "exposure": "",
+      "exposure_why": "",
+      "situ": "",
+      "guide": {
+        "tree": 2,
+        "path": "release / studio_art / active / ac_running_singlet / sit_lean / waist_up / phones_neck",
+        "v2": {
+          "era": {
+            "key": "release",
+            "ko": "첫 등장 무렵 현실",
+            "en": "the real world around the year her Pokémon first appeared"
+          },
+          "place": {
+            "key": "studio_art",
+            "ko": "화실·공방",
+            "en": "an art or pottery studio of easels, clay and paint-splattered tables"
+          },
+          "role": null,
+          "use": {
+            "key": "phones_neck",
+            "ko": "목에 건 헤드폰을 잡는다",
+            "en": "holds one ear cup of over-ear headphones resting around her neck",
+            "prop": "헤드폰"
+          },
+          "ofam": {
+            "key": "active",
+            "ko": "운동복",
+            "en": "activewear made for the activity"
+          },
+          "item": {
+            "key": "ac_running_singlet",
+            "ko": "러닝 싱글렛 + 러닝 쇼츠",
+            "en": "a lightweight running singlet with split running shorts"
+          },
+          "posture": {
+            "key": "sit_lean",
+            "ko": "앉아 앞으로 기울이기",
+            "en": "seated, leaning slightly forward toward the table"
+          },
+          "frame": "waist_up",
+          "body": {
+            "key": "front_3q",
+            "ko": "3/4 정면",
+            "en": "body turned three-quarters toward the camera"
+          },
+          "hands": "chin_table · prop"
+        },
+        "garments": [
+          "shorts"
+        ],
+        "expose": [
+          "plunging neckline",
+          "cropped hem"
+        ],
+        "lead": "action",
+        "color": null,
+        "situ": null,
+        "free": "옷 자유",
+        "cosplay": null
+      }
+    },
+    "casual5": {
+      "scene": "Early morning at a quiet rooftop infinity pool, she sits beside a floating breakfast tray and leans sideways to stop a round orange rolling toward the water, catching it with her right hand while her left hand steadies the tray. Her long hair trails over one shoulder rather than matching the reference pose. Natural eye-level medium composition with her hands, the orange and tray visible; a warm sunrise reflected on the water. She gives a small playful wink while keeping her face structure unchanged. A small orb bracelet and a dragon-shaped pool thermometer are her only source accents.",
+      "outfit": "An apricot stretch-terry poolside playsuit with an integral crossover bib suspended from a curved shoulder bridge, a deep angular neckline, a crescent opening at the waist and a pair of short tulip-shaped trouser legs; fully opaque and securely fitted, bare shoulders and waist, chest and pelvis covered. The towel-like texture and curved bib construction define the outfit; no armor or creature patterns.",
+      "camera": "",
+      "custom": "",
+      "why": {
+        "scene": "The planner assigned a free-design slot. This fills its authorised outfit/scene design with a novel construction after checking the outfit catalog; other planned choices stay as generated.",
+        "outfit": "The planner assigned a free-design slot. This fills its authorised outfit/scene design with a novel construction after checking the outfit catalog; other planned choices stay as generated."
+      },
+      "exposure": "",
+      "exposure_why": "",
+      "situ": "",
+      "guide": {
+        "tree": 2,
+        "path": "now / water_infinity / retro / rt_seventies / walk / three_quarter / sunhat_side",
+        "v2": {
+          "era": {
+            "key": "now",
+            "ko": "지금 현실",
+            "en": "present-day real world"
+          },
+          "place": {
+            "key": "water_infinity",
+            "ko": "루프탑 인피니티 풀",
+            "en": "a rooftop infinity pool with the city skyline behind it"
+          },
+          "role": null,
+          "use": {
+            "key": "sunhat_side",
+            "ko": "챙모자를 옆에 늘어뜨려 든다",
+            "en": "holds a wide-brimmed sun hat loosely by the brim at her side",
+            "prop": "챙 넓은 모자"
+          },
+          "ofam": {
+            "key": "retro",
+            "ko": "레트로",
+            "en": "a period look from a past decade"
+          },
+          "item": {
+            "key": "rt_seventies",
+            "ko": "70년대 나팔바지",
+            "en": "a 1970s ribbed knit top with high-waisted flared trousers and platform shoes"
+          },
+          "posture": {
+            "key": "walk",
+            "ko": "걷기",
+            "en": "walking"
+          },
+          "frame": "three_quarter",
+          "body": {
+            "key": "rear_3q",
+            "ko": "뒤 3/4",
+            "en": "body turned three-quarters away from the camera"
+          },
+          "hands": "prop · down"
+        },
+        "garments": [
+          "knit_top",
+          "trousers"
+        ],
+        "expose": [
+          "deep V neckline",
+          "cutout waist"
+        ],
+        "lead": "detail",
+        "color": null,
+        "situ": null,
+        "free": "장면 자유(자유 장면)",
+        "cosplay": null
+      }
+    },
+    "casual6": {
+      "scene": "",
+      "outfit": "",
+      "camera": "",
+      "custom": "",
+      "why": {},
+      "exposure": "",
+      "exposure_why": "",
+      "situ": "",
+      "guide": {
+        "tree": 2,
+        "path": "now / night_karaoke / game_cosplay / gc_bunny__sweetheart_bunny / sit_lean / waist_up / mic_cable",
+        "v2": {
+          "era": {
+            "key": "now",
+            "ko": "지금 현실",
+            "en": "present-day real world"
+          },
+          "place": {
+            "key": "night_karaoke",
+            "ko": "노래방",
+            "en": "a private karaoke room with spinning coloured lights"
+          },
+          "role": null,
+          "use": {
+            "key": "mic_cable",
+            "ko": "마이크 줄을 감는다",
+            "en": "coils the cable of a microphone loosely around her hand",
+            "prop": "마이크"
+          },
+          "ofam": {
+            "key": "game_cosplay",
+            "ko": "게임 코스프레",
+            "en": "a daring adult cosplay of a video-game character"
+          },
+          "item": {
+            "key": "gc_bunny__sweetheart_bunny",
+            "ko": "스위트하트 바니",
+            "en": "a strapless sweetheart-neck bunny leotard with a high-cut leg, sheer tights, cuffs, bow-tie collar and rabbit-ear headband"
+          },
+          "posture": {
+            "key": "sit_lean",
+            "ko": "앉아 앞으로 기울이기",
+            "en": "seated, leaning slightly forward toward the table"
+          },
+          "frame": "waist_up",
+          "body": {
+            "key": "front_3q",
+            "ko": "3/4 정면",
+            "en": "body turned three-quarters toward the camera"
+          },
+          "hands": "prop · prop"
+        },
+        "garments": [
+          "bodysuit",
+          "leggings"
+        ],
+        "expose": [
+          "sweetheart neckline",
+          "side cutouts"
+        ],
+        "lead": "place",
+        "color": null,
+        "situ": {
+          "key": "strap",
+          "ko": "흘러내린 어깨끈",
+          "en": "one strap — or one side of the neckline — has slipped down off her shoulder, baring that whole shoulder and the top of her arm; she leaves it as it is"
+        },
+        "free": "",
+        "cosplay": {
+          "source": "anime",
+          "modest": false,
+          "game": "cowboy_bebop",
+          "game_ko": "카우보이 비밥",
+          "game_en": "Cowboy Bebop",
+          "character": "Julia",
+          "character_ko": "줄리아",
+          "cut": "bunny",
+          "cut_ko": "바니 레오타드",
+          "round": 1,
+          "outfit": {
+            "key": "gc_bunny__sweetheart_bunny",
+            "design": "cosplay.bunny.sweetheart_bunny",
+            "ko": "스위트하트 바니",
+            "en": "a strapless sweetheart-neck bunny leotard with a high-cut leg, sheer tights, cuffs, bow-tie collar and rabbit-ear headband",
+            "features": [
+              "act_stage",
+              "allure",
+              "cleavage",
+              "legwear"
+            ],
+            "kind": "dedicated"
+          },
+          "kind": "assigned",
+          "used": [],
+          "text": "a daring adult cosplay of Julia from Cowboy Bebop, reinterpreted as a strapless sweetheart-neck bunny leotard with a high-cut leg, sheer tights, cuffs, bow-tie collar and rabbit-ear headband; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette",
+          "again": null,
+          "note": "그대로 그린다"
+        }
+      }
+    },
+    "casual7": {
+      "scene": "",
+      "outfit": "",
+      "camera": "",
+      "custom": "",
+      "why": {},
+      "exposure": "",
+      "exposure_why": "",
+      "situ": "",
+      "guide": {
+        "tree": 2,
+        "path": "in_pokemon / partner_yard / adventure / ad_jungle / squat / full_body / flute_hold",
+        "v2": {
+          "era": {
+            "key": "in_pokemon",
+            "ko": "포켓몬 세계 안",
+            "en": "inside the Pokémon world, as if she simply lives there"
+          },
+          "place": {
+            "key": "partner_yard",
+            "ko": "울타리 친 풀밭 마당",
+            "en": "an enclosed grassy courtyard with a low wooden fence"
+          },
+          "role": null,
+          "use": {
+            "key": "flute_hold",
+            "ko": "플루트를 어깨에 기대 든다",
+            "en": "holds a silver flute resting against her shoulder",
+            "prop": "플루트"
+          },
+          "ofam": {
+            "key": "adventure",
+            "ko": "모험가",
+            "en": "an adventurer's outfit — a rugged ranch, explorer or pirate look, practical pieces worn short and fitted"
+          },
+          "item": {
+            "key": "ad_jungle",
+            "ko": "정글 탐험",
+            "en": "a sleeveless cargo jumpsuit cinched with a utility belt and canvas gaiters"
+          },
+          "posture": {
+            "key": "squat",
+            "ko": "쪼그려 앉기",
+            "en": "crouching down low"
+          },
+          "frame": "full_body",
+          "body": {
+            "key": "front",
+            "ko": "정면",
+            "en": "body facing the camera"
+          },
+          "hands": "prop · lap"
+        },
+        "garments": [
+          "jumpsuit"
+        ],
+        "expose": [
+          "plunging neckline",
+          "high thigh slit"
+        ],
+        "lead": "action",
+        "color": {
+          "key": "twotone",
+          "ko": "투톤 대비",
+          "en": "two clearly contrasting colours such as navy and crisp white, black and camel, or cherry red and cream",
+          "words": [],
+          "shade": {
+            "key": "choc_pink",
+            "ko": "초콜릿 · 파우더 핑크",
+            "en": "chocolate brown and powder pink"
+          }
+        },
+        "situ": null,
+        "free": "",
+        "cosplay": null
+      }
+    },
+    "casual8": {
+      "scene": "",
+      "outfit": "",
+      "camera": "",
+      "custom": "",
+      "why": {},
+      "exposure": "",
+      "exposure_why": "",
+      "situ": "",
+      "guide": {
+        "tree": 2,
+        "path": "now / esports_arena / bridal / bridal_prep_robe / lean_rail / waist_up / popcorn_hold",
+        "v2": {
+          "era": {
+            "key": "now",
+            "ko": "지금 현실",
+            "en": "present-day real world"
+          },
+          "place": {
+            "key": "esports_arena",
+            "ko": "e스포츠 경기장",
+            "en": "an esports arena — a stage of gaming booths under a giant LED screen, neon stage lights sweeping over the packed seats"
+          },
+          "role": null,
+          "use": {
+            "key": "popcorn_hold",
+            "ko": "팝콘 통을 안는다",
+            "en": "hugs a striped tub of popcorn against her side",
+            "prop": "팝콘 통"
+          },
+          "ofam": {
+            "key": "bridal",
+            "ko": "웨딩",
+            "en": "bridal wear"
+          },
+          "item": {
+            "key": "bridal_prep_robe",
+            "ko": "신부 준비 새틴 가운",
+            "en": "a white satin bridal-prep robe with lace trim, tied at the waist over a fitted slip"
+          },
+          "posture": {
+            "key": "lean_rail",
+            "ko": "난간·창턱에 기대 서기",
+            "en": "standing at a waist-high railing or sill"
+          },
+          "frame": "waist_up",
+          "body": {
+            "key": "side",
+            "ko": "옆모습",
+            "en": "body in side profile"
+          },
+          "hands": "prop · rail"
+        },
+        "garments": [
+          "robe",
+          "slip"
+        ],
+        "expose": [
+          "deep V neckline",
+          "strapless top"
+        ],
+        "lead": "light",
+        "color": {
+          "key": "ivory",
+          "ko": "아이보리 · 크림",
+          "en": "ivory and warm cream",
+          "words": [
+            "ivory",
+            "cream",
+            "white",
+            "off-white",
+            "pearl"
+          ],
+          "shade": null
+        },
+        "situ": null,
+        "free": "",
+        "cosplay": null
+      }
+    },
+    "casual9": {
+      "scene": "",
+      "outfit": "",
+      "camera": "",
+      "custom": "",
+      "why": {},
+      "exposure": "",
+      "exposure_why": "",
+      "situ": "",
+      "guide": {
+        "tree": 2,
+        "path": "now / orbit_berth / lingerie / corset_lingerie / float_cross / environmental",
+        "v2": {
+          "era": {
+            "key": "now",
+            "ko": "지금 현실",
+            "en": "present-day real world"
+          },
+          "place": {
+            "key": "orbit_berth",
+            "ko": "우주 정거장 수면 칸",
+            "en": "a narrow crew sleeping berth of an orbital space station — a sleeping bag strapped to the padded wall and a small reading light"
+          },
+          "role": null,
+          "use": null,
+          "ofam": {
+            "key": "lingerie",
+            "ko": "란제리풍",
+            "en": "tasteful lingerie-inspired fashion, fully opaque and securely fitted, with full intimate coverage"
+          },
+          "item": {
+            "key": "corset_lingerie",
+            "ko": "코르셋풍",
+            "en": "a corset-inspired bodice with visible boning seams and a matching high-waisted piece"
+          },
+          "posture": {
+            "key": "float_cross",
+            "ko": "허공에 책상다리로 떠 앉기",
+            "en": "floating cross-legged in mid-air as if seated on nothing, drifting gently"
+          },
+          "frame": "environmental",
+          "body": {
+            "key": "front",
+            "ko": "정면",
+            "en": "body facing the camera"
+          },
+          "hands": "AUTO · AUTO"
+        },
+        "garments": [
+          "lingerie_set"
+        ],
+        "expose": [
+          "sweetheart neckline",
+          "bare midriff"
+        ],
+        "lead": "place",
+        "color": {
+          "key": "block",
+          "ko": "컬러 블록",
+          "en": "bold colour-blocking in three colours such as tangerine, teal and white",
+          "words": [],
+          "shade": {
+            "key": "block_mint",
+            "ko": "민트 · 라일락 · 버터",
+            "en": "mint, lilac and butter yellow"
+          }
+        },
+        "situ": null,
+        "free": "",
+        "cosplay": null
+      }
+    },
+    "casual10": {
+      "scene": "",
+      "outfit": "",
+      "camera": "",
+      "custom": "",
+      "why": {},
+      "exposure": "",
+      "exposure_why": "",
+      "situ": "",
+      "guide": {
+        "tree": 2,
+        "path": "now / evening_gala / pokemon_costume / pc_hoodie / sit_chair / full_body",
+        "v2": {
+          "era": {
+            "key": "now",
+            "ko": "지금 현실",
+            "en": "present-day real world"
+          },
+          "place": {
+            "key": "evening_gala",
+            "ko": "갈라 만찬장",
+            "en": "a candlelit gala dinner hall"
+          },
+          "role": null,
+          "use": null,
+          "ofam": {
+            "key": "pokemon_costume",
+            "ko": "포켓몬 코스튬",
+            "en": "a daring adult costume version of {costume}"
+          },
+          "item": {
+            "key": "pc_hoodie",
+            "ko": "후드 원피스형",
+            "en": "a daring adult costume version of {costume}, cut as a short fitted hooded dress with the hood shaped like its head"
+          },
+          "posture": {
+            "key": "sit_chair",
+            "ko": "의자에 앉기",
+            "en": "seated on a chair"
+          },
+          "frame": "full_body",
+          "body": {
+            "key": "rear_3q",
+            "ko": "뒤 3/4",
+            "en": "body turned three-quarters away from the camera"
+          },
+          "hands": "AUTO · AUTO"
+        },
+        "garments": [
+          "dress"
+        ],
+        "expose": [
+          "plunging neckline",
+          "off-shoulder neckline"
+        ],
+        "lead": "action",
+        "color": null,
+        "situ": null,
+        "free": "",
+        "cosplay": null
+      }
+    },
+    "casual11": {
+      "scene": "",
+      "outfit": "",
+      "camera": "",
+      "custom": "",
+      "why": {},
+      "exposure": "",
+      "exposure_why": "",
+      "situ": "",
+      "guide": {
+        "tree": 2,
+        "path": "now / sports_range / roleplay / adult_maid / lean_wall / environmental",
+        "v2": {
+          "era": {
+            "key": "now",
+            "ko": "지금 현실",
+            "en": "present-day real world"
+          },
+          "place": {
+            "key": "sports_range",
+            "ko": "양궁장",
+            "en": "an archery range of targets on a green field"
+          },
+          "role": null,
+          "use": null,
+          "ofam": {
+            "key": "roleplay",
+            "ko": "역할극·직업 의상",
+            "en": "a playful adult event costume inspired by an occupation or role — clearly a costume, not a real uniform, no real insignia"
+          },
+          "item": {
+            "key": "adult_maid",
+            "ko": "메이드 코스튬",
+            "en": "a black-and-white maid costume with a structured bodice, puffed sleeves and a full apron"
+          },
+          "posture": {
+            "key": "lean_wall",
+            "ko": "벽에 기대 서기",
+            "en": "standing, leaning back against a wall"
+          },
+          "frame": "environmental",
+          "body": {
+            "key": "front",
+            "ko": "정면",
+            "en": "body facing the camera"
+          },
+          "hands": "natural · natural"
+        },
+        "garments": [
+          "apron"
+        ],
+        "expose": [
+          "deep V neckline",
+          "open back"
+        ],
+        "lead": "light",
+        "color": {
+          "key": "ivory",
+          "ko": "아이보리 · 크림",
+          "en": "ivory and warm cream",
+          "words": [
+            "ivory",
+            "cream",
+            "white",
+            "off-white",
+            "pearl"
+          ],
+          "shade": null
+        },
+        "situ": null,
+        "free": "",
+        "cosplay": null
+      }
+    },
+    "casual90": {
+      "guide": {
+        "own": "여객선 항해사",
+        "level": "bold",
+        "place": "a harbor pier — a passenger ferry with a carved wooden figurehead at its bow, mooring bollards, coiled rope, a boarding ramp",
+        "scene": "she is the ferry's navigating officer kneeling on one knee on the pier, testing a coil of rope in one hand before departure",
+        "outfit": "a ferry crew look fitted to her body — a fitted navy crew jacket over a short sailor-collar top and short pleated skirt, bare legs, white deck shoes, a bead-tipped rope lanyard",
+        "prop": "a coil of rope",
+        "note": "캐릭터만의 컷 — 채울 칸이 없다(글은 표 data/casual-own.json 에서). 단계를 내릴 때는 계획기 --own --own-level"
+      }
+    }
+  }
+}
