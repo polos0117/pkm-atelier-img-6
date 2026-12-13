@@ -1,0 +1,24 @@
+{
+  "card": "망나뇽",
+  "stage": "postgeneration comparison audit",
+  "status": "completed_with_layout_warnings",
+  "initial_planning_limitation": "Sparse image selection omitted some recent comparison images because quoted Unicode Git paths did not match the filename filter. Active reservations and selected recent UI records were present; subsequent explicit Unicode sparse patterns restored actual comparison images.",
+  "postgeneration_plan_check": {
+    "passed": false,
+    "count": 5,
+    "slots": [
+      "casual2",
+      "casual4",
+      "casual5",
+      "casual9",
+      "casual11"
+    ],
+    "category": "orientation/framing pair overlaps recent comparison choices"
+  },
+  "visual_comparison": {
+    "reviewed": "Actual generated 12-cut contact and nine recent Zapdos/Moltres/Articuno cuts (2,5,9).",
+    "finding": "Different places, activities and garment constructions are visible; the planner's orientation/framing pair warnings remain recorded."
+  },
+  "decision": "Preserve generated results. No regeneration or deletion. No exposure-based moderation regeneration.",
+  "automatic_anatomy_check": "Unavailable: mediapipe not installed. Manual inspection recorded in qa.json."
+}
