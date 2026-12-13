@@ -1,0 +1,115 @@
+name: Publish verified Terapagos images
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-terapagos-17cb812b.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: terapagos-17cb812b-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.event_name == 'workflow_dispatch' || github.event.head_commit.message == 'Publish verified Terapagos package'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/terapagos-17cb812b-transfer/
+            /.github/workflows/
+            /img/테라파고스*
+            /records/테라파고스-20261213/
+      - name: Verify and install the immutable image package
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import json,base64,hashlib,zipfile,io
+          root=Path('.github/terapagos-17cb812b-transfer')
+          if not root.exists():
+              assert len(list(Path('img').glob('테라파고스*.webp')))==13
+              print('Package already published');raise SystemExit(0)
+          data=json.loads(''.join((root/(str(i).zfill(2)+'.txt')).read_text() for i in range(6)))
+          raw=base64.b64decode(data['zip_base64']);assert hashlib.sha256(raw).hexdigest()==data['zip_sha256']
+          z=zipfile.ZipFile(io.BytesIO(raw))
+          for name in z.namelist():
+              p=Path(name)
+              assert not p.is_absolute() and '..' not in p.parts
+              assert name.startswith('img/테라파고스') and name.endswith('.webp') or name.startswith('records/테라파고스-20261213/') and p.suffix in ['.json','.txt']
+              blob=z.read(name)
+              if p.exists():assert p.read_bytes()==blob,'Refusing to overwrite '+name
+              else:p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(blob)
+          c=json.loads(Path('records/테라파고스-20261213/classification.json').read_text())
+          assert len(c['items'])==13
+          for item in c['items']:
+              b=Path('img',item['file']).read_bytes();assert hashlib.sha256(b).hexdigest()==item['sha256']
+              assert b[:4]==b'RIFF' and b[8:12]==b'WEBP'
+          print('Verified all 13 WebP hashes and generation records')
+          PY
+      - name: Commit one character and preserve concurrent work
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --sparse img/테라파고스*.webp records/테라파고스-20261213
+          if test -d .github/terapagos-17cb812b-transfer; then
+            git rm --sparse .github/terapagos-17cb812b-transfer/0*.txt
+          fi
+          if ! git diff --cached --quiet; then
+            git commit -m 'Add Terapagos selected mecha and twelve casual images with generation records'
+            for attempt in 1 2 3 4; do
+              if git push origin HEAD:main; then break; fi
+              git pull --rebase origin main
+            done
+            test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
+          fi
+      - name: Run the existing thumbnail workflow
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run thumbs.yml --repo "$GITHUB_REPOSITORY" --ref main
+      - uses: actions/checkout@v4
+        with:
+          repository: polos0117/pkm-atelier
+          token: ${{ secrets.CODE_REPO_TOKEN }}
+          ref: main
+          path: code
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /data/casual-own.json
+            /docs/PATCH.md
+      - name: Apply the validated terrarium hand-pose correction
+        working-directory: code
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import json
+          p=Path('data/casual-own.json');s=p.read_text();d=json.loads(s)
+          row=d['cards']['테라파고스']['worlds']['all']
+          assert row['preset'] in ['pocket_look','stand_hold_full']
+          if row['preset']=='pocket_look':
+              a=s.index('"테라파고스":',s.index('"cards":'));b=s.index('"preset": "pocket_look"',a)
+              s=s[:b]+s[b:].replace('"preset": "pocket_look"','"preset": "stand_hold_full"',1);p.write_text(s)
+          p=Path('docs/PATCH.md');s=p.read_text()
+          title='## 2026-12-13 · GPT · 테라파고스 전용 직업컷 자세 수정'
+          if title not in s:p.write_text(title+'\n- data/casual-own.json — 테라리움을 한 손에 들고 다른 손을 허리에 두는 설명에 맞춰 pocket_look을 stand_hold_full로 변경. 앞치마 의상에서 주머니 자세가 유효하지 않던 문제를 해결.\n\n'+s)
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/casual-own.json docs/PATCH.md
+          if ! git diff --cached --quiet; then
+            git commit -m 'Fix Terapagos terrarium owner hand pose'
+            for attempt in 1 2 3 4; do
+              if git push origin HEAD:main; then break; fi
+              git pull --rebase origin main
+            done
+            test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
+          fi
