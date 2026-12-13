@@ -1,0 +1,225 @@
+{
+ "storage": {
+  "last": "파이어",
+  "cards": {
+   "파이어": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {
+     "body type": "athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips"
+    },
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "amused",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "3:2",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "mostly active",
+       "source_influence": "balanced",
+       "separates_preference": "balanced"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "weather": true,
+       "time": true,
+       "event": true,
+       "light": true,
+       "spot": true,
+       "ofam": true,
+       "item": true,
+       "ocolor": true,
+       "shade": true,
+       "expose": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "in_pokemon",
+      "place": "berry_orchard",
+      "weather": "rain",
+      "time": "night",
+      "event": "t_rain_steam",
+      "light": "side",
+      "spot": "low_small",
+      "ofam": "swimwear",
+      "item": "sw_drape_wrap_long",
+      "ocolor": "pop",
+      "shade": "grey_pink",
+      "expose": [
+       "sweetheart neckline",
+       "side cutouts"
+      ],
+      "posture": "stand",
+      "support": "none",
+      "frame": "environmental",
+      "body": "side",
+      "head": "with_body",
+      "camera": "worm",
+      "preset": "stand_use",
+      "ostyle": {
+       "acc": "wide_hat",
+       "pattern": "floral"
+      },
+      "temper": {
+       "base": "calm",
+       "second": "caring"
+      },
+      "reaction": {
+       "id": "calm.ev.mishap",
+       "sit": "ev.mishap",
+       "lead": "base",
+       "gap": false,
+       "ko": "움찔도 안 함 · 고개만",
+       "en": "she has not flinched at all: her shoulders stay level and her back straight, only her head turned a little toward it",
+       "expr": "calm"
+      },
+      "poseBy": "event",
+      "use": ""
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Moltres (파이어) personified, fire / flying type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a horizontal 3:2 (1536×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nWORLD: this scene happens inside the Pokémon world, as if she simply lives there — its towns, routes, buildings, props, light and weather show the world. Pokémon that live there may appear at their own natural scale, separate from her; no known trainers or characters, no logos, no text.\n\nSCENE (chosen):\nPlace: a sunny berry orchard of small trees heavy with ripe, colorful berries\nEVENT — the picture is about this instant, caught mid-way: the rain is hissing into steam the instant it touches her shoulders, a soft cloud of mist rising around her while everyone else gets soaked.\nWeather / season: a rainy day — rain falls outside and streaks any window; surfaces are wet where she is outdoors.\nTime of day: night — the scene lit by lamps, screens or windows, dark outside.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a one-piece swimsuit with long fabric ties wrapped twice around the waist and knotted at the back; styled with a wide-brimmed hat\nOutfit colours: mostly dove grey with one hot-pink piece or trim and a small scattered floral print; the single accent piece stands out clearly at first glance — her own colour choice for this outfit, not her species' colours.\nCut: sweetheart neckline and side cutouts built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has not flinched at all: her shoulders stay level and her back straight, only her head turned a little toward it, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; she is small in the lower part of the frame, the place rising above her; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: mostly active — an active mid-action moment compatible with the selected pose\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\nseparates_preference: balanced — choose either a one-piece outfit or separates to suit the scene\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+ "plan": {
+  "cut": 11,
+  "treeV": 2,
+  "era": "in_pokemon",
+  "place": "berry_orchard",
+  "ofam": "swimwear",
+  "item": "sw_drape_wrap_long",
+  "garments": [
+   "swimsuit"
+  ],
+  "ocolor": "pop",
+  "weather": "rain",
+  "time": "night",
+  "moment": "",
+  "light": "side",
+  "spot": "low_small",
+  "depth": "",
+  "view": "",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "worm",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "preset": "stand_use",
+  "turn": "",
+  "ostyle": {
+   "acc": "wide_hat",
+   "pattern": "floral"
+  },
+  "poseBy": "event",
+  "expr": "amused",
+  "aspect": "3:2",
+  "event": "t_rain_steam",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active",
+   "source_influence": "balanced",
+   "separates_preference": "balanced"
+  },
+  "expose": [
+   "sweetheart neckline",
+   "side cutouts"
+  ],
+  "lead": "light",
+  "shade": "grey_pink",
+  "temper": {
+   "base": "calm",
+   "second": "caring"
+  },
+  "reaction": {
+   "id": "calm.ev.mishap",
+   "sit": "ev.mishap",
+   "lead": "base",
+   "gap": false,
+   "ko": "움찔도 안 함 · 고개만",
+   "en": "she has not flinched at all: her shoulders stay level and her back straight, only her head turned a little toward it",
+   "expr": "calm"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "tool": "image_gen.imagegen",
+  "at": "2026-12-13T11:02:07.616926+09:00",
+  "reference": "light",
+  "reference_sha256": "f84782f9cb7abf96cad260129c0b0b661944f71d87319a938b61601e4aa0a8ae",
+  "original_sha256": "c0a5206cc4e7fd423b2cad7e8cd30a85e72379e7b5535b017d8f58c3c4569f74",
+  "webp_sha256": "828dbc5ec4e66ddf3607ca83393eef86858214e64e993aac78bc13f9ea252fd5",
+  "original_size": [
+   1536,
+   1024
+  ],
+  "webp_size": [
+   1536,
+   1024
+  ],
+  "submitted_sha256": "3ac933c3654acfd1bd013c07b350c23816af97d7e5bcb629264493c8d455dba0",
+  "submitted_same": true,
+  "regenerated": false
+ }
+}

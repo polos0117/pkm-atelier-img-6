@@ -1,0 +1,221 @@
+{
+ "storage": {
+  "last": "파이어",
+  "cards": {
+   "파이어": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {
+     "body type": "athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips"
+    },
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "cold_smile",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "1:1",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "balanced",
+       "source_influence": "balanced",
+       "separates_preference": "balanced"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "weather": true,
+       "time": true,
+       "moment": true,
+       "light": true,
+       "depth": true,
+       "ofam": true,
+       "item": true,
+       "ocolor": true,
+       "shade": true,
+       "expose": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "use": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "now",
+      "place": "street_bike_path",
+      "weather": "rain",
+      "time": "overcast",
+      "moment": "grass_skirt",
+      "light": "side",
+      "depth": "flat",
+      "ofam": "evening",
+      "item": "silk_robe_slip",
+      "ocolor": "deep",
+      "shade": "oxblood",
+      "expose": [
+       "sweetheart neckline",
+       "cutout waist"
+      ],
+      "posture": "sit_floor",
+      "support": "none",
+      "frame": "three_quarter",
+      "body": "front_3q",
+      "head": "tilt",
+      "camera": "high",
+      "right": "prop",
+      "left": "prop",
+      "use": "uke_tune",
+      "preset": "floor_both",
+      "turn": "left",
+      "ostyle": {
+       "wear": "off_shoulder",
+       "fit": "tailored",
+       "acc": "cat_eye_sunglasses",
+       "pattern": "plain"
+      },
+      "temper": {
+       "base": "calm",
+       "second": "caring"
+      },
+      "reaction": null
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Moltres (파이어) personified, fire / flying type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a square 1:1 (1024×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a riverside cycle path with a parked bicycle, a low stone wall and reeds along the water\nWeather / season: a rainy day — rain falls outside and streaks any window; surfaces are wet where she is outdoors.\nTime of day: an overcast day — soft, shadowless grey-white light; the rain-wet ground mirroring the light around her.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nSmall moment: a few blades of grass cling to the hem of her clothes.\nOutfit: a silk robe over an evening slip; styled with worn slipping down off one shoulder, a close, neatly tailored fit and cat-eye sunglasses\nOutfit colours: deep oxblood red — her own colour choice for this outfit, not her species' colours.\nCut: sweetheart neckline and cutout waist built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nPOSTURE: sitting on the ground.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body turned three-quarters, her chest angled toward the left of the frame; head tilted slightly, her face turned a little toward the left of the frame; camera slightly above, looking down at her; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she tunes a small ukulele, turning a peg — her own right hand plucks a string, her own left hand turns a peg.\nLEGS: legs folded together to one side, knees close together.\nEXPRESSION: mouth smiling while the eyes stay flat and unsmiling, brows level. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: balanced — a readable moment of gentle movement, not a ratio of multiple images\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\nseparates_preference: balanced — choose either a one-piece outfit or separates to suit the scene\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+ "plan": {
+  "cut": 2,
+  "treeV": 2,
+  "era": "now",
+  "place": "street_bike_path",
+  "ofam": "evening",
+  "item": "silk_robe_slip",
+  "garments": [
+   "robe",
+   "slip"
+  ],
+  "ocolor": "deep",
+  "weather": "rain",
+  "time": "overcast",
+  "moment": "grass_skirt",
+  "light": "side",
+  "spot": "",
+  "depth": "flat",
+  "view": "",
+  "posture": "sit_floor",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "high",
+  "right": "prop",
+  "left": "prop",
+  "use": "uke_tune",
+  "legs": "",
+  "gaze": "",
+  "preset": "floor_both",
+  "turn": "left",
+  "ostyle": {
+   "wear": "off_shoulder",
+   "fit": "tailored",
+   "acc": "cat_eye_sunglasses",
+   "pattern": "plain"
+  },
+  "poseBy": "",
+  "eventPose": "",
+  "expr": "cold_smile",
+  "aspect": "1:1",
+  "event": "",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "balanced",
+   "source_influence": "balanced",
+   "separates_preference": "balanced"
+  },
+  "expose": [
+   "sweetheart neckline",
+   "cutout waist"
+  ],
+  "lead": "place",
+  "shade": "oxblood",
+  "temper": {
+   "base": "calm",
+   "second": "caring"
+  },
+  "reaction": null,
+  "reactionWhy": "rate"
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "tool": "image_gen.imagegen",
+  "at": "2026-12-13T11:02:07.616926+09:00",
+  "reference": "light",
+  "reference_sha256": "f84782f9cb7abf96cad260129c0b0b661944f71d87319a938b61601e4aa0a8ae",
+  "original_sha256": "d3d8c3dd2c350fb21b4935f816e55b38911fef1f345a0afa344597ce8b032376",
+  "webp_sha256": "f46a8d9cba8a1247735c7b1d191c6d4f5a20f640a018a1108e09cc33551431d3",
+  "original_size": [
+   1254,
+   1254
+  ],
+  "webp_size": [
+   1024,
+   1024
+  ],
+  "submitted_sha256": "42f0dc273fa96cfff08f9924505de65b6b2161eda7d8afb43c6c20c12e5c4c07",
+  "submitted_same": true,
+  "regenerated": false
+ }
+}
