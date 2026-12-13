@@ -1,0 +1,215 @@
+{
+ "storage": {
+  "last": "무쇠감투",
+  "cards": {
+   "무쇠감투": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {},
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "soft_smile",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "3:2",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "mostly active",
+       "source_influence": "strong",
+       "separates_preference": "prefer separates"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "weather": true,
+       "time": true,
+       "event": true,
+       "light": true,
+       "spot": true,
+       "depth": true,
+       "ofam": true,
+       "item": true,
+       "ocolor": true,
+       "shade": true,
+       "expose": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "fantasy",
+      "place": "fx_observatory",
+      "weather": "night_snow",
+      "time": "night",
+      "event": "x_shake_dry",
+      "light": "low_warm",
+      "spot": "low_small",
+      "depth": "layered",
+      "ofam": "roleplay",
+      "item": "uniform_inspired",
+      "ocolor": "metallic",
+      "shade": "bronze_metal",
+      "expose": [
+       "deep V neckline",
+       "one-shoulder cut"
+      ],
+      "posture": "sit_chair",
+      "support": "none",
+      "frame": "environmental",
+      "body": "front",
+      "head": "turn_side",
+      "camera": "eye",
+      "preset": "bench_sit",
+      "ostyle": {
+       "pattern": "plain"
+      },
+      "temper": {
+       "base": "haughty",
+       "second": "earnest"
+      },
+      "reaction": {
+       "id": "haughty.any.2",
+       "sit": "ev.wonder",
+       "lead": "base",
+       "gap": false,
+       "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+       "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+       "expr": "smug"
+      },
+      "poseBy": "event",
+      "use": ""
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Iron Crown (무쇠감투) personified, steel / psychic type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: slender-limbed yet full-busted with rounded hips and a narrow waist — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a horizontal 3:2 (1536×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSETTING: a stylised stage, editorial or fantasy set, not bound to a real year — still one real adult woman in a believable space.\n\nSCENE (chosen):\nPlace: a night observatory under an open dome\nEVENT — the picture is about this instant, caught mid-way: she has just come in out of the rain and shaken herself like a puppy, a spray of droplets flying off her hair over her friends, who are ducking away.\nWeather / season: a snowy night — snow drifting through warm lamplight outside.\nTime of day: night — the scene lit by lamps, screens or windows, dark outside; lamps lit inside, the window dark with night.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a stylised uniform-inspired costume with crisp lapels and decorative epaulettes, no real insignia\nOutfit colours: burnished bronze metallic — her own colour choice for this outfit, not her species' colours.\nCut: deep V neckline and one-shoulder cut built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she tilts her head back and looks down her nose, one shoulder raised and turned aside, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera at her eye level; she is small in the lower part of the frame, the place rising above her; a second space shows beyond her through an opening — a door, an arch or a window; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: mostly active — an active mid-action moment compatible with the selected pose\nsource_influence: strong — her species is clearly recognizable through a few accessories and props in the scene, never through the outfit's colours, patterns or cut; no new armor or creature anatomy\nseparates_preference: prefer separates — prefer separate top and bottom unless outfit is explicitly specified\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+ "plan": {
+  "cut": 7,
+  "treeV": 2,
+  "era": "fantasy",
+  "place": "fx_observatory",
+  "ofam": "roleplay",
+  "item": "uniform_inspired",
+  "garments": [
+   "uniform"
+  ],
+  "ocolor": "metallic",
+  "weather": "night_snow",
+  "time": "night",
+  "moment": "",
+  "light": "low_warm",
+  "spot": "low_small",
+  "depth": "layered",
+  "view": "",
+  "posture": "sit_chair",
+  "support": "none",
+  "frame": "environmental",
+  "body": "front",
+  "head": "turn_side",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "preset": "bench_sit",
+  "turn": "",
+  "ostyle": {
+   "pattern": "plain"
+  },
+  "poseBy": "event",
+  "expr": "soft_smile",
+  "aspect": "3:2",
+  "event": "x_shake_dry",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active",
+   "source_influence": "strong",
+   "separates_preference": "prefer separates"
+  },
+  "expose": [
+   "deep V neckline",
+   "one-shoulder cut"
+  ],
+  "lead": "light",
+  "shade": "bronze_metal",
+  "temper": {
+   "base": "haughty",
+   "second": "earnest"
+  },
+  "reaction": {
+   "id": "haughty.any.2",
+   "sit": "ev.wonder",
+   "lead": "base",
+   "gap": false,
+   "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+   "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+   "expr": "smug"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "tool": "built-in image_gen",
+  "reference": "무쇠감투_light_anime_25d_gloss_r2_f.webp",
+  "reference_sha256": "97200786f67fa9fedd9b9e448b77c9ab9e8c3650b5b6d9bafacd5ac5cf029234",
+  "original_sha256": "f4cf0687eaa3df5c3c383bdba3d0d7539db7810e0448e7a128cbf070ebbb8daa",
+  "output_sha256": "c7438c114d4912a30e3e3492ef54d4d36ae3bcaca25eb64987c90264c78e8c43",
+  "submitted_sha256": "7785d658bb32d19902c3f2eb748a3ac89641605b538895f6835ced9f50ec0df5",
+  "submitted_same": true,
+  "design": "planner",
+  "free_prompt": null
+ }
+}
