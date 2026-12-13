@@ -1,0 +1,457 @@
+{
+  "reviewer": "GPT visual review",
+  "selected_candidate": 1,
+  "face_reason": "원작의 각진 암석 면·날카로운 눈 단서를 각진 윤곽과 가는 눈매로 해석. 선택한 실제 이미지의 얼굴을 후속 정본으로 유지.",
+  "compared_characters": [
+    "복숭악동",
+    "뮤",
+    "뮤츠"
+  ],
+  "face_comparison": "복숭악동은 긴 물결 머리와 길게 내려오는 눈매, 뮤는 둥근 볼과 짧은 파스텔 보브, 뮤츠는 가는 얼굴과 긴 직모. 무쇠암석은 넓고 각진 윤곽·비대칭 짧은 층과 선명한 은회색 눈으로 구별된다.",
+  "look_check": "publish/img/무쇠암석_anime_25d_gloss_r2_f_casual1.webp — 가까운 컷 0장(점수 245 미만)\n     272  뿔카노_anime_25d_gloss_f_casual10.webp\n     276  레어코일_anime_25d_gloss_f_casual4.webp\n     282  폭슬라이_glossy_promo_f_casual3.webp\npublish/img/무쇠암석_anime_25d_gloss_r2_f_casual10.webp — 가까운 컷 1장(점수 245 미만)\n     225  모래두지_anime_25d_f_casual4.webp\n     252  쏘콘_anime_25d_gloss_f_casual8.webp\n     254  암나이트_anime_25d_gloss_f_casual10.webp\npublish/img/무쇠암석_anime_25d_gloss_r2_f_casual11.webp — 가까운 컷 0장(점수 245 미만)\n     287  파이어_anime_25d_gloss_f_casual10.webp\n     289  썬더_anime_25d_gloss_r2_f_casual2.webp\n     299  누오_anime_25d_gloss_f_casual7.webp\npublish/img/무쇠암석_anime_25d_gloss_r2_f_casual2.webp — 가까운 컷 0장(점수 245 미만)\n     297  망키_anime_25d_gloss_r2_f_casual7.webp\n     298  성원숭_glossy_promo_f_casual3.webp\n     301  꼬렛_anime_25d_gloss_r2_f_casual3.webp\npublish/img/무쇠암석_anime_25d_gloss_r2_f_casual3.webp — 가까운 컷 0장(점수 245 미만)\n     268  이상해꽃_anime_25d_gloss_r2_f_casual1.webp\n     274  탕구리_anime_25d_gloss_r2_f_casual11.webp\n     277  니드리노_anime_25d_gloss_r2_f_casual9.webp\npublish/img/무쇠암석_anime_25d_gloss_r2_f_casual4.webp — 가까운 컷 0장(점수 245 미만)\n     263  캥카_anime_25d_gloss_r2_f_casual3.webp\n     269  발챙이_anime_25d_gloss_r2_f_casual7.webp\n     278  셀러_anime_25d_gloss_r2_f_casual7.webp\npublish/img/무쇠암석_anime_25d_gloss_r2_f_casual5.webp — 가까운 컷 0장(점수 245 미만)\n     275  단데기_anime_25d_gloss_r2_f_casual10.webp\n     279  다탱구_anime_25d_gloss_f_casual5.webp\n     286  분이벌레_glossy_promo_f_casual2.webp\npublish/img/무쇠암석_anime_25d_gloss_r2_f_casual6.webp — 가까운 컷 0장(점수 245 미만)\n     297  또도가스_anime_25d_gloss_r2_f_casual8.webp\n     305  밀탱크_anime_25d_gloss_f_casual4.webp\n     313  도토링_anime_25d_gloss_f_casual6.webp\npublish/img/무쇠암석_anime_25d_gloss_r2_f_casual7.webp — 가까운 컷 0장(점수 245 미만)\n     267  식스테일_anime_25d_gloss_r2_f_casual90.webp\n     269  나시_anime_25d_gloss_f_casual8.webp\n     272  깜지곰_anime_25d_gloss_f_casual3.webp\npublish/img/무쇠암석_anime_25d_gloss_r2_f_casual8.webp — 가까운 컷 0장(점수 245 미만)\n     267  폭타_anime_25d_gloss_f_casual90.webp\n     275  이상해풀_anime_25d_gloss_f_casual2.webp\n     287  아리아도스_anime_25d_gloss_f_casual5.webp\npublish/img/무쇠암석_anime_25d_gloss_r2_f_casual9.webp — 가까운 컷 0장(점수 245 미만)\n     283  딜리버드_anime_25d_gloss_f_casual90.webp\n     287  뚜벅쵸_anime_gloss_f_casual3.webp\n     293  입치트_anime_25d_gloss_f_casual9.webp\npublish/img/무쇠암석_anime_25d_gloss_r2_f_casual90.webp — 가까운 컷 1장(점수 245 미만)\n     243  디그다_anime_25d_gloss_r2_f_casual90.webp\n     265  파라스_anime_25d_gloss_f_casual8.webp\n     273  파이리_anime_25d_gloss_r2_f_casual2.webp\n통과 — 거의 같은 일상컷 없음\n",
+  "items": [
+    {
+      "slot": "light",
+      "image_sha256": "bb15ee81a476f2ae1465c8d0bd4de8d1064a66bc2ceb33c2c4c9e8be28c4ea16",
+      "accepted": true,
+      "observations": "갈색 비대칭 중단발과 마젠타 끝머리, 은회색 눈·가늘고 각진 눈매. 갈색 얇은 장갑과 대칭 부유 유닛, 배·허벅지가 드러난다.",
+      "identity": {
+        "match": true,
+        "evidence": "같은 은회색 눈과 각진 가는 눈매, 갈색 비대칭 머리·마젠타 끝머리, 동일한 피부와 얼굴 비율 유지"
+      },
+      "style_25d": {
+        "判定": "2.5D",
+        "근거": "코·입술·턱·볼에 부드러운 입체 음영, 옷의 재료 반사와 직물 결, 피부의 부드러운 광택"
+      },
+      "exposure": {
+        "判定": "match",
+        "근거": "갈색 비대칭 중단발과 마젠타 끝머리, 은회색 눈·가늘고 각진 눈매. 갈색 얇은 장갑과 대칭 부유 유닛, 배·허벅지가 드러난다. 의상에 설정된 어깨·목선·허리 또는 다리가 보이며 임의 덮개 추가로 가리지 않음."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "서 있는 두 다리·두 팔, 펼친 장갑손과 내린 장갑손이 각 어깨에 연결. 펼친 손의 다섯 손가락을 확인했고 내린 손 일부는 겹쳐진다.",
+        "overlay_checked": false,
+        "note": "원본 크기 시각 검수; 가려진 손가락은 수를 단정하지 않음"
+      },
+      "notes": [],
+      "diversity_comparison": {
+        "evidence": "갈색 비대칭 중단발과 마젠타 끝머리, 은회색 눈·가늘고 각진 눈매. 갈색 얇은 장갑과 대칭 부유 유닛, 배·허벅지가 드러난다.",
+        "within_pack": "박물관 컵·강변 무릎·해변 보석·시장 선반·네일숍 등 뒤 끈·미니골프·주방 코스튬·부양 수영복·대회 코스프레·캠퍼스 웅크림·축제 바위·석재 작업으로 활동과 실루엣이 구별됨",
+        "machine_gate": "casual-look check passed"
+      }
+    },
+    {
+      "slot": "casual1",
+      "image_sha256": "bee32d96f21d443c804b1bf51eedeae872e9f0c2d9fa70d6be364b23d15ddc09",
+      "accepted": true,
+      "observations": "박물관 조각상을 배경으로 차가운 컵을 뺨에 댄 얼굴 중심 컷. 데님 모자·파란 레이스 목선, 볼의 물방울이 보인다.",
+      "identity": {
+        "match": true,
+        "evidence": "같은 은회색 눈과 각진 가는 눈매, 갈색 비대칭 머리·마젠타 끝머리, 동일한 피부와 얼굴 비율 유지"
+      },
+      "style_25d": {
+        "判定": "2.5D",
+        "근거": "코·입술·턱·볼에 부드러운 입체 음영, 옷의 재료 반사와 직물 결, 피부의 부드러운 광택"
+      },
+      "exposure": {
+        "判定": "match",
+        "근거": "박물관 조각상을 배경으로 차가운 컵을 뺨에 댄 얼굴 중심 컷. 데님 모자·파란 레이스 목선, 볼의 물방울이 보인다. 의상에 설정된 어깨·목선·허리 또는 다리가 보이며 임의 덮개 추가로 가리지 않음."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": "2; cropped/occluded portions not inferred",
+        "hands": "컵을 잡은 손은 손목·팔꿈치를 거쳐 어깨에 연결. 컵 뒤 엄지는 가려지고 네 손가락이 컵을 감싼다. 반대쪽 위팔이 어깨에서 아래 프레임으로 이어진다. 다리는 크롭 밖.",
+        "overlay_checked": false,
+        "note": "원본 크기 시각 검수; 가려진 손가락은 수를 단정하지 않음"
+      },
+      "notes": [
+        "계획은 얼굴 클로즈업, 실제는 가슴 위까지 포함. 규칙상 기록만 남김."
+      ],
+      "diversity_comparison": {
+        "evidence": "박물관 조각상을 배경으로 차가운 컵을 뺨에 댄 얼굴 중심 컷. 데님 모자·파란 레이스 목선, 볼의 물방울이 보인다.",
+        "within_pack": "박물관 컵·강변 무릎·해변 보석·시장 선반·네일숍 등 뒤 끈·미니골프·주방 코스튬·부양 수영복·대회 코스프레·캠퍼스 웅크림·축제 바위·석재 작업으로 활동과 실루엣이 구별됨",
+        "machine_gate": "casual-look check passed"
+      }
+    },
+    {
+      "slot": "casual2",
+      "image_sha256": "9f9dcfdab6cd6369be68133232fced0de7f0de85099556352268fe2caafcd380",
+      "accepted": true,
+      "observations": "노을 강변·자전거·물병, 카멜 나팔바지와 버건디 조끼. 한쪽 무릎을 땅에 대고 다른 무릎을 세웠다.",
+      "identity": {
+        "match": true,
+        "evidence": "같은 은회색 눈과 각진 가는 눈매, 갈색 비대칭 머리·마젠타 끝머리, 동일한 피부와 얼굴 비율 유지"
+      },
+      "style_25d": {
+        "判定": "2.5D",
+        "근거": "코·입술·턱·볼에 부드러운 입체 음영, 옷의 재료 반사와 직물 결, 피부의 부드러운 광택"
+      },
+      "exposure": {
+        "判定": "match",
+        "근거": "노을 강변·자전거·물병, 카멜 나팔바지와 버건디 조끼. 한쪽 무릎을 땅에 대고 다른 무릎을 세웠다. 의상에 설정된 어깨·목선·허리 또는 다리가 보이며 임의 덮개 추가로 가리지 않음."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "오른손은 병을 잡고 엄지가 뒤로 일부 가려짐. 왼손 다섯 손가락이 바닥에 펼쳐진다. 팔 둘·무릎 둘·플랫폼 신발의 자연스러운 연결.",
+        "overlay_checked": false,
+        "note": "원본 크기 시각 검수; 가려진 손가락은 수를 단정하지 않음"
+      },
+      "notes": [],
+      "diversity_comparison": {
+        "evidence": "노을 강변·자전거·물병, 카멜 나팔바지와 버건디 조끼. 한쪽 무릎을 땅에 대고 다른 무릎을 세웠다.",
+        "within_pack": "박물관 컵·강변 무릎·해변 보석·시장 선반·네일숍 등 뒤 끈·미니골프·주방 코스튬·부양 수영복·대회 코스프레·캠퍼스 웅크림·축제 바위·석재 작업으로 활동과 실루엣이 구별됨",
+        "machine_gate": "casual-look check passed"
+      }
+    },
+    {
+      "slot": "casual3",
+      "image_sha256": "6fe9ac81c778031f77ec58417dbe2aa49f0ed33b1a5204da2e74978fb2838043",
+      "accepted": true,
+      "observations": "안개 낀 서핑 해변의 모래 위에서 쪼그려 보석을 집는 순간. 머스터드·러스트·크림 보디수트와 열린 로브.",
+      "identity": {
+        "match": true,
+        "evidence": "같은 은회색 눈과 각진 가는 눈매, 갈색 비대칭 머리·마젠타 끝머리, 동일한 피부와 얼굴 비율 유지"
+      },
+      "style_25d": {
+        "判定": "2.5D",
+        "근거": "코·입술·턱·볼에 부드러운 입체 음영, 옷의 재료 반사와 직물 결, 피부의 부드러운 광택"
+      },
+      "exposure": {
+        "判定": "match",
+        "근거": "안개 낀 서핑 해변의 모래 위에서 쪼그려 보석을 집는 순간. 머스터드·러스트·크림 보디수트와 열린 로브. 의상에 설정된 어깨·목선·허리 또는 다리가 보이며 임의 덮개 추가로 가리지 않음."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "오른팔은 보석 쪽으로 내려가 손가락 일부가 보석에 가려지고, 왼손은 왼 무릎 위에 다섯 손가락이 놓임. 두 다리와 샌들 발의 연결 확인.",
+        "overlay_checked": false,
+        "note": "원본 크기 시각 검수; 가려진 손가락은 수를 단정하지 않음"
+      },
+      "notes": [],
+      "diversity_comparison": {
+        "evidence": "안개 낀 서핑 해변의 모래 위에서 쪼그려 보석을 집는 순간. 머스터드·러스트·크림 보디수트와 열린 로브.",
+        "within_pack": "박물관 컵·강변 무릎·해변 보석·시장 선반·네일숍 등 뒤 끈·미니골프·주방 코스튬·부양 수영복·대회 코스프레·캠퍼스 웅크림·축제 바위·석재 작업으로 활동과 실루엣이 구별됨",
+        "machine_gate": "casual-look check passed"
+      }
+    },
+    {
+      "slot": "casual4",
+      "image_sha256": "287653e7e5913107396b05ed867e23c6500a4b0bb928db126aae35db70d20658",
+      "accepted": true,
+      "observations": "밤 열매 시장에서 높은 바구니에 손을 뻗고 돌아보는 모습. 알로하 셔츠·비키니 상의·데님 쇼츠·비눗방울.",
+      "identity": {
+        "match": true,
+        "evidence": "같은 은회색 눈과 각진 가는 눈매, 갈색 비대칭 머리·마젠타 끝머리, 동일한 피부와 얼굴 비율 유지"
+      },
+      "style_25d": {
+        "判定": "2.5D",
+        "근거": "코·입술·턱·볼에 부드러운 입체 음영, 옷의 재료 반사와 직물 결, 피부의 부드러운 광택"
+      },
+      "exposure": {
+        "判定": "match",
+        "근거": "밤 열매 시장에서 높은 바구니에 손을 뻗고 돌아보는 모습. 알로하 셔츠·비키니 상의·데님 쇼츠·비눗방울. 의상에 설정된 어깨·목선·허리 또는 다리가 보이며 임의 덮개 추가로 가리지 않음."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": "2; cropped/occluded portions not inferred",
+        "hands": "한 팔은 선반까지, 다른 팔은 옆으로 내려가 각 어깨에 연결. 위 손의 엄지는 바구니에 가려지며 내린 손도 겹친 부분이 있다. 다리는 허벅지 아래 크롭 밖.",
+        "overlay_checked": false,
+        "note": "원본 크기 시각 검수; 가려진 손가락은 수를 단정하지 않음"
+      },
+      "notes": [
+        "계획의 옆모습보다 앞 3/4로 회전. 활동인 선반 손 뻗기는 보인다. 장신구·주변 바위 효과는 상대적으로 큼; 재생성하지 않음."
+      ],
+      "diversity_comparison": {
+        "evidence": "밤 열매 시장에서 높은 바구니에 손을 뻗고 돌아보는 모습. 알로하 셔츠·비키니 상의·데님 쇼츠·비눗방울.",
+        "within_pack": "박물관 컵·강변 무릎·해변 보석·시장 선반·네일숍 등 뒤 끈·미니골프·주방 코스튬·부양 수영복·대회 코스프레·캠퍼스 웅크림·축제 바위·석재 작업으로 활동과 실루엣이 구별됨",
+        "machine_gate": "casual-look check passed"
+      }
+    },
+    {
+      "slot": "casual5",
+      "image_sha256": "2509f22290f7f72d3d535b9dc46b5b86e2247210497fdb3674d3c5b5c3aad2ef",
+      "accepted": true,
+      "observations": "네일숍 전체가 읽히는 가로 컷. 메이드 의상 앞치마의 끈을 등 뒤에서 다시 묶는 동작.",
+      "identity": {
+        "match": true,
+        "evidence": "같은 은회색 눈과 각진 가는 눈매, 갈색 비대칭 머리·마젠타 끝머리, 동일한 피부와 얼굴 비율 유지"
+      },
+      "style_25d": {
+        "判定": "2.5D",
+        "근거": "코·입술·턱·볼에 부드러운 입체 음영, 옷의 재료 반사와 직물 결, 피부의 부드러운 광택"
+      },
+      "exposure": {
+        "判定": "match",
+        "근거": "네일숍 전체가 읽히는 가로 컷. 메이드 의상 앞치마의 끈을 등 뒤에서 다시 묶는 동작. 의상에 설정된 어깨·목선·허리 또는 다리가 보이며 임의 덮개 추가로 가리지 않음."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "양팔이 어깨에서 팔꿈치·손목으로 이어져 뒤쪽 허리에서 끈을 잡는다. 손가락 일부는 끈과 서로 겹쳐 가려짐. 두 다리와 두 구두가 몸에 이어짐.",
+        "overlay_checked": false,
+        "note": "원본 크기 시각 검수; 가려진 손가락은 수를 단정하지 않음"
+      },
+      "notes": [
+        "환경 컷이지만 인물 비중이 약 절반 높이로 계획보다 큼; 자세·프레이밍 차이는 기록만. 배경 사람은 주인공보다 작고 초점이 흐림."
+      ],
+      "diversity_comparison": {
+        "evidence": "네일숍 전체가 읽히는 가로 컷. 메이드 의상 앞치마의 끈을 등 뒤에서 다시 묶는 동작.",
+        "within_pack": "박물관 컵·강변 무릎·해변 보석·시장 선반·네일숍 등 뒤 끈·미니골프·주방 코스튬·부양 수영복·대회 코스프레·캠퍼스 웅크림·축제 바위·석재 작업으로 활동과 실루엣이 구별됨",
+        "machine_gate": "casual-look check passed"
+      }
+    },
+    {
+      "slot": "casual6",
+      "image_sha256": "677d098606007cf565b3e10bebcbc05e6dcb9bff45198f24373d8dfc9ae9b343",
+      "accepted": true,
+      "observations": "따뜻한 램프의 실내 미니골프, 바위 터널을 통과한 공과 퍼터. 연녹색 접힌 상의·아이보리 꽃잎 쇼츠.",
+      "identity": {
+        "match": true,
+        "evidence": "같은 은회색 눈과 각진 가는 눈매, 갈색 비대칭 머리·마젠타 끝머리, 동일한 피부와 얼굴 비율 유지"
+      },
+      "style_25d": {
+        "判定": "2.5D",
+        "근거": "코·입술·턱·볼에 부드러운 입체 음영, 옷의 재료 반사와 직물 결, 피부의 부드러운 광택"
+      },
+      "exposure": {
+        "判定": "match",
+        "근거": "따뜻한 램프의 실내 미니골프, 바위 터널을 통과한 공과 퍼터. 연녹색 접힌 상의·아이보리 꽃잎 쇼츠. 의상에 설정된 어깨·목선·허리 또는 다리가 보이며 임의 덮개 추가로 가리지 않음."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "오른손은 퍼터를 잡아 손가락 일부가 손잡이에 가림. 왼손은 펴진 다섯 손가락. 양팔의 어깨 연결과 두 다리 자연스러운 교차 확인.",
+        "overlay_checked": false,
+        "note": "원본 크기 시각 검수; 가려진 손가락은 수를 단정하지 않음"
+      },
+      "notes": [
+        "공을 보라는 자유 설계와 달리 관객을 보며 팔을 펼침. 공·퍼터·터널로 골프 활동은 명확해 기록만."
+      ],
+      "diversity_comparison": {
+        "evidence": "따뜻한 램프의 실내 미니골프, 바위 터널을 통과한 공과 퍼터. 연녹색 접힌 상의·아이보리 꽃잎 쇼츠.",
+        "within_pack": "박물관 컵·강변 무릎·해변 보석·시장 선반·네일숍 등 뒤 끈·미니골프·주방 코스튬·부양 수영복·대회 코스프레·캠퍼스 웅크림·축제 바위·석재 작업으로 활동과 실루엣이 구별됨",
+        "machine_gate": "casual-look check passed"
+      }
+    },
+    {
+      "slot": "casual7",
+      "image_sha256": "3b6cca1a424f081bcf0c63a53b99d361df95e468af9931f200557c0b0260d612",
+      "accepted": true,
+      "observations": "주방 황혼, 뿔 머리장식·갈색 코르셋과 짧은 스커트의 포켓몬 코스튬. 장갑은 갑옷 판 대신 부드러운 의상 소재다.",
+      "identity": {
+        "match": true,
+        "evidence": "같은 은회색 눈과 각진 가는 눈매, 갈색 비대칭 머리·마젠타 끝머리, 동일한 피부와 얼굴 비율 유지"
+      },
+      "style_25d": {
+        "判定": "2.5D",
+        "근거": "코·입술·턱·볼에 부드러운 입체 음영, 옷의 재료 반사와 직물 결, 피부의 부드러운 광택"
+      },
+      "exposure": {
+        "判定": "match",
+        "근거": "주방 황혼, 뿔 머리장식·갈색 코르셋과 짧은 스커트의 포켓몬 코스튬. 장갑은 갑옷 판 대신 부드러운 의상 소재다. 의상에 설정된 어깨·목선·허리 또는 다리가 보이며 임의 덮개 추가로 가리지 않음."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "몸 옆으로 내린 장갑손 둘의 다섯 손가락과 두 팔 연결. 양다리·발목·두 신발이 자연스럽다.",
+        "overlay_checked": false,
+        "note": "원본 크기 시각 검수; 가려진 손가락은 수를 단정하지 않음"
+      },
+      "notes": [],
+      "diversity_comparison": {
+        "evidence": "주방 황혼, 뿔 머리장식·갈색 코르셋과 짧은 스커트의 포켓몬 코스튬. 장갑은 갑옷 판 대신 부드러운 의상 소재다.",
+        "within_pack": "박물관 컵·강변 무릎·해변 보석·시장 선반·네일숍 등 뒤 끈·미니골프·주방 코스튬·부양 수영복·대회 코스프레·캠퍼스 웅크림·축제 바위·석재 작업으로 활동과 실루엣이 구별됨",
+        "machine_gate": "casual-look check passed"
+      }
+    },
+    {
+      "slot": "casual8",
+      "image_sha256": "b132236ac7a0076817a3cfc12354ff90ce865ca7ff5342c81db0707d8abbefae",
+      "accepted": true,
+      "observations": "떠 있는 섬과 구름, 네이비 컷아웃 수영복·흰 모자·열린 셔츠, 발 아래 빛으로 부양하는 장면.",
+      "identity": {
+        "match": true,
+        "evidence": "같은 은회색 눈과 각진 가는 눈매, 갈색 비대칭 머리·마젠타 끝머리, 동일한 피부와 얼굴 비율 유지"
+      },
+      "style_25d": {
+        "判定": "2.5D",
+        "근거": "코·입술·턱·볼에 부드러운 입체 음영, 옷의 재료 반사와 직물 결, 피부의 부드러운 광택"
+      },
+      "exposure": {
+        "判定": "match",
+        "근거": "떠 있는 섬과 구름, 네이비 컷아웃 수영복·흰 모자·열린 셔츠, 발 아래 빛으로 부양하는 장면. 의상에 설정된 어깨·목선·허리 또는 다리가 보이며 임의 덮개 추가로 가리지 않음."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": "2; cropped/occluded portions not inferred",
+        "hands": "양팔이 몸 양옆에서 각 어깨에 연결되고 두 손의 굽힌 손가락 일부가 겹친다. 다리는 붙여 자연스럽게 내려가며 무릎 아래 크롭 밖.",
+        "overlay_checked": false,
+        "note": "원본 크기 시각 검수; 가려진 손가락은 수를 단정하지 않음"
+      },
+      "notes": [],
+      "diversity_comparison": {
+        "evidence": "떠 있는 섬과 구름, 네이비 컷아웃 수영복·흰 모자·열린 셔츠, 발 아래 빛으로 부양하는 장면.",
+        "within_pack": "박물관 컵·강변 무릎·해변 보석·시장 선반·네일숍 등 뒤 끈·미니골프·주방 코스튬·부양 수영복·대회 코스프레·캠퍼스 웅크림·축제 바위·석재 작업으로 활동과 실루엣이 구별됨",
+        "machine_gate": "casual-look check passed"
+      }
+    },
+    {
+      "slot": "casual9",
+      "image_sha256": "28816788b9f44568978a5cc9d46aae580beea6780abc3e1f538014c2aed21dd2",
+      "accepted": true,
+      "observations": "조명 있는 대회 무대, 말라니 모티프의 파랑·흰색 새틴 홀터와 상어 장식. 한 손은 머리카락을 넘기고 다른 손은 탁자 위.",
+      "identity": {
+        "match": true,
+        "evidence": "같은 은회색 눈과 각진 가는 눈매, 갈색 비대칭 머리·마젠타 끝머리, 동일한 피부와 얼굴 비율 유지"
+      },
+      "style_25d": {
+        "判定": "2.5D",
+        "근거": "코·입술·턱·볼에 부드러운 입체 음영, 옷의 재료 반사와 직물 결, 피부의 부드러운 광택"
+      },
+      "exposure": {
+        "判定": "match",
+        "근거": "조명 있는 대회 무대, 말라니 모티프의 파랑·흰색 새틴 홀터와 상어 장식. 한 손은 머리카락을 넘기고 다른 손은 탁자 위. 의상에 설정된 어깨·목선·허리 또는 다리가 보이며 임의 덮개 추가로 가리지 않음."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": "2; cropped/occluded portions not inferred",
+        "hands": "머리 넘기는 오른팔과 탁자 짚는 왼팔이 각 어깨에 연결. 머리 쪽 손가락 일부는 머리에 가려짐, 탁자 쪽 손은 엄지와 네 손가락을 확인. 다리는 크롭 밖.",
+        "overlay_checked": false,
+        "note": "원본 크기 시각 검수; 가려진 손가락은 수를 단정하지 않음"
+      },
+      "notes": [
+        "계획의 뒤 3/4보다 앞 3/4. 홀터 드레스·상징 장식·내려간 한쪽 목선·머리 넘기는 동작은 있음. 재생성하지 않음."
+      ],
+      "diversity_comparison": {
+        "evidence": "조명 있는 대회 무대, 말라니 모티프의 파랑·흰색 새틴 홀터와 상어 장식. 한 손은 머리카락을 넘기고 다른 손은 탁자 위.",
+        "within_pack": "박물관 컵·강변 무릎·해변 보석·시장 선반·네일숍 등 뒤 끈·미니골프·주방 코스튬·부양 수영복·대회 코스프레·캠퍼스 웅크림·축제 바위·석재 작업으로 활동과 실루엣이 구별됨",
+        "machine_gate": "casual-look check passed"
+      }
+    },
+    {
+      "slot": "casual10",
+      "image_sha256": "66817d307cba8a177f3502d6cbc2c54cd22c3873e0f98241d2308b8b5c865144",
+      "accepted": true,
+      "observations": "라일락 새벽 하늘과 캠퍼스 건물·잔디가 넓게 보이며 웃으며 웅크린다. 접힌 라일락 상의·아이보리 큐롯.",
+      "identity": {
+        "match": true,
+        "evidence": "같은 은회색 눈과 각진 가는 눈매, 갈색 비대칭 머리·마젠타 끝머리, 동일한 피부와 얼굴 비율 유지"
+      },
+      "style_25d": {
+        "判定": "2.5D",
+        "근거": "코·입술·턱·볼에 부드러운 입체 음영, 옷의 재료 반사와 직물 결, 피부의 부드러운 광택"
+      },
+      "exposure": {
+        "判定": "match",
+        "근거": "라일락 새벽 하늘과 캠퍼스 건물·잔디가 넓게 보이며 웃으며 웅크린다. 접힌 라일락 상의·아이보리 큐롯. 의상에 설정된 어깨·목선·허리 또는 다리가 보이며 임의 덮개 추가로 가리지 않음."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "한 팔은 무릎 사이 아래로 내려가 땅을 짚고, 다른 손은 무릎에 놓인다. 손가락 일부가 겹치지만 떠 있는 손은 없고 두 다리·샌들이 이어짐.",
+        "overlay_checked": false,
+        "note": "원본 크기 시각 검수; 가려진 손가락은 수를 단정하지 않음"
+      },
+      "notes": [],
+      "diversity_comparison": {
+        "evidence": "라일락 새벽 하늘과 캠퍼스 건물·잔디가 넓게 보이며 웃으며 웅크린다. 접힌 라일락 상의·아이보리 큐롯.",
+        "within_pack": "박물관 컵·강변 무릎·해변 보석·시장 선반·네일숍 등 뒤 끈·미니골프·주방 코스튬·부양 수영복·대회 코스프레·캠퍼스 웅크림·축제 바위·석재 작업으로 활동과 실루엣이 구별됨",
+        "machine_gate": "casual-look check passed"
+      }
+    },
+    {
+      "slot": "casual11",
+      "image_sha256": "8efb726cbf6dea099855364652899991e2ae291c25188afd911310732363a3b8",
+      "accepted": true,
+      "observations": "축제 수레 옆에서 부츠로 둥근 바위를 막고 종을 흔들며 반대 손으로 정지 신호. 코발트 스카프형 의상과 펼쳐지는 꽃잎 패널.",
+      "identity": {
+        "match": true,
+        "evidence": "같은 은회색 눈과 각진 가는 눈매, 갈색 비대칭 머리·마젠타 끝머리, 동일한 피부와 얼굴 비율 유지"
+      },
+      "style_25d": {
+        "判定": "2.5D",
+        "근거": "코·입술·턱·볼에 부드러운 입체 음영, 옷의 재료 반사와 직물 결, 피부의 부드러운 광택"
+      },
+      "exposure": {
+        "判定": "match",
+        "근거": "축제 수레 옆에서 부츠로 둥근 바위를 막고 종을 흔들며 반대 손으로 정지 신호. 코발트 스카프형 의상과 펼쳐지는 꽃잎 패널. 의상에 설정된 어깨·목선·허리 또는 다리가 보이며 임의 덮개 추가로 가리지 않음."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": "2; cropped/occluded portions not inferred",
+        "hands": "종을 쥔 손은 손잡이에 일부 가려짐. 정지 신호 손은 엄지와 네 손가락이 분리되어 보인다. 팔 둘과 한쪽 들어 올린 다리가 골반에서 연결; 다른 다리는 아래 크롭 밖.",
+        "overlay_checked": false,
+        "note": "원본 크기 시각 검수; 가려진 손가락은 수를 단정하지 않음"
+      },
+      "notes": [],
+      "diversity_comparison": {
+        "evidence": "축제 수레 옆에서 부츠로 둥근 바위를 막고 종을 흔들며 반대 손으로 정지 신호. 코발트 스카프형 의상과 펼쳐지는 꽃잎 패널.",
+        "within_pack": "박물관 컵·강변 무릎·해변 보석·시장 선반·네일숍 등 뒤 끈·미니골프·주방 코스튬·부양 수영복·대회 코스프레·캠퍼스 웅크림·축제 바위·석재 작업으로 활동과 실루엣이 구별됨",
+        "machine_gate": "casual-look check passed"
+      }
+    },
+    {
+      "slot": "casual90",
+      "image_sha256": "7aefc571f8e40b248e5d9e7912552b3497f2d48a15448b3655848332b185390b",
+      "accepted": true,
+      "observations": "석재 야적장에 한쪽 무릎을 꿇고 돌에 정을 대는 석공. 가죽 앞치마·탱크톱·쇼츠·작업장갑·부츠·돌가루.",
+      "identity": {
+        "match": true,
+        "evidence": "같은 은회색 눈과 각진 가는 눈매, 갈색 비대칭 머리·마젠타 끝머리, 동일한 피부와 얼굴 비율 유지"
+      },
+      "style_25d": {
+        "判定": "2.5D",
+        "근거": "코·입술·턱·볼에 부드러운 입체 음영, 옷의 재료 반사와 직물 결, 피부의 부드러운 광택"
+      },
+      "exposure": {
+        "判定": "match",
+        "근거": "석재 야적장에 한쪽 무릎을 꿇고 돌에 정을 대는 석공. 가죽 앞치마·탱크톱·쇼츠·작업장갑·부츠·돌가루. 의상에 설정된 어깨·목선·허리 또는 다리가 보이며 임의 덮개 추가로 가리지 않음."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "오른손은 정을 잡고 엄지 일부가 겹침, 왼손은 땅을 짚은 다섯 장갑손가락. 양팔·두 무릎·부츠의 정상 연결 확인.",
+        "overlay_checked": false,
+        "note": "원본 크기 시각 검수; 가려진 손가락은 수를 단정하지 않음"
+      },
+      "notes": [
+        "정을 돌에 댔으나 두드리는 동작보다 멈춘 작업 순간으로 보임. 원본 보존."
+      ],
+      "diversity_comparison": {
+        "evidence": "석재 야적장에 한쪽 무릎을 꿇고 돌에 정을 대는 석공. 가죽 앞치마·탱크톱·쇼츠·작업장갑·부츠·돌가루.",
+        "within_pack": "박물관 컵·강변 무릎·해변 보석·시장 선반·네일숍 등 뒤 끈·미니골프·주방 코스튬·부양 수영복·대회 코스프레·캠퍼스 웅크림·축제 바위·석재 작업으로 활동과 실루엣이 구별됨",
+        "machine_gate": "casual-look check passed"
+      }
+    }
+  ],
+  "skipped": [],
+  "regenerations": []
+}
