@@ -244,6 +244,26 @@
     "reference_sha256": "c0f7e40a0bea75937cf85a348f06b7067218f5368fd02259f61034f654d530a2",
     "submitted_sha256": "211ed44b4e0ad95aabdf8b91a8e247a8eaf93023a4b217e98a70ec85614c1d73",
     "submitted_same": true,
-    "attempts": 1
+    "attempts": 1,
+    "cosplay": {
+      "game": "cowboy_bebop",
+      "character": "Julia",
+      "cut": "bunny",
+      "round": 1,
+      "outfit": {
+        "key": "gc_bunny__sweetheart_bunny",
+        "design": "cosplay.bunny.sweetheart_bunny",
+        "ko": "스위트하트 바니",
+        "en": "a strapless sweetheart-neck bunny leotard with a high-cut leg, sheer tights, cuffs, bow-tie collar and rabbit-ear headband",
+        "features": [
+          "act_stage",
+          "allure",
+          "cleavage",
+          "legwear"
+        ],
+        "kind": "dedicated"
+      },
+      "source": "anime"
+    }
   }
 }
