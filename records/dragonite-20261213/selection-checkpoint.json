@@ -1,0 +1,106 @@
+{
+  "card": "망나뇽",
+  "english": "Dragonite",
+  "style": "anime_25d_gloss_r2",
+  "status": "selected_casual_planning",
+  "selected": 2,
+  "candidates": [
+    {
+      "number": 1,
+      "design": "ours1",
+      "source_path": "/workspace/scratch/5c7ec2c25f2d/generated_images/exec-fc4f1f5d-9560-4c08-9310-99760db6fe51.png",
+      "source_sha256": "87db02adcba2b20c1908699d35060b706b6d432776fb979c49df36a9dccb0594",
+      "file": "candidate-1.webp",
+      "sha256": "9198733bd15d5d319544a18182193f18eb5832c52c681a36a40d82c8f14c6ef6",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt": "light-prompt.txt",
+      "submitted_sha256": "6b6cc2cc52110db16bb4755e3a192852a73711d27d5b8895f05a065512c399b8",
+      "submitted_same": true
+    },
+    {
+      "number": 2,
+      "design": "ours1",
+      "source_path": "/workspace/scratch/5c7ec2c25f2d/generated_images/exec-6f22bfc0-8b5a-4c50-a03c-8a626c246098.png",
+      "source_sha256": "7c1351e8b0cdc7fbc04e8adb1da9310ffd6fa9a1e16f8ec7b75da96ede117b96",
+      "file": "candidate-2.webp",
+      "sha256": "44e766f0ee307e24ec181d89a1e219849dbfd5e117e54df45107fb27f5814bbb",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt": "light-prompt.txt",
+      "submitted_sha256": "6b6cc2cc52110db16bb4755e3a192852a73711d27d5b8895f05a065512c399b8",
+      "submitted_same": true
+    },
+    {
+      "number": 3,
+      "design": "ours2",
+      "source_path": "/workspace/scratch/5c7ec2c25f2d/generated_images/exec-754cc9e4-1db1-4cbe-b276-9baf71c88896.png",
+      "source_sha256": "80acf67b3e9d3c757932985ca5c67df27be6c444cdc8933a2a795099d6d509e4",
+      "file": "candidate-3.webp",
+      "sha256": "32d66e9792f57d76e821b7ea0705b29e8d5a020845538967c0e111b208a5c3ff",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt": "light-prompt2.txt",
+      "submitted_sha256": "e62c77500c792c2d2fe78d61c07796c995c59d78b88f179c025cfb5e258012ad",
+      "submitted_same": true
+    },
+    {
+      "number": 4,
+      "design": "ours2",
+      "source_path": "/workspace/scratch/5c7ec2c25f2d/generated_images/exec-ac72fba6-075d-4e0a-b923-3906c40f5374.png",
+      "source_sha256": "d6aea891d3a4b138e45ad4cdb7c13b3dc5e221da2500a4cf83334c177dbfd570",
+      "file": "candidate-4.webp",
+      "sha256": "4c190c19d89aa4067c589ca220a419b1f30519adea75605d7168eebd935e2cc0",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt": "light-prompt2.txt",
+      "submitted_sha256": "e62c77500c792c2d2fe78d61c07796c995c59d78b88f179c025cfb5e258012ad",
+      "submitted_same": true
+    },
+    {
+      "number": 5,
+      "design": "gpt1",
+      "source_path": "/workspace/scratch/5c7ec2c25f2d/generated_images/exec-ed68b516-e08f-4099-8f95-db06b4e9a1be.png",
+      "source_sha256": "b6c3c208f308314634fbbbb192f1ef407aef5bb4e94adfeca53f75242302ab0e",
+      "file": "candidate-5.webp",
+      "sha256": "df0f73e643a414a5fdbede29a9058ed0d6da112b4020f82a582346d532aded81",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt": "light-gpt1-prompt.txt",
+      "submitted_sha256": "4c36ffb6df3da7cc72c59e73b2ed582dbaceb8f31974eb2ea71b087bea586bec",
+      "submitted_same": true
+    },
+    {
+      "number": 6,
+      "design": "gpt2",
+      "source_path": "/workspace/scratch/5c7ec2c25f2d/generated_images/exec-75c87894-a01c-43ff-a569-f6d50023bb84.png",
+      "source_sha256": "5f74c50138150ac53b9d7ee9658dfe7d8e9a14d838b474a9b4c2efe4e5f872f6",
+      "file": "candidate-6.webp",
+      "sha256": "45850dca98ec269df7b7672b475cd2af3ba9f199cf0f9c04db20952af7cf7b9a",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt": "light-gpt2-prompt.txt",
+      "submitted_sha256": "12dd96727089b9c2383d098c402e30dfe10219c18906579c6df383d3dc3f8270",
+      "submitted_same": true
+    }
+  ],
+  "code_repo": "/workspace/shared-git/pkm-atelier.git",
+  "worktree": "/workspace/scratch/5c7ec2c25f2d/pkm-atelier",
+  "branch": "work/dragonite-5c7ec2",
+  "target_image_repo": "polos0117/pkm-atelier-img-6",
+  "casual_pending": "11 casual + own casual90 after selection",
+  "registration": "not published before selection",
+  "policy": "Preserve every result; no regeneration for exposure; never manually edit data/img.json"
+}

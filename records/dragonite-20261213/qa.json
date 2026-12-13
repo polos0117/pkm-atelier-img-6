@@ -1,0 +1,232 @@
+{
+  "card": "망나뇽",
+  "selected_candidate": 2,
+  "source_reference_sha256": "44e766f0ee307e24ec181d89a1e219849dbfd5e117e54df45107fb27f5814bbb",
+  "tool": "built-in image_gen",
+  "regeneration_count": 0,
+  "anatomy_tool": "unavailable: mediapipe not installed",
+  "overlay_checked": false,
+  "items": {
+    "light": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "손은 장갑과 자세에 일부 가려짐; 분리된 손이나 추가 손가락은 보이지 않음.",
+        "overlay_checked": false,
+        "note": "두 팔·두 다리, 양 발이 이어짐. 펼친 손과 내린 손은 장갑·굽힌 손가락이 겹친 부분이 있음."
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "코·광대·입술·턱의 혼합 음영과 피부 그라데이션, 직물·장갑 재질별 광택을 확인."
+      },
+      "identity": "선택한 2번의 얼굴 구조와 오렌지·화이트 큰 땋은 머리 유지",
+      "format": "verified [1024, 1536]"
+    },
+    "casual1": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "오른손은 봉을 잡아 일부 가려짐; 왼손 펼친 다섯 손가락이 보임.",
+        "overlay_checked": false,
+        "note": "두 팔이 어깨에 이어지고 두 다리와 두 발이 보임."
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "코·광대·입술·턱의 혼합 음영과 피부 그라데이션, 직물·장갑 재질별 광택을 확인."
+      },
+      "identity": "선택한 2번의 얼굴 구조와 오렌지·화이트 큰 땋은 머리 유지",
+      "format": "verified [1024, 1536]"
+    },
+    "casual2": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "새를 받친 손은 손등 쪽으로 다섯 손가락이 겹침; 내린 손은 머리와 겹쳐 일부 가려짐.",
+        "overlay_checked": false,
+        "note": "어깨에서 이어진 팔 둘, 걷는 두 다리."
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "코·광대·입술·턱의 혼합 음영과 피부 그라데이션, 직물·장갑 재질별 광택을 확인."
+      },
+      "identity": "선택한 2번의 얼굴 구조와 오렌지·화이트 큰 땋은 머리 유지",
+      "format": "verified [1024, 1024]"
+    },
+    "casual3": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "립스틱을 든 손은 그립 때문에 일부 가려짐; 무릎 위 손 다섯 손가락과 엄지가 보임.",
+        "overlay_checked": false,
+        "note": "양팔·두 무릎·두 부츠가 자연스럽게 이어짐."
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "코·광대·입술·턱의 혼합 음영과 피부 그라데이션, 직물·장갑 재질별 광택을 확인."
+      },
+      "identity": "선택한 2번의 얼굴 구조와 오렌지·화이트 큰 땋은 머리 유지",
+      "format": "verified [1024, 1536]"
+    },
+    "casual4": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "두 손 모두 병 그립으로 손가락 일부가 가려짐. 추가 손이나 손가락 없음.",
+        "overlay_checked": false,
+        "note": "양어깨에서 위팔·아래팔이 병을 든 두 손으로 이어짐; 다리는 프레임 밖."
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "코·광대·입술·턱의 혼합 음영과 피부 그라데이션, 직물·장갑 재질별 광택을 확인."
+      },
+      "identity": "선택한 2번의 얼굴 구조와 오렌지·화이트 큰 땋은 머리 유지",
+      "format": "verified [1024, 1536]"
+    },
+    "casual5": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "고글을 든 손은 그립 때문에 일부 가려짐; 빈손은 다섯 손가락이 겹쳐 늘어짐.",
+        "overlay_checked": false,
+        "note": "양팔과 두 다리·부츠가 연결됨."
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "코·광대·입술·턱의 혼합 음영과 피부 그라데이션, 직물·장갑 재질별 광택을 확인."
+      },
+      "identity": "선택한 2번의 얼굴 구조와 오렌지·화이트 큰 땋은 머리 유지",
+      "format": "verified [1024, 1536]"
+    },
+    "casual6": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "오른손은 머리 뒤 가려짐; 왼손 다섯 손가락 일부가 수박 그립에 가려짐.",
+        "overlay_checked": false,
+        "note": "오른팔은 머리 뒤로 이어져 손이 가려짐; 왼팔은 수박을 든 손에 이어짐. 다리는 프레임 밖."
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "코·광대·입술·턱의 혼합 음영과 피부 그라데이션, 직물·장갑 재질별 광택을 확인."
+      },
+      "identity": "선택한 2번의 얼굴 구조와 오렌지·화이트 큰 땋은 머리 유지",
+      "format": "verified [1536, 1024]"
+    },
+    "casual7": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "사진 넣는 손과 책을 잡는 손의 일부 손가락은 책과 겹침; 추가 손가락 없음.",
+        "overlay_checked": false,
+        "note": "두 팔이 소매에서 책을 잡는 손으로 이어짐. 두 다리 중 일부는 앉은 자세·프레임에 가려짐."
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "코·광대·입술·턱의 혼합 음영과 피부 그라데이션, 직물·장갑 재질별 광택을 확인."
+      },
+      "identity": "선택한 2번의 얼굴 구조와 오렌지·화이트 큰 땋은 머리 유지",
+      "format": "verified [1024, 1024]"
+    },
+    "casual8": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "옷을 만지는 손은 뒤 허리와 겹쳐 일부 가려짐; 내린 손은 자연스러운 손가락 다섯.",
+        "overlay_checked": false,
+        "note": "몸에 이어진 팔 둘·다리 둘, 발 둘; 거울 속 형상은 반사."
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "코·광대·입술·턱의 혼합 음영과 피부 그라데이션, 직물·장갑 재질별 광택을 확인."
+      },
+      "identity": "선택한 2번의 얼굴 구조와 오렌지·화이트 큰 땋은 머리 유지",
+      "format": "verified [1024, 1536]"
+    },
+    "casual9": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "던지는 손은 펼쳐진 다섯 손가락, 소매 잡는 손은 그립 일부 가려짐.",
+        "overlay_checked": false,
+        "note": "팔 둘·다리 둘·발 둘, 던지는 팔과 소매 잡는 팔이 분리됨."
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "코·광대·입술·턱의 혼합 음영과 피부 그라데이션, 직물·장갑 재질별 광택을 확인."
+      },
+      "identity": "선택한 2번의 얼굴 구조와 오렌지·화이트 큰 땋은 머리 유지",
+      "format": "verified [1536, 1024]"
+    },
+    "casual10": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "손잡이를 쥔 손은 그립 일부 가려짐; 기둥을 짚는 손은 다섯 손가락이 겹침.",
+        "overlay_checked": false,
+        "note": "어깨에서 이어진 두 팔, 앞으로 세운 다리와 꿇은 다리의 연결이 보임."
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "코·광대·입술·턱의 혼합 음영과 피부 그라데이션, 직물·장갑 재질별 광택을 확인."
+      },
+      "identity": "선택한 2번의 얼굴 구조와 오렌지·화이트 큰 땋은 머리 유지",
+      "format": "verified [1024, 1536]"
+    },
+    "casual11": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "난간 위 손의 손가락은 구부린 다섯 손가락. 먼 손은 가려짐.",
+        "overlay_checked": false,
+        "note": "가까운 팔은 어깨부터 의자 난간 위 손까지 이어짐; 먼 팔은 몸에 가려짐. 다리는 프레임 밖."
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "코·광대·입술·턱의 혼합 음영과 피부 그라데이션, 직물·장갑 재질별 광택을 확인."
+      },
+      "identity": "선택한 2번의 얼굴 구조와 오렌지·화이트 큰 땋은 머리 유지",
+      "format": "verified [1024, 1536]"
+    },
+    "casual90": {
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": 2,
+        "hands": "허리 손은 다섯 손가락; 머리에 닿는 손은 머리와 겹쳐 일부 가려짐.",
+        "overlay_checked": false,
+        "note": "두 어깨와 두 팔, 두 허벅지까지 이어짐. 발은 프레임 밖."
+      },
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "코·광대·입술·턱의 혼합 음영과 피부 그라데이션, 직물·장갑 재질별 광택을 확인."
+      },
+      "identity": "선택한 2번의 얼굴 구조와 오렌지·화이트 큰 땋은 머리 유지",
+      "format": "verified [1024, 1024]"
+    }
+  }
+}

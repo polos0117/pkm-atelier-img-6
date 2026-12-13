@@ -1,0 +1,203 @@
+{
+ "storage": {
+  "last": "망나뇽",
+  "cards": {
+   "망나뇽": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {},
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "determined",
+      "scene": "Place: a sheltered public reading terrace on a coastal headland at midday, bright even sunlight, a curved white wall, benches and the open blue sea in the distance. This is a quiet pause during her own long seaside journey, with no emergency or spectacle.\nActivity: she has noticed that the edge of a large freestanding canvas parasol falls just short of a sleeping elderly adult visitor on the distant bench. With deliberate gentle care she kneels on one knee beside the low round base and rotates the whole parasol a few inches, bringing its broad shadow over the sleeping visitor without waking them. Her brow is mildly knit and her mouth a focused line as she watches the exact moving edge of shade; keep the fixed expression below. The visitor is small, fully dressed and unfocused in the background, never a second portrait.\nOutfit: a fitted seafoam and pale peach soft linen set in which a wide scalloped strip is folded into a continuous double-arch bust support, sewn over opaque shaped bust panels, with two broad cloth crescents joining the low open back to tailored tulip-cut short trousers. The overlapping cloth arches have visibly stitched piping and softly rolled edges. Bare shoulders and upper arms, an open midriff, bare thighs and flat woven sandals; no armor or copied source palette. This double-arch linen support and tulip-short junction is original tailoring absent from the catalog.\nPose: her own right arm descends from her visible right shoulder to the near edge of the parasol base, right fingers gripping its broad handle. Her own left forearm descends in front of her left shoulder and her left palm rests against the upright pole at knee height, guiding it. Her shoulders, elbows and hands remain readable and neither arm is behind her. She kneels with her left knee resting on the terrace, right foot flat ahead and body leaning slightly toward the pole. Both hands have one job each.\nComposition: a broad environmental view from the side at bench height, full kneeling figure in the lower right, parasol and its moving crescent shadow across the bench occupying most of the image; sea and terrace give generous open space. Her head is turned naturally toward the sleeping visitor and the shade. Her sole accessories are a small wing-shaped earring and a Dragonite-shaped soft travel cushion beside her plain bag, recognizable source accents.",
+      "outfit": "",
+      "custom": "",
+      "aspect": "2:3",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "balanced",
+       "source_influence": "strong",
+       "separates_preference": "prefer separates"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "weather": true,
+       "time": true,
+       "spot": true,
+       "depth": true,
+       "ofam": true,
+       "item": true,
+       "expose": true,
+       "ofree": true,
+       "sfree": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "use": true,
+       "legs": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "release",
+      "place": "home_balcony",
+      "weather": "rain",
+      "time": "noon",
+      "spot": "left_third",
+      "depth": "flat",
+      "ofam": "work",
+      "item": "workshop_apron",
+      "expose": [
+       "sweetheart neckline",
+       "off-shoulder neckline"
+      ],
+      "ofree": true,
+      "sfree": true,
+      "posture": "stand",
+      "support": "none",
+      "frame": "environmental",
+      "body": "side",
+      "head": "with_body",
+      "camera": "eye",
+      "right": "prop",
+      "left": "prop",
+      "use": "sax_play",
+      "legs": "stand_relaxed",
+      "preset": "stand_use",
+      "temper": {
+       "base": "gentle",
+       "second": "caring"
+      }
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Dragonite (망나뇽) personified, dragon / flying type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFree design — you design this scene yourself: the place, the activity, her pose, the composition and the outfit. Start from this character's own traits — her species, type and personality — and show one everyday moment that is unexpected, yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water.\nAvoid scenes similar to our recent work: the other casual cuts in this pack (casual*-prompt.txt) and every cut you have drawn earlier in this session — choose a different kind of place, activity, pose and framing. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nOutfit (yours): create a revealing, fashionable outfit for the moment you design, as daring as the scene allows: a figure-hugging cut with bare skin by design (neckline, shoulders, midriff or legs), styled with care. Before drawing, read our outfit catalog (outfit-catalog.md in this pack — every outfit type we already use) and design one that is NOT in it.\nTemperament: gentle, with a streak of caring — show it through one clear body action (posture, a big move or what her hands do), not only her face.\nTime of day (fixed): midday — bright even light — set your scene at this time.\nKeep every rule outside this SCENE exactly as written — her face (FACE), the style (STYLE) and the body rules (BODY TYPE, ANATOMY, BODY, HANDS) — and keep the expression and intensity lines below.\nEXPRESSION: brows pulled down and in, hard steady eyes, jaw clenched, mouth a tight line. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: strong — her species is clearly recognizable through a few accessories and props in the scene, never through the outfit's colours, patterns or cut; no new armor or creature anatomy\nWrite your own detailed image prompt from this brief — the whole scene in your own words — then draw it.\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.",
+ "plan": {
+  "cut": 10,
+  "treeV": 2,
+  "era": "release",
+  "place": "home_balcony",
+  "ofam": "work",
+  "item": "workshop_apron",
+  "garments": [
+   "apron",
+   "shirt"
+  ],
+  "ocolor": "",
+  "weather": "rain",
+  "time": "noon",
+  "moment": "",
+  "light": "",
+  "spot": "left_third",
+  "depth": "flat",
+  "view": "",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sax_play",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "preset": "stand_use",
+  "turn": "",
+  "ostyle": "",
+  "poseBy": "",
+  "eventPose": "",
+  "expr": "determined",
+  "aspect": "2:3",
+  "ofree": true,
+  "sfree": true,
+  "event": "",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "balanced",
+   "source_influence": "strong",
+   "separates_preference": "prefer separates"
+  },
+  "expose": [
+   "sweetheart neckline",
+   "off-shoulder neckline"
+  ],
+  "lead": "detail",
+  "shade": "",
+  "temper": {
+   "base": "gentle",
+   "second": "caring"
+  }
+ },
+ "manual_inputs": {
+  "scene": "Place: a sheltered public reading terrace on a coastal headland at midday, bright even sunlight, a curved white wall, benches and the open blue sea in the distance. This is a quiet pause during her own long seaside journey, with no emergency or spectacle.\nActivity: she has noticed that the edge of a large freestanding canvas parasol falls just short of a sleeping elderly adult visitor on the distant bench. With deliberate gentle care she kneels on one knee beside the low round base and rotates the whole parasol a few inches, bringing its broad shadow over the sleeping visitor without waking them. Her brow is mildly knit and her mouth a focused line as she watches the exact moving edge of shade; keep the fixed expression below. The visitor is small, fully dressed and unfocused in the background, never a second portrait.\nOutfit: a fitted seafoam and pale peach soft linen set in which a wide scalloped strip is folded into a continuous double-arch bust support, sewn over opaque shaped bust panels, with two broad cloth crescents joining the low open back to tailored tulip-cut short trousers. The overlapping cloth arches have visibly stitched piping and softly rolled edges. Bare shoulders and upper arms, an open midriff, bare thighs and flat woven sandals; no armor or copied source palette. This double-arch linen support and tulip-short junction is original tailoring absent from the catalog.\nPose: her own right arm descends from her visible right shoulder to the near edge of the parasol base, right fingers gripping its broad handle. Her own left forearm descends in front of her left shoulder and her left palm rests against the upright pole at knee height, guiding it. Her shoulders, elbows and hands remain readable and neither arm is behind her. She kneels with her left knee resting on the terrace, right foot flat ahead and body leaning slightly toward the pole. Both hands have one job each.\nComposition: a broad environmental view from the side at bench height, full kneeling figure in the lower right, parasol and its moving crescent shadow across the bench occupying most of the image; sea and terrace give generous open space. Her head is turned naturally toward the sleeping visitor and the shade. Her sole accessories are a small wing-shaped earring and a Dragonite-shaped soft travel cushion beside her plain bag, recognizable source accents."
+ },
+ "manual_why": {
+  "scene": "Assigned sfree without event, caring temperament, midday: quietly moving parasol shade over a sleeping adult on a coastal reading terrace. Different from all planned cuts and recent bird/cafe scenes; original double-arch linen support and tulip shorts are absent from outfit catalog."
+ },
+ "generation": {
+  "tool": "image_gen",
+  "design": "gpt_free",
+  "selected_candidate": 2,
+  "original_sha256": "930b22b6ee68c9dd9d5025effcae872d3dd185b3bffabcf0a4a100a81378b1d3",
+  "webp_sha256": "8247b32c9ee8866793e6aae7deaf6a9eb672f3d738f32b3060aca134f82db542",
+  "submitted_sha256": "ca33acf3cf46964e8b0af040e9dfde9e89ca9ea2d9afc158787b67d35ab7751d",
+  "submitted_same": true,
+  "reference_sha256": "44e766f0ee307e24ec181d89a1e219849dbfd5e117e54df45107fb27f5814bbb",
+  "reference_file": "망나뇽_light_anime_25d_gloss_r2_f.webp",
+  "free_prompt": "CHARACTER: the same woman as the attached image — Dragonite (망나뇽) personified, dragon / flying type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: an hourglass figure with a subtly full bust, a slim waist and very wide, curvy rounded hips that flow smoothly into softly full thighs, the line tapering gradually toward the knees with no sudden narrowing below the hips, and slender lower legs — never thick or heavy — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a sheltered public reading terrace on a coastal headland at midday, bright even sunlight, a curved white wall, benches and the open blue sea in the distance. This is a quiet pause during her own long seaside journey, with no emergency or spectacle.\nActivity: she has noticed that the edge of a large freestanding canvas parasol falls just short of a sleeping elderly adult visitor on the distant bench. With deliberate gentle care she kneels on one knee beside the low round base and rotates the whole parasol a few inches, bringing its broad shadow over the sleeping visitor without waking them. Her brow is mildly knit and her mouth a focused line as she watches the exact moving edge of shade; keep the fixed expression below. The visitor is small, fully dressed and unfocused in the background, never a second portrait.\nOutfit: a fitted seafoam and pale peach soft linen set in which a wide scalloped strip is folded into a continuous double-arch bust support, sewn over opaque shaped bust panels, with two broad cloth crescents joining the low open back to tailored tulip-cut short trousers. The overlapping cloth arches have visibly stitched piping and softly rolled edges. Bare shoulders and upper arms, an open midriff, bare thighs and flat woven sandals; no armor or copied source palette. This double-arch linen support and tulip-short junction is original tailoring absent from the catalog.\nPose: her own right arm descends from her visible right shoulder to the near edge of the parasol base, right fingers gripping its broad handle. Her own left forearm descends in front of her left shoulder and her left palm rests against the upright pole at knee height, guiding it. Her shoulders, elbows and hands remain readable and neither arm is behind her. She kneels with her left knee resting on the terrace, right foot flat ahead and body leaning slightly toward the pole. Both hands have one job each.\nComposition: a broad environmental view from the side at bench height, full kneeling figure in the lower right, parasol and its moving crescent shadow across the bench occupying most of the image; sea and terrace give generous open space. Her head is turned naturally toward the sleeping visitor and the shade. Her sole accessories are a small wing-shaped earring and a Dragonite-shaped soft travel cushion beside her plain bag, recognizable source accents.\nEXPRESSION: brows pulled down and in, hard steady eyes, jaw clenched, mouth a tight line. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: strong — her species is clearly recognizable through a few accessories and props in the scene, never through the outfit's colours, patterns or cut; no new armor or creature anatomy\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n"
+ }
+}
