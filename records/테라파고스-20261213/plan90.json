@@ -1,0 +1,61 @@
+{
+ "session": "terapagos-17cb812b",
+ "planner": "tools/casual-plan.cjs",
+ "characters": [
+  {
+   "card": "테라파고스",
+   "species": "terapagos-20261213",
+   "own_only": true,
+   "cuts": [
+    {
+     "treeV": 2,
+     "era": "in_pokemon",
+     "place": "pw_workshop",
+     "ofam": "everyday",
+     "prop": "0",
+     "ownProp": "a small glass terrarium",
+     "preset": "stand_hold_full",
+     "use": "sig_hold",
+     "posture": "stand",
+     "support": "none",
+     "frame": "full_body",
+     "body": "front_3q",
+     "head": "with_body",
+     "camera": "eye",
+     "right": "prop",
+     "left": "hip",
+     "legs": "contrapposto",
+     "gaze": "camera",
+     "time": "golden",
+     "weather": "spring",
+     "light": "two_tone",
+     "own": "all",
+     "placeText": "a terrarium shop — shelves of glass jars with tiny gardens, bags of moss and pebbles, a long work table and hanging plants",
+     "scene": "she is the shop owner looking down at a small glass terrarium in one hand, the other hand on her waist",
+     "outfit": "a terrarium maker look fitted to her body — a linen apron over a fitted camisole and short shorts, a crystal pendant, a faceted crystal on the apron strap",
+     "job_ko": "테라리움 가게 주인",
+     "cut": 90,
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+     },
+     "aspect": "2:3",
+     "temper": {
+      "base": "shy",
+      "second": "gentle"
+     },
+     "expr": "gentle",
+     "reaction": {
+      "id": "gentle.familiar.1",
+      "sit": "familiar",
+      "lead": "second",
+      "gap": false,
+      "ko": "어깨 둥글게 숙여 감쌈",
+      "en": "she bends tenderly over her own things, her shoulders rounded and her head tilted close to them",
+      "expr": "gentle"
+     }
+    }
+   ]
+  }
+ ]
+}
