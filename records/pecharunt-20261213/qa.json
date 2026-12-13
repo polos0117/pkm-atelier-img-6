@@ -1,0 +1,306 @@
+{
+  "reviewer": "Codex visual review",
+  "reference_selected": 2,
+  "tool_anatomy": "unavailable: mediapipe not installed",
+  "reference_comparison": {
+    "characters": [
+      "뮤",
+      "뮤츠",
+      "망나뇽"
+    ],
+    "evidence": "Compared actual locally cached light and casual 1/6/10 previews: Mew has pink bob, Mewtwo long pale hair, Dragonite blonde braids. Pecharunt keeps dark-purple drip-tip hair covering one eye and fan collar armor."
+  },
+  "diversity_comparison": {
+    "compared_characters": [
+      "뮤",
+      "뮤츠",
+      "망나뇽"
+    ],
+    "evidence": "Recent previews include yacht, flag stadium, ring flotation, library portrait, ballroom and beach chaise. This set adds snapped door key, cloud pavilion, snow-slope closeup, ballet turn in workshop, bakery costume, jjimjilbang helmet, sofa, violet soup at amusement stalls, lap pool ledge, peach footbath, roller hug and orchard portrait. Swim/relax themes overlap broadly, but places, actions, silhouettes and framing differ."
+  },
+  "cuts": {
+    "light": {
+      "accepted": true,
+      "image_sha256": "ce46d2f47c272a1778c252a5d390530222ef3eed6e62e6c45cf1eedb587eca0d",
+      "observations": "Standing purple armored woman, two arms and two legs; open casting hand has five fingers, lowered gauntleted hand hangs beside hip. Both feet visible. User selected candidate 2.",
+      "identity": "Purple layered drip-tip hair over one eye, purple visible eye, reference face proportions and pale skin retained.",
+      "style_25d": "Fine anime contours with softly blended face/skin shading, glossy highlights and dimensional textile/armor materials.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": "2 where shown; cropped parts not inferred",
+        "hands": "Standing purple armored woman, two arms and two legs; open casting hand has five fingers, lowered gauntleted hand hangs beside hip. Both feet visible. User selected candidate 2.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Manual visual review; partly hidden fingers and cropped limbs are not claimed fully visible."
+      },
+      "exposure": {
+        "result": "match",
+        "evidence": "Generated outfit retained; coverage not used as reason for regeneration."
+      },
+      "deviations": "Framing, head/body orientation and incidental detail variations preserved. No exposure-based regeneration."
+    },
+    "casual1": {
+      "accepted": true,
+      "image_sha256": "93a41088195cf97f284781acc86677c00436881b9f0f9c064ed0d5fc899d135f",
+      "observations": "Corrected version: key held in right hand at image left; left hand grips door handle at image right with continuous forearm from shoulder. Exactly two arms. Lower legs outside crop. Extra raised arm removed; outfit and exposure preserved.",
+      "identity": "Purple layered drip-tip hair over one eye, purple visible eye, reference face proportions and pale skin retained.",
+      "style_25d": "Fine anime contours with softly blended face/skin shading, glossy highlights and dimensional textile/armor materials.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": "2 where shown; cropped parts not inferred",
+        "hands": "Corrected version: key held in right hand at image left; left hand grips door handle at image right with continuous forearm from shoulder. Exactly two arms. Lower legs outside crop. Extra raised arm removed; outfit and exposure preserved.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Manual visual review; partly hidden fingers and cropped limbs are not claimed fully visible."
+      },
+      "exposure": {
+        "result": "match",
+        "evidence": "Generated outfit retained; coverage not used as reason for regeneration."
+      },
+      "deviations": "Framing, head/body orientation and incidental detail variations preserved. No exposure-based regeneration.",
+      "history": [
+        {
+          "accepted": false,
+          "issue": [
+            "arm"
+          ],
+          "image_sha256": "d595f8ebda33c2083de3b9c8e5870dbd7ad1d867820410ca61652d018f28f537",
+          "observations": "Original had duplicated raised left upper arm and separate hand at door. Partial anatomy correction authorized by IMAGE_RULES 3, original hash preserved."
+        }
+      ]
+    },
+    "casual2": {
+      "accepted": true,
+      "image_sha256": "b62b68f4d1e8ceccfe29d3c447a8ec172459988333eb2ac96b6ae1c0ecb8cf91",
+      "observations": "Standing at pavilion counter, two arms and two trouser legs ending in sandals. Right hand rests on counter, left relaxed beside hip. Fingers separated; legs continuous under trousers.",
+      "identity": "Purple layered drip-tip hair over one eye, purple visible eye, reference face proportions and pale skin retained.",
+      "style_25d": "Fine anime contours with softly blended face/skin shading, glossy highlights and dimensional textile/armor materials.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": "2 where shown; cropped parts not inferred",
+        "hands": "Standing at pavilion counter, two arms and two trouser legs ending in sandals. Right hand rests on counter, left relaxed beside hip. Fingers separated; legs continuous under trousers.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Manual visual review; partly hidden fingers and cropped limbs are not claimed fully visible."
+      },
+      "exposure": {
+        "result": "match",
+        "evidence": "Generated outfit retained; coverage not used as reason for regeneration."
+      },
+      "deviations": "Framing, head/body orientation and incidental detail variations preserved. No exposure-based regeneration."
+    },
+    "casual3": {
+      "accepted": true,
+      "image_sha256": "2fca4d578be33d2dd5257a41f6a1ac7dc971a78d0225b5ccf56fa792250a8026",
+      "observations": "Close portrait at snowy slope, both shoulders and upper arms continue below the crop. Hands and legs not shown. Same purple layered hair, amethyst eye and adult facial structure.",
+      "identity": "Purple layered drip-tip hair over one eye, purple visible eye, reference face proportions and pale skin retained.",
+      "style_25d": "Fine anime contours with softly blended face/skin shading, glossy highlights and dimensional textile/armor materials.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": "2 where shown; cropped parts not inferred",
+        "hands": "Close portrait at snowy slope, both shoulders and upper arms continue below the crop. Hands and legs not shown. Same purple layered hair, amethyst eye and adult facial structure.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Manual visual review; partly hidden fingers and cropped limbs are not claimed fully visible."
+      },
+      "exposure": {
+        "result": "match",
+        "evidence": "Generated outfit retained; coverage not used as reason for regeneration."
+      },
+      "deviations": "Framing, head/body orientation and incidental detail variations preserved. No exposure-based regeneration."
+    },
+    "casual4": {
+      "accepted": true,
+      "image_sha256": "50278cea3f0cd673b41f260592ea8a77a00dbb120a3772e986a7ce62f22510e1",
+      "observations": "Mid-turn in workshop, hair and loose ribbon in motion. Two arms curve naturally to two hands: right at image left bent low, left at image right raised. Visible fingers are separate; lower legs cropped.",
+      "identity": "Purple layered drip-tip hair over one eye, purple visible eye, reference face proportions and pale skin retained.",
+      "style_25d": "Fine anime contours with softly blended face/skin shading, glossy highlights and dimensional textile/armor materials.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": "2 where shown; cropped parts not inferred",
+        "hands": "Mid-turn in workshop, hair and loose ribbon in motion. Two arms curve naturally to two hands: right at image left bent low, left at image right raised. Visible fingers are separate; lower legs cropped.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Manual visual review; partly hidden fingers and cropped limbs are not claimed fully visible."
+      },
+      "exposure": {
+        "result": "match",
+        "evidence": "Generated outfit retained; coverage not used as reason for regeneration."
+      },
+      "deviations": "Framing, head/body orientation and incidental detail variations preserved. No exposure-based regeneration."
+    },
+    "casual5": {
+      "accepted": true,
+      "image_sha256": "dc49b363a7a8ee3e8a5dc0ad48cd24ad8c58c13b63323891bd400073ad72dc35",
+      "observations": "Peach-shell hood and fabric bodysuit in bakery. Right arm at image left bends into five-finger claw gesture; left arm descends to hand at lower right, fingertips partly cropped. No armor retained.",
+      "identity": "Purple layered drip-tip hair over one eye, purple visible eye, reference face proportions and pale skin retained.",
+      "style_25d": "Fine anime contours with softly blended face/skin shading, glossy highlights and dimensional textile/armor materials.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": "2 where shown; cropped parts not inferred",
+        "hands": "Peach-shell hood and fabric bodysuit in bakery. Right arm at image left bends into five-finger claw gesture; left arm descends to hand at lower right, fingertips partly cropped. No armor retained.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Manual visual review; partly hidden fingers and cropped limbs are not claimed fully visible."
+      },
+      "exposure": {
+        "result": "match",
+        "evidence": "Generated outfit retained; coverage not used as reason for regeneration."
+      },
+      "deviations": "Framing, head/body orientation and incidental detail variations preserved. No exposure-based regeneration."
+    },
+    "casual6": {
+      "accepted": true,
+      "image_sha256": "9896d1f6482265e38c0bbdf0741dbd04e219ce798b44a093712b76c3fd704cb0",
+      "observations": "Standing in jjimjilbang after helmet removal. Two arms: right hand raised to hair, left hand grips helmet strap. Hair partly hides raised fingers, grip partly hides left fingertips. Two legs and sandal feet visible.",
+      "identity": "Purple layered drip-tip hair over one eye, purple visible eye, reference face proportions and pale skin retained.",
+      "style_25d": "Fine anime contours with softly blended face/skin shading, glossy highlights and dimensional textile/armor materials.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": "2 where shown; cropped parts not inferred",
+        "hands": "Standing in jjimjilbang after helmet removal. Two arms: right hand raised to hair, left hand grips helmet strap. Hair partly hides raised fingers, grip partly hides left fingertips. Two legs and sandal feet visible.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Manual visual review; partly hidden fingers and cropped limbs are not claimed fully visible."
+      },
+      "exposure": {
+        "result": "match",
+        "evidence": "Generated outfit retained; coverage not used as reason for regeneration."
+      },
+      "deviations": "Framing, head/body orientation and incidental detail variations preserved. No exposure-based regeneration."
+    },
+    "casual7": {
+      "accepted": true,
+      "image_sha256": "9d3a37d7fca1d3d711c29d3bf064695142dbc49449d8a8459ce99c50743ddec9",
+      "observations": "Reclining on upholstered sofa, both arms descend naturally and rest on cushions/hip. Two trousered legs reach two boots, overlap in perspective. Hands relaxed with visible fingertips.",
+      "identity": "Purple layered drip-tip hair over one eye, purple visible eye, reference face proportions and pale skin retained.",
+      "style_25d": "Fine anime contours with softly blended face/skin shading, glossy highlights and dimensional textile/armor materials.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": "2 where shown; cropped parts not inferred",
+        "hands": "Reclining on upholstered sofa, both arms descend naturally and rest on cushions/hip. Two trousered legs reach two boots, overlap in perspective. Hands relaxed with visible fingertips.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Manual visual review; partly hidden fingers and cropped limbs are not claimed fully visible."
+      },
+      "exposure": {
+        "result": "match",
+        "evidence": "Generated outfit retained; coverage not used as reason for regeneration."
+      },
+      "deviations": "Framing, head/body orientation and incidental detail variations preserved. No exposure-based regeneration."
+    },
+    "casual8": {
+      "accepted": true,
+      "image_sha256": "1cdfd8ca9da99111c890aeeeae7fd3c34a3a929ceae8d163bded3b63457f6dfa",
+      "observations": "Purple bubbling soup and spoon at lips. Right hand at image left holds spoon, left hand grips pot handle. Fingers partly hidden by grips, wrists connect to shoulders; legs outside close crop.",
+      "identity": "Purple layered drip-tip hair over one eye, purple visible eye, reference face proportions and pale skin retained.",
+      "style_25d": "Fine anime contours with softly blended face/skin shading, glossy highlights and dimensional textile/armor materials.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": "2 where shown; cropped parts not inferred",
+        "hands": "Purple bubbling soup and spoon at lips. Right hand at image left holds spoon, left hand grips pot handle. Fingers partly hidden by grips, wrists connect to shoulders; legs outside close crop.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Manual visual review; partly hidden fingers and cropped limbs are not claimed fully visible."
+      },
+      "exposure": {
+        "result": "match",
+        "evidence": "Generated outfit retained; coverage not used as reason for regeneration."
+      },
+      "deviations": "Framing, head/body orientation and incidental detail variations preserved. No exposure-based regeneration."
+    },
+    "casual9": {
+      "accepted": true,
+      "image_sha256": "9add27685b03ae9632f7e24a9ef1db8d7f9fd51896b413244db033e6e73440cf",
+      "observations": "Seated beside lap pool, two arms and two thighs. Near hand flat on tile with five fingers; far hand partly occluded beside hip. Lower legs outside square crop.",
+      "identity": "Purple layered drip-tip hair over one eye, purple visible eye, reference face proportions and pale skin retained.",
+      "style_25d": "Fine anime contours with softly blended face/skin shading, glossy highlights and dimensional textile/armor materials.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": "2 where shown; cropped parts not inferred",
+        "hands": "Seated beside lap pool, two arms and two thighs. Near hand flat on tile with five fingers; far hand partly occluded beside hip. Lower legs outside square crop.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Manual visual review; partly hidden fingers and cropped limbs are not claimed fully visible."
+      },
+      "exposure": {
+        "result": "match",
+        "evidence": "Generated outfit retained; coverage not used as reason for regeneration."
+      },
+      "deviations": "Framing, head/body orientation and incidental detail variations preserved. No exposure-based regeneration."
+    },
+    "casual10": {
+      "accepted": true,
+      "image_sha256": "6fcccb3e6a704435513aa2f22734c1181a101e859a094367d145189b4511f66d",
+      "observations": "Seated at footbath, peach in right hand, left hand planted beside hip. Two arms connect naturally. One knee raised, two lower legs continue to water; submerged foot not fully inspectable. Raised foot nudges bucket.",
+      "identity": "Purple layered drip-tip hair over one eye, purple visible eye, reference face proportions and pale skin retained.",
+      "style_25d": "Fine anime contours with softly blended face/skin shading, glossy highlights and dimensional textile/armor materials.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": "2 where shown; cropped parts not inferred",
+        "hands": "Seated at footbath, peach in right hand, left hand planted beside hip. Two arms connect naturally. One knee raised, two lower legs continue to water; submerged foot not fully inspectable. Raised foot nudges bucket.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Manual visual review; partly hidden fingers and cropped limbs are not claimed fully visible."
+      },
+      "exposure": {
+        "result": "match",
+        "evidence": "Generated outfit retained; coverage not used as reason for regeneration."
+      },
+      "deviations": "Framing, head/body orientation and incidental detail variations preserved. No exposure-based regeneration."
+    },
+    "casual11": {
+      "accepted": true,
+      "image_sha256": "d9c9257456df65477a27aeffaa7ce164f01182d90a1651b3faf6598c53c0931c",
+      "observations": "Adult friend lifts her in a hug in roller rink; main woman has two bent legs with skates in air, two gloved arms around friend. Friend has separate two supporting arms and two legs with skates on floor. Embrace overlaps some fingers; no orphan limb.",
+      "identity": "Purple layered drip-tip hair over one eye, purple visible eye, reference face proportions and pale skin retained.",
+      "style_25d": "Fine anime contours with softly blended face/skin shading, glossy highlights and dimensional textile/armor materials.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": "2 where shown; cropped parts not inferred",
+        "hands": "Adult friend lifts her in a hug in roller rink; main woman has two bent legs with skates in air, two gloved arms around friend. Friend has separate two supporting arms and two legs with skates on floor. Embrace overlaps some fingers; no orphan limb.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Manual visual review; partly hidden fingers and cropped limbs are not claimed fully visible."
+      },
+      "exposure": {
+        "result": "match",
+        "evidence": "Generated outfit retained; coverage not used as reason for regeneration."
+      },
+      "deviations": "Framing, head/body orientation and incidental detail variations preserved. No exposure-based regeneration."
+    },
+    "casual90": {
+      "accepted": true,
+      "image_sha256": "f664da2b2a0aee7c4bdd19a03e5fe5cce3787292ad15e7d4ea78a52f1045bd1c",
+      "observations": "Orchard worker close portrait, peach held beside face by hand at image right; opposite shoulder and arm continue below frame. Fruit grip partly hides fingertips. Hat supports basket. Legs and second hand outside crop.",
+      "identity": "Purple layered drip-tip hair over one eye, purple visible eye, reference face proportions and pale skin retained.",
+      "style_25d": "Fine anime contours with softly blended face/skin shading, glossy highlights and dimensional textile/armor materials.",
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": "2 where shown; cropped parts not inferred",
+        "hands": "Orchard worker close portrait, peach held beside face by hand at image right; opposite shoulder and arm continue below frame. Fruit grip partly hides fingertips. Hat supports basket. Legs and second hand outside crop.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Manual visual review; partly hidden fingers and cropped limbs are not claimed fully visible."
+      },
+      "exposure": {
+        "result": "match",
+        "evidence": "Generated outfit retained; coverage not used as reason for regeneration."
+      },
+      "deviations": "Framing, head/body orientation and incidental detail variations preserved. No exposure-based regeneration."
+    }
+  }
+}
