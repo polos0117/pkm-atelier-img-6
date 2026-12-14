@@ -1,0 +1,321 @@
+{
+  "reviewer": "Codex visual inspection",
+  "reference": "selected candidate 3",
+  "anatomy_checker": "unavailable: mediapipe is not installed; used visual inspection instead",
+  "regenerations": 0,
+  "policy": "All returned originals preserved; no exposure-based regeneration.",
+  "cuts": {
+    "light": {
+      "accepted": true,
+      "image_sha256": "7dd5c1de7083c42535f64a7f62c6da223a724b7c092bd45c19445c1520db8d67",
+      "observations": "Full figure in pale green enamel armor; leaf-layered pale green hair, soft green eyes; open left-side hand casting leaves and the other arm lowered. Shoulder and upper-thigh openings remain symmetric. Light boots and floating green plate ornaments.",
+      "style_25d": {
+        "judgement": "2.5D gloss",
+        "basis": "Fine colored outlines, blended cheek/nose shading, glossy skin highlights, dimensional hair strands, textile or enamel reflections."
+      },
+      "exposure": {
+        "judgement": "match",
+        "basis": "Visible neckline/shoulders or legs follow costume; chest and pelvis covered. "
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": "2 where visible; outside crop otherwise",
+        "hands": "Full figure in pale green enamel armor; leaf-layered pale green hair, soft green eyes; open left-side hand casting leaves and the other arm lowered. Shoulder and upper-thigh openings remain symmetric. Light boots and floating green plate ornaments.",
+        "overlay_checked": false,
+        "note": "No disconnected or duplicated limbs seen; occlusions noted in observations."
+      },
+      "diversity_comparison": "Each cut compared against the complete 12-cut contact sheet. Locations, activity, outfit silhouette and camera distance differ; close views 2/6 are orbital lounge vs sound booth and ribbon jumpsuit vs floral knit; event views 1/5/8/9 use snow wind, growing steps, running and sprouting bamboo respectively."
+    },
+    "casual1": {
+      "accepted": true,
+      "image_sha256": "8abfd5253225eaa56a1756c1b354a704e1cb065f72a30f1663e5f9f12a3e082d",
+      "observations": "Snowy sledding hill and pale dawn sky. Purple fan-wedge train billows to the left, one hand grips its edge and the other holds the bodice, body bends inward shyly. Two booted legs, two arms; wrists and gripping fingers partly overlapped by fabric.",
+      "style_25d": {
+        "judgement": "2.5D gloss",
+        "basis": "Fine colored outlines, blended cheek/nose shading, glossy skin highlights, dimensional hair strands, textile or enamel reflections."
+      },
+      "exposure": {
+        "judgement": "match",
+        "basis": "Visible neckline/shoulders or legs follow costume; chest and pelvis covered. "
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": "2 where visible; outside crop otherwise",
+        "hands": "Snowy sledding hill and pale dawn sky. Purple fan-wedge train billows to the left, one hand grips its edge and the other holds the bodice, body bends inward shyly. Two booted legs, two arms; wrists and gripping fingers partly overlapped by fabric.",
+        "overlay_checked": false,
+        "note": "No disconnected or duplicated limbs seen; occlusions noted in observations."
+      },
+      "diversity_comparison": "Each cut compared against the complete 12-cut contact sheet. Locations, activity, outfit silhouette and camera distance differ; close views 2/6 are orbital lounge vs sound booth and ribbon jumpsuit vs floral knit; event views 1/5/8/9 use snow wind, growing steps, running and sprouting bamboo respectively."
+    },
+    "casual2": {
+      "accepted": true,
+      "image_sha256": "417c675b66c3597074e43d8ffab4f7ade33b722fe2cfcd5f3be59bc6210ad785",
+      "observations": "Close orbital lounge with Earth through round window. Retro-futurist red-white-blue fitted garment and ribbon; one hand touches hair with bent elbow, other forearm extends to lower right. Legs outside crop. Soft half-smile and reference pale green layered hair.",
+      "style_25d": {
+        "judgement": "2.5D gloss",
+        "basis": "Fine colored outlines, blended cheek/nose shading, glossy skin highlights, dimensional hair strands, textile or enamel reflections."
+      },
+      "exposure": {
+        "judgement": "match",
+        "basis": "Visible neckline/shoulders or legs follow costume; chest and pelvis covered. "
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": "2 where visible; outside crop otherwise",
+        "hands": "Close orbital lounge with Earth through round window. Retro-futurist red-white-blue fitted garment and ribbon; one hand touches hair with bent elbow, other forearm extends to lower right. Legs outside crop. Soft half-smile and reference pale green layered hair.",
+        "overlay_checked": false,
+        "note": "No disconnected or duplicated limbs seen; occlusions noted in observations."
+      },
+      "diversity_comparison": "Each cut compared against the complete 12-cut contact sheet. Locations, activity, outfit silhouette and camera distance differ; close views 2/6 are orbital lounge vs sound booth and ribbon jumpsuit vs floral knit; event views 1/5/8/9 use snow wind, growing steps, running and sprouting bamboo respectively."
+    },
+    "casual3": {
+      "accepted": true,
+      "image_sha256": "fe2fed063b8d2d32ddef2143a9f5c5658790f0d7c3aebf50e128cee081e69997",
+      "observations": "Convention preparation area; dark red-and-black Chixia cosplay, goggles, flame panels, wrap skirt and pistol holster. One visible arm reaches to table, opposite arm is mostly occluded by torso. Two legs and two boots; no floating hand.",
+      "style_25d": {
+        "judgement": "2.5D gloss",
+        "basis": "Fine colored outlines, blended cheek/nose shading, glossy skin highlights, dimensional hair strands, textile or enamel reflections."
+      },
+      "exposure": {
+        "judgement": "match",
+        "basis": "Visible neckline/shoulders or legs follow costume; chest and pelvis covered. "
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": "2 where visible; outside crop otherwise",
+        "hands": "Convention preparation area; dark red-and-black Chixia cosplay, goggles, flame panels, wrap skirt and pistol holster. One visible arm reaches to table, opposite arm is mostly occluded by torso. Two legs and two boots; no floating hand.",
+        "overlay_checked": false,
+        "note": "No disconnected or duplicated limbs seen; occlusions noted in observations."
+      },
+      "diversity_comparison": "Each cut compared against the complete 12-cut contact sheet. Locations, activity, outfit silhouette and camera distance differ; close views 2/6 are orbital lounge vs sound booth and ribbon jumpsuit vs floral knit; event views 1/5/8/9 use snow wind, growing steps, running and sprouting bamboo respectively."
+    },
+    "casual4": {
+      "accepted": true,
+      "image_sha256": "e2081e170310d4df307d938755532cec64bb3d79a24dcdeb1de86ddd14c13b29",
+      "observations": "Sunlit timber lodge. Ogerpon-themed green laced corset, short skirt, hood and smiling mask ornament. Turned torso and glance back, two gloved hands holding curtain edges; far arm partially occluded but two shoulders/arms, no extra wrist. Legs outside square crop.",
+      "style_25d": {
+        "judgement": "2.5D gloss",
+        "basis": "Fine colored outlines, blended cheek/nose shading, glossy skin highlights, dimensional hair strands, textile or enamel reflections."
+      },
+      "exposure": {
+        "judgement": "match",
+        "basis": "Visible neckline/shoulders or legs follow costume; chest and pelvis covered. "
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": "2 where visible; outside crop otherwise",
+        "hands": "Sunlit timber lodge. Ogerpon-themed green laced corset, short skirt, hood and smiling mask ornament. Turned torso and glance back, two gloved hands holding curtain edges; far arm partially occluded but two shoulders/arms, no extra wrist. Legs outside square crop.",
+        "overlay_checked": false,
+        "note": "No disconnected or duplicated limbs seen; occlusions noted in observations."
+      },
+      "diversity_comparison": "Each cut compared against the complete 12-cut contact sheet. Locations, activity, outfit silhouette and camera distance differ; close views 2/6 are orbital lounge vs sound booth and ribbon jumpsuit vs floral knit; event views 1/5/8/9 use snow wind, growing steps, running and sprouting bamboo respectively."
+    },
+    "casual5": {
+      "accepted": true,
+      "image_sha256": "2e235f998d9cbaafe6f7fb435484711d146e82f68cfb2ca1896d35e96536e0b3",
+      "observations": "Wide snowy bath-village view. Black embroidered lace over opaque chest layer; long translucent sleeves and lower drape. One hand holds fabric and the other extends, two legs in strapped shoes. Flowers sprout on the stone steps, small background creature separate from her. Stylization is more extended than close reference, recorded without regeneration.",
+      "style_25d": {
+        "judgement": "2.5D gloss",
+        "basis": "Fine colored outlines, blended cheek/nose shading, glossy skin highlights, dimensional hair strands, textile or enamel reflections."
+      },
+      "exposure": {
+        "judgement": "stronger",
+        "basis": "Visible neckline/shoulders or legs follow costume; chest and pelvis covered. Lace and lower drape appear lighter than planned."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": "2 where visible; outside crop otherwise",
+        "hands": "Wide snowy bath-village view. Black embroidered lace over opaque chest layer; long translucent sleeves and lower drape. One hand holds fabric and the other extends, two legs in strapped shoes. Flowers sprout on the stone steps, small background creature separate from her. Stylization is more extended than close reference, recorded without regeneration.",
+        "overlay_checked": false,
+        "note": "No disconnected or duplicated limbs seen; occlusions noted in observations."
+      },
+      "diversity_comparison": "Each cut compared against the complete 12-cut contact sheet. Locations, activity, outfit silhouette and camera distance differ; close views 2/6 are orbital lounge vs sound booth and ribbon jumpsuit vs floral knit; event views 1/5/8/9 use snow wind, growing steps, running and sprouting bamboo respectively."
+    },
+    "casual6": {
+      "accepted": true,
+      "image_sha256": "9d2866262c5d2f4ec875449230d05197c903cdc947197ce70d4f4694d1db33b2",
+      "observations": "Sound studio with microphone. Lilac floral fitted knit, glasses and pencil in hair. One index finger touches the lower lip; remaining fingers curled with thumb along fist; one continuous forearm. Other arm runs outside bottom crop from shoulder. Legs not shown.",
+      "style_25d": {
+        "judgement": "2.5D gloss",
+        "basis": "Fine colored outlines, blended cheek/nose shading, glossy skin highlights, dimensional hair strands, textile or enamel reflections."
+      },
+      "exposure": {
+        "judgement": "match",
+        "basis": "Visible neckline/shoulders or legs follow costume; chest and pelvis covered. "
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": "2 where visible; outside crop otherwise",
+        "hands": "Sound studio with microphone. Lilac floral fitted knit, glasses and pencil in hair. One index finger touches the lower lip; remaining fingers curled with thumb along fist; one continuous forearm. Other arm runs outside bottom crop from shoulder. Legs not shown.",
+        "overlay_checked": false,
+        "note": "No disconnected or duplicated limbs seen; occlusions noted in observations."
+      },
+      "diversity_comparison": "Each cut compared against the complete 12-cut contact sheet. Locations, activity, outfit silhouette and camera distance differ; close views 2/6 are orbital lounge vs sound booth and ribbon jumpsuit vs floral knit; event views 1/5/8/9 use snow wind, growing steps, running and sprouting bamboo respectively."
+    },
+    "casual7": {
+      "accepted": true,
+      "image_sha256": "8401c106a5326099628c3945b9bd776a1f16601c790397b2d0241cbf966b38d5",
+      "observations": "Square hotel table view. Brown fringed one-piece swimsuit beneath loose pink shirt. Ribbon held in mouth as two hands wrap a gift with instant photograph. Fingers wrap the box or ribbon with partly hidden thumbs; two wrists and forearms connected; legs outside frame.",
+      "style_25d": {
+        "judgement": "2.5D gloss",
+        "basis": "Fine colored outlines, blended cheek/nose shading, glossy skin highlights, dimensional hair strands, textile or enamel reflections."
+      },
+      "exposure": {
+        "judgement": "match",
+        "basis": "Visible neckline/shoulders or legs follow costume; chest and pelvis covered. "
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": "2 where visible; outside crop otherwise",
+        "hands": "Square hotel table view. Brown fringed one-piece swimsuit beneath loose pink shirt. Ribbon held in mouth as two hands wrap a gift with instant photograph. Fingers wrap the box or ribbon with partly hidden thumbs; two wrists and forearms connected; legs outside frame.",
+        "overlay_checked": false,
+        "note": "No disconnected or duplicated limbs seen; occlusions noted in observations."
+      },
+      "diversity_comparison": "Each cut compared against the complete 12-cut contact sheet. Locations, activity, outfit silhouette and camera distance differ; close views 2/6 are orbital lounge vs sound booth and ribbon jumpsuit vs floral knit; event views 1/5/8/9 use snow wind, growing steps, running and sprouting bamboo respectively."
+    },
+    "casual8": {
+      "accepted": true,
+      "image_sha256": "aa11118b2ff86b1dbf9afad435bca7b83837c751df546506ffe467cb39d07a1e",
+      "observations": "Wide arcade aisle with photo booths. Pale blue draped evening dress, running mid-stride with handheld device at chest and other fist swinging back. Both arms connected and two legs, trailing foot partly obscured by moving skirt. Surprised mouth and windblown hair; background adults react.",
+      "style_25d": {
+        "judgement": "2.5D gloss",
+        "basis": "Fine colored outlines, blended cheek/nose shading, glossy skin highlights, dimensional hair strands, textile or enamel reflections."
+      },
+      "exposure": {
+        "judgement": "match",
+        "basis": "Visible neckline/shoulders or legs follow costume; chest and pelvis covered. "
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": "2 where visible; outside crop otherwise",
+        "hands": "Wide arcade aisle with photo booths. Pale blue draped evening dress, running mid-stride with handheld device at chest and other fist swinging back. Both arms connected and two legs, trailing foot partly obscured by moving skirt. Surprised mouth and windblown hair; background adults react.",
+        "overlay_checked": false,
+        "note": "No disconnected or duplicated limbs seen; occlusions noted in observations."
+      },
+      "diversity_comparison": "Each cut compared against the complete 12-cut contact sheet. Locations, activity, outfit silhouette and camera distance differ; close views 2/6 are orbital lounge vs sound booth and ribbon jumpsuit vs floral knit; event views 1/5/8/9 use snow wind, growing steps, running and sprouting bamboo respectively."
+    },
+    "casual9": {
+      "accepted": true,
+      "image_sha256": "1926f15940072984ab131a377ad47be499b65c76faf48bd10fb7a602f91adf01",
+      "observations": "Mountain festival gate. Sprouting glowing bamboo raises ribbon; red-ivory folded-panel costume, one leg up on step. Right hand grips small mask and left palm opens toward bamboo with five visible digits. Two bent arms, two legs; torso response visible.",
+      "style_25d": {
+        "judgement": "2.5D gloss",
+        "basis": "Fine colored outlines, blended cheek/nose shading, glossy skin highlights, dimensional hair strands, textile or enamel reflections."
+      },
+      "exposure": {
+        "judgement": "match",
+        "basis": "Visible neckline/shoulders or legs follow costume; chest and pelvis covered. "
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": "2 where visible; outside crop otherwise",
+        "hands": "Mountain festival gate. Sprouting glowing bamboo raises ribbon; red-ivory folded-panel costume, one leg up on step. Right hand grips small mask and left palm opens toward bamboo with five visible digits. Two bent arms, two legs; torso response visible.",
+        "overlay_checked": false,
+        "note": "No disconnected or duplicated limbs seen; occlusions noted in observations."
+      },
+      "diversity_comparison": "Each cut compared against the complete 12-cut contact sheet. Locations, activity, outfit silhouette and camera distance differ; close views 2/6 are orbital lounge vs sound booth and ribbon jumpsuit vs floral knit; event views 1/5/8/9 use snow wind, growing steps, running and sprouting bamboo respectively."
+    },
+    "casual10": {
+      "accepted": true,
+      "image_sha256": "cb866bf2e69d5882500a3e3b5fd91138846bdd5dd602d1dca281802699019868",
+      "observations": "Spa sauna doorway and cold plunge. Black adult casino-dealer-style event costume, white cuffs, stockings; seated with legs together angled to frame bottom. One hand spread on floor with five digits, other rests on knee with fingers bent. Laughing eyes and connected arms.",
+      "style_25d": {
+        "judgement": "2.5D gloss",
+        "basis": "Fine colored outlines, blended cheek/nose shading, glossy skin highlights, dimensional hair strands, textile or enamel reflections."
+      },
+      "exposure": {
+        "judgement": "match",
+        "basis": "Visible neckline/shoulders or legs follow costume; chest and pelvis covered. "
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": "2 where visible; outside crop otherwise",
+        "hands": "Spa sauna doorway and cold plunge. Black adult casino-dealer-style event costume, white cuffs, stockings; seated with legs together angled to frame bottom. One hand spread on floor with five digits, other rests on knee with fingers bent. Laughing eyes and connected arms.",
+        "overlay_checked": false,
+        "note": "No disconnected or duplicated limbs seen; occlusions noted in observations."
+      },
+      "diversity_comparison": "Each cut compared against the complete 12-cut contact sheet. Locations, activity, outfit silhouette and camera distance differ; close views 2/6 are orbital lounge vs sound booth and ribbon jumpsuit vs floral knit; event views 1/5/8/9 use snow wind, growing steps, running and sprouting bamboo respectively."
+    },
+    "casual11": {
+      "accepted": true,
+      "image_sha256": "5263b56b8bc35a24006ec5a8937828072ff9f3061a0ed48665584ce96f674357",
+      "observations": "Golden-hour mountain orchard picnic. Apricot fitted scarf top and accordion-panel shorts. One hand holds rice ball near mouth and other hand supports leaf wrapper. Two visible bent arms, both legs and sandals, overlapping knees but no extra limb. Quiet small smile.",
+      "style_25d": {
+        "judgement": "2.5D gloss",
+        "basis": "Fine colored outlines, blended cheek/nose shading, glossy skin highlights, dimensional hair strands, textile or enamel reflections."
+      },
+      "exposure": {
+        "judgement": "match",
+        "basis": "Visible neckline/shoulders or legs follow costume; chest and pelvis covered. "
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": "2 where visible; outside crop otherwise",
+        "hands": "Golden-hour mountain orchard picnic. Apricot fitted scarf top and accordion-panel shorts. One hand holds rice ball near mouth and other hand supports leaf wrapper. Two visible bent arms, both legs and sandals, overlapping knees but no extra limb. Quiet small smile.",
+        "overlay_checked": false,
+        "note": "No disconnected or duplicated limbs seen; occlusions noted in observations."
+      },
+      "diversity_comparison": "Each cut compared against the complete 12-cut contact sheet. Locations, activity, outfit silhouette and camera distance differ; close views 2/6 are orbital lounge vs sound booth and ribbon jumpsuit vs floral knit; event views 1/5/8/9 use snow wind, growing steps, running and sprouting bamboo respectively."
+    },
+    "casual90": {
+      "accepted": true,
+      "image_sha256": "d960a998b0d082ac01135b46d695af51dd4b25349520657df5c4305287b3d955",
+      "observations": "Square mask workshop view; dusty brown apron over ivory tank and short shorts. Both hands hold opposite sides of half-carved mask; fingers partly occluded by wooden edge, thumb visible on grip, two connected forearms. Laughing face and wood shavings, reference hair and green eyes.",
+      "style_25d": {
+        "judgement": "2.5D gloss",
+        "basis": "Fine colored outlines, blended cheek/nose shading, glossy skin highlights, dimensional hair strands, textile or enamel reflections."
+      },
+      "exposure": {
+        "judgement": "match",
+        "basis": "Visible neckline/shoulders or legs follow costume; chest and pelvis covered. "
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "issue": "ok",
+        "arms": 2,
+        "legs": "2 where visible; outside crop otherwise",
+        "hands": "Square mask workshop view; dusty brown apron over ivory tank and short shorts. Both hands hold opposite sides of half-carved mask; fingers partly occluded by wooden edge, thumb visible on grip, two connected forearms. Laughing face and wood shavings, reference hair and green eyes.",
+        "overlay_checked": false,
+        "note": "No disconnected or duplicated limbs seen; occlusions noted in observations."
+      },
+      "diversity_comparison": "Each cut compared against the complete 12-cut contact sheet. Locations, activity, outfit silhouette and camera distance differ; close views 2/6 are orbital lounge vs sound booth and ribbon jumpsuit vs floral knit; event views 1/5/8/9 use snow wind, growing steps, running and sprouting bamboo respectively."
+    }
+  },
+  "recent_visual_comparison": {
+    "characters": [
+      "브리두라스",
+      "과미드라",
+      "꿰뚫는화염"
+    ],
+    "sampled_cuts": [
+      1,
+      3,
+      7
+    ],
+    "observations": "Viewed actual registered thumbnail samples beside Ogerpon contact sheet. Prior work includes yacht steering, bridal snow flowers, arcade portrait, poolside kneeling, stair maid, conservatory candy, festival standing, close knit portrait and library reaching. Ogerpon uses wind-blown snow dress, orbital lounge, cosplay preparation, curtain costume, sprouting bath steps, audio studio, hotel gift wrapping, running arcade, bamboo gate, seated spa, mountain picnic and mask carving. Similar close portrait formats retain different clothing/hand action; no replicated three-cut sequence."
+  }
+}
