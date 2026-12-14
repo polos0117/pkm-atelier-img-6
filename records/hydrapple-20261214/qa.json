@@ -1,0 +1,364 @@
+{
+  "card": "과미드라",
+  "reference_candidate": 5,
+  "anatomy_tool": "unavailable: mediapipe not installed; visual checks performed",
+  "casual_look": {
+    "ok": true,
+    "duplicate_count": 0
+  },
+  "exposure_regeneration": false,
+  "cuts": [
+    {
+      "slot": "light",
+      "generation_design": "gpt1",
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "펼친 장갑 손과 아래로 내린 손은 두 팔에 연결되며 손가락은 일부 겹침.",
+        "overlay_checked": false
+      },
+      "style_25d": {
+        "judgement": "dimensional anime",
+        "evidence": "얼굴 음영, 머리 가닥, 사과 단면 흉갑 두께와 부유 방패의 반사가 보인다."
+      }
+    },
+    {
+      "slot": "casual1",
+      "scene": {
+        "judgement": "main activity and place present",
+        "evidence": "수영장 가장자리 수건 위에 무릎을 꿇고 사과를 든 손과 종을 당기는 팔이 각각 몸에 이어진다. 가슴 앞 꽃잎 재단과 옆 허리·허벅지가 보인다."
+      },
+      "identity": {
+        "judgement": "same reference woman",
+        "evidence": "연녹색 턱 길이의 층진 머리, 녹색 눈과 짧은 턱, 가는 눈꺼풀 윤곽을 유지한다."
+      },
+      "style_25d": {
+        "judgement": "dimensional anime",
+        "evidence": "코와 입술·턱의 부드러운 음영, 가닥별 머리 반사광과 천의 주름 및 피부 하이라이트가 보인다."
+      },
+      "exposure": {
+        "judgement": "retained",
+        "evidence": "수영장 가장자리 수건 위에 무릎을 꿇고 사과를 든 손과 종을 당기는 팔이 각각 몸에 이어진다. 가슴 앞 꽃잎 재단과 옆 허리·허벅지가 보인다."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "사과 쥔 손은 손가락 일부가 과일 뒤에 가려지고 종 끈 쥔 손은 손가락이 겹친다.",
+        "overlay_checked": false
+      },
+      "notes": ""
+    },
+    {
+      "slot": "casual2",
+      "scene": {
+        "judgement": "main activity and place present",
+        "evidence": "분홍 카페 의자에 앉아 한 손에 립스틱, 다른 손에 반쯤 먹은 빵을 들었다. 아이보리 접힌 상의와 구리색 겹친 큐롯, 모은 무릎과 구두가 보인다."
+      },
+      "identity": {
+        "judgement": "same reference woman",
+        "evidence": "연녹색 턱 길이의 층진 머리, 녹색 눈과 짧은 턱, 가는 눈꺼풀 윤곽을 유지한다."
+      },
+      "style_25d": {
+        "judgement": "dimensional anime",
+        "evidence": "코와 입술·턱의 부드러운 음영, 가닥별 머리 반사광과 천의 주름 및 피부 하이라이트가 보인다."
+      },
+      "exposure": {
+        "judgement": "retained",
+        "evidence": "분홍 카페 의자에 앉아 한 손에 립스틱, 다른 손에 반쯤 먹은 빵을 들었다. 아이보리 접힌 상의와 구리색 겹친 큐롯, 모은 무릎과 구두가 보인다."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "양손이 팔꿈치를 통해 어깨로 이어진다. 빵과 립스틱에 가려진 손가락은 일부 가려짐.",
+        "overlay_checked": false
+      },
+      "notes": ""
+    },
+    {
+      "slot": "casual3",
+      "scene": {
+        "judgement": "main activity and place present",
+        "evidence": "성 계단에서 먼지 묻은 양손을 들어 내려다본다. 앞치마에 손자국 둘이 선명하다. 퍼프소매 한쪽과 짧은 치마, 스타킹 차림이다."
+      },
+      "identity": {
+        "judgement": "same reference woman",
+        "evidence": "연녹색 턱 길이의 층진 머리, 녹색 눈과 짧은 턱, 가는 눈꺼풀 윤곽을 유지한다."
+      },
+      "style_25d": {
+        "judgement": "dimensional anime",
+        "evidence": "코와 입술·턱의 부드러운 음영, 가닥별 머리 반사광과 천의 주름 및 피부 하이라이트가 보인다."
+      },
+      "exposure": {
+        "judgement": "retained",
+        "evidence": "성 계단에서 먼지 묻은 양손을 들어 내려다본다. 앞치마에 손자국 둘이 선명하다. 퍼프소매 한쪽과 짧은 치마, 스타킹 차림이다."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "두 손의 다섯 손가락이 각각 구분되고 두 팔·두 다리가 몸통과 골반에 이어진다.",
+        "overlay_checked": false
+      },
+      "notes": ""
+    },
+    {
+      "slot": "casual4",
+      "scene": {
+        "judgement": "main activity and place present",
+        "evidence": "푸른 샘가에 앉아 양손으로 펼친 책을 잡았다. 꽃무늬 매듭 셔츠와 데님 반바지, 접힌 두 다리가 보인다."
+      },
+      "identity": {
+        "judgement": "same reference woman",
+        "evidence": "연녹색 턱 길이의 층진 머리, 녹색 눈과 짧은 턱, 가는 눈꺼풀 윤곽을 유지한다."
+      },
+      "style_25d": {
+        "judgement": "dimensional anime",
+        "evidence": "코와 입술·턱의 부드러운 음영, 가닥별 머리 반사광과 천의 주름 및 피부 하이라이트가 보인다."
+      },
+      "exposure": {
+        "judgement": "retained",
+        "evidence": "푸른 샘가에 앉아 양손으로 펼친 책을 잡았다. 꽃무늬 매듭 셔츠와 데님 반바지, 접힌 두 다리가 보인다."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "양손이 책의 반대쪽 가장자리를 잡는다. 엄지는 책 뒤 일부 가려짐. 각 팔뚝이 팔꿈치에 이어진다.",
+        "overlay_checked": false
+      },
+      "notes": "카메라 쪽 시선은 계획과 차이가 있어 기록만 한다."
+    },
+    {
+      "slot": "casual5",
+      "scene": {
+        "judgement": "main activity and place present",
+        "evidence": "정원 돗자리에서 한 무릎을 세우고 샌드위치를 입가에 댔다. 책 모양 도시락과 시럽 줄기가 함께 보이고 한 눈을 감았다."
+      },
+      "identity": {
+        "judgement": "same reference woman",
+        "evidence": "연녹색 턱 길이의 층진 머리, 녹색 눈과 짧은 턱, 가는 눈꺼풀 윤곽을 유지한다."
+      },
+      "style_25d": {
+        "judgement": "dimensional anime",
+        "evidence": "코와 입술·턱의 부드러운 음영, 가닥별 머리 반사광과 천의 주름 및 피부 하이라이트가 보인다."
+      },
+      "exposure": {
+        "judgement": "retained",
+        "evidence": "정원 돗자리에서 한 무릎을 세우고 샌드위치를 입가에 댔다. 책 모양 도시락과 시럽 줄기가 함께 보이고 한 눈을 감았다."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "샌드위치 잡은 손과 상자 아래 받치는 손이 두 팔에 연결된다. 손가락 일부는 음식·상자 뒤 가려짐.",
+        "overlay_checked": false
+      },
+      "notes": ""
+    },
+    {
+      "slot": "casual6",
+      "scene": {
+        "judgement": "main activity and place present",
+        "evidence": "침실 창가에서 노란 테두리의 짙은 코스프레 의상을 입고 비눗방울을 분다. 병과 막대를 한 손에 잡았다."
+      },
+      "identity": {
+        "judgement": "same reference woman",
+        "evidence": "연녹색 턱 길이의 층진 머리, 녹색 눈과 짧은 턱, 가는 눈꺼풀 윤곽을 유지한다."
+      },
+      "style_25d": {
+        "judgement": "dimensional anime",
+        "evidence": "코와 입술·턱의 부드러운 음영, 가닥별 머리 반사광과 천의 주름 및 피부 하이라이트가 보인다."
+      },
+      "exposure": {
+        "judgement": "retained",
+        "evidence": "침실 창가에서 노란 테두리의 짙은 코스프레 의상을 입고 비눗방울을 분다. 병과 막대를 한 손에 잡았다."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": "outside crop",
+        "hands": "가까운 팔은 어깨-팔꿈치-손으로 이어지고 먼 팔은 프레임 아래로 내려간다. 소품 쥔 손 일부 가려짐.",
+        "overlay_checked": false
+      },
+      "notes": ""
+    },
+    {
+      "slot": "casual7",
+      "scene": {
+        "judgement": "main activity and place present",
+        "evidence": "서가 앞에서 분홍 솜사탕 한 가닥을 당기며 반대 손으로 막대를 잡는다. 사과 단면을 닮은 코르셋과 장갑 장식이 보인다."
+      },
+      "identity": {
+        "judgement": "same reference woman",
+        "evidence": "연녹색 턱 길이의 층진 머리, 녹색 눈과 짧은 턱, 가는 눈꺼풀 윤곽을 유지한다."
+      },
+      "style_25d": {
+        "judgement": "dimensional anime",
+        "evidence": "코와 입술·턱의 부드러운 음영, 가닥별 머리 반사광과 천의 주름 및 피부 하이라이트가 보인다."
+      },
+      "exposure": {
+        "judgement": "retained",
+        "evidence": "서가 앞에서 분홍 솜사탕 한 가닥을 당기며 반대 손으로 막대를 잡는다. 사과 단면을 닮은 코르셋과 장갑 장식이 보인다."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": "outside crop",
+        "hands": "당기는 엄지·검지와 접힌 손가락, 막대 잡은 반대 장갑 손이 각 팔에 이어진다. 접힌 손가락 일부 겹침.",
+        "overlay_checked": false
+      },
+      "notes": "코스튬 부품이 금속성으로 표현됨; 종 코스튬 예외로 보존."
+    },
+    {
+      "slot": "casual8",
+      "scene": {
+        "judgement": "main activity and place present",
+        "evidence": "해질녘 발코니에서 양손을 올려 가만히 있고 벌과 나비가 머리·어깨·손 위에 내려앉는다. 검정 바탕 흰 점무늬와 파랑 테두리 수영복이다."
+      },
+      "identity": {
+        "judgement": "same reference woman",
+        "evidence": "연녹색 턱 길이의 층진 머리, 녹색 눈과 짧은 턱, 가는 눈꺼풀 윤곽을 유지한다."
+      },
+      "style_25d": {
+        "judgement": "dimensional anime",
+        "evidence": "코와 입술·턱의 부드러운 음영, 가닥별 머리 반사광과 천의 주름 및 피부 하이라이트가 보인다."
+      },
+      "exposure": {
+        "judgement": "retained",
+        "evidence": "해질녘 발코니에서 양손을 올려 가만히 있고 벌과 나비가 머리·어깨·손 위에 내려앉는다. 검정 바탕 흰 점무늬와 파랑 테두리 수영복이다."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": "outside crop",
+        "hands": "양쪽 팔꿈치와 손목 연결이 보인다. 오른쪽 펼친 손가락은 옆으로 일부 겹침.",
+        "overlay_checked": false
+      },
+      "notes": ""
+    },
+    {
+      "slot": "casual9",
+      "scene": {
+        "judgement": "main activity and place present",
+        "evidence": "재즈 피아노가 있는 어두운 공간에서 전화기를 귀에 댄다. 아이보리 레이스 로브와 어깨, 사과 귀걸이가 보인다."
+      },
+      "identity": {
+        "judgement": "same reference woman",
+        "evidence": "연녹색 턱 길이의 층진 머리, 녹색 눈과 짧은 턱, 가는 눈꺼풀 윤곽을 유지한다."
+      },
+      "style_25d": {
+        "judgement": "dimensional anime",
+        "evidence": "코와 입술·턱의 부드러운 음영, 가닥별 머리 반사광과 천의 주름 및 피부 하이라이트가 보인다."
+      },
+      "exposure": {
+        "judgement": "retained",
+        "evidence": "재즈 피아노가 있는 어두운 공간에서 전화기를 귀에 댄다. 아이보리 레이스 로브와 어깨, 사과 귀걸이가 보인다."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": "outside crop",
+        "hands": "전화기 잡은 손은 손목과 팔에 이어지며 엄지는 전화기 뒤 가려짐. 반대 팔은 소매 안으로 프레임 아래에 이어진다.",
+        "overlay_checked": false
+      },
+      "notes": "머리 장식이 일부 남아 기록만 한다."
+    },
+    {
+      "slot": "casual10",
+      "scene": {
+        "judgement": "main activity and place present",
+        "evidence": "공연장 무대 뒤에서 갈색 운동복을 입고 세운 후프의 위와 옆을 각각 잡았다. 몸과 얼굴은 오른쪽을 향하며 발 두 개가 바닥에 닿는다."
+      },
+      "identity": {
+        "judgement": "same reference woman",
+        "evidence": "연녹색 턱 길이의 층진 머리, 녹색 눈과 짧은 턱, 가는 눈꺼풀 윤곽을 유지한다."
+      },
+      "style_25d": {
+        "judgement": "dimensional anime",
+        "evidence": "코와 입술·턱의 부드러운 음영, 가닥별 머리 반사광과 천의 주름 및 피부 하이라이트가 보인다."
+      },
+      "exposure": {
+        "judgement": "retained",
+        "evidence": "공연장 무대 뒤에서 갈색 운동복을 입고 세운 후프의 위와 옆을 각각 잡았다. 몸과 얼굴은 오른쪽을 향하며 발 두 개가 바닥에 닿는다."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "양팔이 각각 후프의 다른 부분을 잡으며 두 팔꿈치가 보인다. 장갑 손가락 일부 후프 뒤 가려짐.",
+        "overlay_checked": false
+      },
+      "notes": ""
+    },
+    {
+      "slot": "casual11",
+      "scene": {
+        "judgement": "main activity and place present",
+        "evidence": "우주정거장 곡면 창 너머로 붉은 상의·크림색 드레이프 차림이 보인다. 한 손을 들어 인사하고 옷자락이 허공에 떠 있다."
+      },
+      "identity": {
+        "judgement": "same reference woman",
+        "evidence": "연녹색 턱 길이의 층진 머리, 녹색 눈과 짧은 턱, 가는 눈꺼풀 윤곽을 유지한다."
+      },
+      "style_25d": {
+        "judgement": "dimensional anime",
+        "evidence": "코와 입술·턱의 부드러운 음영, 가닥별 머리 반사광과 천의 주름 및 피부 하이라이트가 보인다."
+      },
+      "exposure": {
+        "judgement": "retained",
+        "evidence": "우주정거장 곡면 창 너머로 붉은 상의·크림색 드레이프 차림이 보인다. 한 손을 들어 인사하고 옷자락이 허공에 떠 있다."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": "outside crop",
+        "hands": "들어 올린 손의 다섯 손가락이 구분된다. 반대 손은 창 테두리 아래 일부 가려지고 양팔이 어깨에 이어진다.",
+        "overlay_checked": false
+      },
+      "notes": "다리는 허리 위 구도 밖에 있어 무중력은 떠 있는 천으로만 확인 가능."
+    },
+    {
+      "slot": "casual90",
+      "scene": {
+        "judgement": "main activity and place present",
+        "evidence": "사과 파이 진열장 옆 의자에서 다리를 꼬고 파이 접시를 한 손으로 받친다. 다른 손은 위쪽 무릎에 놓였고 짧은 앞치마와 사과 브로치가 보인다."
+      },
+      "identity": {
+        "judgement": "same reference woman",
+        "evidence": "연녹색 턱 길이의 층진 머리, 녹색 눈과 짧은 턱, 가는 눈꺼풀 윤곽을 유지한다."
+      },
+      "style_25d": {
+        "judgement": "dimensional anime",
+        "evidence": "코와 입술·턱의 부드러운 음영, 가닥별 머리 반사광과 천의 주름 및 피부 하이라이트가 보인다."
+      },
+      "exposure": {
+        "judgement": "retained",
+        "evidence": "사과 파이 진열장 옆 의자에서 다리를 꼬고 파이 접시를 한 손으로 받친다. 다른 손은 위쪽 무릎에 놓였고 짧은 앞치마와 사과 브로치가 보인다."
+      },
+      "anatomy": {
+        "issue": "ok",
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "무릎의 손은 다섯 손가락이 구분된다. 접시 받치는 손의 손가락 일부가 접시에 가려지고 두 팔꿈치가 몸통에 이어진다.",
+        "overlay_checked": false
+      },
+      "notes": ""
+    }
+  ]
+}
