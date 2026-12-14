@@ -1,0 +1,5 @@
+{
+  "initial_batch": "Returned two images; Promise.all ended on a tool error, no files returned for other slots. Recovered completed files before retrying unreturned slots.",
+  "casual8": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 6fa654ac-b474-40ee-8e2b-05fb60442dd1.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")",
+  "casual8_retry": "same prompt, succeeded"
+}
