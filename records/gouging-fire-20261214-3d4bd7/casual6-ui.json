@@ -1,0 +1,220 @@
+{
+ "storage": {
+  "last": "꿰뚫는화염",
+  "cards": {
+   "꿰뚫는화염": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {
+     "body type": "lean and toned — a slim, firm waist with softly defined vertical abs and lightly sculpted arms and shoulders, a full bust"
+    },
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "nostalgic",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "2:3",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "mostly active",
+       "source_influence": "balanced",
+       "separates_preference": "balanced"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "weather": true,
+       "time": true,
+       "evkind": true,
+       "light": true,
+       "depth": true,
+       "view": true,
+       "ofam": true,
+       "item": true,
+       "expose": true,
+       "xfree": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "legs": true,
+       "gaze": true,
+       "expr": true,
+       "aspect": true,
+       "often": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "now",
+      "place": "lecture_hall",
+      "weather": "snow",
+      "time": "dusk",
+      "evkind": "work_moment",
+      "light": "back",
+      "depth": "layered",
+      "view": "foreground",
+      "ofam": "halloween",
+      "item": "hw_skeleton",
+      "expose": [
+       "sweetheart neckline",
+       "one-shoulder cut"
+      ],
+      "xfree": true,
+      "posture": "stair_down",
+      "support": "none",
+      "frame": "three_quarter",
+      "body": "side",
+      "head": "tilt",
+      "camera": "high",
+      "right": "natural",
+      "left": "natural",
+      "legs": "walk_pause",
+      "gaze": "window",
+      "often": [
+       "lantern"
+      ],
+      "temper": {
+       "base": "fiery",
+       "second": "haughty"
+      },
+      "use": ""
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Gouging Fire (꿰뚫는화염) personified, fire / dragon type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: lean and toned — a slim, firm waist with softly defined vertical abs and lightly sculpted arms and shoulders, a full bust — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace and instant: a small open-air cinema concession pavilion at blue hour. In the middle of her evening usher shift, her fire-type heat has suddenly made the popcorn kettle erupt into an exuberant fountain of fully popped corn. Show the instant midway: pale popcorn arcs above the copper kettle and adult guests in the distant queue lean back in surprise. No flames touch anyone.\nOutfit: an original glamorous adult event-usher costume, a midnight-violet sculpted sweetheart bust panel joined to an angular origami-fold peplum at the waist, with detached short crescent shoulder tabs and an opaque fitted skort; bare shoulders, upper back and waist at the sides; chest and pelvis covered, no transparent cloth. This panel-and-peplum construction is not a listed catalog outfit. Silver flat ankle boots.\nMomentary situation: while bracing a wide serving tub against the counter edge, the stiff peplum folds upward at its side hinges, naturally revealing the side waist through the outfit's designed openings; every closure remains secured, no wardrobe failure and no see-through cloth. This is neither a slipping strap, a knot, wet fabric, wind nor any listed exposure situation.\nPose and hands: a chest-up three-quarter view across the counter, her torso leaning firmly forward and shoulders squared in proud defiance. Her right upper arm reaches straight forward from her right shoulder, right hand holding the broad paper serving tub under the flying popcorn. Her left elbow stays beside her left ribs and her left hand grips the kettle's lid upright by its handle. Each arm is continuously visible; each hand has only this one job. The kettle, popcorn, her hands and expressive face all fit inside the chest-up frame; nothing below the waist needs to show.\nCamera: eye-level view with her face turning toward the airborne popcorn, chin level. Strong readable cause and reaction within a close crop, unlike the wide parade and wedding events.\nLighting: dusk blue hour with the first warm cinema bulbs lighting up, cool blue ambient light and warm kettle reflections.\nCharacter expression: soft distant eyes and a faint wistful half-smile, gently raised inner brows, kept mild and recognisably the same face as the attached image. Her hot-tempered, haughty nature reads through the defiant forward lean and firm shoulders, not an exaggerated expression.\nSource accents: one small five-point horn-shaped enamel brooch on her wristband, and the copper popcorn kettle with a small grey cloud-shaped handle, no creature anatomy and no copied armor.\nEXPRESSION: soft distant eyes, faint wistful half-smile, brows gently raised at the inner ends. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+ "plan": {
+  "cut": 6,
+  "treeV": 2,
+  "era": "now",
+  "place": "lecture_hall",
+  "ofam": "halloween",
+  "item": "hw_skeleton",
+  "garments": [
+   "bodysuit"
+  ],
+  "ocolor": "",
+  "weather": "snow",
+  "time": "dusk",
+  "moment": "",
+  "light": "back",
+  "spot": "",
+  "depth": "layered",
+  "view": "foreground",
+  "posture": "stair_down",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "tilt",
+  "camera": "high",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "walk_pause",
+  "gaze": "window",
+  "preset": "",
+  "turn": "",
+  "ostyle": "",
+  "poseBy": "",
+  "eventPose": "",
+  "expr": "nostalgic",
+  "aspect": "2:3",
+  "xfree": true,
+  "event": "",
+  "evkind": "work_moment",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active",
+   "source_influence": "balanced",
+   "separates_preference": "balanced"
+  },
+  "expose": [
+   "sweetheart neckline",
+   "one-shoulder cut"
+  ],
+  "lead": "action",
+  "shade": "",
+  "often": [
+   "lantern"
+  ],
+  "temper": {
+   "base": "fiery",
+   "second": "haughty"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "tool": "built-in image_gen",
+  "reference": "light",
+  "reference_sha256": "ca55144d30502c472ad0136125d1b45b370527f8f139508ab5a3680e321e4128",
+  "design": "gpt_free",
+  "free_prompt": "CHARACTER: the same woman as the attached image — Gouging Fire (꿰뚫는화염) personified, fire / dragon type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: lean and toned — a slim, firm waist with softly defined vertical abs and lightly sculpted arms and shoulders, a full bust — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace and instant: a small open-air cinema concession pavilion at blue hour. In the middle of her evening usher shift, her fire-type heat has suddenly made the popcorn kettle erupt into an exuberant fountain of fully popped corn. Show the instant midway: pale popcorn arcs above the copper kettle and adult guests in the distant queue lean back in surprise. No flames touch anyone.\nOutfit: an original glamorous adult event-usher costume, a midnight-violet sculpted sweetheart bust panel joined to an angular origami-fold peplum at the waist, with detached short crescent shoulder tabs and an opaque fitted skort; bare shoulders, upper back and waist at the sides; chest and pelvis covered, no transparent cloth. This panel-and-peplum construction is not a listed catalog outfit. Silver flat ankle boots.\nMomentary situation: while bracing a wide serving tub against the counter edge, the stiff peplum folds upward at its side hinges, naturally revealing the side waist through the outfit's designed openings; every closure remains secured, no wardrobe failure and no see-through cloth. This is neither a slipping strap, a knot, wet fabric, wind nor any listed exposure situation.\nPose and hands: a chest-up three-quarter view across the counter, her torso leaning firmly forward and shoulders squared in proud defiance. Her right upper arm reaches straight forward from her right shoulder, right hand holding the broad paper serving tub under the flying popcorn. Her left elbow stays beside her left ribs and her left hand grips the kettle's lid upright by its handle. Each arm is continuously visible; each hand has only this one job. The kettle, popcorn, her hands and expressive face all fit inside the chest-up frame; nothing below the waist needs to show.\nCamera: eye-level view with her face turning toward the airborne popcorn, chin level. Strong readable cause and reaction within a close crop, unlike the wide parade and wedding events.\nLighting: dusk blue hour with the first warm cinema bulbs lighting up, cool blue ambient light and warm kettle reflections.\nCharacter expression: soft distant eyes and a faint wistful half-smile, gently raised inner brows, kept mild and recognisably the same face as the attached image. Her hot-tempered, haughty nature reads through the defiant forward lean and firm shoulders, not an exaggerated expression.\nSource accents: one small five-point horn-shaped enamel brooch on her wristband, and the copper popcorn kettle with a small grey cloud-shaped handle, no creature anatomy and no copied armor.\nEXPRESSION: soft distant eyes, faint wistful half-smile, brows gently raised at the inner ends. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "original_sha256": "89c6b6355f0481d381ec9c7354a9977f3e1a684f7d004a34fe17205e69b7f030",
+  "submitted_sha256": "e9b08844f05a4c6f694cfd82c848ff0cc0074ae1d452ded8006e3437b6faad23",
+  "submitted_same": true,
+  "original_size": [
+   1024,
+   1536
+  ],
+  "webp_sha256": "9320f3756d6fd3281839e384aa6c32da4f4d30a53f3d14a9a5b1068fe3f0b8bf",
+  "at": "2026-12-14T06:24:14.687403+00:00",
+  "conversion": {
+   "method": "contain-no-crop",
+   "size": [
+    1024,
+    1536
+   ],
+   "padded": false
+  }
+ }
+}
