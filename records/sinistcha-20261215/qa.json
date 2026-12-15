@@ -1,0 +1,372 @@
+{
+  "reviewer": "Codex",
+  "card": "그우린차",
+  "selected_mecha": 1,
+  "generation_count": 13,
+  "casual_count": 11,
+  "own_count": 1,
+  "regenerations": 0,
+  "selection_basis": "user selected 1",
+  "anatomy_tool": "unavailable: mediapipe not installed; manual inspection performed",
+  "casual_look": {
+    "passed": true,
+    "evidence_file": "casual-look-check.txt"
+  },
+  "images": [
+    {
+      "slot": "light",
+      "image_sha256": "de10938bcc5ed7e654204ea58b21fcdbc586ebfef7a4e829280435e5708d38ac",
+      "webp_sha256": "9f891a8023db220a7270db0b45b0bffb390028776ae45644d5d00cbfbbc90183",
+      "observations": "사용자가 1번 선택. 후드·드릴 컬·올리브 장갑·보라색 발광. 양팔·양다리 정상 연결, 전신과 발끝이 프레임 안에 있음. 허벅지 상단 노출은 지시문보다 큼. 재생성 없음.",
+      "identity": {
+        "match": true,
+        "evidence": "올리브빛 드릴 컬과 보라색 끝·줄무늬, 녹색 눈, 짧고 부드러운 턱과 같은 피부색을 기준 이미지와 직접 비교"
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "코·입술·턱의 부드러운 입체 음영, 가닥별 머리 반사와 직물·장갑 재질 확인"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible hands join through wrists and forearms; partially occluded digits are not asserted as fully visible",
+        "issue": "ok"
+      },
+      "exposure": {
+        "판정": "stronger",
+        "근거": "어깨·목선·허리 또는 허벅지가 선택한 재단과 크롭 안에 드러남; 중요 부위가 의상으로 가려짐"
+      },
+      "accepted": true,
+      "acceptance_basis": "user_selection"
+    },
+    {
+      "slot": "casual1",
+      "image_sha256": "6671518464dd1db3b7f53d7d2db76426782c946288f1808894d6f45b4ca0e214",
+      "webp_sha256": "7326904f2cdd578c7716cc2a2b890fd2000463710ce00e3699683ff337e31a6d",
+      "observations": "PC방 모니터 앞에서 오른손으로 립스틱을 입술에 댐. 측면 상반신·아이보리 비대칭 꽃잎 깃·구리색 여밈. 팔 둘, 왼손은 프레임 밖. 눈이 크게 떠져 반응이 드러남.",
+      "identity": {
+        "match": true,
+        "evidence": "올리브빛 드릴 컬과 보라색 끝·줄무늬, 녹색 눈, 짧고 부드러운 턱과 같은 피부색을 기준 이미지와 직접 비교"
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "코·입술·턱의 부드러운 입체 음영, 가닥별 머리 반사와 직물·장갑 재질 확인"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible hands join through wrists and forearms; partially occluded digits are not asserted as fully visible",
+        "issue": "ok"
+      },
+      "exposure": {
+        "판정": "match",
+        "근거": "어깨·목선·허리 또는 허벅지가 선택한 재단과 크롭 안에 드러남; 중요 부위가 의상으로 가려짐"
+      },
+      "accepted": true,
+      "acceptance_basis": "manual_QA"
+    },
+    {
+      "slot": "casual2",
+      "image_sha256": "f88c901ab7614883473c4b396faaf05af0b5f9bdfd50251064b74edbf7014e26",
+      "webp_sha256": "93d1ce943aa270e32c56393a5ccb3997edbddad91868745d552c2a296ff5ef19",
+      "observations": "강 위 노란 카약에 앉아 양손으로 노를 잡음. 버건디·분홍 유카타 형태의 랩 의상, 새벽 안개. 시선은 계획의 먼 곳보다 카메라에 가까움. 손가락 일부는 손잡이에 가려짐.",
+      "identity": {
+        "match": true,
+        "evidence": "올리브빛 드릴 컬과 보라색 끝·줄무늬, 녹색 눈, 짧고 부드러운 턱과 같은 피부색을 기준 이미지와 직접 비교"
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "코·입술·턱의 부드러운 입체 음영, 가닥별 머리 반사와 직물·장갑 재질 확인"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible hands join through wrists and forearms; partially occluded digits are not asserted as fully visible",
+        "issue": "ok"
+      },
+      "exposure": {
+        "판정": "match",
+        "근거": "어깨·목선·허리 또는 허벅지가 선택한 재단과 크롭 안에 드러남; 중요 부위가 의상으로 가려짐"
+      },
+      "accepted": true,
+      "acceptance_basis": "manual_QA"
+    },
+    {
+      "slot": "casual3",
+      "image_sha256": "999263c5d1c8266dd0559d3948a72129d7d4a934794baa55439eafc5975d986f",
+      "webp_sha256": "d1c6145ccd637dbd43caab16a6bd7222fede05258ead7e1d9d27cc933a023864",
+      "observations": "거실 벽의 그림자가 혼자 손을 흔들고 인물은 이를 향해 고개를 돌림. 주황·청록·흰 비키니와 밀짚모자, 두 팔이 분리되어 연결됨. 그림자는 사건의 대상이며 두 번째 실물 인물이 아님.",
+      "identity": {
+        "match": true,
+        "evidence": "올리브빛 드릴 컬과 보라색 끝·줄무늬, 녹색 눈, 짧고 부드러운 턱과 같은 피부색을 기준 이미지와 직접 비교"
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "코·입술·턱의 부드러운 입체 음영, 가닥별 머리 반사와 직물·장갑 재질 확인"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible hands join through wrists and forearms; partially occluded digits are not asserted as fully visible",
+        "issue": "ok"
+      },
+      "exposure": {
+        "판정": "match",
+        "근거": "어깨·목선·허리 또는 허벅지가 선택한 재단과 크롭 안에 드러남; 중요 부위가 의상으로 가려짐"
+      },
+      "accepted": true,
+      "acceptance_basis": "manual_QA"
+    },
+    {
+      "slot": "casual4",
+      "image_sha256": "12ccf9c4c84dcc9010a6b5318c91be1e14fbfb6f18e4dad9ed1e818eb4d46a26",
+      "webp_sha256": "022e619f93bcbf28c494996e0cb1a29bf8f48172c7689b15211e5c75936c527d",
+      "observations": "호수 바위에 앉아 천을 들고 바늘과 실로 의상 가장자리를 수선함. 그우린차 무늬의 코르셋 코스튬·후드·두 장갑. 양팔과 양다리가 각각 연결됨.",
+      "identity": {
+        "match": true,
+        "evidence": "올리브빛 드릴 컬과 보라색 끝·줄무늬, 녹색 눈, 짧고 부드러운 턱과 같은 피부색을 기준 이미지와 직접 비교"
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "코·입술·턱의 부드러운 입체 음영, 가닥별 머리 반사와 직물·장갑 재질 확인"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible hands join through wrists and forearms; partially occluded digits are not asserted as fully visible",
+        "issue": "ok"
+      },
+      "exposure": {
+        "판정": "match",
+        "근거": "어깨·목선·허리 또는 허벅지가 선택한 재단과 크롭 안에 드러남; 중요 부위가 의상으로 가려짐"
+      },
+      "accepted": true,
+      "acceptance_basis": "manual_QA"
+    },
+    {
+      "slot": "casual5",
+      "image_sha256": "208aa403973a74ce63007687ea800f9e11dcfe4b7ac96e08b279228318064a47",
+      "webp_sha256": "c17c5b31aa11cd9625f0a54571bbdb55d55a2318fd6f66d8ab3c98f4b912360d",
+      "observations": "실내 레인 수영장 가장자리에 앉아 양손으로 휴대전화를 듦. 파란 겹프릴 베이비돌과 열린 셔츠. 양손과 손가락은 기기를 잡는 자세로 일부 가려짐.",
+      "identity": {
+        "match": true,
+        "evidence": "올리브빛 드릴 컬과 보라색 끝·줄무늬, 녹색 눈, 짧고 부드러운 턱과 같은 피부색을 기준 이미지와 직접 비교"
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "코·입술·턱의 부드러운 입체 음영, 가닥별 머리 반사와 직물·장갑 재질 확인"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible hands join through wrists and forearms; partially occluded digits are not asserted as fully visible",
+        "issue": "ok"
+      },
+      "exposure": {
+        "판정": "match",
+        "근거": "어깨·목선·허리 또는 허벅지가 선택한 재단과 크롭 안에 드러남; 중요 부위가 의상으로 가려짐"
+      },
+      "accepted": true,
+      "acceptance_basis": "manual_QA"
+    },
+    {
+      "slot": "casual6",
+      "image_sha256": "6dbb1af286f32cac782aae356c979496436166849243c8180539102639e6339d",
+      "webp_sha256": "f7a9fb898e8c0bd7ff0cc205eb33202bed4a26a9e458e04e43798c5e90e74e36",
+      "observations": "여행장비가 놓인 방에서 한 손으로 립스틱을 입술에 댐. 코끝 크림·파란 열대무늬 매듭 셔츠·머리 리본. 1번과 소품은 같지만 얼굴 방향·색·방의 배경·표정이 다름.",
+      "identity": {
+        "match": true,
+        "evidence": "올리브빛 드릴 컬과 보라색 끝·줄무늬, 녹색 눈, 짧고 부드러운 턱과 같은 피부색을 기준 이미지와 직접 비교"
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "코·입술·턱의 부드러운 입체 음영, 가닥별 머리 반사와 직물·장갑 재질 확인"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible hands join through wrists and forearms; partially occluded digits are not asserted as fully visible",
+        "issue": "ok"
+      },
+      "exposure": {
+        "판정": "match",
+        "근거": "어깨·목선·허리 또는 허벅지가 선택한 재단과 크롭 안에 드러남; 중요 부위가 의상으로 가려짐"
+      },
+      "accepted": true,
+      "acceptance_basis": "manual_QA"
+    },
+    {
+      "slot": "casual7",
+      "image_sha256": "7c8a9e4010c36732315b6efc269e82f15b3aff8711a44e55c63f33dae8adbd6b",
+      "webp_sha256": "b8371261c0c8164213fc5381a5de9e5bc07bd404566d906cd15249270f2934c6",
+      "observations": "해안 슬링 의자에 앉아 무릎 하나를 올림. 한 손은 좌석 가장자리에, 다른 손은 무릎 위. 산호색 조개 패널 수영복·흰 접힌 깃. 발끝 근처 작은 보라색 기운. 양팔·두 다리가 겹침 없이 읽힘.",
+      "identity": {
+        "match": true,
+        "evidence": "올리브빛 드릴 컬과 보라색 끝·줄무늬, 녹색 눈, 짧고 부드러운 턱과 같은 피부색을 기준 이미지와 직접 비교"
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "코·입술·턱의 부드러운 입체 음영, 가닥별 머리 반사와 직물·장갑 재질 확인"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible hands join through wrists and forearms; partially occluded digits are not asserted as fully visible",
+        "issue": "ok"
+      },
+      "exposure": {
+        "판정": "match",
+        "근거": "어깨·목선·허리 또는 허벅지가 선택한 재단과 크롭 안에 드러남; 중요 부위가 의상으로 가려짐"
+      },
+      "accepted": true,
+      "acceptance_basis": "manual_QA"
+    },
+    {
+      "slot": "casual8",
+      "image_sha256": "374b4dc1a6d9f9de30f0ec0e68430f17bd3b1f20e10c1d86f1dee4d370a55011",
+      "webp_sha256": "9afa13aaf83c996e9400e69851c32b6f31fb914341b2399804c576c64fcf6572",
+      "observations": "밝은 기차역에서 찻잔이 공중에 떠 있고 한 손은 그 아래로, 다른 손은 카트 손잡이를 잡음. 앞으로 기울인 이동 자세·감색 상의와 크림색 주름치마. 계획의 허리 위보다 허벅지까지 넓게 담김.",
+      "identity": {
+        "match": true,
+        "evidence": "올리브빛 드릴 컬과 보라색 끝·줄무늬, 녹색 눈, 짧고 부드러운 턱과 같은 피부색을 기준 이미지와 직접 비교"
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "코·입술·턱의 부드러운 입체 음영, 가닥별 머리 반사와 직물·장갑 재질 확인"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible hands join through wrists and forearms; partially occluded digits are not asserted as fully visible",
+        "issue": "ok"
+      },
+      "exposure": {
+        "판정": "match",
+        "근거": "어깨·목선·허리 또는 허벅지가 선택한 재단과 크롭 안에 드러남; 중요 부위가 의상으로 가려짐"
+      },
+      "accepted": true,
+      "acceptance_basis": "manual_QA"
+    },
+    {
+      "slot": "casual9",
+      "image_sha256": "2584c2c4b213d874ebc7128b22e88a0298bc3b8a9949b0aaccb379f4c0ec93fd",
+      "webp_sha256": "418ce8eb3b50c680ea494891c6996d989fbff7379414e88c8d67af5233ac40f3",
+      "observations": "야간 천문대에서 메이드 행사 의상으로 책과 가방을 들고 서 있음. 전신·양발·양팔 연결이 보임. 별이 보이는 돔과 망원경이 장소를 분명히 함. 책에 읽히는 실제 상표 없음.",
+      "identity": {
+        "match": true,
+        "evidence": "올리브빛 드릴 컬과 보라색 끝·줄무늬, 녹색 눈, 짧고 부드러운 턱과 같은 피부색을 기준 이미지와 직접 비교"
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "코·입술·턱의 부드러운 입체 음영, 가닥별 머리 반사와 직물·장갑 재질 확인"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible hands join through wrists and forearms; partially occluded digits are not asserted as fully visible",
+        "issue": "ok"
+      },
+      "exposure": {
+        "판정": "match",
+        "근거": "어깨·목선·허리 또는 허벅지가 선택한 재단과 크롭 안에 드러남; 중요 부위가 의상으로 가려짐"
+      },
+      "accepted": true,
+      "acceptance_basis": "manual_QA"
+    },
+    {
+      "slot": "casual10",
+      "image_sha256": "13c9dc2a52a8c5ef709a059db60a617da3ba15581ad0048652327f563f6299ed",
+      "webp_sha256": "9aa5ec50a02fdfafc9ae73ea697c9182d8e04e58bcaeaa41019af9278adbba35",
+      "observations": "노래방에서 빨간 스팽글 의상의 장식 한 조각을 손끝으로 빛에 비춰 봄. 밀짚모자·빨강과 금색 재단이 루피 성인 코스프레로 읽힘. 한 손이 프레임 밖으로 이어짐.",
+      "identity": {
+        "match": true,
+        "evidence": "올리브빛 드릴 컬과 보라색 끝·줄무늬, 녹색 눈, 짧고 부드러운 턱과 같은 피부색을 기준 이미지와 직접 비교"
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "코·입술·턱의 부드러운 입체 음영, 가닥별 머리 반사와 직물·장갑 재질 확인"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible hands join through wrists and forearms; partially occluded digits are not asserted as fully visible",
+        "issue": "ok"
+      },
+      "exposure": {
+        "판정": "match",
+        "근거": "어깨·목선·허리 또는 허벅지가 선택한 재단과 크롭 안에 드러남; 중요 부위가 의상으로 가려짐"
+      },
+      "accepted": true,
+      "acceptance_basis": "manual_QA"
+    },
+    {
+      "slot": "casual11",
+      "image_sha256": "f1d197ea0f0c1b1c452edc2043651300613f60b34a4aaab2ddca425ab34ae528",
+      "webp_sha256": "b9820e7a3f5167c99e1ff888fc00e411bb9c45982c5cdd4987af2f26db11a390",
+      "observations": "화실에서 검은 날개형 장식이 달린 점프슈트를 입고 스케치북 페이지를 뜯음. 낮은 카메라의 가로 전신 컷. 두 팔과 두 다리 각각 정상 연결. 날개는 의상 장식이며 신체 팔이 아님.",
+      "identity": {
+        "match": true,
+        "evidence": "올리브빛 드릴 컬과 보라색 끝·줄무늬, 녹색 눈, 짧고 부드러운 턱과 같은 피부색을 기준 이미지와 직접 비교"
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "코·입술·턱의 부드러운 입체 음영, 가닥별 머리 반사와 직물·장갑 재질 확인"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible hands join through wrists and forearms; partially occluded digits are not asserted as fully visible",
+        "issue": "ok"
+      },
+      "exposure": {
+        "판정": "match",
+        "근거": "어깨·목선·허리 또는 허벅지가 선택한 재단과 크롭 안에 드러남; 중요 부위가 의상으로 가려짐"
+      },
+      "accepted": true,
+      "acceptance_basis": "manual_QA"
+    },
+    {
+      "slot": "casual90",
+      "image_sha256": "1c9e90837b28f51a2060d7c5ffddc493206a34f85d4b53a75cd2938778a70422",
+      "webp_sha256": "49ae860927260849ec54c754be9b5bfb27d9118a570146ce313c9c162aa09cbe",
+      "observations": "황금빛 전통 찻방에서 오른손으로 대나무 차선을 움직이고 왼손으로 사발을 고정함. 어깨를 드러낸 기모노형 의상·금색 오비 매듭. 두 손이 작업 중이며 고개는 기울어 있음.",
+      "identity": {
+        "match": true,
+        "evidence": "올리브빛 드릴 컬과 보라색 끝·줄무늬, 녹색 눈, 짧고 부드러운 턱과 같은 피부색을 기준 이미지와 직접 비교"
+      },
+      "style_25d": {
+        "판정": "2.5D",
+        "근거": "코·입술·턱의 부드러운 입체 음영, 가닥별 머리 반사와 직물·장갑 재질 확인"
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe not installed",
+        "arms": 2,
+        "legs": 2,
+        "hands": "visible hands join through wrists and forearms; partially occluded digits are not asserted as fully visible",
+        "issue": "ok"
+      },
+      "exposure": {
+        "판정": "match",
+        "근거": "어깨·목선·허리 또는 허벅지가 선택한 재단과 크롭 안에 드러남; 중요 부위가 의상으로 가려짐"
+      },
+      "accepted": true,
+      "acceptance_basis": "manual_QA"
+    }
+  ],
+  "diversity_comparison": {
+    "basis": "actual returned images compared with each other",
+    "observations": "측면 PC방 입술 화장, 새벽 강 카약, 거실 벽 그림자 사건, 호수 바느질, 실내 수영장 촬영, 여행방 얼굴 컷, 해안 의자 휴식, 기차역 떠 있는 잔, 천문대 전신, 노래방 장식 확인, 화실 가로 전신, 찻방 작업으로 장소·행동·크롭이 구분됨. 1·6은 립스틱 동작이 반복되나 장소·상의 실루엣·색과 얼굴 방향이 다름. 생김새 검사 통과."
+  }
+}
