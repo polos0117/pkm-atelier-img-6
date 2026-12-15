@@ -1,0 +1,221 @@
+{
+ "storage": {
+  "last": "무쇠잎새",
+  "cards": {
+   "무쇠잎새": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {
+     "body type": "pear-shaped and curvaceous — slimmer shoulders over a narrow waist, full rounded hips and thick thighs, a full bust"
+    },
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "confident",
+      "scene": "",
+      "outfit": "an opaque burgundy cross-front thermal bustier linked by two matte buckles to fitted caramel suede balloon shorts, with detachable royal-blue quilted leg warmers and sturdy snow boots; bare shoulders, an open waist and bare upper thighs by design, every garment fitted and securely fastened",
+      "custom": "",
+      "aspect": "2:3",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "balanced",
+       "source_influence": "strong",
+       "separates_preference": "prefer separates"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "time": true,
+       "light": true,
+       "spot": true,
+       "depth": true,
+       "ofam": true,
+       "item": true,
+       "expose": true,
+       "ofree": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "legs": true,
+       "gaze": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "release",
+      "place": "ski_slope",
+      "time": "dusk",
+      "light": "dappled",
+      "spot": "right_third",
+      "depth": "deep",
+      "ofam": "dongtan",
+      "item": "dongtan_crop_skirt",
+      "expose": [
+       "deep V neckline",
+       "mini length"
+      ],
+      "ofree": true,
+      "posture": "sit_floor",
+      "support": "none",
+      "frame": "full_body",
+      "body": "front_3q",
+      "head": "with_body",
+      "camera": "floor",
+      "right": "floor_brace",
+      "left": "lap",
+      "legs": "knee_up",
+      "gaze": "camera",
+      "preset": "floor_low_cam",
+      "turn": "left",
+      "temper": {
+       "base": "earnest",
+       "second": "nimble"
+      },
+      "reaction": {
+       "id": "nimble.face.1",
+       "sit": "camera",
+       "lead": "second",
+       "gap": false,
+       "ko": "눈이 재빨리 다음으로",
+       "en": "her eyes dart quickly to the side, already tracking the next thing, her brows lifted and alert",
+       "expr": "focused"
+      },
+      "use": ""
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Iron Leaves (무쇠잎새) personified, grass / psychic type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: pear-shaped and curvaceous — slimmer shoulders over a narrow waist, full rounded hips and thick thighs, a full bust — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: set this scene in the real world around 2022, when her Pokémon first appeared. Clothing, hair, devices and interiors of that time, keeping two or three recognisable parts of the chosen outfit; no smartphones or modern devices that did not exist then. Period everyday fashion only, not her armor.\n\nSCENE (chosen):\nPlace: a groomed ski slope under a bright winter sky, snow-laden pines along the run and a resort village far below\nTime of day: dusk — blue hour, lights coming on; a deep blue sky, the first lights coming on around her.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: an opaque burgundy cross-front thermal bustier linked by two matte buckles to fitted caramel suede balloon shorts, with detachable royal-blue quilted leg warmers and sturdy snow boots; bare shoulders, an open waist and bare upper thighs by design, every garment fitted and securely fastened\nCut: deep V neckline and mini length built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nPOSTURE: sitting on the ground.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters, her chest angled toward the left of the frame; head turned with her body, the tip of her nose pointing toward the left of the frame; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is planted on the ground beside her — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests on her knee — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEGS: one knee drawn up, the other leg resting flat.\nREACTION: her eyes dart quickly to the side, already tracking the next thing, her brows lifted and alert. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: balanced — a readable moment of gentle movement, not a ratio of multiple images\nsource_influence: strong — her species is clearly recognizable through a few accessories and props in the scene, never through the outfit's colours, patterns or cut; no new armor or creature anatomy\nseparates_preference: prefer separates — prefer separate top and bottom unless outfit is explicitly specified\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.",
+ "plan": {
+  "cut": 9,
+  "treeV": 2,
+  "era": "release",
+  "place": "ski_slope",
+  "ofam": "dongtan",
+  "item": "dongtan_crop_skirt",
+  "garments": [
+   "knit_top",
+   "skirt"
+  ],
+  "ocolor": "",
+  "weather": "",
+  "time": "dusk",
+  "moment": "",
+  "light": "dappled",
+  "spot": "right_third",
+  "depth": "deep",
+  "view": "",
+  "posture": "sit_floor",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "floor",
+  "right": "floor_brace",
+  "left": "lap",
+  "use": "",
+  "legs": "knee_up",
+  "gaze": "camera",
+  "preset": "floor_low_cam",
+  "turn": "left",
+  "poseBy": "",
+  "eventPose": "",
+  "expr": "confident",
+  "aspect": "2:3",
+  "ofree": true,
+  "event": "",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "balanced",
+   "source_influence": "strong",
+   "separates_preference": "prefer separates"
+  },
+  "expose": [
+   "deep V neckline",
+   "mini length"
+  ],
+  "lead": "detail",
+  "shade": "",
+  "temper": {
+   "base": "earnest",
+   "second": "nimble"
+  },
+  "reaction": {
+   "id": "nimble.face.1",
+   "sit": "camera",
+   "lead": "second",
+   "gap": false,
+   "ko": "눈이 재빨리 다음으로",
+   "en": "her eyes dart quickly to the side, already tracking the next thing, her brows lifted and alert",
+   "expr": "focused"
+  }
+ },
+ "manual_inputs": {
+  "outfit": "an opaque burgundy cross-front thermal bustier linked by two matte buckles to fitted caramel suede balloon shorts, with detachable royal-blue quilted leg warmers and sturdy snow boots; bare shoulders, an open waist and bare upper thighs by design, every garment fitted and securely fastened"
+ },
+ "manual_why": {
+  "outfit": "Required free-outfit slot: original combination of a linked thermal bustier, suede balloon shorts and detached quilted leg warmers; no matching outfit in outfit-catalog.md. Preserve the planned ski-slope place, seated pose, hands and composition."
+ },
+ "generation": {
+  "reference": "light",
+  "design": "planned",
+  "tool": "image_gen.imagegen",
+  "change_reason": "Required free-outfit slot: original combination of a linked thermal bustier, suede balloon shorts and detached quilted leg warmers; no matching outfit in outfit-catalog.md. Preserve the planned ski-slope place, seated pose, hands and composition.",
+  "reference_original_sha256": "82b38215adb557e51869d3b195962b33b9f188568801d4ab1bd696bffd2bd61a",
+  "original_sha256": "de7d71cfa4bad404de8ed349e6493d0b9a6eea53461f834d32e02ce92ca16fe6",
+  "webp_sha256": "b9cfc14c95d34df6a1c39791602c3e3ade42b2645238e5bfe86367667b011248",
+  "submitted_sha256": "ab0888e78026993690af585981f88d9b79bd1f89822c08af01e07ac8ece943c1",
+  "submitted_same": true,
+  "attempts": 1
+ }
+}

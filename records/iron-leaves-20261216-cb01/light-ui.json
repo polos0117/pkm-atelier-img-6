@@ -1,0 +1,122 @@
+{
+ "storage": {
+  "last": "무쇠잎새",
+  "cards": {
+   "무쇠잎새": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "create",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {
+     "body type": "pear-shaped and curvaceous — slimmer shoulders over a narrow waist, full rounded hips and thick thighs, a full bust"
+    },
+    "locks": {},
+    "mode": "action",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold"
+      },
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "aspect": true
+      },
+      "era": "now",
+      "place": "street_cafe",
+      "act": "coffee_takeout",
+      "ofam": "everyday",
+      "item": ""
+     }
+    },
+    "mecha": {
+     "set": {
+      "silhouette": "sub_arms"
+     },
+     "fx": [
+      {
+       "key": "hand",
+       "type": "psychic"
+      },
+      {
+       "key": "seams",
+       "type": "grass"
+      },
+      {
+       "key": "ground",
+       "type": "psychic"
+      }
+     ]
+    },
+    "design": 2
+   }
+  }
+ },
+ "prompt": "Input: text only — no reference image is needed; do not reuse earlier conversation images. For the image tool, omit referenced_image_paths and num_last_images_to_include.\nSource: Iron Leaves (무쇠잎새), grass / psychic type.\nSubject: A female mecha personification character with Iron Leaves as her motif — the creature reimagined as an armored adult woman, not a mascot costume or a creature suit: her plates, undersuit, hair and ornaments carry its palette, markings and shapes. She wears its features as costume; nothing is carried, mounted or put on display. Her skin is human skin.\nOutput: one dynamic action image that is also this form's card art.\n\n1. STYLE\nHigh-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own Face line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing and armor, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\n2. CHARACTER\nFace — her own structure, not the style's default face: angular face; square broad jaw; sharp eyes, large size, upturned outer corners, average spacing; angled brows; straight slender bridge nose; straight even lips.\nHair: long leaf-layered hair (layered hair whose tips fan out like leaves — real hair, not foliage), choppy bangs.\nHair color: her hair is white, one of the creature's own colours.\nAge: about twenty — a youthful face; no facial lines.\nImpression (reads even at card size): a shy, soft-spoken woman with medium-beige skin; a slightly lowered, bashful gaze; rose pink eyes; no eyeliner.\nIdentity (chosen details override the automatic look)\nbody type: pear-shaped and curvaceous — slimmer shoulders over a narrow waist, full rounded hips and thick thighs, a full bust\nbody scope: Body type sets the build; body details adjust within it. These describe anatomy beneath armor, not equipment volume.\nProportions: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. Her worn features are costume, never extra limbs.\nBody: a normal human body — elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame.\nHands: Gloves are full-finger and close-fitting; plates, water, sparks and effects stay off the fingers.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. ARMOR — LIGHT\nCostume: one layer of thin, close-fitting hard armor that covers most of her body: a chest plate joined to segmented abdominal plates down to her hips, shoulder pauldrons, upper-arm and forearm plates with gauntlets, hip and thigh plates, knee guards, shin guards and armored boots; the fitted undersuit shows only in narrow gaps at the joints, joints free. The plates stay thin and close to her body, so the outline is slim and readable without slimming her figure. No helmet; at most a slim headband or temple sensor.\nArmor: rigid hard-surface mecha armor — solid plates of enamelled metal and ceramic with visible thickness, bevelled edges, layered rims, panel lines, seams, small vents, sensor lights and mechanical joints, casting real shadows onto the undersuit. The plates sit on top of her body as separate machined parts, never printed or painted onto fabric, never a patterned bodysuit.\nSilhouette: a symmetrical pair of mechanical sub-arms reaching out from her back, ending in shields or tools — her own two human arms stay as they are. Solid hard-surface plates that read as armor, not cloth.\nCostume details: a chest plate with twin cooling vents; long rigid panels falling from the hips to the calves.\nColours: mostly moss green, with white as a secondary colour, bronze trim and a touch of silver.\nWear: the green-tipped leaf becomes leaf-shaped plates and trim; the long metal horns become a horned circlet or hair ornament; the medium-long tail becomes a long sash hanging from the back of her belt, in the same shape and colors; the two large spikes become pointed edges on her plates; its markings (white spots) become painted lines and patterns on her plates and undersuit.\nExposure: armor and undersuit open by design only at a deep neckline window with cleavage, and bare upper thighs; everywhere else fully covered. Plates stay on and symmetrical; nothing slipped off; intimate areas covered.\n\n4. SCENE\nComposition: Vertical 2:3 frame, full body with head and feet inside the frame and clear margins, no foreground occlusion. Camera level with her face; her body and face turned gently three-quarters toward the camera (never a back view), her head level with her chin neither raised nor tucked, no upward perspective on her face.\nPose: A standing, card-ready pose, her open hand casting the type effect below, a serious, attentive look; motion, effects and setting may be dramatic while her design stays readable.\nType effects: One open hand, held out level at chest height, conjuring a magenta psychic glow amid floating rings and geometric glyphs of light. A fresh green glow pulses along her armor seams and joints. A faint magenta rune circle glows on the floor beneath her boots.\n\n5. CONSTRAINTS\nOne figure only.\nAvoid: second character, creature beside her, text, lettering, logo, watermark, speech bubble, frame border, extra limbs.",
+ "design": 2,
+ "generation": {
+  "design": "ours2",
+  "selected_number": 4,
+  "selected_by": "user",
+  "tool": "image_gen.imagegen",
+  "original_sha256": "82b38215adb557e51869d3b195962b33b9f188568801d4ab1bd696bffd2bd61a",
+  "prompt_sha256": "f18abe6508fe85db356cfd60b0d784fb51099360df7cd2d5ead0ac9f82d75673",
+  "submitted_same": true,
+  "reference_number": 4,
+  "source_sha256": "82b38215adb557e51869d3b195962b33b9f188568801d4ab1bd696bffd2bd61a",
+  "submitted_sha256": "f18abe6508fe85db356cfd60b0d784fb51099360df7cd2d5ead0ac9f82d75673"
+ }
+}
