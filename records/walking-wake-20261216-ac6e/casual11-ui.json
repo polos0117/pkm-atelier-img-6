@@ -1,0 +1,220 @@
+{
+  "storage": {
+    "last": "굽이치는물결",
+    "cards": {
+      "굽이치는물결": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {},
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "soft_smile",
+            "scene": "",
+            "outfit": "",
+            "custom": "",
+            "aspect": "1:1",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold",
+              "action_level": "balanced",
+              "source_influence": "balanced",
+              "separates_preference": "prefer separates"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "time": true,
+              "spot": true,
+              "depth": true,
+              "ofam": true,
+              "item": true,
+              "ocolor": true,
+              "shade": true,
+              "expose": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "right": true,
+              "left": true,
+              "gaze": true,
+              "expr": true,
+              "aspect": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "axes.action_level": true,
+              "axes.source_influence": true,
+              "axes.separates_preference": true
+            },
+            "era": "now",
+            "place": "stage_dance",
+            "time": "lamplight",
+            "spot": "left_third",
+            "depth": "flat",
+            "ofam": "roleplay",
+            "item": "uniform_inspired",
+            "ocolor": "purple",
+            "shade": "violet",
+            "expose": [
+              "sweetheart neckline",
+              "mini length"
+            ],
+            "posture": "kneel",
+            "support": "none",
+            "frame": "three_quarter",
+            "body": "side",
+            "head": "with_body",
+            "camera": "low",
+            "right": "lap",
+            "left": "natural",
+            "gaze": "camera",
+            "preset": "kneel_side_low",
+            "turn": "right",
+            "ostyle": {
+              "layer": "stockings_garter",
+              "acc": "hair_ribbon",
+              "pattern": "plain"
+            },
+            "temper": {
+              "base": "bold",
+              "second": "elegant"
+            },
+            "reaction": {
+              "id": "elegant.face.1",
+              "sit": "camera",
+              "lead": "second",
+              "gap": false,
+              "ko": "속눈썹 내리고 품위 있는 웃음",
+              "en": "she lowers her lashes with a refined little smile, her chin tipped at a graceful angle",
+              "expr": "soft_smile"
+            },
+            "use": ""
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Walking Wake (굽이치는물결) personified, water / dragon type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: long-legged and curvy — a compact torso over very long legs, a full bust and rounded hips — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a square 1:1 (1024×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a lit dance stage or milonga floor\nTime of day: warm lamplight or candlelight indoors, the rest in shadow; warm pools of lamplight, soft shadow beyond.\nOutfit: a stylised uniform-inspired costume with crisp lapels and decorative epaulettes, no real insignia; styled with sheer thigh-high stockings held by a lace garter belt and a silk ribbon tied in her hair\nOutfit colours: rich violet — her own colour choice for this outfit, not her species' colours.\nCut: sweetheart neckline and mini length built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nPOSTURE: kneeling on the ground.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body in side profile, her face in profile too — only her eyes turn toward the camera, facing the right of the frame, so her own right side is toward the camera; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand rests on her knee — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — her far arm, on the side away from the camera.\nLEGS: both knees side by side on the ground, her lower legs folded straight back beneath her.\nREACTION: she lowers her lashes with a refined little smile, her chin tipped at a graceful angle. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: balanced — a readable moment of gentle movement, not a ratio of multiple images\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\nseparates_preference: prefer separates — prefer separate top and bottom unless outfit is explicitly specified\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.",
+  "plan": {
+    "cut": 11,
+    "treeV": 2,
+    "era": "now",
+    "place": "stage_dance",
+    "ofam": "roleplay",
+    "item": "uniform_inspired",
+    "garments": [
+      "uniform"
+    ],
+    "ocolor": "purple",
+    "weather": "",
+    "time": "lamplight",
+    "moment": "",
+    "light": "",
+    "spot": "left_third",
+    "depth": "flat",
+    "view": "",
+    "posture": "kneel",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "side",
+    "head": "with_body",
+    "camera": "low",
+    "right": "lap",
+    "left": "natural",
+    "use": "",
+    "legs": "",
+    "gaze": "camera",
+    "preset": "kneel_side_low",
+    "turn": "right",
+    "ostyle": {
+      "layer": "stockings_garter",
+      "acc": "hair_ribbon",
+      "pattern": "plain"
+    },
+    "poseBy": "",
+    "eventPose": "",
+    "expr": "soft_smile",
+    "aspect": "1:1",
+    "event": "",
+    "evkind": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "balanced",
+      "source_influence": "balanced",
+      "separates_preference": "prefer separates"
+    },
+    "expose": [
+      "sweetheart neckline",
+      "mini length"
+    ],
+    "lead": "light",
+    "shade": "violet",
+    "temper": {
+      "base": "bold",
+      "second": "elegant"
+    },
+    "reaction": {
+      "id": "elegant.face.1",
+      "sit": "camera",
+      "lead": "second",
+      "gap": false,
+      "ko": "속눈썹 내리고 품위 있는 웃음",
+      "en": "she lowers her lashes with a refined little smile, her chin tipped at a graceful angle",
+      "expr": "soft_smile"
+    }
+  },
+  "manual_inputs": {},
+  "manual_why": {},
+  "generation": {
+    "reference": "light",
+    "design": "planned",
+    "tool": "image_gen.imagegen",
+    "reference_original_sha256": "cfdf2a10691858b01bb08d0b679b5aa5bf83907119053468b142f9a12e62145c",
+    "original_sha256": "ccf2e3a1cb0ca9c762ef3dd876bae7821459f2668c26768fc9bc3e425740324d",
+    "webp_sha256": "e095d66290e6c5cb3c2314d8c570965309e438cd59020f6d0f9eef34b1ffd587",
+    "submitted_sha256": "11ff0a6d46f99040dfd7b22ec88d40ac29480585ab7e3a833c74dc6dcdc48cf7",
+    "submitted_same": true,
+    "attempts": 1
+  }
+}
