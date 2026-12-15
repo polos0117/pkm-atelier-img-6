@@ -1,0 +1,250 @@
+{
+ "slots": {
+  "light": {
+   "anatomy": {
+    "tool": "unavailable: mediapipe missing, checker exit 3",
+    "arms": 2,
+    "legs": 2,
+    "hands": "One open glove with five fingers; lowered glove fingers overlap. Two connected arms and legs.",
+    "issue": "ok",
+    "overlay_checked": false
+   },
+   "style_25d": {
+    "judgement": "2.5D",
+    "evidence": "Blended nose/lip shading, fine face contours and glossy skin, dimensional hair."
+   },
+   "selection": 2,
+   "design": "ours1"
+  },
+  "casual1": {
+   "anatomy": {
+    "tool": "unavailable: mediapipe missing, checker exit 3; visual inspection",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Waist-up crop: both shoulders and arms connected. Right hand grips paddle, fingers overlap grip; other hand continues past lower edge. Umbrella belongs to a separate background adult at edge.",
+    "issue": "ok",
+    "overlay_checked": false
+   },
+   "identity": {
+    "judgement": "match",
+    "evidence": "Same lavender layered hair, violet eyes, angular face and cheek markings as selected image."
+   },
+   "style_25d": {
+    "judgement": "2.5D",
+    "evidence": "Blended cheek, nose and lip shadows, fine colored contours and layered detailed hair."
+   },
+   "note": "Waist-up crop: both shoulders and arms connected. Right hand grips paddle, fingers overlap grip; other hand continues past lower edge. Umbrella belongs to a separate background adult at edge."
+  },
+  "casual2": {
+   "anatomy": {
+    "tool": "unavailable: mediapipe missing, checker exit 3; visual inspection",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Two open hands each with five visible fingers, arms connected to shoulders; two bent legs and feet visible.",
+    "issue": "ok",
+    "overlay_checked": false
+   },
+   "identity": {
+    "judgement": "match",
+    "evidence": "Same lavender layered hair, violet eyes, angular face and cheek markings as selected image."
+   },
+   "style_25d": {
+    "judgement": "2.5D",
+    "evidence": "Blended cheek, nose and lip shadows, fine colored contours and layered detailed hair."
+   },
+   "note": "Two open hands each with five visible fingers, arms connected to shoulders; two bent legs and feet visible."
+  },
+  "casual3": {
+   "anatomy": {
+    "tool": "unavailable: mediapipe missing, checker exit 3; visual inspection",
+    "arms": 2,
+    "legs": 2,
+    "hands": "One hand grips fan with naturally overlapping fingers. Other arm continues outside portrait crop. Both shoulders visible.",
+    "issue": "ok",
+    "overlay_checked": false
+   },
+   "identity": {
+    "judgement": "match",
+    "evidence": "Same lavender layered hair, violet eyes, angular face and cheek markings as selected image."
+   },
+   "style_25d": {
+    "judgement": "2.5D",
+    "evidence": "Blended cheek, nose and lip shadows, fine colored contours and layered detailed hair."
+   },
+   "note": "One hand grips fan with naturally overlapping fingers. Other arm continues outside portrait crop. Both shoulders visible."
+  },
+  "casual4": {
+   "anatomy": {
+    "tool": "unavailable: mediapipe missing, checker exit 3; visual inspection",
+    "arms": 2,
+    "legs": 2,
+    "hands": "One hand pinches lens cap; other wraps around camera, fingers partially occluded. Two seated legs and feet visible. Planned side view became front three-quarter, retained.",
+    "issue": "ok",
+    "overlay_checked": false
+   },
+   "identity": {
+    "judgement": "match",
+    "evidence": "Same lavender layered hair, violet eyes, angular face and cheek markings as selected image."
+   },
+   "style_25d": {
+    "judgement": "2.5D",
+    "evidence": "Blended cheek, nose and lip shadows, fine colored contours and layered detailed hair."
+   },
+   "note": "One hand pinches lens cap; other wraps around camera, fingers partially occluded. Two seated legs and feet visible. Planned side view became front three-quarter, retained."
+  },
+  "casual5": {
+   "anatomy": {
+    "tool": "unavailable: mediapipe missing, checker exit 3; visual inspection",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Two gloved arms connected; fingers overlap at collar grip and lowered hand. Square three-quarter crop follows plan. Costume deliberately carries species motif.",
+    "issue": "ok",
+    "overlay_checked": false
+   },
+   "identity": {
+    "judgement": "match",
+    "evidence": "Same lavender layered hair, violet eyes, angular face and cheek markings as selected image."
+   },
+   "style_25d": {
+    "judgement": "2.5D",
+    "evidence": "Blended cheek, nose and lip shadows, fine colored contours and layered detailed hair."
+   },
+   "note": "Two gloved arms connected; fingers overlap at collar grip and lowered hand. Square three-quarter crop follows plan. Costume deliberately carries species motif."
+  },
+  "casual6": {
+   "anatomy": {
+    "tool": "unavailable: mediapipe missing, checker exit 3; visual inspection",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Two balance arms connected, each visible hand has five fingers; two bent legs and roller skates visible.",
+    "issue": "ok",
+    "overlay_checked": false
+   },
+   "identity": {
+    "judgement": "match",
+    "evidence": "Same lavender layered hair, violet eyes, angular face and cheek markings as selected image."
+   },
+   "style_25d": {
+    "judgement": "2.5D",
+    "evidence": "Blended cheek, nose and lip shadows, fine colored contours and layered detailed hair."
+   },
+   "note": "Two balance arms connected, each visible hand has five fingers; two bent legs and roller skates visible."
+  },
+  "casual7": {
+   "anatomy": {
+    "tool": "unavailable: mediapipe missing, checker exit 3; visual inspection",
+    "arms": 2,
+    "legs": 2,
+    "hands": "One hand holds bottle, one hooks overall strap with fingers partly occluded. Two legs and feet visible. Figure occupies more than the planned third of frame; retained as composition deviation.",
+    "issue": "ok",
+    "overlay_checked": false
+   },
+   "identity": {
+    "judgement": "match",
+    "evidence": "Same lavender layered hair, violet eyes, angular face and cheek markings as selected image."
+   },
+   "style_25d": {
+    "judgement": "2.5D",
+    "evidence": "Blended cheek, nose and lip shadows, fine colored contours and layered detailed hair."
+   },
+   "note": "One hand holds bottle, one hooks overall strap with fingers partly occluded. Two legs and feet visible. Figure occupies more than the planned third of frame; retained as composition deviation."
+  },
+  "casual8": {
+   "anatomy": {
+    "tool": "unavailable: mediapipe missing, checker exit 3; visual inspection",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Two hands cover mouth, fingers overlap naturally; both forearms trace to shoulders. Two legs and feet visible. Front view instead of planned rear three-quarter, retained.",
+    "issue": "ok",
+    "overlay_checked": false
+   },
+   "identity": {
+    "judgement": "match",
+    "evidence": "Same lavender layered hair, violet eyes, angular face and cheek markings as selected image."
+   },
+   "style_25d": {
+    "judgement": "2.5D",
+    "evidence": "Blended cheek, nose and lip shadows, fine colored contours and layered detailed hair."
+   },
+   "note": "Two hands cover mouth, fingers overlap naturally; both forearms trace to shoulders. Two legs and feet visible. Front view instead of planned rear three-quarter, retained."
+  },
+  "casual9": {
+   "anatomy": {
+    "tool": "unavailable: mediapipe missing, checker exit 3; visual inspection",
+    "arms": 2,
+    "legs": 2,
+    "hands": "One hand supports chin and other holds flute; fingers partially occluded by grip. Both shoulders and upper arms visible in crop. Costume crown and motifs are intended cosplay.",
+    "issue": "ok",
+    "overlay_checked": false
+   },
+   "identity": {
+    "judgement": "match",
+    "evidence": "Same lavender layered hair, violet eyes, angular face and cheek markings as selected image."
+   },
+   "style_25d": {
+    "judgement": "2.5D",
+    "evidence": "Blended cheek, nose and lip shadows, fine colored contours and layered detailed hair."
+   },
+   "note": "One hand supports chin and other holds flute; fingers partially occluded by grip. Both shoulders and upper arms visible in crop. Costume crown and motifs are intended cosplay."
+  },
+  "casual10": {
+   "anatomy": {
+    "tool": "unavailable: mediapipe missing, checker exit 3; visual inspection",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Watering-can hand grips handle, other hand open with five visible fingers; two crouching legs and feet visible. Separate partner creature stands apart from her. Added open overshirt recorded, retained.",
+    "issue": "ok",
+    "overlay_checked": false
+   },
+   "identity": {
+    "judgement": "match",
+    "evidence": "Same lavender layered hair, violet eyes, angular face and cheek markings as selected image."
+   },
+   "style_25d": {
+    "judgement": "2.5D",
+    "evidence": "Blended cheek, nose and lip shadows, fine colored contours and layered detailed hair."
+   },
+   "note": "Watering-can hand grips handle, other hand open with five visible fingers; two crouching legs and feet visible. Separate partner creature stands apart from her. Added open overshirt recorded, retained."
+  },
+  "casual11": {
+   "anatomy": {
+    "tool": "unavailable: mediapipe missing, checker exit 3; visual inspection",
+    "arms": 2,
+    "legs": 2,
+    "hands": "Near hand rests on bench with five visible fingers, far arm partly occluded by torso. Two bent legs visible; near foot visible, far foot occluded by crossing legs. Landscape framing follows plan.",
+    "issue": "ok",
+    "overlay_checked": false
+   },
+   "identity": {
+    "judgement": "match",
+    "evidence": "Same lavender layered hair, violet eyes, angular face and cheek markings as selected image."
+   },
+   "style_25d": {
+    "judgement": "2.5D",
+    "evidence": "Blended cheek, nose and lip shadows, fine colored contours and layered detailed hair."
+   },
+   "note": "Near hand rests on bench with five visible fingers, far arm partly occluded by torso. Two bent legs visible; near foot visible, far foot occluded by crossing legs. Landscape framing follows plan."
+  },
+  "casual90": {
+   "anatomy": {
+    "tool": "unavailable: mediapipe missing, checker exit 3; visual inspection",
+    "arms": 2,
+    "legs": 2,
+    "hands": "One hand holds remote with naturally overlapping fingers; other arm leaves portrait crop continuously from visible shoulder. Drone is separate machinery. Lighting differs from nominal sunrise place, retained.",
+    "issue": "ok",
+    "overlay_checked": false
+   },
+   "identity": {
+    "judgement": "match",
+    "evidence": "Same lavender layered hair, violet eyes, angular face and cheek markings as selected image."
+   },
+   "style_25d": {
+    "judgement": "2.5D",
+    "evidence": "Blended cheek, nose and lip shadows, fine colored contours and layered detailed hair."
+   },
+   "note": "One hand holds remote with naturally overlapping fingers; other arm leaves portrait crop continuously from visible shoulder. Drone is separate machinery. Lighting differs from nominal sunrise place, retained."
+  }
+ },
+ "regeneration_policy": "No returned image regenerated for exposure. casual10 first call returned no image (output moderation), one exact-prompt retry succeeded.",
+ "diversity": "Raft umbrella reaction, science-museum emergency stop, fan portrait in pedicab, camera-cap removal in office, outdoor costume concert, roller skating, overall strap on stairs, runway electrical event, amusement-park flute cosplay, crouching garden watering, berry-orchard bench and drone operation differ in place, activity, clothing and framing."
+}
