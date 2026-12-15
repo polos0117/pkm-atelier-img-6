@@ -1,0 +1,83 @@
+{
+ "anatomy": {
+  "tool": "unavailable: mediapipe is not installed",
+  "visual": "All 13 images visually inspected. No detached or extra human limbs observed. Visible digits reviewed; occluded fingers and cropped limbs cannot be completely counted."
+ },
+ "style_25d": {
+  "result": "2.5D",
+  "evidence": "Soft gradients on nose, lips, cheeks and chin; fine coloured facial contours, layered strand highlights and detailed fabric shading throughout."
+ },
+ "per_slot": {
+  "light": {
+   "notes": [],
+   "status": "retained as generated"
+  },
+  "casual1": {
+   "notes": [
+    "Generated denim shorts instead of the planned high-waisted velvet bottoms; kept as generated."
+   ],
+   "status": "retained as generated"
+  },
+  "casual2": {
+   "notes": [],
+   "status": "retained as generated"
+  },
+  "casual3": {
+   "notes": [
+    "Generated a closer crop than planned and added cotton candy; retained."
+   ],
+   "status": "retained as generated"
+  },
+  "casual4": {
+   "notes": [
+    "One hand outside the crop; visible hand and wrist attached correctly."
+   ],
+   "status": "retained as generated"
+  },
+  "casual5": {
+   "notes": [],
+   "status": "retained as generated"
+  },
+  "casual6": {
+   "notes": [
+    "Minor generated lettering on the compact; retained without editing."
+   ],
+   "status": "retained as generated"
+  },
+  "casual7": {
+   "notes": [
+    "One arm partly hidden by the rear three-quarter pose and garment; no detached limb observed."
+   ],
+   "status": "retained as generated"
+  },
+  "casual8": {
+   "notes": [],
+   "status": "retained as generated"
+  },
+  "casual9": {
+   "notes": [
+    "Generated seated on heels as the event asks, with a closer crop than planned full-body."
+   ],
+   "status": "retained as generated"
+  },
+  "casual10": {
+   "notes": [
+    "Minor generated device markings; retained."
+   ],
+   "status": "retained as generated"
+  },
+  "casual11": {
+   "notes": [],
+   "status": "retained as generated"
+  },
+  "casual90": {
+   "notes": [
+    "Small drawn sweat symbols near head; retained."
+   ],
+   "status": "retained as generated"
+  }
+ },
+ "regenerated": false,
+ "reference": "User-selected candidate 2; all casual images directly reference the original selected PNG.",
+ "planning_context": "Latest code image index and look index read; existing shared img-2/img-6 records and current reservations used. Older image repository records were not materialized; planner emitted a missing-record warning for those repositories."
+}
