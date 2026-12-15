@@ -1,0 +1,212 @@
+{
+ "storage": {
+  "last": "과미르",
+  "cards": {
+   "과미르": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {},
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "provocative",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "2:3",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "mostly posed",
+       "source_influence": "balanced",
+       "separates_preference": "balanced"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "time": true,
+       "evkind": true,
+       "spot": true,
+       "depth": true,
+       "ofam": true,
+       "item": true,
+       "expose": true,
+       "ofree": true,
+       "sfree": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "use": true,
+       "legs": true,
+       "gaze": true,
+       "expr": true,
+       "aspect": true,
+       "often": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "now",
+      "place": "ride_teacup",
+      "time": "dawn",
+      "evkind": "challenge",
+      "spot": "left_third",
+      "depth": "deep",
+      "ofam": "evening",
+      "item": "ev_tuxedo_jumpsuit",
+      "expose": [
+       "sweetheart neckline",
+       "high thigh slit"
+      ],
+      "ofree": true,
+      "sfree": true,
+      "posture": "sit_chair",
+      "support": "back_seat",
+      "frame": "three_quarter",
+      "body": "side",
+      "head": "with_body",
+      "camera": "floor",
+      "right": "prop",
+      "left": "lap",
+      "use": "popcorn_hold",
+      "legs": "cross_legs",
+      "gaze": "at_prop",
+      "preset": "chair_cross_prop",
+      "often": [
+       "kite"
+      ]
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Dipplin (과미르) personified, grass / dragon type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: tall and statuesque with long legs and a full, curvaceous figure — full bust and hips, narrow waist — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a small seaside ring-toss booth opening for the day on a wooden promenade, dawn light pale blue over the sea and warm lamps still lit over the game.\nActivity: she has challenged herself to land the last wooden hoop on a peg; a thin caramel thread from the candied apple on the booth ledge is stuck to her right fingertips, tugging the tossed hoop back toward her just as it almost reaches the peg. The hoop, stretched golden thread and peg are all visible. Her shy body has drawn low into a springy crouch while she coaxingly reaches toward the escaping hoop, one eyebrow lifted in determination. Two distant adult stallkeepers pause their own unpacking and glance at the little mishap.\nPose: both boots planted apart on the boards, knees bent, torso leaned slightly forward; her right arm extends forward from her right shoulder with its open hand following the released hoop, while her left elbow bends at her side and her left hand holds one spare hoop beside her hip. Each arm is plainly visible from its shoulder to its wrist.\nFraming: a diagonal three-quarter view from waist height showing her whole figure, the close peg board and the flying hoop, with a deep view along the promenade.\nOutfit: an apricot fitted short dress built from two curved opaque fan-pleated panels that interlock at the side waist like a paper puzzle, a scalloped sweetheart neckline and separate narrow woven sleeve loops floating below her bare shoulders; a sloping short hem reveals her thighs above white flat ankle boots. The cut is continuous and securely fastened.\nSource details: a tiny apple-shaped enamel earring; the candied apple on the booth ledge supplies the visible sticky thread.\nTime of day: dawn, with cool first light and small amber practical lamps.\nEXPRESSION: challenging eyes under lowered lids, one brow raised, mouth corner tugged in a slight smirk. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+ "plan": {
+  "kept": true,
+  "cut": 3,
+  "treeV": 2,
+  "era": "now",
+  "place": "ride_teacup",
+  "weather": "",
+  "time": "dawn",
+  "moment": "",
+  "event": "",
+  "evkind": "challenge",
+  "light": "",
+  "spot": "left_third",
+  "depth": "deep",
+  "view": "",
+  "ofam": "evening",
+  "item": "ev_tuxedo_jumpsuit",
+  "posture": "sit_chair",
+  "support": "back_seat",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "floor",
+  "right": "prop",
+  "left": "lap",
+  "use": "popcorn_hold",
+  "legs": "cross_legs",
+  "gaze": "at_prop",
+  "expr": "provocative",
+  "preset": "chair_cross_prop",
+  "turn": "",
+  "ostyle": "",
+  "aspect": "2:3",
+  "ocolor": "",
+  "shade": "",
+  "ofree": true,
+  "sfree": true,
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly posed",
+   "source_influence": "balanced",
+   "separates_preference": "balanced"
+  },
+  "garments": [
+   "jumpsuit"
+  ],
+  "expose": [
+   "sweetheart neckline",
+   "high thigh slit"
+  ],
+  "lead": "action",
+  "often": [
+   "kite"
+  ],
+  "act": "popcorn_hold",
+  "orient": "side+with_body",
+  "pose": "chair_cross_prop"
+ },
+ "manual_inputs": {
+  "scene": "Place: a small seaside ring-toss booth opening for the day on a wooden promenade, dawn light pale blue over the sea and warm lamps still lit over the game.\nActivity: she has challenged herself to land the last wooden hoop on a peg; a thin caramel thread from the candied apple on the booth ledge is stuck to her right fingertips, tugging the tossed hoop back toward her just as it almost reaches the peg. The hoop, stretched golden thread and peg are all visible. Her shy body has drawn low into a springy crouch while she coaxingly reaches toward the escaping hoop, one eyebrow lifted in determination. Two distant adult stallkeepers pause their own unpacking and glance at the little mishap.\nPose: both boots planted apart on the boards, knees bent, torso leaned slightly forward; her right arm extends forward from her right shoulder with its open hand following the released hoop, while her left elbow bends at her side and her left hand holds one spare hoop beside her hip. Each arm is plainly visible from its shoulder to its wrist.\nFraming: a diagonal three-quarter view from waist height showing her whole figure, the close peg board and the flying hoop, with a deep view along the promenade.\nOutfit: an apricot fitted short dress built from two curved opaque fan-pleated panels that interlock at the side waist like a paper puzzle, a scalloped sweetheart neckline and separate narrow woven sleeve loops floating below her bare shoulders; a sloping short hem reveals her thighs above white flat ankle boots. The cut is continuous and securely fastened.\nSource details: a tiny apple-shaped enamel earring; the candied apple on the booth ledge supplies the visible sticky thread.\nTime of day: dawn, with cool first light and small amber practical lamps."
+ },
+ "manual_why": {
+  "scene": "자유 장면 설계: brief의 고정 화풍·얼굴·체형·표정·강도·시간대를 유지하며 장면과 의상 칸을 작성"
+ },
+ "free_scene_brief": "../dipplin-casual/casual3-brief.txt",
+ "generation": {
+  "tool": "built-in image_gen",
+  "original_sha256": "90ac1ed085eb2e6954877430896d2372795bb4e5df3838411c497114a557c509",
+  "webp_sha256": "4425216d2f655fb57d9357d44fac9d8a49f6e312cdf2bc4a96b1462a7b1aac34",
+  "submitted_sha256": "9992a7ba90a6d79ba11f456f87ae1a68118d49537535001455bd33c20b654cfb",
+  "submitted_same": true,
+  "output_file": "과미르_anime_25d_gloss_r2_f_casual3.webp",
+  "size": [
+   1024,
+   1536
+  ],
+  "reference_sha256": "81a00bc517da1576219c30036f859b2a3acd59d4c9fd8c76be2d4f4be623c5aa",
+  "free_design": {
+   "kind": "sfree",
+   "filled_scene": "Place: a small seaside ring-toss booth opening for the day on a wooden promenade, dawn light pale blue over the sea and warm lamps still lit over the game.\nActivity: she has challenged herself to land the last wooden hoop on a peg; a thin caramel thread from the candied apple on the booth ledge is stuck to her right fingertips, tugging the tossed hoop back toward her just as it almost reaches the peg. The hoop, stretched golden thread and peg are all visible. Her shy body has drawn low into a springy crouch while she coaxingly reaches toward the escaping hoop, one eyebrow lifted in determination. Two distant adult stallkeepers pause their own unpacking and glance at the little mishap.\nPose: both boots planted apart on the boards, knees bent, torso leaned slightly forward; her right arm extends forward from her right shoulder with its open hand following the released hoop, while her left elbow bends at her side and her left hand holds one spare hoop beside her hip. Each arm is plainly visible from its shoulder to its wrist.\nFraming: a diagonal three-quarter view from waist height showing her whole figure, the close peg board and the flying hoop, with a deep view along the promenade.\nOutfit: an apricot fitted short dress built from two curved opaque fan-pleated panels that interlock at the side waist like a paper puzzle, a scalloped sweetheart neckline and separate narrow woven sleeve loops floating below her bare shoulders; a sloping short hem reveals her thighs above white flat ankle boots. The cut is continuous and securely fastened.\nSource details: a tiny apple-shaped enamel earring; the candied apple on the booth ledge supplies the visible sticky thread.\nTime of day: dawn, with cool first light and small amber practical lamps.",
+   "brief_sha256": "07f981f1ac6ae7b49eff8d9237511b70ca73afb117f29c7237d57cc66ca8f48e"
+  }
+ }
+}
