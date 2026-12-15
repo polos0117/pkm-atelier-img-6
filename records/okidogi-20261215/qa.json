@@ -1,0 +1,255 @@
+{
+  "card": "조타구",
+  "selected": 5,
+  "visual_review_policy": "Preserve generated results; report material deviations, no exposure-based regeneration.",
+  "image_count": 13,
+  "items": [
+    {
+      "slot": "light",
+      "identity": "same magenta segmented high ponytail, teal-green eyes and tan/deep-brown skin as selected candidate 5",
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft painted skin gradients over nose, lips, cheeks and jaw, with material shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed; anatomy-check.py returned code 3",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible open hands have five digits; closed or obscured digits not counted by inference. Both upper arms connect to shoulders.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "No detached hand or additional foreground limb seen in full-size visual review."
+      },
+      "qa_note": "Visual review complete; no regeneration.",
+      "regenerated": false
+    },
+    {
+      "slot": "casual1",
+      "identity": "same magenta segmented high ponytail, teal-green eyes and tan/deep-brown skin as selected candidate 5",
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft painted skin gradients over nose, lips, cheeks and jaw, with material shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed; anatomy-check.py returned code 3",
+        "arms": 2,
+        "legs": "2; outside crop where not visible",
+        "hands": "Visible open hands have five digits; closed or obscured digits not counted by inference. Both upper arms connect to shoulders.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Generated crop extends to upper torso rather than collarbones; retained for user review."
+      },
+      "qa_note": "Generated crop extends to upper torso rather than collarbones; retained for user review.",
+      "regenerated": false
+    },
+    {
+      "slot": "casual2",
+      "identity": "same magenta segmented high ponytail, teal-green eyes and tan/deep-brown skin as selected candidate 5",
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft painted skin gradients over nose, lips, cheeks and jaw, with material shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed; anatomy-check.py returned code 3",
+        "arms": 2,
+        "legs": "2; outside crop where not visible",
+        "hands": "Visible open hands have five digits; closed or obscured digits not counted by inference. Both upper arms connect to shoulders.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Rear three-quarter plan rendered as frontal seated view; retained for user review."
+      },
+      "qa_note": "Rear three-quarter plan rendered as frontal seated view; retained for user review.",
+      "regenerated": false
+    },
+    {
+      "slot": "casual3",
+      "identity": "same magenta segmented high ponytail, teal-green eyes and tan/deep-brown skin as selected candidate 5",
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft painted skin gradients over nose, lips, cheeks and jaw, with material shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed; anatomy-check.py returned code 3",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible open hands have five digits; closed or obscured digits not counted by inference. Both upper arms connect to shoulders.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Planned full figure; footwear meets frame edge. Retained."
+      },
+      "qa_note": "Planned full figure; footwear meets frame edge. Retained.",
+      "regenerated": false
+    },
+    {
+      "slot": "casual4",
+      "identity": "same magenta segmented high ponytail, teal-green eyes and tan/deep-brown skin as selected candidate 5",
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft painted skin gradients over nose, lips, cheeks and jaw, with material shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed; anatomy-check.py returned code 3",
+        "arms": 2,
+        "legs": "2; outside crop where not visible",
+        "hands": "Visible open hands have five digits; closed or obscured digits not counted by inference. Both upper arms connect to shoulders.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "No detached hand or additional foreground limb seen in full-size visual review."
+      },
+      "qa_note": "Visual review complete; no regeneration.",
+      "regenerated": false
+    },
+    {
+      "slot": "casual5",
+      "identity": "same magenta segmented high ponytail, teal-green eyes and tan/deep-brown skin as selected candidate 5",
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft painted skin gradients over nose, lips, cheeks and jaw, with material shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed; anatomy-check.py returned code 3",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible open hands have five digits; closed or obscured digits not counted by inference. Both upper arms connect to shoulders.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Reclining posture and both arms remain attached; far hand behind head is partly hidden."
+      },
+      "qa_note": "Reclining posture and both arms remain attached; far hand behind head is partly hidden.",
+      "regenerated": false
+    },
+    {
+      "slot": "casual6",
+      "identity": "same magenta segmented high ponytail, teal-green eyes and tan/deep-brown skin as selected candidate 5",
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft painted skin gradients over nose, lips, cheeks and jaw, with material shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed; anatomy-check.py returned code 3",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible open hands have five digits; closed or obscured digits not counted by inference. Both upper arms connect to shoulders.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Both hands overlap at bouquet; partly occluded digits recorded, not guessed. Figure larger than planned one-third environment share."
+      },
+      "qa_note": "Both hands overlap at bouquet; partly occluded digits recorded, not guessed. Figure larger than planned one-third environment share.",
+      "regenerated": false
+    },
+    {
+      "slot": "casual7",
+      "identity": "same magenta segmented high ponytail, teal-green eyes and tan/deep-brown skin as selected candidate 5",
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft painted skin gradients over nose, lips, cheeks and jaw, with material shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed; anatomy-check.py returned code 3",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible open hands have five digits; closed or obscured digits not counted by inference. Both upper arms connect to shoulders.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "No detached hand or additional foreground limb seen in full-size visual review."
+      },
+      "qa_note": "Visual review complete; no regeneration.",
+      "regenerated": false
+    },
+    {
+      "slot": "casual8",
+      "identity": "same magenta segmented high ponytail, teal-green eyes and tan/deep-brown skin as selected candidate 5",
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft painted skin gradients over nose, lips, cheeks and jaw, with material shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed; anatomy-check.py returned code 3",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible open hands have five digits; closed or obscured digits not counted by inference. Both upper arms connect to shoulders.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Figure larger than requested environmental share; retained."
+      },
+      "qa_note": "Figure larger than requested environmental share; retained.",
+      "regenerated": false
+    },
+    {
+      "slot": "casual9",
+      "identity": "same magenta segmented high ponytail, teal-green eyes and tan/deep-brown skin as selected candidate 5",
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft painted skin gradients over nose, lips, cheeks and jaw, with material shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed; anatomy-check.py returned code 3",
+        "arms": 2,
+        "legs": "2; outside crop where not visible",
+        "hands": "Visible open hands have five digits; closed or obscured digits not counted by inference. Both upper arms connect to shoulders.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "Cart drawn like a removable metal counter section; both arms remain attached. Retained."
+      },
+      "qa_note": "Cart drawn like a removable metal counter section; both arms remain attached. Retained.",
+      "regenerated": false
+    },
+    {
+      "slot": "casual10",
+      "identity": "same magenta segmented high ponytail, teal-green eyes and tan/deep-brown skin as selected candidate 5",
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft painted skin gradients over nose, lips, cheeks and jaw, with material shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed; anatomy-check.py returned code 3",
+        "arms": 2,
+        "legs": "2; outside crop where not visible",
+        "hands": "Visible open hands have five digits; closed or obscured digits not counted by inference. Both upper arms connect to shoulders.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "No detached hand or additional foreground limb seen in full-size visual review."
+      },
+      "qa_note": "Visual review complete; no regeneration.",
+      "regenerated": false
+    },
+    {
+      "slot": "casual11",
+      "identity": "same magenta segmented high ponytail, teal-green eyes and tan/deep-brown skin as selected candidate 5",
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft painted skin gradients over nose, lips, cheeks and jaw, with material shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed; anatomy-check.py returned code 3",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible open hands have five digits; closed or obscured digits not counted by inference. Both upper arms connect to shoulders.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "No detached hand or additional foreground limb seen in full-size visual review."
+      },
+      "qa_note": "Visual review complete; no regeneration.",
+      "regenerated": false
+    },
+    {
+      "slot": "casual90",
+      "identity": "same magenta segmented high ponytail, teal-green eyes and tan/deep-brown skin as selected candidate 5",
+      "style_25d": {
+        "verdict": "2.5D",
+        "evidence": "Soft painted skin gradients over nose, lips, cheeks and jaw, with material shading."
+      },
+      "anatomy": {
+        "tool": "unavailable: mediapipe is not installed; anatomy-check.py returned code 3",
+        "arms": 2,
+        "legs": 2,
+        "hands": "Visible open hands have five digits; closed or obscured digits not counted by inference. Both upper arms connect to shoulders.",
+        "overlay_checked": false,
+        "issue": "ok",
+        "note": "No detached hand or additional foreground limb seen in full-size visual review."
+      },
+      "qa_note": "Visual review complete; no regeneration.",
+      "regenerated": false
+    }
+  ]
+}
