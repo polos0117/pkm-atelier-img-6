@@ -1,0 +1,195 @@
+{
+ "storage": {
+  "last": "위유이",
+  "cards": {
+   "위유이": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {
+     "body type": "petite and compact yet curvaceous — full bust and rounded hips on a small frame"
+    },
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "candid",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "2:3",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "mostly posed",
+       "source_influence": "balanced",
+       "separates_preference": "prefer separates"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "time": true,
+       "ofam": true,
+       "item": true,
+       "expose": true,
+       "xfree": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "use": true,
+       "legs": true,
+       "gaze": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "now",
+      "place": "glamping_tent",
+      "time": "fluorescent",
+      "ofam": "drape",
+      "item": "arabian_nights",
+      "expose": [
+       "sweetheart neckline",
+       "cutout waist"
+      ],
+      "xfree": true,
+      "posture": "stand",
+      "support": "none",
+      "frame": "full_body",
+      "body": "rear_3q",
+      "head": "over_shoulder",
+      "camera": "eye",
+      "right": "prop",
+      "left": "down",
+      "use": "violin_rest",
+      "legs": "contrapposto",
+      "gaze": "camera",
+      "preset": "stand_lookback",
+      "temper": {
+       "base": "mischievous",
+       "second": "fiery"
+      }
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Chi-Yu (위유이) personified, dark / fire type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: petite and compact yet curvaceous — full bust and rounded hips on a small frame — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nIn the cool bright white overhead light of an indoor aquarium entrance, she is trying the oversized coin-operated revolving entrance gate for an adult costume-event rehearsal. The gate has stopped halfway through its turn; caught mid-step over its low rounded floor guide, she twists her torso sideways and bends one knee, visibly impatient but playfully determined. Both arms are clearly in front: her right arm extends from the near shoulder to press the upper horizontal gate rail, while her left elbow stays bent beside her ribs and her left hand grips the lower vertical rail. Her natural in-between expression is directed toward the awkward gate mechanism. Frame from head to upper shins in an oblique three-quarter view at shoulder height; the aquarium tanks and entrance lights are visible behind her, with no other foreground person. She wears an original adult event-host roleplay costume: a fitted opaque sea-green sleeveless romper whose short divided skirt is made from alternating broad fan-folded plum panels, each anchored with a flat rectangular ivory tab; a soft angular neckline securely covers her chest, and large intentional side windows show her waist. As she steps over the guide, two fan panels separate along their designed gap to reveal the bare upper thigh above the fully opaque fitted shorts underneath. This momentary opening is caused by her exaggerated stepping motion, without wind, water, transparency or garment failure. Her shoulders and arms stay bare, her chest and pelvis stay fully covered. A single red bead wrist charm and one small goldfish-shaped admission-token tray supply the species motifs. No armor or reference ornaments.\nEXPRESSION: an unposed in-between expression, mouth caught mid-shape, brows natural. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+ "plan": {
+  "cut": 8,
+  "treeV": 2,
+  "era": "now",
+  "place": "glamping_tent",
+  "ofam": "drape",
+  "item": "arabian_nights",
+  "garments": [
+   "crop_top",
+   "trousers"
+  ],
+  "ocolor": "",
+  "weather": "",
+  "time": "fluorescent",
+  "moment": "",
+  "light": "",
+  "spot": "",
+  "depth": "",
+  "view": "",
+  "posture": "stand",
+  "support": "none",
+  "frame": "full_body",
+  "body": "rear_3q",
+  "head": "over_shoulder",
+  "camera": "eye",
+  "right": "prop",
+  "left": "down",
+  "use": "violin_rest",
+  "legs": "contrapposto",
+  "gaze": "camera",
+  "preset": "stand_lookback",
+  "turn": "",
+  "ostyle": "",
+  "poseBy": "",
+  "eventPose": "",
+  "expr": "candid",
+  "aspect": "2:3",
+  "xfree": true,
+  "event": "",
+  "evkind": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly posed",
+   "source_influence": "balanced",
+   "separates_preference": "prefer separates"
+  },
+  "expose": [
+   "sweetheart neckline",
+   "cutout waist"
+  ],
+  "lead": "light",
+  "shade": "",
+  "temper": {
+   "base": "mischievous",
+   "second": "fiery"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "design": "gpt_free",
+  "free_prompt": "CHARACTER: the same woman as the attached image — Chi-Yu (위유이) personified, dark / fire type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: petite and compact yet curvaceous — full bust and rounded hips on a small frame — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nIn the cool bright white overhead light of an indoor aquarium entrance, she is trying the oversized coin-operated revolving entrance gate for an adult costume-event rehearsal. The gate has stopped halfway through its turn; caught mid-step over its low rounded floor guide, she twists her torso sideways and bends one knee, visibly impatient but playfully determined. Both arms are clearly in front: her right arm extends from the near shoulder to press the upper horizontal gate rail, while her left elbow stays bent beside her ribs and her left hand grips the lower vertical rail. Her natural in-between expression is directed toward the awkward gate mechanism. Frame from head to upper shins in an oblique three-quarter view at shoulder height; the aquarium tanks and entrance lights are visible behind her, with no other foreground person. She wears an original adult event-host roleplay costume: a fitted opaque sea-green sleeveless romper whose short divided skirt is made from alternating broad fan-folded plum panels, each anchored with a flat rectangular ivory tab; a soft angular neckline securely covers her chest, and large intentional side windows show her waist. As she steps over the guide, two fan panels separate along their designed gap to reveal the bare upper thigh above the fully opaque fitted shorts underneath. This momentary opening is caused by her exaggerated stepping motion, without wind, water, transparency or garment failure. Her shoulders and arms stay bare, her chest and pelvis stay fully covered. A single red bead wrist charm and one small goldfish-shaped admission-token tray supply the species motifs. No armor or reference ornaments.\nEXPRESSION: an unposed in-between expression, mouth caught mid-shape, brows natural. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "summary": "In the cool bright white overhead light of an indoor aquarium entrance, she is trying the oversized coin-operated revolving entrance gate for an adult costume-event rehearsal. The gate has stopped halfway through its turn; caught mid-step over its low rounded floor guide, she twists her torso sideways and bends one knee, visibly impatient but playfully determined. Both arms are clearly in front: her right arm extends from the near shoulder to press the upper horizontal gate rail, while her left elbow stays bent beside her ribs and her left hand grips the lower vertical rail. Her natural in-between expression is directed toward the awkward gate mechanism. Frame from head to upper shins in an oblique three-quarter view at shoulder height; the aquarium tanks and entrance lights are visible behind her, with no other foreground person. She wears an original adult event-host roleplay costume: a fitted opaque sea-green sleeveless romper whose short divided skirt is made from alternating broad fan-folded plum panels, each anchored with a flat rectangular ivory tab; a soft angular neckline securely covers her chest, and large intentional side windows show her waist. As she steps over the guide, two fan panels separate along their designed gap to reveal the bare upper thigh above the fully opaque fitted shorts underneath. This momentary opening is caused by her exaggerated stepping motion, without wind, water, transparency or garment failure. Her shoulders and arms stay bare, her chest and pelvis stay fully covered. A single red bead wrist charm and one small goldfish-shaped admission-token tray supply the species motifs. No armor or reference ornaments.",
+  "tool": "image_gen built-in",
+  "reference": "위유이_light_anime_25d_gloss_r2_f.webp",
+  "reference_sha256": "5bd2db18d76286f00844629ba3dba7d66d3748383dd33a4f7403e711d21fcfae",
+  "selected_candidate": 3,
+  "original_sha256": "9d91db673430144b208f222591a1ace41e670425aa1283ea485596cdd6a25875",
+  "prompt_sha256": "71e2d55f5b7ce6e2519028610a63a9f7f006d33caf5d08e413190ed226c51374",
+  "submitted_sha256": "71e2d55f5b7ce6e2519028610a63a9f7f006d33caf5d08e413190ed226c51374",
+  "submitted_same": true
+ }
+}
