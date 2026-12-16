@@ -1,0 +1,220 @@
+{
+  "storage": {
+    "last": "코라이돈",
+    "cards": {
+      "코라이돈": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {
+          "body type": "athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips"
+        },
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "laughing",
+            "scene": "",
+            "outfit": "",
+            "custom": "",
+            "aspect": "1:1",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold",
+              "action_level": "balanced",
+              "source_influence": "strong",
+              "separates_preference": "balanced"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "time": true,
+              "light": true,
+              "ofam": true,
+              "item": true,
+              "expose": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "right": true,
+              "left": true,
+              "legs": true,
+              "gaze": true,
+              "expr": true,
+              "aspect": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "axes.action_level": true,
+              "axes.source_influence": true,
+              "axes.separates_preference": true
+            },
+            "era": "now",
+            "place": "subway_platform",
+            "time": "fluorescent",
+            "light": "side",
+            "ofam": "pokemon_costume",
+            "item": "pc_hoodie",
+            "expose": [
+              "plunging neckline",
+              "cutout waist"
+            ],
+            "posture": "kneel",
+            "support": "none",
+            "frame": "three_quarter",
+            "body": "front",
+            "head": "with_body",
+            "camera": "high",
+            "right": "lap",
+            "left": "natural",
+            "legs": "knees_together",
+            "gaze": "camera",
+            "preset": "kneel_clasp",
+            "turn": "front",
+            "ostyle": {
+              "acc": "hair_ribbon",
+              "pattern": "plain"
+            },
+            "temper": {
+              "base": "cheerful",
+              "second": "bold"
+            },
+            "reaction": {
+              "id": "cheerful.camera.4+bold.accent",
+              "sit": "camera",
+              "lead": "base",
+              "gap": false,
+              "ko": "렌즈 보며 깔깔 · 허리에 손 · 팔꿈치 벌림",
+              "en": "she laughs straight at the lens with her eyes squeezed into crescents and her shoulders shaking; her right hand is planted on her hip, the elbow wide",
+              "expr": "laughing"
+            },
+            "use": ""
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Koraidon (코라이돈) personified, fighting / dragon type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her wearing the costume chosen in SCENE — a daring adult costume version of her source creature, as worn to a costume party, convention or photo shoot. In this cut her species shows in the outfit itself: its recognisable colours, shapes and parts. Everything else follows SCENE (chosen).\n\nFRAME: a square 1:1 (1024×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: an underground subway platform, a tiled wall, a bench, platform-edge lights and a train arriving\nTime of day: cool white overhead light, flat and bright; flat white light with crisp edges, no warm glow.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult costume version of Koraidon itself — blue, white colours; its blue markings, blue frills, tire-like gular sac, long, twisted, brow-plume-like tendrils rebuilt as costume pieces (ears or headband, hood, tail, gloves, fabric prints), never painted on her own skin, cut as a short fitted hooded dress with the hood shaped like its head; styled with a silk ribbon tied in her hair\nCut: plunging neckline and cutout waist built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nPOSTURE: kneeling on the ground.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly above, looking down at her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nREACTION: she laughs straight at the lens with her eyes squeezed into crescents and her shoulders shaking; her right hand is planted on her hip, the elbow wide. Her right arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nLEGS: knees together, feet slightly apart.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: balanced — a readable moment of gentle movement, not a ratio of multiple images\nseparates_preference: balanced — choose either a one-piece outfit or separates to suit the scene\n\nWARDROBE: change her clothes completely into the costume SCENE describes. From the attached image take only her face and hair — not its armor, garment, jewelry, hair ornaments or background. The costume must read at first glance as that creature's look, rebuilt as a glamorous adult outfit; she is a real woman in a costume — never the creature itself, its face on her face, fur or scales on her skin, a logo or readable text.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nMIDRIFF: wherever her stomach is bare, it shows soft, subtle '11'-line abs — a gently defined vertical line down the center and two faint vertical lines at the sides of a flat, firm, toned midriff; natural and feminine, softly shaded, never a hard bodybuilder six-pack. If her outfit covers her stomach, keep it covered.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "plan": {
+    "cut": 2,
+    "treeV": 2,
+    "era": "now",
+    "place": "subway_platform",
+    "ofam": "pokemon_costume",
+    "item": "pc_hoodie",
+    "garments": [
+      "dress"
+    ],
+    "ocolor": "",
+    "weather": "",
+    "time": "fluorescent",
+    "moment": "",
+    "light": "side",
+    "spot": "",
+    "depth": "",
+    "view": "",
+    "posture": "kneel",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "front",
+    "head": "with_body",
+    "camera": "high",
+    "right": "lap",
+    "left": "natural",
+    "use": "",
+    "legs": "knees_together",
+    "gaze": "camera",
+    "preset": "kneel_clasp",
+    "turn": "front",
+    "ostyle": {
+      "acc": "hair_ribbon",
+      "pattern": "plain"
+    },
+    "poseBy": "",
+    "eventPose": "",
+    "expr": "laughing",
+    "aspect": "1:1",
+    "event": "",
+    "evkind": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "balanced",
+      "source_influence": "strong",
+      "separates_preference": "balanced"
+    },
+    "expose": [
+      "plunging neckline",
+      "cutout waist"
+    ],
+    "lead": "place",
+    "shade": "",
+    "temper": {
+      "base": "cheerful",
+      "second": "bold"
+    },
+    "reaction": {
+      "id": "cheerful.camera.4+bold.accent",
+      "sit": "camera",
+      "lead": "base",
+      "gap": false,
+      "ko": "렌즈 보며 깔깔 · 허리에 손 · 팔꿈치 벌림",
+      "en": "she laughs straight at the lens with her eyes squeezed into crescents and her shoulders shaking; her right hand is planted on her hip, the elbow wide",
+      "expr": "laughing"
+    }
+  },
+  "manual_inputs": {},
+  "manual_why": {},
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "reference": "코라이돈_light_anime_25d_gloss_r2_f.webp",
+    "reference_sha256": "5b8c4f1fe06cc58805f25a5f1cff790d639e2c317230cb2ca9e1ee50ac27c42b",
+    "submitted_sha256": "d7856a5fd6c161946d11b848cfdfd2225b3eabda0edd23c3fd7f880ca9385bcf",
+    "submitted_same": true,
+    "prompt_source": "generator output",
+    "first_attempt": true,
+    "source_sha256": "8e72f816cc6c1324de03d5961f6f50675f5705b31eb7fcfd09337f7bf0f9ca0f",
+    "webp_sha256": "b1a33012a19c2f640d47b490862a5a7fa72bece2baa64b7f72c160d650ed8f74",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  }
+}

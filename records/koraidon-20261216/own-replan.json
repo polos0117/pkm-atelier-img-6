@@ -1,0 +1,60 @@
+{
+ "session": "koraidon-20261216-5",
+ "planner": "tools/casual-plan.cjs",
+ "characters": [
+  {
+   "card": "코라이돈",
+   "species": "koraidon-20261216",
+   "own_only": true,
+   "cuts": [
+    {
+     "treeV": 2,
+     "era": "in_pokemon",
+     "place": "pw_town",
+     "ofam": "everyday",
+     "prop": "0",
+     "ownProp": "a soft dusting brush",
+     "preset": "squat_prop",
+     "use": "sig_hold",
+     "posture": "squat",
+     "support": "none",
+     "frame": "full_body",
+     "body": "front",
+     "head": "tilt",
+     "camera": "high",
+     "right": "prop",
+     "left": "lap",
+     "legs": "squat_heels",
+     "gaze": "at_prop",
+     "time": "dusk",
+     "light": "dappled",
+     "own": "all",
+     "placeText": "an archaeological dig site — a square excavation pit, string grids, buckets and sieves and a canvas tent",
+     "scene": "she is a surveyor squatting at the edge of the pit, gently brushing dust off a find",
+     "outfit": "an archaeological surveyor look fitted to her body — a safari vest over a fitted tank top, short shorts, boots and a bandana, a red scarf knot at the collar",
+     "job_ko": "발굴 조사원",
+     "cut": 90,
+     "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+     },
+     "aspect": "2:3",
+     "temper": {
+      "base": "cheerful",
+      "second": "bold"
+     },
+     "expr": "soft_smile",
+     "reaction": {
+      "id": "cheerful.any.1",
+      "sit": "familiar",
+      "lead": "base",
+      "gap": false,
+      "ko": "어깨 들고 몸 통통",
+      "en": "her shoulders are lifted high and her whole upper body bounces along with the moment",
+      "expr": "soft_smile"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+  "storage": {
+    "last": "코라이돈",
+    "cards": {
+      "코라이돈": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {
+          "body type": "athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips"
+        },
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "pensive",
+            "scene": "",
+            "outfit": "",
+            "custom": "",
+            "aspect": "3:2",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold",
+              "action_level": "mostly posed",
+              "source_influence": "balanced",
+              "separates_preference": "balanced"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "time": true,
+              "moment": true,
+              "light": true,
+              "ofam": true,
+              "item": true,
+              "ocolor": true,
+              "shade": true,
+              "expose": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "right": true,
+              "left": true,
+              "legs": true,
+              "gaze": true,
+              "expr": true,
+              "aspect": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "axes.action_level": true,
+              "axes.source_influence": true,
+              "axes.separates_preference": true
+            },
+            "era": "now",
+            "place": "wave_pool_surf",
+            "time": "dusk",
+            "moment": "sand_legs",
+            "light": "dappled",
+            "ofam": "lingerie",
+            "item": "lg_boudoir_marabou",
+            "ocolor": "block",
+            "shade": "block_fuchsia",
+            "expose": [
+              "deep V neckline",
+              "high-cut leg"
+            ],
+            "posture": "board_stand",
+            "support": "none",
+            "frame": "environmental",
+            "body": "side",
+            "head": "with_body",
+            "camera": "eye",
+            "right": "balance_both",
+            "left": "balance_both",
+            "legs": "board_knees",
+            "gaze": "horizon",
+            "preset": "board_ride_far",
+            "turn": "right",
+            "ostyle": {
+              "placement": "bottom_only"
+            },
+            "temper": {
+              "base": "cheerful",
+              "second": "bold"
+            },
+            "reaction": {
+              "id": "cheerful.gap.2",
+              "sit": "stranger",
+              "lead": "base",
+              "gap": true,
+              "ko": "기분 반전 — 조용히 생각에",
+              "en": "for once she is quiet and thoughtful, her shoulders dropped and her eyes lowered",
+              "expr": "pensive"
+            },
+            "use": ""
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Koraidon (코라이돈) personified, fighting / dragon type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a horizontal 3:2 (1536×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a water park surf pool, a smooth machine-made wave curling along a long tiled lagoon, bodyboards racked by the edge\nTime of day: dusk — blue hour, lights coming on; a deep blue sky, the first lights coming on around her.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nSmall moment: a dusting of pale sand clings to her knees and calves.\nOutfit: a vintage boudoir lingerie set with a sheer marabou-trimmed bed jacket\nOutfit colours: colour-blocked in fuchsia, cobalt and lemon yellow, bold separate panels of each; every colour reads clearly at first glance — her own colour choice for this outfit, not her species' colours.\nCut: deep V neckline and high-cut leg built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nPOSTURE: standing balanced on her board, feet set apart across it, knees softly bent, her silhouette steady.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nBOTH HANDS: both arms are held out wide for balance.\nLEGS: knees softly bent, feet planted apart across the board.\nREACTION: for once she is quiet and thoughtful, her shoulders dropped and her eyes lowered. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: mostly posed — a paused or held moment of the selected activity\nsource_influence: balanced — her species shows as one accessory and one object in the scene; the outfit keeps its own colours and patterns\nseparates_preference: balanced — choose either a one-piece outfit or separates to suit the scene\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nMIDRIFF: wherever her stomach is bare, it shows soft, subtle '11'-line abs — a gently defined vertical line down the center and two faint vertical lines at the sides of a flat, firm, toned midriff; natural and feminine, softly shaded, never a hard bodybuilder six-pack. If her outfit covers her stomach, keep it covered.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "plan": {
+    "cut": 3,
+    "treeV": 2,
+    "era": "now",
+    "place": "wave_pool_surf",
+    "ofam": "lingerie",
+    "item": "lg_boudoir_marabou",
+    "garments": [
+      "jacket",
+      "lingerie_set"
+    ],
+    "ocolor": "block",
+    "weather": "",
+    "time": "dusk",
+    "moment": "sand_legs",
+    "light": "dappled",
+    "spot": "",
+    "depth": "",
+    "view": "",
+    "posture": "board_stand",
+    "support": "none",
+    "frame": "environmental",
+    "body": "side",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "balance_both",
+    "left": "balance_both",
+    "use": "",
+    "legs": "board_knees",
+    "gaze": "horizon",
+    "preset": "board_ride_far",
+    "turn": "right",
+    "ostyle": {
+      "placement": "bottom_only"
+    },
+    "poseBy": "",
+    "eventPose": "",
+    "expr": "pensive",
+    "aspect": "3:2",
+    "event": "",
+    "evkind": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly posed",
+      "source_influence": "balanced",
+      "separates_preference": "balanced"
+    },
+    "expose": [
+      "deep V neckline",
+      "high-cut leg"
+    ],
+    "lead": "detail",
+    "shade": "block_fuchsia",
+    "temper": {
+      "base": "cheerful",
+      "second": "bold"
+    },
+    "reaction": {
+      "id": "cheerful.gap.2",
+      "sit": "stranger",
+      "lead": "base",
+      "gap": true,
+      "ko": "기분 반전 — 조용히 생각에",
+      "en": "for once she is quiet and thoughtful, her shoulders dropped and her eyes lowered",
+      "expr": "pensive"
+    }
+  },
+  "manual_inputs": {},
+  "manual_why": {},
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "reference": "코라이돈_light_anime_25d_gloss_r2_f.webp",
+    "reference_sha256": "5b8c4f1fe06cc58805f25a5f1cff790d639e2c317230cb2ca9e1ee50ac27c42b",
+    "submitted_sha256": "c1838f226f57221c538d106b6c8dd077347550ba6fd01de1af3c7e44a09de686",
+    "submitted_same": true,
+    "prompt_source": "generator output",
+    "first_attempt": true,
+    "source_sha256": "61ad32ed047b6112a9d7bde12502535d4beee63db9734daebc5c3211ccade787",
+    "webp_sha256": "92bd683e8687c532ace34e471ad9f4b8cbc3c14e3c957fd1f08f67d4666b9fbb",
+    "dimensions": [
+      1536,
+      1024
+    ]
+  }
+}
