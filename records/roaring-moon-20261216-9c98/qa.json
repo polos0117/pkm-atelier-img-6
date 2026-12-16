@@ -1,0 +1,394 @@
+{
+ "reviewer": "Codex",
+ "selected_world": 6,
+ "regeneration_count": 0,
+ "accepted": true,
+ "exposure_regeneration": "No returned image was regenerated for exposure.",
+ "visual_scope": "Returned full-size images reviewed, including shoulders-to-wrist joins and visible digits; hidden fingers noted.",
+ "anatomy_tool": "unavailable: mediapipe is not installed",
+ "look_check": {
+  "exit_code": 0,
+  "result": "Passed: no near-identical casual images; one advisory neighbor at distance 232, above failing threshold 215."
+ },
+ "images": [
+  {
+   "slot": "casual1",
+   "image_sha256": "da63b110a22de64d1f4ad76c67172559dd02d13d91fae5f5817cbe3cbb6a7ad9",
+   "accepted": true,
+   "observations": "Kneeling at the shed workbench, she applies red nail polish with a fine brush; pirate tricorn and cropped red/navy brocade costume, white inset. Profile with long black waves and garnet eyes.",
+   "identity": {
+    "result": "match",
+    "evidence": "Very long black/violet-highlighted waves, garnet eyes, same adult face and hourglass build as selected candidate 6."
+   },
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Blended nose, cheek, jaw and lip shading; fine eyelid contours and smooth skin highlights; fabric material and seams rendered dimensionally."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe is not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": "2 or cropped/occluded as noted",
+    "hands": "Brush hand and painted hand connect to opposite arms; grasp partly hides thumb. Both knees and folded shins visible.",
+    "overlay_checked": false
+   },
+   "exposure": {
+    "verdict": "match",
+    "evidence": "Deep neckline, shoulder openings, side waist cut and bare thighs show."
+   },
+   "diversity_comparison": {
+    "basis": "visual comparison across the 12 returned images and stored registration-index silhouette comparison",
+    "evidence": "Distinct locations and actions: nail polish, empty cup, hot drink, falling books, compass, look-back chair, floating ring, shaking rain, shelf reach, lantern catch, hoop crouch, moon observation."
+   }
+  },
+  {
+   "slot": "casual2",
+   "image_sha256": "092ba30c431d611fa6f46da8c9cbbbe485f6bb96461464ba5080ab424b9dadae",
+   "accepted": true,
+   "observations": "At a snowy lodge railing, she looks into an empty cup in a red/navy fitted costume mini dress, pale-blue crescent trim and costume head ornament. Red moon in distance.",
+   "identity": {
+    "result": "match",
+    "evidence": "Very long black/violet-highlighted waves, garnet eyes, same adult face and hourglass build as selected candidate 6."
+   },
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Blended nose, cheek, jaw and lip shading; fine eyelid contours and smooth skin highlights; fabric material and seams rendered dimensionally."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe is not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": "2 or cropped/occluded as noted",
+    "hands": "Cup-gripping hand has curled fingers with partly hidden thumb; other hand spreads on railing. Legs below close crop.",
+    "overlay_checked": false
+   },
+   "exposure": {
+    "verdict": "match",
+    "evidence": "Strapless neckline, bare shoulders and upper thighs show."
+   },
+   "diversity_comparison": {
+    "basis": "visual comparison across the 12 returned images and stored registration-index silhouette comparison",
+    "evidence": "Distinct locations and actions: nail polish, empty cup, hot drink, falling books, compass, look-back chair, floating ring, shaking rain, shelf reach, lantern catch, hoop crouch, moon observation."
+   }
+  },
+  {
+   "slot": "casual3",
+   "image_sha256": "4e5dc27fd0295ff9382103f68bdd00c631e71e2a2e1bd410b95ecb6bd6769024",
+   "accepted": true,
+   "observations": "Inside the aquarium behind reflective glass she holds a steaming floral cup with both hands, wearing pale-pink crinkle swimwear and an open floral yukata. Separate aquatic creatures remain in tank.",
+   "identity": {
+    "result": "match",
+    "evidence": "Very long black/violet-highlighted waves, garnet eyes, same adult face and hourglass build as selected candidate 6."
+   },
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Blended nose, cheek, jaw and lip shading; fine eyelid contours and smooth skin highlights; fabric material and seams rendered dimensionally."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe is not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": "2 or cropped/occluded as noted",
+    "hands": "Both forearms lead from visible shoulders to cup hands; four fingers on each cup side, thumbs partly hidden by cup. Lower body cropped.",
+    "overlay_checked": false
+   },
+   "exposure": {
+    "verdict": "match",
+    "evidence": "Open yukata leaves shoulders and deep swimsuit neckline visible."
+   },
+   "diversity_comparison": {
+    "basis": "visual comparison across the 12 returned images and stored registration-index silhouette comparison",
+    "evidence": "Distinct locations and actions: nail polish, empty cup, hot drink, falling books, compass, look-back chair, floating ring, shaking rain, shelf reach, lantern catch, hoop crouch, moon observation."
+   }
+  },
+  {
+   "slot": "casual4",
+   "image_sha256": "0196ab061aea82b101a29d2a0dbf1dfe63979b43ca7183a40a081c3cc70f6d1f",
+   "accepted": true,
+   "observations": "In a tall candlelit magic library, she braces a knee on a stool and reaches both arms toward toppling books; short espresso-brocade retro-future jumpsuit. Planned boxes became books matching the library.",
+   "identity": {
+    "result": "match",
+    "evidence": "Very long black/violet-highlighted waves, garnet eyes, same adult face and hourglass build as selected candidate 6."
+   },
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Blended nose, cheek, jaw and lip shading; fine eyelid contours and smooth skin highlights; fabric material and seams rendered dimensionally."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe is not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": "2 or cropped/occluded as noted",
+    "hands": "Both hands connect to raised arms; fingers spread across books, fingertips partly edge-cropped. Two thighs and one bent knee visible.",
+    "overlay_checked": false
+   },
+   "exposure": {
+    "verdict": "match",
+    "evidence": "Fitted bust, bare arms and thighs; garment kept short."
+   },
+   "diversity_comparison": {
+    "basis": "visual comparison across the 12 returned images and stored registration-index silhouette comparison",
+    "evidence": "Distinct locations and actions: nail polish, empty cup, hot drink, falling books, compass, look-back chair, floating ring, shaking rain, shelf reach, lantern catch, hoop crouch, moon observation."
+   }
+  },
+  {
+   "slot": "casual5",
+   "image_sha256": "622dc673b4f26e2f69fd3459d77053a6cc825af9257f6330346e2c88afe738be",
+   "accepted": true,
+   "observations": "Standing in a wicker balloon basket, she balances an open brass compass on one palm and holds the hinged lid with the opposite hand. Ivory wrap blouse, sand waistcoat and cinnamon cutout riding trousers.",
+   "identity": {
+    "result": "match",
+    "evidence": "Very long black/violet-highlighted waves, garnet eyes, same adult face and hourglass build as selected candidate 6."
+   },
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Blended nose, cheek, jaw and lip shading; fine eyelid contours and smooth skin highlights; fabric material and seams rendered dimensionally."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe is not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": "2 or cropped/occluded as noted",
+    "hands": "Two unbroken arms, compass hides palm fingers, lid-grasping fingers visible; two legs and boots inside frame.",
+    "overlay_checked": false
+   },
+   "exposure": {
+    "verdict": "match",
+    "evidence": "Open neckline, bare waist and thigh openings are present."
+   },
+   "diversity_comparison": {
+    "basis": "visual comparison across the 12 returned images and stored registration-index silhouette comparison",
+    "evidence": "Distinct locations and actions: nail polish, empty cup, hot drink, falling books, compass, look-back chair, floating ring, shaking rain, shelf reach, lantern catch, hoop crouch, moon observation."
+   }
+  },
+  {
+   "slot": "casual6",
+   "image_sha256": "32005e84eefcd839baaff8fd2f9eb652124ead92e0c9733b04cbf71d32092c72",
+   "accepted": true,
+   "observations": "Seated sideways at an old-study escape room chair, she looks back over her shoulder. Blue satin corset/skirt, striped sleeve pieces, belt and hoop earrings identify Android 18 cosplay while hair and garnet eyes remain her own.",
+   "identity": {
+    "result": "match",
+    "evidence": "Very long black/violet-highlighted waves, garnet eyes, same adult face and hourglass build as selected candidate 6."
+   },
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Blended nose, cheek, jaw and lip shading; fine eyelid contours and smooth skin highlights; fabric material and seams rendered dimensionally."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe is not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": "2 or cropped/occluded as noted",
+    "hands": "Near hand rests over chair back with five fingers, far arm descends beside body and is partly edge-cropped; lower legs outside portrait.",
+    "overlay_checked": false
+   },
+   "exposure": {
+    "verdict": "match",
+    "evidence": "Bare shoulders and back, fitted corset; closer crop limits skirt visibility."
+   },
+   "diversity_comparison": {
+    "basis": "visual comparison across the 12 returned images and stored registration-index silhouette comparison",
+    "evidence": "Distinct locations and actions: nail polish, empty cup, hot drink, falling books, compass, look-back chair, floating ring, shaking rain, shelf reach, lantern catch, hoop crouch, moon observation."
+   }
+  },
+  {
+   "slot": "casual7",
+   "image_sha256": "33b994606929b298c7970fd9ce84f0b0bf9e70b740aea73e1eb883fc2763ad85",
+   "accepted": true,
+   "observations": "Floating in a patterned swim ring at the river dock in rain and sunset light; off-shoulder champagne knit, round glasses, forearms over ring. Waist rather than chest-deep framing.",
+   "identity": {
+    "result": "match",
+    "evidence": "Very long black/violet-highlighted waves, garnet eyes, same adult face and hourglass build as selected candidate 6."
+   },
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Blended nose, cheek, jaw and lip shading; fine eyelid contours and smooth skin highlights; fabric material and seams rendered dimensionally."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe is not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": "2 or cropped/occluded as noted",
+    "hands": "Each forearm visibly connects to shoulder and rests over ring; five fingers on both dangling hands. Legs under water and out of frame.",
+    "overlay_checked": false
+   },
+   "exposure": {
+    "verdict": "match",
+    "evidence": "Shoulders, neckline and midriff show; wet knit remains opaque."
+   },
+   "diversity_comparison": {
+    "basis": "visual comparison across the 12 returned images and stored registration-index silhouette comparison",
+    "evidence": "Distinct locations and actions: nail polish, empty cup, hot drink, falling books, compass, look-back chair, floating ring, shaking rain, shelf reach, lantern catch, hoop crouch, moon observation."
+   }
+  },
+  {
+   "slot": "casual8",
+   "image_sha256": "908b636d7b229ea8d5e64707ca14b39f40f5e07ae65a20f7e303ebbe8b9c20f0",
+   "accepted": true,
+   "observations": "In the spa lounge she shakes rain off her hair, droplets fly toward robed background adults shielding their faces. Navy/white harness bodysuit and stockings, wide elevated view.",
+   "identity": {
+    "result": "match",
+    "evidence": "Very long black/violet-highlighted waves, garnet eyes, same adult face and hourglass build as selected candidate 6."
+   },
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Blended nose, cheek, jaw and lip shading; fine eyelid contours and smooth skin highlights; fabric material and seams rendered dimensionally."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe is not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": "2 or cropped/occluded as noted",
+    "hands": "Both main arms extend behind/aside the torso and end in separate open hands; two knees/legs and heels visible. Background hands belong to separate patrons.",
+    "overlay_checked": false
+   },
+   "exposure": {
+    "verdict": "match",
+    "evidence": "Opaque bodysuit with designed waist openings, bare arms and thighs."
+   },
+   "diversity_comparison": {
+    "basis": "visual comparison across the 12 returned images and stored registration-index silhouette comparison",
+    "evidence": "Distinct locations and actions: nail polish, empty cup, hot drink, falling books, compass, look-back chair, floating ring, shaking rain, shelf reach, lantern catch, hoop crouch, moon observation."
+   }
+  },
+  {
+   "slot": "casual9",
+   "image_sha256": "2b7042b0903a2cfceb2c86e320f52a3324772d8727c817d3ad31fadc774f5a78",
+   "accepted": true,
+   "observations": "On a short stepladder at a roadside food stall she reaches a berry jar on the high shelf, one hand holds ladder. Purple hula bodysuit, flower lei and fringe; winter landscape outside.",
+   "identity": {
+    "result": "match",
+    "evidence": "Very long black/violet-highlighted waves, garnet eyes, same adult face and hourglass build as selected candidate 6."
+   },
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Blended nose, cheek, jaw and lip shading; fine eyelid contours and smooth skin highlights; fabric material and seams rendered dimensionally."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe is not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": "2 or cropped/occluded as noted",
+    "hands": "Raised hand partially wraps jar; other hand grips ladder, two distinct arms. Two legs, one higher knee and two heeled feet visible.",
+    "overlay_checked": false
+   },
+   "exposure": {
+    "verdict": "match",
+    "evidence": "Bare shoulders, high-cut thighs and planned neckline remain visible; separate sheer tights are not obvious."
+   },
+   "diversity_comparison": {
+    "basis": "visual comparison across the 12 returned images and stored registration-index silhouette comparison",
+    "evidence": "Distinct locations and actions: nail polish, empty cup, hot drink, falling books, compass, look-back chair, floating ring, shaking rain, shelf reach, lantern catch, hoop crouch, moon observation."
+   }
+  },
+  {
+   "slot": "casual10",
+   "image_sha256": "a85fdeb8c306414d38911da0e05a8bac8d14fa0302a25cfdd27c4580c075598b",
+   "accepted": true,
+   "observations": "At a warm candlelit moon festival she catches a falling crescent lantern with one open palm, the other hand grips its loose cord. Ivory folded envelope top and peach petal shorts; broken hook and crescent shadow visible.",
+   "identity": {
+    "result": "match",
+    "evidence": "Very long black/violet-highlighted waves, garnet eyes, same adult face and hourglass build as selected candidate 6."
+   },
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Blended nose, cheek, jaw and lip shading; fine eyelid contours and smooth skin highlights; fabric material and seams rendered dimensionally."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe is not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": "2 or cropped/occluded as noted",
+    "hands": "One arm extends to open palm with five fingers; opposite hand closes around cord at waist. Both upper thighs visible, lower legs cropped.",
+    "overlay_checked": false
+   },
+   "exposure": {
+    "verdict": "match",
+    "evidence": "Bare waist and shoulders, short lined petal culottes and fitted neckline."
+   },
+   "diversity_comparison": {
+    "basis": "visual comparison across the 12 returned images and stored registration-index silhouette comparison",
+    "evidence": "Distinct locations and actions: nail polish, empty cup, hot drink, falling books, compass, look-back chair, floating ring, shaking rain, shelf reach, lantern catch, hoop crouch, moon observation."
+   }
+  },
+  {
+   "slot": "casual11",
+   "image_sha256": "bae8c74eda74b16eb0577734ea94f56ade2e46ef84fd12333906f7711f60b7e2",
+   "accepted": true,
+   "observations": "Crouching sideways through a padded upright swim hoop wedged beside pool storage rails. Apricot bridge-joined swim skort and folded scarf neckline, night pool beyond.",
+   "identity": {
+    "result": "match",
+    "evidence": "Very long black/violet-highlighted waves, garnet eyes, same adult face and hourglass build as selected candidate 6."
+   },
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Blended nose, cheek, jaw and lip shading; fine eyelid contours and smooth skin highlights; fabric material and seams rendered dimensionally."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe is not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": "2 or cropped/occluded as noted",
+    "hands": "Both arms run separately from shoulders to opposite sides of ring; fingers wrap padded rim with partly hidden thumbs. Two bent knees and two feet visible at bottom.",
+    "overlay_checked": false
+   },
+   "exposure": {
+    "verdict": "match",
+    "evidence": "Wide designed side windows, bare arms and high-cut legs; no slipped garment."
+   },
+   "diversity_comparison": {
+    "basis": "visual comparison across the 12 returned images and stored registration-index silhouette comparison",
+    "evidence": "Distinct locations and actions: nail polish, empty cup, hot drink, falling books, compass, look-back chair, floating ring, shaking rain, shelf reach, lantern catch, hoop crouch, moon observation."
+   }
+  },
+  {
+   "slot": "casual90",
+   "image_sha256": "fcf98629da8c584fa5864f1540667ff44da4acb0811c8788eb6d63f42676d12b",
+   "accepted": true,
+   "observations": "On a hilltop blanket beside telescope and observatory dome, she sits cross-legged and looks toward the red moon with impatient bared teeth; guide jacket, camisole, shorts, tights, scarf and crescent brooch. Small background creatures separate from her.",
+   "identity": {
+    "result": "match",
+    "evidence": "Very long black/violet-highlighted waves, garnet eyes, same adult face and hourglass build as selected candidate 6."
+   },
+   "style_25d": {
+    "verdict": "2.5D",
+    "evidence": "Blended nose, cheek, jaw and lip shading; fine eyelid contours and smooth skin highlights; fabric material and seams rendered dimensionally."
+   },
+   "anatomy": {
+    "tool": "unavailable: mediapipe is not installed",
+    "issue": "ok",
+    "arms": 2,
+    "legs": "2 or cropped/occluded as noted",
+    "hands": "Near hand rests on knee with five fingers; far hand braces on blanket, fingertips spread. Two crossed legs and booted feet trace naturally.",
+    "overlay_checked": false
+   },
+   "exposure": {
+    "verdict": "match",
+    "evidence": "Guide outfit follows own-cut table; open jacket and camisole neckline show upper chest and forearms."
+   },
+   "diversity_comparison": {
+    "basis": "visual comparison across the 12 returned images and stored registration-index silhouette comparison",
+    "evidence": "Distinct locations and actions: nail polish, empty cup, hot drink, falling books, compass, look-back chair, floating ring, shaking rain, shelf reach, lantern catch, hoop crouch, moon observation."
+   }
+  }
+ ],
+ "world": {
+  "number": 6,
+  "accepted": true,
+  "status": "selected_by_user",
+  "observations": "Black very long waves, garnet eyes, red crescent dorsal crest and stacked wrist cuffs. Blue-red plates and red cape. Both hands visible, open casting hand; face toward viewer, full boots inside frame.",
+  "style_25d": {
+   "verdict": "2.5D",
+   "evidence": "Fine facial contours with blended dimensional cheek, nose and chin shading; layered hair highlights and hard-surface plate reflections."
+  },
+  "anatomy": {
+   "tool": "unavailable: mediapipe is not installed",
+   "arms": 2,
+   "legs": 2,
+   "hands": "Casting hand has five digits; opposite hand is closed in 1–4 with some digits occluded, relaxed in 5–6. No detached third hand seen.",
+   "overlay_checked": false,
+   "issue": "ok",
+   "note": "Visual review of returned full-resolution image; both arms and legs attach to body, boots and joints visible."
+  }
+ }
+}
