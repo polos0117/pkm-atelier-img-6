@@ -1,0 +1,200 @@
+{
+ "storage": {
+  "last": "총지엔",
+  "cards": {
+   "총지엔": {
+    "style": "anime_25d_gloss_r2",
+    "identityMode": "reference",
+    "form": "light",
+    "baseForm": "light",
+    "motifs": "",
+    "formOverride": "",
+    "headFeature": "",
+    "faceDesignOn": true,
+    "params": {},
+    "locks": {},
+    "mode": "casual",
+    "scenes": {
+     "action": {
+      "expr": "",
+      "pose": "",
+      "orient": "",
+      "scene": "",
+      "outfit": "",
+      "frame": "",
+      "lens": "",
+      "camera": "",
+      "custom": "",
+      "aspect": "2:3",
+      "cat": "everyday_basic",
+      "catCustom": "",
+      "ex": "",
+      "exCustom": "",
+      "axes": {},
+      "action": {
+       "category": "",
+       "example": "",
+       "timing": "",
+       "equipment": "",
+       "power": "",
+       "effects": "",
+       "speed": "",
+       "environment": ""
+      },
+      "randomLocks": {}
+     },
+     "casual": {
+      "treeV": 2,
+      "expr": "serious",
+      "scene": "",
+      "outfit": "",
+      "custom": "",
+      "aspect": "2:3",
+      "axes": {
+       "overall_intensity": "strong",
+       "skin_exposure": "bold",
+       "action_level": "mostly posed",
+       "source_influence": "strong",
+       "separates_preference": "prefer separates"
+      },
+      "action": {},
+      "randomLocks": {
+       "era": true,
+       "place": true,
+       "time": true,
+       "view": true,
+       "ofam": true,
+       "item": true,
+       "expose": true,
+       "xfree": true,
+       "posture": true,
+       "support": true,
+       "frame": true,
+       "body": true,
+       "head": true,
+       "camera": true,
+       "right": true,
+       "left": true,
+       "legs": true,
+       "gaze": true,
+       "expr": true,
+       "aspect": true,
+       "axes.overall_intensity": true,
+       "axes.skin_exposure": true,
+       "axes.action_level": true,
+       "axes.source_influence": true,
+       "axes.separates_preference": true
+      },
+      "era": "release",
+      "place": "bowling_lane",
+      "time": "fluorescent",
+      "view": "foreground",
+      "ofam": "dongtan",
+      "item": "dongtan_tube_leggings",
+      "expose": [
+       "plunging neckline",
+       "one-shoulder cut"
+      ],
+      "xfree": true,
+      "posture": "reach_up",
+      "support": "none",
+      "frame": "full_body",
+      "body": "rear_3q",
+      "head": "turn_side",
+      "camera": "eye",
+      "right": "reach_high",
+      "left": "natural",
+      "legs": "stand_relaxed",
+      "gaze": "down",
+      "preset": "shelf_rear",
+      "temper": {
+       "base": "haughty",
+       "second": "sulky"
+      },
+      "vary": 1,
+      "use": ""
+     }
+    }
+   }
+  }
+ },
+ "prompt": "CHARACTER: the same woman as the attached image — Wo-Chien (총지엔) personified, dark / grass type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: hourglass-figured — full bust and hips, distinctly narrow-waisted — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: an indoor circular lazy river at a modern spa, pale tiled banks, a safety rope along one side and cool white overhead lighting. This is an unhurried everyday moment, with no dramatic event.\nActivity and moment: her leisurely drifting inner tube is about to pass the exit she wanted. Too proud to paddle in a hurry, she calmly brakes its drift by taking hold of the bank rope, lips set in a stubborn straight line. She has twisted sideways in the circular tube and leaned toward the rope, the deliberate turn making the swimsuit's open back and side bridges clearly visible without displacing any garment.\nPose and hands: seated sideways on the broad inner tube rim, her left arm extending forward from its shoulder to the rope, her right forearm resting across the front tube rim with that hand braced on its surface. Her head turns toward the rope and the nearby exit, in a readable three-quarter profile.\nOutfit category: swimwear. Her own new design is a fully lined navy two-piece swimsuit: the strapless bust is built from two asymmetric stiff fan-pleated panels joined by a small silver centre clasp; high-waisted ivory briefs have short opaque side bridges linking their front and back panels over neat geometric side cutouts. Chest and pelvis remain securely covered; bare shoulders, midriff and the open sides are part of the tailoring.\nSource accents: a small dry bag with a carved wooden spiral toggle and a pressed-leaf ticket hangs from a hook at the bank, separate from her body.\nComposition: vertical 2:3, a seated three-quarter-length view from slightly above the bank, the tube diagonal through the frame, the rope leading toward her hand. Her face, both shoulder-to-hand connections, the swimsuit and surrounding water are visible.\nTime of day: cool white overhead light, flat and bright.\nEXPRESSION: level lowered brow, steady unblinking eyes, mouth closed in a straight line, jaw set. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: strong — her species is clearly recognizable through a few accessories and props in the scene, never through the outfit's colours, patterns or cut; no new armor or creature anatomy\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+ "plan": {
+  "cut": 1,
+  "treeV": 2,
+  "era": "release",
+  "place": "bowling_lane",
+  "ofam": "dongtan",
+  "item": "dongtan_tube_leggings",
+  "garments": [
+   "cardigan",
+   "leggings"
+  ],
+  "ocolor": "",
+  "weather": "",
+  "time": "fluorescent",
+  "moment": "",
+  "light": "",
+  "spot": "",
+  "depth": "",
+  "view": "foreground",
+  "posture": "reach_up",
+  "support": "none",
+  "frame": "full_body",
+  "body": "rear_3q",
+  "head": "turn_side",
+  "camera": "eye",
+  "right": "reach_high",
+  "left": "natural",
+  "use": "",
+  "legs": "stand_relaxed",
+  "gaze": "down",
+  "preset": "shelf_rear",
+  "turn": "",
+  "ostyle": "",
+  "poseBy": "",
+  "eventPose": "",
+  "expr": "serious",
+  "aspect": "2:3",
+  "xfree": true,
+  "event": "",
+  "evkind": "",
+  "vary": 1,
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly posed",
+   "source_influence": "strong",
+   "separates_preference": "prefer separates"
+  },
+  "expose": [
+   "plunging neckline",
+   "one-shoulder cut"
+  ],
+  "lead": "action",
+  "shade": "",
+  "temper": {
+   "base": "haughty",
+   "second": "sulky"
+  }
+ },
+ "manual_inputs": {},
+ "manual_why": {},
+ "generation": {
+  "tool": "image_gen.imagegen",
+  "design": "gpt_free",
+  "selected_candidate": null,
+  "prompt_sha256": "0daeee3de048fb3b466c282d3e273cc36e47a78a35dc336f70d112dc27a2ed1a",
+  "submitted_sha256": "0daeee3de048fb3b466c282d3e273cc36e47a78a35dc336f70d112dc27a2ed1a",
+  "submitted_same": true,
+  "source_png_sha256": "39fe06b3405854a496b86a6977c1ec585dedcb4a20a25a498814ac56a8284880",
+  "webp_sha256": "a8160bbf4e470c0d7dfb563a0753e909499237ffaf13e719032fdb8ec3555ab4",
+  "reference": {
+   "file": "총지엔_light_anime_25d_gloss_r2_f.webp",
+   "sha256": "8c4c8643b792069fa1a254b3d776655145132b75441b8985dfbaec4049372b10"
+  },
+  "first_attempt": true,
+  "regenerated": false,
+  "free_prompt": "CHARACTER: the same woman as the attached image — Wo-Chien (총지엔) personified, dark / grass type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: hourglass-figured — full bust and hips, distinctly narrow-waisted — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: an indoor circular lazy river at a modern spa, pale tiled banks, a safety rope along one side and cool white overhead lighting. This is an unhurried everyday moment, with no dramatic event.\nActivity and moment: her leisurely drifting inner tube is about to pass the exit she wanted. Too proud to paddle in a hurry, she calmly brakes its drift by taking hold of the bank rope, lips set in a stubborn straight line. She has twisted sideways in the circular tube and leaned toward the rope, the deliberate turn making the swimsuit's open back and side bridges clearly visible without displacing any garment.\nPose and hands: seated sideways on the broad inner tube rim, her left arm extending forward from its shoulder to the rope, her right forearm resting across the front tube rim with that hand braced on its surface. Her head turns toward the rope and the nearby exit, in a readable three-quarter profile.\nOutfit category: swimwear. Her own new design is a fully lined navy two-piece swimsuit: the strapless bust is built from two asymmetric stiff fan-pleated panels joined by a small silver centre clasp; high-waisted ivory briefs have short opaque side bridges linking their front and back panels over neat geometric side cutouts. Chest and pelvis remain securely covered; bare shoulders, midriff and the open sides are part of the tailoring.\nSource accents: a small dry bag with a carved wooden spiral toggle and a pressed-leaf ticket hangs from a hook at the bank, separate from her body.\nComposition: vertical 2:3, a seated three-quarter-length view from slightly above the bank, the tube diagonal through the frame, the rope leading toward her hand. Her face, both shoulder-to-hand connections, the swimsuit and surrounding water are visible.\nTime of day: cool white overhead light, flat and bright.\nEXPRESSION: level lowered brow, steady unblinking eyes, mouth closed in a straight line, jaw set. Show it mildly, only with her brows, eyelids and mouth corners; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\nsource_influence: strong — her species is clearly recognizable through a few accessories and props in the scene, never through the outfit's colours, patterns or cut; no new armor or creature anatomy\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n"
+ }
+}
