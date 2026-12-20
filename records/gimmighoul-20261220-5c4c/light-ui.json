@@ -1,0 +1,122 @@
+{
+  "storage": {
+    "last": "모으령",
+    "cards": {
+      "모으령": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "create",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {
+          "body type": "slender-limbed yet full-busted with rounded hips and a narrow waist"
+        },
+        "locks": {},
+        "mode": "action",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold"
+            },
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "aspect": true
+            },
+            "era": "now",
+            "place": "street_cafe",
+            "act": "coffee_takeout",
+            "ofam": "everyday",
+            "item": ""
+          }
+        },
+        "mecha": {
+          "set": {
+            "silhouette": "long_coat_plate"
+          },
+          "fx": [
+            {
+              "key": "hand",
+              "type": "ghost"
+            },
+            {
+              "key": "seams",
+              "type": "ghost"
+            },
+            {
+              "key": "orbit",
+              "type": "ghost"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "prompt": "Input: text only — no reference image is needed; do not reuse earlier conversation images. For the image tool, omit referenced_image_paths and num_last_images_to_include.\nSource: Gimmighoul (모으령), ghost type.\nSubject: A female mecha personification character with Gimmighoul as her motif — the creature reimagined as an armored adult woman, not a mascot costume or a creature suit: her plates, undersuit, hair and ornaments carry its palette, markings and shapes. She wears its features as costume; nothing is carried, mounted or put on display. Her skin is human skin.\nOutput: one dynamic action image that is also this form's card art.\n\n1. STYLE\nHigh-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own Face line below — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing and armor, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\n2. CHARACTER\nFace — her own structure, not the style's default face: softly rounded face, short length, wide width; receding soft chin; high prominent cheekbones; sleepy half-lidded eyes, level outer corners, close-set; short straight brows; small delicate nose; full lips.\nHair: short twin tail, long side bangs covering one eye, a slight off-center part.\nAge: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nImpression (reads even at card size): a mysterious, aloof woman with fair skin; a distant, unreadable gaze; soft medium-brown eyes; a dark smoky liner.\nIdentity (chosen details override the automatic look)\nbody type: slender-limbed yet full-busted with rounded hips and a narrow waist\nbody scope: Body type sets the build; body details adjust within it. These describe anatomy beneath armor, not equipment volume.\nProportions: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. Her worn features are costume, never extra limbs.\nBody: a normal human body — elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame.\nHands: Gloves are full-finger and close-fitting; plates, water, sparks and effects stay off the fingers.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. ARMOR — LIGHT\nCostume: one layer of thin, close-fitting hard armor that covers most of her body: a chest plate joined to segmented abdominal plates down to her hips, shoulder pauldrons, upper-arm and forearm plates with gauntlets, hip and thigh plates, knee guards, shin guards and armored boots; the fitted undersuit shows only in narrow gaps at the joints, joints free. The plates stay thin and close to her body, so the outline is slim and readable without slimming her figure. No helmet; at most a slim headband or temple sensor.\nArmor: rigid hard-surface mecha armor — solid plates of enamelled metal and ceramic with visible thickness, bevelled edges, layered rims, panel lines, seams, small vents, sensor lights and mechanical joints, casting real shadows onto the undersuit. The plates sit on top of her body as separate machined parts, never printed or painted onto fabric, never a patterned bodysuit.\nSilhouette: a long coat made of rigid plates from the shoulders to below the knees, open at the front to show the body armor, with an angular collar. Solid hard-surface plates that read as armor, not cloth.\nCostume details: a chest of overlapping layered plates; armored boots with large pointed knee guards.\nColours: black, brown.\nWear: the thin black antennae become slim antenna-like hair ornaments; its markings (two thin black stripes) become painted lines and patterns on her plates and undersuit.\nExposure: armor and undersuit open by design only at a bare midriff, and bare upper thighs; everywhere else fully covered. Plates stay on and symmetrical; nothing slipped off; intimate areas covered.\n\n4. SCENE\nComposition: Vertical 2:3 frame, full body with head and feet inside the frame and clear margins, no foreground occlusion. Camera level with her face; her body and face turned gently three-quarters toward the camera (never a back view), her head level with her chin neither raised nor tucked, no upward perspective on her face.\nPose: A standing, card-ready pose, her open hand casting the type effect below, a small shy smile; motion, effects and setting may be dramatic while her design stays readable.\nType effects: One open hand, held low and close to her hip, conjuring a ghostly violet glow with flickering spectral flames amid drifting wisps of shadow and small ghostly flames. A ghostly violet glow with flickering spectral flames pulses along her armor seams and joints. Drifting wisps of shadow and small ghostly flames circle slowly around her.\n\n5. CONSTRAINTS\nOne figure only.\nAvoid: second character, creature beside her, text, lettering, logo, watermark, speech bubble, frame border, extra limbs.\n",
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "attempts": 1,
+    "original_sha256": "50ec8bf9862b38354a746ff87957ed91b566278083973870080c0c224b3e19ab",
+    "original_session_only": true,
+    "submitted_sha256": "9e7800900dc789e72eab74a89956b5d7f37e350b55b97581a1b96107010ae111",
+    "submitted_same": true,
+    "output_sha256": "cf574309d315688fe28dbecf736b8a7fecfc645cbbc1a4450174cadc4543afad",
+    "output_file": "모으령_light_anime_25d_gloss_r2_f.webp",
+    "reference_original_sha256": null,
+    "design": "ours1",
+    "selection": 1,
+    "user_selected": true
+  }
+}

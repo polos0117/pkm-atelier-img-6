@@ -1,0 +1,231 @@
+{
+  "storage": {
+    "last": "모으령",
+    "cards": {
+      "모으령": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {},
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "flustered",
+            "scene": "",
+            "outfit": "",
+            "custom": "",
+            "aspect": "3:2",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold",
+              "action_level": "mostly active",
+              "source_influence": "subtle",
+              "separates_preference": "balanced"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "weather": true,
+              "time": true,
+              "event": true,
+              "light": true,
+              "spot": true,
+              "depth": true,
+              "ofam": true,
+              "item": true,
+              "ocolor": true,
+              "shade": true,
+              "expose": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "expr": true,
+              "aspect": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "axes.action_level": true,
+              "axes.source_influence": true,
+              "axes.separates_preference": true
+            },
+            "era": "now",
+            "place": "evening_penthouse",
+            "weather": "night_snow",
+            "time": "night",
+            "event": "t_halfway_wall",
+            "light": "top",
+            "spot": "left_third",
+            "depth": "flat",
+            "ofam": "lingerie",
+            "item": "lg_min_monochrome_body",
+            "ocolor": "pop",
+            "shade": "black_cobalt",
+            "expose": [
+              "plunging neckline",
+              "cropped hem"
+            ],
+            "posture": "stand_arch",
+            "support": "none",
+            "frame": "environmental",
+            "body": "front_3q",
+            "head": "tilt",
+            "camera": "worm",
+            "preset": "worm_arch",
+            "ostyle": {
+              "material": "embroidery",
+              "pattern": "plain"
+            },
+            "temper": {
+              "base": "shy",
+              "second": "collector"
+            },
+            "reaction": {
+              "id": "shy.ev.mishap",
+              "sit": "ev.mishap",
+              "lead": "base",
+              "gap": false,
+              "ko": "어깨 움츠리고 몸 돌려 숨음",
+              "en": "she has shrunk down into herself, shoulders jerked up to her ears and her chin tucked hard, her whole upper body turned away from it",
+              "expr": "flustered"
+            },
+            "poseBy": "event",
+            "vary": 1,
+            "placeParts": {
+              "core": "a penthouse window wall over the city at night",
+              "details": [
+                "sheer curtains"
+              ]
+            },
+            "use": ""
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Gimmighoul (모으령) personified, ghost type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: slender-limbed yet full-busted with rounded hips and a narrow waist — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her species shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never armor, never a creature costume. Everything else follows SCENE (chosen).\n\nFRAME: a horizontal 3:2 (1536×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a penthouse window wall over the city at night — sheer curtains\nEVENT — the picture is about this instant, caught mid-way: she has absent-mindedly walked halfway through a closed door and is stuck there, her upper body already through, looking back at it.\nWeather / season: a snowy night — snow drifting through warm lamplight outside.\nTime of day: night — the scene lit by lamps, screens or windows, dark outside; lamps lit inside, the window dark with night.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a minimal monochrome bodysuit with a square neckline and no trim; styled with tone-on-tone embroidery\nOutfit colours: mostly black with one cobalt-blue piece or trim; the single accent piece stands out clearly at first glance — her own colour choice for this outfit, not her species' colours.\nCut: plunging neckline and cropped hem built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has shrunk down into herself, shoulders jerked up to her ears and her chin tucked hard, her whole upper body turned away from it, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: mostly active — an active mid-action moment compatible with the selected pose\nsource_influence: subtle — her species shows only as one small accessory; the outfit keeps its own colours and patterns\nseparates_preference: balanced — choose either a one-piece outfit or separates to suit the scene\n\nWARDROBE: change her clothes completely. From the attached image take only her face and hair — not its armor, garment, layers, sash, tassels, jewelry, hair ornaments or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her source belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her own costume, genre or palette.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "plan": {
+    "cut": 6,
+    "treeV": 2,
+    "era": "now",
+    "place": "evening_penthouse",
+    "ofam": "lingerie",
+    "item": "lg_min_monochrome_body",
+    "garments": [
+      "bodysuit"
+    ],
+    "ocolor": "pop",
+    "weather": "night_snow",
+    "time": "night",
+    "moment": "",
+    "light": "top",
+    "spot": "left_third",
+    "depth": "flat",
+    "view": "",
+    "posture": "stand_arch",
+    "support": "none",
+    "frame": "environmental",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "worm",
+    "right": "",
+    "left": "",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "preset": "worm_arch",
+    "turn": "",
+    "ostyle": {
+      "material": "embroidery",
+      "pattern": "plain"
+    },
+    "poseBy": "event",
+    "expr": "flustered",
+    "aspect": "3:2",
+    "event": "t_halfway_wall",
+    "evkind": "",
+    "vary": 1,
+    "placeParts": {
+      "core": "a penthouse window wall over the city at night",
+      "details": [
+        "sheer curtains"
+      ]
+    },
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active",
+      "source_influence": "subtle",
+      "separates_preference": "balanced"
+    },
+    "expose": [
+      "plunging neckline",
+      "cropped hem"
+    ],
+    "lead": "action",
+    "shade": "black_cobalt",
+    "temper": {
+      "base": "shy",
+      "second": "collector"
+    },
+    "reaction": {
+      "id": "shy.ev.mishap",
+      "sit": "ev.mishap",
+      "lead": "base",
+      "gap": false,
+      "ko": "어깨 움츠리고 몸 돌려 숨음",
+      "en": "she has shrunk down into herself, shoulders jerked up to her ears and her chin tucked hard, her whole upper body turned away from it",
+      "expr": "flustered"
+    }
+  },
+  "manual_inputs": {},
+  "manual_why": {},
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "attempts": 1,
+    "original_sha256": "9f7d94af8129e417a5f38a8cfe1dbc5f2d262347e765843f26c1017d093df6f3",
+    "original_session_only": true,
+    "submitted_sha256": "8057d2b3ebbb8d93ec49fcc691c2b5e16ad6ddb12eb09cb2ffb4baf8cdd51041",
+    "submitted_same": true,
+    "output_sha256": "894620eb635d80dedda966cf791d09788005bb7d3a15f4eb183038ac329f00fc",
+    "output_file": "모으령_anime_25d_gloss_r2_f_casual6.webp",
+    "reference_original_sha256": "50ec8bf9862b38354a746ff87957ed91b566278083973870080c0c224b3e19ab"
+  }
+}

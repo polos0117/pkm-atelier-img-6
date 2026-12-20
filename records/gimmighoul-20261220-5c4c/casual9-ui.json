@@ -1,0 +1,224 @@
+{
+  "storage": {
+    "last": "모으령",
+    "cards": {
+      "모으령": {
+        "style": "anime_25d_gloss_r2",
+        "identityMode": "reference",
+        "form": "light",
+        "baseForm": "light",
+        "motifs": "",
+        "formOverride": "",
+        "headFeature": "",
+        "faceDesignOn": true,
+        "params": {},
+        "locks": {},
+        "mode": "casual",
+        "scenes": {
+          "action": {
+            "expr": "",
+            "pose": "",
+            "orient": "",
+            "scene": "",
+            "outfit": "",
+            "frame": "",
+            "lens": "",
+            "camera": "",
+            "custom": "",
+            "aspect": "2:3",
+            "cat": "everyday_basic",
+            "catCustom": "",
+            "ex": "",
+            "exCustom": "",
+            "axes": {},
+            "action": {
+              "category": "",
+              "example": "",
+              "timing": "",
+              "equipment": "",
+              "power": "",
+              "effects": "",
+              "speed": "",
+              "environment": ""
+            },
+            "randomLocks": {}
+          },
+          "casual": {
+            "treeV": 2,
+            "expr": "curious",
+            "scene": "",
+            "outfit": "",
+            "custom": "",
+            "aspect": "1:1",
+            "axes": {
+              "overall_intensity": "strong",
+              "skin_exposure": "bold",
+              "action_level": "mostly active",
+              "source_influence": "balanced",
+              "separates_preference": "prefer separates"
+            },
+            "action": {},
+            "randomLocks": {
+              "era": true,
+              "place": true,
+              "time": true,
+              "event": true,
+              "light": true,
+              "spot": true,
+              "depth": true,
+              "ofam": true,
+              "item": true,
+              "expose": true,
+              "posture": true,
+              "support": true,
+              "frame": true,
+              "body": true,
+              "head": true,
+              "camera": true,
+              "expr": true,
+              "aspect": true,
+              "axes.overall_intensity": true,
+              "axes.skin_exposure": true,
+              "axes.action_level": true,
+              "axes.source_influence": true,
+              "axes.separates_preference": true
+            },
+            "era": "now",
+            "place": "tailor_room",
+            "time": "overcast",
+            "event": "cos_mirror_back",
+            "light": "two_tone",
+            "spot": "right_third",
+            "depth": "layered",
+            "ofam": "pokemon_costume",
+            "item": "pc_bodysuit",
+            "expose": [
+              "plunging neckline",
+              "one-shoulder cut"
+            ],
+            "posture": "sit_chair",
+            "support": "none",
+            "frame": "three_quarter",
+            "body": "front_3q",
+            "head": "with_body",
+            "camera": "low",
+            "preset": "hang_line",
+            "temper": {
+              "base": "shy",
+              "second": "collector"
+            },
+            "reaction": {
+              "id": "shy.ev.wonder",
+              "sit": "ev.wonder",
+              "lead": "base",
+              "gap": false,
+              "ko": "멈춰서 허리만 기울임",
+              "en": "she has gone stock-still and leans toward it from the waist, her shoulders drawn up and her head tipped shyly to one side",
+              "expr": "surprised"
+            },
+            "poseBy": "event",
+            "eventPose": "sit",
+            "vary": 1,
+            "placeParts": {
+              "core": "a sewing and alteration room",
+              "layout": "by the window",
+              "details": [
+                "a stitching machine",
+                "a pincushion"
+              ]
+            },
+            "use": ""
+          }
+        }
+      }
+    }
+  },
+  "prompt": "CHARACTER: the same woman as the attached image — Gimmighoul (모으령) personified, ghost type. Keep her face, eye and hair colors, haircut and skin tone; her figure follows BODY TYPE; expression and hair motion may change.\n\nFACE: exactly the face of the attached image — the same face shape, jawline, eye shape and size, nose, lips and their proportions, and the same skin rendering. From any camera angle or pose — low or high camera, chin resting on a hand, profile, looking back — keep the reference image’s face shape, jaw length and face length-to-width ratio; perspective and pose must never lengthen her lower face or make her jaw look heavier than in the reference. Do not add skin texture, pores, harder nose or lip modelling, a face lengthened by the camera angle, a heavy jaw, or any facial definition the attached image does not have.\n\nBODY TYPE: slender-limbed yet full-busted with rounded hips and a narrow waist — it reads clearly through the outfit. The attached image's armor hides her figure, so take her body shape from this line, not from the armor's outline; her head stays in natural adult proportion to her body.\n\nSTYLE: High-detail Japanese anime-style 2.5D character illustration. An adult anime face drawn to her own FACE line — her own eye size and shape, nose, mouth and jaw, not one shared default face; delicately drawn eyelids. Fine subtle linework, smooth skin shading and softly blended gradients. Layered flowing hair with carefully drawn strands and delicate highlights. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections. Combine stylized anime facial features with richly rendered dimensional clothing. Use luminous midtones and restrained highlights on clothing, keeping her own colours in soft, clean tints. Her skin has a glossy sheen — smooth, bright specular highlights on her shoulders, collarbones, chest, arms and thighs, a polished lustrous finish over her skin tone, never wet or oily. Apply this style only to the person, preserving the separately specified character design, pose and setting.\n\nOUTPUT: one standalone off-duty scene of her wearing the costume chosen in SCENE — a daring adult costume version of her source creature, as worn to a costume party, convention or photo shoot. In this cut her species shows in the outfit itself: its recognisable colours, shapes and parts. Everything else follows SCENE (chosen).\n\nFRAME: a square 1:1 (1024×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nPlace: a sewing and alteration room, by the window — a stitching machine and a pincushion\nEVENT — the picture is about this instant, caught mid-way: she has turned half away from a tall mirror and is looking back over her shoulder at her reflection, checking how the back of the costume sits, one hand smoothing it down.\nTime of day: an overcast day — soft, shadowless grey-white light; soft even light, colours calm, no hard shadows.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a daring adult costume version of Gimmighoul itself — black, brown colours; its two thin black stripes, thin black antennae, gold, circular eyes rebuilt as costume pieces (ears or headband, hood, tail, gloves, fabric prints), never painted on her own skin, cut as a high-cut bodysuit with sheer thigh-high tights\nCut: plunging neckline and one-shoulder cut built into the outfit — a figure-hugging fit that follows her curves; chest and pelvis stay securely covered.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has gone stock-still and leans toward it from the waist, her shoulders drawn up and her head tipped shyly to one side, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left; a second space shows beyond her through an opening — a door, an arch or a window.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; chest and pelvis covered\naction_level: mostly active — an active mid-action moment compatible with the selected pose\nseparates_preference: prefer separates — prefer separate top and bottom unless outfit is explicitly specified\n\nWARDROBE: change her clothes completely into the costume SCENE describes. From the attached image take only her face and hair — not its armor, garment, jewelry, hair ornaments or background. The costume must read at first glance as that creature's look, rebuilt as a glamorous adult outfit; she is a real woman in a costume — never the creature itself, its face on her face, fur or scales on her skin, a logo or readable text.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same.\n\nONE MAIN FIGURE: she is the only character in focus; where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. Pokémon, animals or other creatures that belong to the place may appear, each separate from her at its own natural scale, never merged with her body. No text, no lettering, no logo, no watermark, no speech bubble, no frame border.\n\nANATOMY: natural adult proportions — about 7 heads tall, her head in proportion to her shoulders and body. No extra limbs; her worn features are costume, never extra limbs.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may leave the frame past the forearm, never floating without its arm; fingers may be partly hidden by a grip.\n",
+  "plan": {
+    "cut": 9,
+    "treeV": 2,
+    "era": "now",
+    "place": "tailor_room",
+    "ofam": "pokemon_costume",
+    "item": "pc_bodysuit",
+    "garments": [
+      "bodysuit",
+      "leggings"
+    ],
+    "ocolor": "",
+    "weather": "",
+    "time": "overcast",
+    "moment": "",
+    "light": "two_tone",
+    "spot": "right_third",
+    "depth": "layered",
+    "view": "",
+    "posture": "sit_chair",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "front_3q",
+    "head": "with_body",
+    "camera": "low",
+    "right": "",
+    "left": "",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "preset": "hang_line",
+    "turn": "",
+    "poseBy": "event",
+    "eventPose": "sit",
+    "expr": "curious",
+    "aspect": "1:1",
+    "event": "cos_mirror_back",
+    "evkind": "",
+    "vary": 1,
+    "placeParts": {
+      "core": "a sewing and alteration room",
+      "layout": "by the window",
+      "details": [
+        "a stitching machine",
+        "a pincushion"
+      ]
+    },
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold",
+      "action_level": "mostly active",
+      "source_influence": "balanced",
+      "separates_preference": "prefer separates"
+    },
+    "expose": [
+      "plunging neckline",
+      "one-shoulder cut"
+    ],
+    "lead": "light",
+    "shade": "",
+    "temper": {
+      "base": "shy",
+      "second": "collector"
+    },
+    "reaction": {
+      "id": "shy.ev.wonder",
+      "sit": "ev.wonder",
+      "lead": "base",
+      "gap": false,
+      "ko": "멈춰서 허리만 기울임",
+      "en": "she has gone stock-still and leans toward it from the waist, her shoulders drawn up and her head tipped shyly to one side",
+      "expr": "surprised"
+    }
+  },
+  "manual_inputs": {},
+  "manual_why": {},
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "attempts": 1,
+    "original_sha256": "95224e9335ca6504d71e2a60e0778a05e38483b82b3518c689bc3312abc30451",
+    "original_session_only": true,
+    "submitted_sha256": "717e401871d4892c8ef59f8d158f5ee5904da65d02baa2c9ec4484bc85013ebf",
+    "submitted_same": true,
+    "output_sha256": "bdf4249dd59a91de027651256e9302512c0e761abd9dfdd81207037cd4ac0b13",
+    "output_file": "모으령_anime_25d_gloss_r2_f_casual9.webp",
+    "reference_original_sha256": "50ec8bf9862b38354a746ff87957ed91b566278083973870080c0c224b3e19ab"
+  }
+}
