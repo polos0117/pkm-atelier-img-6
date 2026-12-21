@@ -1,0 +1,75 @@
+{
+  "card": "드니꽁",
+  "selected_number": 2,
+  "design": "ours1",
+  "original_sha256": "2c7212a17f982f2ebc552d10c94f595fef366256f2a29fd90d38c93580f05c20",
+  "user_message": "2",
+  "world_candidates": [
+    {
+      "number": 1,
+      "design": "ours1",
+      "original_sha256": "6b6313918bd95cebcc18d731b7a89b56d8ed1fe0d10ae6f47599a28032a8334b",
+      "prompt_file": "light-prompt.txt",
+      "submitted_sha256": "38494e57916c1eb3787f91b6173a99fc037974469ed6bc98f88dac6b513211bd",
+      "submitted_same": true,
+      "generation_tool": "image_gen.imagegen",
+      "generation_calls": 1,
+      "status": "awaiting_user_selection"
+    },
+    {
+      "number": 2,
+      "design": "ours1",
+      "original_sha256": "2c7212a17f982f2ebc552d10c94f595fef366256f2a29fd90d38c93580f05c20",
+      "prompt_file": "light-prompt.txt",
+      "submitted_sha256": "38494e57916c1eb3787f91b6173a99fc037974469ed6bc98f88dac6b513211bd",
+      "submitted_same": true,
+      "generation_tool": "image_gen.imagegen",
+      "generation_calls": 1,
+      "status": "awaiting_user_selection"
+    },
+    {
+      "number": 3,
+      "design": "ours2",
+      "original_sha256": "1c8cd80a814b7b9ee404fdea2f6097665f81bf5aff335ce51049a0bec8044b50",
+      "prompt_file": "light-prompt2.txt",
+      "submitted_sha256": "1bc165499c6f749e707b2c4631a12392a7ba5cf5acc96f64d6184a577aae7ca5",
+      "submitted_same": true,
+      "generation_tool": "image_gen.imagegen",
+      "generation_calls": 1,
+      "status": "awaiting_user_selection"
+    },
+    {
+      "number": 4,
+      "design": "ours2",
+      "original_sha256": "0f701cc7a07161b012cfcf54534cacc82bbb3189b0523ee36915bbb2c2d03890",
+      "prompt_file": "light-prompt2.txt",
+      "submitted_sha256": "1bc165499c6f749e707b2c4631a12392a7ba5cf5acc96f64d6184a577aae7ca5",
+      "submitted_same": true,
+      "generation_tool": "image_gen.imagegen",
+      "generation_calls": 1,
+      "status": "awaiting_user_selection"
+    },
+    {
+      "number": 5,
+      "design": "gpt1",
+      "original_sha256": "a60e0eb7fe629e409088a739b14c1c361c1a60d739e7e2db498e2a5be2a0f9a5",
+      "prompt_file": "light-gpt1-prompt.txt",
+      "submitted_sha256": "e558e61de04401a45e9972cb38ad1c437870b091eb0e9f7c2b25d56d35cd0f49",
+      "submitted_same": true,
+      "generation_tool": "image_gen.imagegen",
+      "generation_calls": 1,
+      "status": "awaiting_user_selection"
+    },
+    {
+      "number": 6,
+      "design": "gpt2",
+      "original_sha256": "1e2eaa574d183693a4b764017ce265de396f9f442ff041ed8200d6edc4c78a72",
+      "prompt_file": "light-gpt2-prompt.txt",
+      "submitted_sha256": "5a8d28f2f9d5935b2191c556f37a87f040096fb613a8b7328d61d3095293f4e9",
+      "submitted_same": true,
+      "generation_tool": "image_gen.imagegen",
+      "generation_calls": 1,
+      "status": "awaiting_user_selection"
+    }
+  ]
+}

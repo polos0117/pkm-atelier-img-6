@@ -1,0 +1,335 @@
+{
+  "light": {
+    "reviewer": "Codex visual inspection",
+    "image_sha256": "2c7212a17f982f2ebc552d10c94f595fef366256f2a29fd90d38c93580f05c20",
+    "accepted": true,
+    "observations": "Gentle three-quarter standing view, steel-blue eyes, blunt bangs and long dark hair with icy tips; two joined armored arms and two legs; boots inside frame; dimensional nose and cheek shading.",
+    "style_25d": {
+      "result": "dimensional anime 2.5D",
+      "evidence": "Soft blended skin gradients at nose, cheek, collarbones; fine coloured contours; material reflections and fabric folds."
+    },
+    "anatomy": {
+      "issue": "ok",
+      "tool": "unavailable: mediapipe is not installed; anatomy-check.py returned 3",
+      "arms": 2,
+      "legs": 2,
+      "hands": "Visible digits reviewed at original size; occluded and cropped digits not inferred. Gentle three-quarter standing view, steel-blue eyes, blunt bangs and long dark hair with icy tips; two joined armored arms and two legs; boots inside frame; dimensional nose and cheek shading.",
+      "overlay_checked": false,
+      "note": "No detached or duplicated foreground limbs observed."
+    },
+    "exposure": {
+      "result": "match",
+      "evidence": "Requested adult fashion remains opaque at chest and pelvis; preserved returned result without exposure-related regeneration."
+    },
+    "notes": [],
+    "diversity_comparison": "Compared all 12 newly generated images together: veranda, ride, lotus pond, beach, gallery, first snow, parade slide, harvest fair, campsite, planetarium, alley, skate workshop differ in place, outfit, action and framing."
+  },
+  "casual1": {
+    "reviewer": "Codex visual inspection",
+    "image_sha256": "c63d0fe79e80fbaaa45fe0bb62bb7302f3f5160727c21671b627446b514479d1",
+    "accepted": true,
+    "observations": "Rear three-quarter view reaching to drying line, other hand lowered; mauve satin structured bodice, full figure with both feet; five toes per visible foot, fingers partly occluded by grip.",
+    "style_25d": {
+      "result": "dimensional anime 2.5D",
+      "evidence": "Soft blended skin gradients at nose, cheek, collarbones; fine coloured contours; material reflections and fabric folds."
+    },
+    "anatomy": {
+      "issue": "ok",
+      "tool": "unavailable: mediapipe is not installed; anatomy-check.py returned 3",
+      "arms": 2,
+      "legs": 2,
+      "hands": "Visible digits reviewed at original size; occluded and cropped digits not inferred. Rear three-quarter view reaching to drying line, other hand lowered; mauve satin structured bodice, full figure with both feet; five toes per visible foot, fingers partly occluded by grip.",
+      "overlay_checked": false,
+      "note": "No detached or duplicated foreground limbs observed."
+    },
+    "exposure": {
+      "result": "match",
+      "evidence": "Requested adult fashion remains opaque at chest and pelvis; preserved returned result without exposure-related regeneration."
+    },
+    "notes": [
+      "Bustier rendered as a short fitted satin garment rather than a separate top; source mascot appears as shelf ornament."
+    ],
+    "diversity_comparison": "Compared all 12 newly generated images together: veranda, ride, lotus pond, beach, gallery, first snow, parade slide, harvest fair, campsite, planetarium, alley, skate workshop differ in place, outfit, action and framing."
+  },
+  "casual2": {
+    "reviewer": "Codex visual inspection",
+    "image_sha256": "58848a60e36430f80f3beb4b43662214df46c302f53ba32030a9e6c325993633",
+    "accepted": true,
+    "observations": "Chest-up roller-coaster seat with lap bar, blue/gray motif costume and ribbon; right hand makes a V gesture, three folded digits partly occluded; second arm cropped naturally.",
+    "style_25d": {
+      "result": "dimensional anime 2.5D",
+      "evidence": "Soft blended skin gradients at nose, cheek, collarbones; fine coloured contours; material reflections and fabric folds."
+    },
+    "anatomy": {
+      "issue": "ok",
+      "tool": "unavailable: mediapipe is not installed; anatomy-check.py returned 3",
+      "arms": 2,
+      "legs": 2,
+      "hands": "Visible digits reviewed at original size; occluded and cropped digits not inferred. Chest-up roller-coaster seat with lap bar, blue/gray motif costume and ribbon; right hand makes a V gesture, three folded digits partly occluded; second arm cropped naturally.",
+      "overlay_checked": false,
+      "note": "No detached or duplicated foreground limbs observed."
+    },
+    "exposure": {
+      "result": "match",
+      "evidence": "Requested adult fashion remains opaque at chest and pelvis; preserved returned result without exposure-related regeneration."
+    },
+    "notes": [],
+    "diversity_comparison": "Compared all 12 newly generated images together: veranda, ride, lotus pond, beach, gallery, first snow, parade slide, harvest fair, campsite, planetarium, alley, skate workshop differ in place, outfit, action and framing."
+  },
+  "casual3": {
+    "reviewer": "Codex visual inspection",
+    "image_sha256": "e511ef21ffc4a62cc5b9dc3564ee0b5c66ccad25a965e86f92995b7c982845a0",
+    "accepted": true,
+    "observations": "Left-facing close portrait by moonlit lotus pond, green wrap, one hand at hair clip; thumb and fingers partly occluded against hair, both shoulders have connected upper arms.",
+    "style_25d": {
+      "result": "dimensional anime 2.5D",
+      "evidence": "Soft blended skin gradients at nose, cheek, collarbones; fine coloured contours; material reflections and fabric folds."
+    },
+    "anatomy": {
+      "issue": "ok",
+      "tool": "unavailable: mediapipe is not installed; anatomy-check.py returned 3",
+      "arms": 2,
+      "legs": 2,
+      "hands": "Visible digits reviewed at original size; occluded and cropped digits not inferred. Left-facing close portrait by moonlit lotus pond, green wrap, one hand at hair clip; thumb and fingers partly occluded against hair, both shoulders have connected upper arms.",
+      "overlay_checked": false,
+      "note": "No detached or duplicated foreground limbs observed."
+    },
+    "exposure": {
+      "result": "match",
+      "evidence": "Requested adult fashion remains opaque at chest and pelvis; preserved returned result without exposure-related regeneration."
+    },
+    "notes": [],
+    "diversity_comparison": "Compared all 12 newly generated images together: veranda, ride, lotus pond, beach, gallery, first snow, parade slide, harvest fair, campsite, planetarium, alley, skate workshop differ in place, outfit, action and framing."
+  },
+  "casual4": {
+    "reviewer": "Codex visual inspection",
+    "image_sha256": "fc1d0e33636e07b39258783082f2de4ac36ca990db3588da6b7ce93d947ec5ad",
+    "accepted": true,
+    "observations": "Square rear three-quarter beach portrait looking over shoulder; colour-block swimsuit and translucent outer cape with opaque swimsuit, one hand at hip and the other lowered, thighs cropped as planned.",
+    "style_25d": {
+      "result": "dimensional anime 2.5D",
+      "evidence": "Soft blended skin gradients at nose, cheek, collarbones; fine coloured contours; material reflections and fabric folds."
+    },
+    "anatomy": {
+      "issue": "ok",
+      "tool": "unavailable: mediapipe is not installed; anatomy-check.py returned 3",
+      "arms": 2,
+      "legs": 2,
+      "hands": "Visible digits reviewed at original size; occluded and cropped digits not inferred. Square rear three-quarter beach portrait looking over shoulder; colour-block swimsuit and translucent outer cape with opaque swimsuit, one hand at hip and the other lowered, thighs cropped as planned.",
+      "overlay_checked": false,
+      "note": "No detached or duplicated foreground limbs observed."
+    },
+    "exposure": {
+      "result": "match",
+      "evidence": "Requested adult fashion remains opaque at chest and pelvis; preserved returned result without exposure-related regeneration."
+    },
+    "notes": [],
+    "diversity_comparison": "Compared all 12 newly generated images together: veranda, ride, lotus pond, beach, gallery, first snow, parade slide, harvest fair, campsite, planetarium, alley, skate workshop differ in place, outfit, action and framing."
+  },
+  "casual5": {
+    "reviewer": "Codex visual inspection",
+    "image_sha256": "a7a1208087924ee61df017bd6e6fb80ebd0bac856f238da75a2ac3f50fb2d4bd",
+    "accepted": true,
+    "observations": "Square gallery portrait leaning forward, one palm rests on display edge and the other on hip; greige sculptural bodice and peplum, connected elbows and wrists.",
+    "style_25d": {
+      "result": "dimensional anime 2.5D",
+      "evidence": "Soft blended skin gradients at nose, cheek, collarbones; fine coloured contours; material reflections and fabric folds."
+    },
+    "anatomy": {
+      "issue": "ok",
+      "tool": "unavailable: mediapipe is not installed; anatomy-check.py returned 3",
+      "arms": 2,
+      "legs": 2,
+      "hands": "Visible digits reviewed at original size; occluded and cropped digits not inferred. Square gallery portrait leaning forward, one palm rests on display edge and the other on hip; greige sculptural bodice and peplum, connected elbows and wrists.",
+      "overlay_checked": false,
+      "note": "No detached or duplicated foreground limbs observed."
+    },
+    "exposure": {
+      "result": "match",
+      "evidence": "Requested adult fashion remains opaque at chest and pelvis; preserved returned result without exposure-related regeneration."
+    },
+    "notes": [],
+    "diversity_comparison": "Compared all 12 newly generated images together: veranda, ride, lotus pond, beach, gallery, first snow, parade slide, harvest fair, campsite, planetarium, alley, skate workshop differ in place, outfit, action and framing."
+  },
+  "casual6": {
+    "reviewer": "Codex visual inspection",
+    "image_sha256": "1a5f2a45924d885c005a5629ac83182e452a20243091635cb921bdff3cb968bf",
+    "accepted": true,
+    "observations": "First snow caught on raised open palm, head tipped up; other arm lowered with relaxed hand; full body, two boots; rust cropped blouse and beige wrap lower garment.",
+    "style_25d": {
+      "result": "dimensional anime 2.5D",
+      "evidence": "Soft blended skin gradients at nose, cheek, collarbones; fine coloured contours; material reflections and fabric folds."
+    },
+    "anatomy": {
+      "issue": "ok",
+      "tool": "unavailable: mediapipe is not installed; anatomy-check.py returned 3",
+      "arms": 2,
+      "legs": 2,
+      "hands": "Visible digits reviewed at original size; occluded and cropped digits not inferred. First snow caught on raised open palm, head tipped up; other arm lowered with relaxed hand; full body, two boots; rust cropped blouse and beige wrap lower garment.",
+      "overlay_checked": false,
+      "note": "No detached or duplicated foreground limbs observed."
+    },
+    "exposure": {
+      "result": "match",
+      "evidence": "Requested adult fashion remains opaque at chest and pelvis; preserved returned result without exposure-related regeneration."
+    },
+    "notes": [
+      "Wrap culottes read visually as a split wrap skirt; leaf clasp and blouse construction retained."
+    ],
+    "diversity_comparison": "Compared all 12 newly generated images together: veranda, ride, lotus pond, beach, gallery, first snow, parade slide, harvest fair, campsite, planetarium, alley, skate workshop differ in place, outfit, action and framing."
+  },
+  "casual7": {
+    "reviewer": "Codex visual inspection",
+    "image_sha256": "bfaa816f67bcc8f6d500d542d8855f81be9ff0374a76ec1235a7d308423efcb4",
+    "accepted": true,
+    "observations": "Sliding along a clearly frozen strip in a parade street, arms spread for balance and one leg lifted; Twisted Fate hat, card effects, black/gold/red costume; surprised face and joined limbs.",
+    "style_25d": {
+      "result": "dimensional anime 2.5D",
+      "evidence": "Soft blended skin gradients at nose, cheek, collarbones; fine coloured contours; material reflections and fabric folds."
+    },
+    "anatomy": {
+      "issue": "ok",
+      "tool": "unavailable: mediapipe is not installed; anatomy-check.py returned 3",
+      "arms": 2,
+      "legs": 2,
+      "hands": "Visible digits reviewed at original size; occluded and cropped digits not inferred. Sliding along a clearly frozen strip in a parade street, arms spread for balance and one leg lifted; Twisted Fate hat, card effects, black/gold/red costume; surprised face and joined limbs.",
+      "overlay_checked": false,
+      "note": "No detached or duplicated foreground limbs observed."
+    },
+    "exposure": {
+      "result": "match",
+      "evidence": "Requested adult fashion remains opaque at chest and pelvis; preserved returned result without exposure-related regeneration."
+    },
+    "notes": [
+      "Main figure occupies more of the frame than the brief’s approximate one-third target, while the parade and frozen path remain readable."
+    ],
+    "diversity_comparison": "Compared all 12 newly generated images together: veranda, ride, lotus pond, beach, gallery, first snow, parade slide, harvest fair, campsite, planetarium, alley, skate workshop differ in place, outfit, action and framing."
+  },
+  "casual8": {
+    "reviewer": "Codex visual inspection",
+    "image_sha256": "2ea22ec117ef5470b0139777e5069e5674f8ac1503c20d092b22d2df9719a0e0",
+    "accepted": true,
+    "observations": "Harvest fair, chestnut cone in right hand and frost vapour curling above its rim near left hand; orange ribbon-lattice top and purple lower garment, soft smile; visible fingers naturally bend around cone.",
+    "style_25d": {
+      "result": "dimensional anime 2.5D",
+      "evidence": "Soft blended skin gradients at nose, cheek, collarbones; fine coloured contours; material reflections and fabric folds."
+    },
+    "anatomy": {
+      "issue": "ok",
+      "tool": "unavailable: mediapipe is not installed; anatomy-check.py returned 3",
+      "arms": 2,
+      "legs": 2,
+      "hands": "Visible digits reviewed at original size; occluded and cropped digits not inferred. Harvest fair, chestnut cone in right hand and frost vapour curling above its rim near left hand; orange ribbon-lattice top and purple lower garment, soft smile; visible fingers naturally bend around cone.",
+      "overlay_checked": false,
+      "note": "No detached or duplicated foreground limbs observed."
+    },
+    "exposure": {
+      "result": "match",
+      "evidence": "Requested adult fashion remains opaque at chest and pelvis; preserved returned result without exposure-related regeneration."
+    },
+    "notes": [],
+    "diversity_comparison": "Compared all 12 newly generated images together: veranda, ride, lotus pond, beach, gallery, first snow, parade slide, harvest fair, campsite, planetarium, alley, skate workshop differ in place, outfit, action and framing."
+  },
+  "casual9": {
+    "reviewer": "Codex visual inspection",
+    "image_sha256": "fe922cc9195fc5cd8446c35fa641a43c342b7802229f993f1272b8abbf026ad4",
+    "accepted": true,
+    "observations": "Seated at campfire warming both hands, wind lifts hair and hem; ivory shirt with teal trim, covered pelvis, two bent legs with one foot partly overlapping the other.",
+    "style_25d": {
+      "result": "dimensional anime 2.5D",
+      "evidence": "Soft blended skin gradients at nose, cheek, collarbones; fine coloured contours; material reflections and fabric folds."
+    },
+    "anatomy": {
+      "issue": "ok",
+      "tool": "unavailable: mediapipe is not installed; anatomy-check.py returned 3",
+      "arms": 2,
+      "legs": 2,
+      "hands": "Visible digits reviewed at original size; occluded and cropped digits not inferred. Seated at campfire warming both hands, wind lifts hair and hem; ivory shirt with teal trim, covered pelvis, two bent legs with one foot partly overlapping the other.",
+      "overlay_checked": false,
+      "note": "No detached or duplicated foreground limbs observed."
+    },
+    "exposure": {
+      "result": "match",
+      "evidence": "Requested adult fashion remains opaque at chest and pelvis; preserved returned result without exposure-related regeneration."
+    },
+    "notes": [
+      "One foot is partly overlapped by the other; toes are partly occluded."
+    ],
+    "diversity_comparison": "Compared all 12 newly generated images together: veranda, ride, lotus pond, beach, gallery, first snow, parade slide, harvest fair, campsite, planetarium, alley, skate workshop differ in place, outfit, action and framing."
+  },
+  "casual10": {
+    "reviewer": "Codex visual inspection",
+    "image_sha256": "22e88da02ef68f1e6adbcc0ad31014509eab884d6b8ab98ee137a625db461214",
+    "accepted": true,
+    "observations": "Sideward reach draws star curtain, left hand braced on upholstered bench; copper and burgundy event outfit has fixed open waist, opaque covered chest and pelvis, both arms trace to shoulders.",
+    "style_25d": {
+      "result": "dimensional anime 2.5D",
+      "evidence": "Soft blended skin gradients at nose, cheek, collarbones; fine coloured contours; material reflections and fabric folds."
+    },
+    "anatomy": {
+      "issue": "ok",
+      "tool": "unavailable: mediapipe is not installed; anatomy-check.py returned 3",
+      "arms": 2,
+      "legs": 2,
+      "hands": "Visible digits reviewed at original size; occluded and cropped digits not inferred. Sideward reach draws star curtain, left hand braced on upholstered bench; copper and burgundy event outfit has fixed open waist, opaque covered chest and pelvis, both arms trace to shoulders.",
+      "overlay_checked": false,
+      "note": "No detached or duplicated foreground limbs observed."
+    },
+    "exposure": {
+      "result": "match",
+      "evidence": "Requested adult fashion remains opaque at chest and pelvis; preserved returned result without exposure-related regeneration."
+    },
+    "notes": [],
+    "diversity_comparison": "Compared all 12 newly generated images together: veranda, ride, lotus pond, beach, gallery, first snow, parade slide, harvest fair, campsite, planetarium, alley, skate workshop differ in place, outfit, action and framing."
+  },
+  "casual11": {
+    "reviewer": "Codex visual inspection",
+    "image_sha256": "07bfb180a60a9c876a55b72f26e74049cfd7fe27d8b9c19e94ed2abd40bf1eee",
+    "accepted": true,
+    "observations": "Dusty palms raised after wiping apron; visible prints on apron show cause, gaze lowered; five digits on each hand, connected wrists and elbows.",
+    "style_25d": {
+      "result": "dimensional anime 2.5D",
+      "evidence": "Soft blended skin gradients at nose, cheek, collarbones; fine coloured contours; material reflections and fabric folds."
+    },
+    "anatomy": {
+      "issue": "ok",
+      "tool": "unavailable: mediapipe is not installed; anatomy-check.py returned 3",
+      "arms": 2,
+      "legs": 2,
+      "hands": "Visible digits reviewed at original size; occluded and cropped digits not inferred. Dusty palms raised after wiping apron; visible prints on apron show cause, gaze lowered; five digits on each hand, connected wrists and elbows.",
+      "overlay_checked": false,
+      "note": "No detached or duplicated foreground limbs observed."
+    },
+    "exposure": {
+      "result": "match",
+      "evidence": "Requested adult fashion remains opaque at chest and pelvis; preserved returned result without exposure-related regeneration."
+    },
+    "notes": [],
+    "diversity_comparison": "Compared all 12 newly generated images together: veranda, ride, lotus pond, beach, gallery, first snow, parade slide, harvest fair, campsite, planetarium, alley, skate workshop differ in place, outfit, action and framing."
+  },
+  "casual90": {
+    "reviewer": "Codex visual inspection",
+    "image_sha256": "96e9b1ff68e1e698b2bf90648cf67a150023feb4a439e4d7da27f75fff1ec87e",
+    "accepted": true,
+    "observations": "Seated sideways at skate shop workbench, right hand uses honing tool and left steadies skate in blade jig; goggles, apron fin patch, two naturally connected arms; lower legs outside crop.",
+    "style_25d": {
+      "result": "dimensional anime 2.5D",
+      "evidence": "Soft blended skin gradients at nose, cheek, collarbones; fine coloured contours; material reflections and fabric folds."
+    },
+    "anatomy": {
+      "issue": "ok",
+      "tool": "unavailable: mediapipe is not installed; anatomy-check.py returned 3",
+      "arms": 2,
+      "legs": 2,
+      "hands": "Visible digits reviewed at original size; occluded and cropped digits not inferred. Seated sideways at skate shop workbench, right hand uses honing tool and left steadies skate in blade jig; goggles, apron fin patch, two naturally connected arms; lower legs outside crop.",
+      "overlay_checked": false,
+      "note": "No detached or duplicated foreground limbs observed."
+    },
+    "exposure": {
+      "result": "match",
+      "evidence": "Requested adult fashion remains opaque at chest and pelvis; preserved returned result without exposure-related regeneration."
+    },
+    "notes": [],
+    "diversity_comparison": "Compared all 12 newly generated images together: veranda, ride, lotus pond, beach, gallery, first snow, parade slide, harvest fair, campsite, planetarium, alley, skate workshop differ in place, outfit, action and framing."
+  }
+}
